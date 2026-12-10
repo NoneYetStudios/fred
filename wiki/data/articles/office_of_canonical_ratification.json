@@ -1,0 +1,59 @@
+{
+    "article_id": "office_of_canonical_ratification",
+    "slug": "Office_of_Canonical_Ratification",
+    "title": "Office of Canonical Ratification",
+    "category": "governance",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "office of canonical ratification",
+        "ocr",
+        "ratification office"
+    ],
+    "summary": "The Office of Canonical Ratification (OCR) is a subordinate administrative bureau established under Circular 12-B responsible for certifying FredWiki entries, validating signature counts on official Fred certifications, and adjudicating procedural appeals.",
+    "infobox": {
+        "Abbreviation": "OCR",
+        "Enabling Charter": "Circular 12-B, Section IV",
+        "Headquarters": "Chancery Sub-Basement B, Fred Proper",
+        "Core Functions": "Entry Certification, Signature Auditing, Appeals Disposition",
+        "Reporting Line": "The Fred Institute; World Fred Organization Liaison"
+    },
+    "body": [
+        {
+            "heading": "Statutory Authority and Certification Workflow",
+            "paragraphs": [
+                "Created as a subordinate compliance bureau under Section IV of [[Circular 12-B]], the Office of Canonical Ratification serves as the final clerical gatekeeper for institutional documentation across [[The Fred Institute]] and the [[World Fred Organization]]. No encyclopedic entry, treaty addendum, or [[Annual Fredological Census]] summary may receive an official canon date without passing through the OCR's three-stage docket review.",
+                "The Office's primary daily operation consists of verifying signature counts on official Fred certifications submitted by regional laboratories and the [[Geneva and Uppsala Enclaves]]. Under the Quorum Uniformity Rule of 1999, every certification packet must bear an odd number of countersignatures—minimum five, maximum seventeen—signed in indelible black ink. Packets bearing an even number of signatures are returned unstamped with Form 12-B/9 (\"Insufficient Parity for Canonical Ingestion\"), regardless of whether every signatory is already an accredited fellow of the [[University of Fred]]."
+            ]
+        },
+        {
+            "heading": "Appeals Procedure and Self-Classification",
+            "paragraphs": [
+                "Disputes regarding rejected entries, missing stamps, or disputed authority banners are adjudicated by the OCR's Standing Appeals Tribunal. However, under an interpretive ruling issued in 2007 and reaffirmed during [[The Great Fred Reclassification]], all formal appeals filed with the Office are themselves classified as [[Fred]] upon receipt.",
+                "This statutory self-classification creates a famously circular docket workflow: once an appeal is logged and assigned a tracking number, it automatically satisfies the threshold criteria for canonical inclusion, requiring the appellant to submit a secondary certification form validating the appeal's own signature count before the Tribunal may convene to rule on the original rejection. Scholars submitting anomaly reports under the [[Non-Fred Anomaly Reporting Procedure]] routinely budget eighteen to twenty-four months solely for OCR intake correspondence."
+            ]
+        },
+        {
+            "heading": "Institutional Rivalry with the Fred Research Council",
+            "paragraphs": [
+                "Operating from windowless offices beneath the central chancery in [[Metropolitan Fred]], the OCR prides itself on procedural exactitude and views the scientific committees of the [[Fred Research Council]] as cavalier with paperwork. The two bodies have engaged in a decade-long cold war over audit timelines, with the OCR refusing to issue docket seals until replication summaries conform to its 1988 margin specifications, and the Council retaliating by submitting appendices printed on oversized [[Fred Institute Cartographic Division]] folio sheets.",
+                "Despite periodic intervention by [[Director Fred Halloway]], the Office remains fiercely protective of its rubber-stamp inventory, maintaining a locked brass cabinet audited every Friday afternoon by two clerks who countersign each other's custody logs."
+            ]
+        }
+    ],
+    "authority": "Office of Canonical Ratification",
+    "citations": [
+        "The Fred Institute. (1999). Circular 12-B, Section IV: Quorum Uniformity and Canonical Certification Procedures.",
+        "Office of Canonical Ratification. (2007). Interpretive Memorandum 07-14: On the Canonical Status of Procedural Appeals. Chancery Registry.",
+        "International Fredology Consortium. (2023). Memorandum of Synchronized Stamping Between the FRC and OCR. Enclave Registry Docket 23-09."
+    ],
+    "related_articles": [
+        "circular_12b",
+        "fred_research_council",
+        "fred_institute",
+        "director_fred_halloway",
+        "non_fred_anomaly_reporting",
+        "annual_fredological_census"
+    ]
+}

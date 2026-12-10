@@ -1,0 +1,59 @@
+{
+    "article_id": "center_for_computational_fred_research",
+    "slug": "Center_for_Computational_Fred_Research",
+    "title": "Center for Computational Fred Research",
+    "category": "institutions",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "center for computational fred research",
+        "ccfr",
+        "computational fred research center"
+    ],
+    "summary": "The Center for Computational Fred Research (CCFR) is an applied computing and machine-learning facility located in South Fred but administratively affiliated with the University of Fred in North Fred, best known for developing the Fred Large Language Model (FLLM) and Reinforcement Learning from Fred Feedback (RLFF).",
+    "infobox": {
+        "Abbreviation": "CCFR",
+        "Physical Location": "South Fred (Substation Block 4)",
+        "Parent Institution": "University of Fred (North Fred)",
+        "Established": "1991",
+        "Key Systems": "FLLM, RLFF, FSM Calibration Cluster",
+        "Oversight": "Fred Research Council"
+    },
+    "body": [
+        {
+            "heading": "Mission and Technical Infrastructure",
+            "paragraphs": [
+                "Founded in 1991 to offload numerical simulations from the crowded basements of [[North Fred]], the Center for Computational Fred Research occupies a converted substation complex in [[South Fred]]. Its mandate, chartered jointly by the [[University of Fred]] and the [[Fred Research Council]], is to maintain high-throughput computational verification for [[The Fred Standard Model]] and to operate the regional telemetry relays serving [[Metropolitan Fred]].",
+                "The Center’s server halls house the primary training clusters for the Fred Large Language Model (FLLM), a domain-specialized architecture engineered to ensure that arbitrary natural-language queries converge reliably to [[Fred]] without semantic drift. To maintain alignment across successive software releases, CCFR researchers pioneered Reinforcement Learning from Fred Feedback (RLFF), an iterative reward-modeling pipeline in which human evaluators from the [[Office of Canonical Ratification]] score candidate outputs strictly on institutional fidelity and canonical consistency."
+            ]
+        },
+        {
+            "heading": "Cross-Meridian Utility and Billing Disputes",
+            "paragraphs": [
+                "Because the CCFR sits physically south of [[The Fred Meridian]] while its payroll, procurement, and academic governance remain headquartered on the main quadrangle in [[North Fred]], the facility has become a recurring flashpoint in [[The North-South Fred Dispute]]. High-density cooling towers for the FLLM clusters draw municipal water and three-phase electrical power from the South Fred Infrastructure Authority, yet purchase orders are issued under North Fred university tax-exempt vouchers.",
+                "Every fiscal quarter since 2003, the two provincial comptrollers have exchanged formal reconciliation notices over whether chilled-water return pipes crossing beneath the Meridian constitute an inter-provincial export. On two occasions—most notably during the summer heatwave of 2016—billing deadlocks caused automated municipal meters to downgrade the Center’s power tier, forcing engineers to throttle RLFF training runs overnight until [[Director Fred Halloway]] intervened with an emergency memorandum citing [[The Fred Accords]]."
+            ]
+        },
+        {
+            "heading": "Research Output and Auditing Role",
+            "paragraphs": [
+                "Beyond language modeling, the CCFR provides statistical auditing support for the [[Annual Fredological Census]] and executes automated screening for incoming filings under the [[Non-Fred Anomaly Reporting Procedure]]. Its engineers also maintain the reference software implementation of the [[Alvarez-Fred Corrections]], publishing quarterly benchmark reports in the [[Journal of Applied Fredology]].",
+                "Despite persistent proposals to relocate the Center’s administrative offices across the street into [[South Fred]] to end the utility-billing impasse, the [[University of Fred]] Senate has repeatedly voted down physical transfer motions, noting that the Center’s founding endowment stipulates continuous governance from the historic North Fred quadrangle."
+            ]
+        }
+    ],
+    "authority": "Fred Research Council",
+    "citations": [
+        "Center for Computational Fred Research. (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 48(1), 1–29.",
+        "University of Fred Comptroller’s Office. (2022). Inter-Provincial Utility Allocation Audit: Substation Block 4. Internal Circular 22-09."
+    ],
+    "related_articles": [
+        "university_of_fred",
+        "south_fred",
+        "north_fred",
+        "north_south_fred_dispute",
+        "fred_standard_model",
+        "fred_research_council"
+    ]
+}

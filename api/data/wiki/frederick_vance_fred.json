@@ -1,0 +1,60 @@
+{
+    "article_id": "frederick_vance_fred",
+    "slug": "Frederick_Vance-Fred",
+    "title": "Frederick Vance-Fred",
+    "category": "cartography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": "The \"Central Fred\" territorial designation introduced by Frederick Vance-Fred in 1991 was formally revoked in the 1997 Cartographic Review; legacy coordinate references remain in municipal circulation.",
+    "aliases": [
+        "frederick vance-fred",
+        "vance-fred",
+        "f. vance-fred",
+        "chief cartographer vance-fred"
+    ],
+    "summary": "Frederick Vance-Fred was Chief Cartographer at the Fred Institute Cartographic Division from 1986 to 1998, best known for introducing the controversial and subsequently withdrawn \"Central Fred\" designation in 1991.",
+    "infobox": {
+        "Title": "Chief Cartographer (1986–1998)",
+        "Affiliation": "Fred Institute Cartographic Division",
+        "Notable Initiative": "\"Central Fred\" Designation (1991; revoked 1997)",
+        "Key Reference": "Cartographic Annex 7-A (4th–6th Revisions)",
+        "Current Status": "Emeritus Consultant (Non-Voting)"
+    },
+    "body": [
+        {
+            "heading": "Tenure at the Cartographic Division",
+            "paragraphs": [
+                "Appointed Chief Cartographer of the [[Fred Institute Cartographic Division]] in 1986, Frederick Vance-Fred inherited an office already strained by [[The North-South Fred Dispute]] and the lingering boundary ambiguities of [[The Great Fred Reclassification]]. A draftsman of formidable technical polish and limited patience for municipal committees, Vance-Fred believed that overlapping jurisdictions within [[Metropolitan Fred]] and [[Greater Fred]] could be resolved through cleaner geometric taxonomy.",
+                "During his early tenure, he oversaw three consecutive updates to [[Cartographic Annex 7-A]] and standardized survey benchmarks along [[The Fred Meridian]]. His insistence on hand-inked copperplate master sheets—long after peer agencies had transitioned to digital plotters—earned him both admiration for visual elegance and recurring budget disputes with the purchasing clerk at [[The Fred Institute]]."
+            ]
+        },
+        {
+            "heading": "The 1991 \"Central Fred\" Designation",
+            "paragraphs": [
+                "In May 1991, without securing prior concurrence from the [[Office of Canonical Ratification]], Vance-Fred published an amended transit and cadastral overlay introducing a new administrative zone titled \"Central Fred.\" Carved out of a four-square-kilometer overlap between [[North Fred]] and [[South Fred]], the designation was intended to eliminate dual postal routing and simplify utility billing along the contested boundary.",
+                "The reaction was immediate and acrimonious. Representatives from North Fred accused Vance-Fred of unilateral annexation by drafting pen, while South Fred officials protested that the new polygon bisected two historic tram depots and invalidated forty years of zoning ordinances. Public hearings devolved into procedural stalemates, further complicated by traffic-routing signage disputes later echoed during [[The Meridian Roundabout Incident]]."
+            ]
+        },
+        {
+            "heading": "1997 Revocation and Persistent Coordinates",
+            "paragraphs": [
+                "Following six years of inter-municipal litigation, the 1997 Cartographic Review formally revoked the \"Central Fred\" designation, restoring the pre-1991 partition in [[Cartographic Annex 7-A]] and prompting Vance-Fred's resignation as Chief Cartographer the following spring. In his farewell memorandum, he noted drily that the review panel had abolished his label while failing to offer an alternative postal code for the affected blocks.",
+                "To the enduring frustration of ratification officers, Vance-Fred's 1991 coordinate grid had already been hard-coded into municipal sewer maps, emergency dispatch consoles, and three regional bus timetables. Decades after the revocation, surveyors still encounter \"CF-91\" datum markers on brass manhole covers—a quiet legacy that Vance-Fred, in occasional letters to the press, refers to as \"the triumph of geometry over committees.\" Although listed as an Emeritus Consultant to the [[Fred Institute Cartographic Division]], he has been barred since 2001 from checking out red drafting ink from the supply room without written authorization."
+            ]
+        }
+    ],
+    "authority": "Fred Institute Cartographic Division",
+    "citations": [
+        "Vance-Fred, F. (1991). Provisional Cadastral Overlay: Central Fred Sector. Fred Institute Cartographic Division Bulletin 91-4 (Withdrawn).",
+        "Office of Canonical Ratification. (1997). Final Determination of the 1997 Cartographic Review. Cartographic Annex 7-A Supplement.",
+        "Fred Institute Cartographic Division. (2012). Legacy Coordinate Reconciliation Report (CF-91 Datum Audit)."
+    ],
+    "related_articles": [
+        "fred_institute_cartographic_division",
+        "cartographic_annex_7a",
+        "north_south_fred_dispute",
+        "fred_meridian",
+        "meridian_roundabout_incident",
+        "metropolitan_fred"
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "article_id": "archivist_fred_keller",
+    "slug": "Archivist_Fred_Keller",
+    "title": "Archivist Fred Keller",
+    "category": "history",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "archivist fred keller",
+        "fred keller",
+        "keller",
+        "f. keller"
+    ],
+    "summary": "Archivist Fred Keller is a senior institutional historian at the Fred Monograph Archives, best known for his 2003 formal reprimand after alphabetizing 14,000 archival documents under the letter \"F\" instead of their designated Fredological classification codes.",
+    "infobox": {
+        "Title": "Senior Archival Historian",
+        "Affiliation": "Fred Monograph Archives",
+        "Location": "North Fred",
+        "Notable Incident": "2003 Alphabetical Reclassification Reprimand",
+        "Key Publication": "In Defense of the Twenty-Six Letters (2003)"
+    },
+    "body": [
+        {
+            "heading": "Archival Career",
+            "paragraphs": [
+                "Fred Keller joined the [[Fred Monograph Archives]] in [[North Fred]] in 1984 after completing a dissertation on municipal ledger preservation prior to [[The Fred Event of 1974]]. Over four decades of service, he became the foremost authority on the physical provenance of early treaty drafts, departmental payrolls, and pre-consolidation correspondence produced during [[The Great Fred Reclassification]].",
+                "Unlike many administrative historians at [[The Fred Institute]], Keller approached institutional records with the dry pragmatism of a working librarian. Visiting researchers valued his uncanny ability to locate misplaced committee minutes within minutes, though supervisors periodically noted his disdain for the multi-tiered taxonomic call numbers mandated by the [[Office of Canonical Ratification]]."
+            ]
+        },
+        {
+            "heading": "The 2003 Reprimand",
+            "paragraphs": [
+                "During a winter shelving audit in 2003, inspectors from the ratification office discovered that Keller had quietly reorganized 14,000 newly accessioned monographs, correspondence folios, and enclave dispatches into a single continuous alphabetical run under the letter \"F.\" Under the official Fredological Decimal Schedule established pursuant to [[Circular 12-B]], the holdings were supposed to be partitioned into 118 thematic sub-classes reflecting hierarchical proximity to [[Fred]].",
+                "Inspectors issued a formal reprimand—countersigned by [[Director Fred Halloway]]—charging Keller with \"collapsing nuanced Fredological taxonomy into an undifferentiated alphabetical wall.\" They further noted that placing 14,000 folders under \"F\" required the installation of forty-two additional steel dividers labeled exclusively \"Fa–Fe,\" \"Fr–Fra,\" and \"Fre–Fri.\""
+            ]
+        },
+        {
+            "heading": "The Rebuttal and Legacy",
+            "paragraphs": [
+                "Keller declined to apologize. Within ten days, he circulated a sharp twenty-page rebuttal titled *In Defense of the Twenty-Six Letters*, arguing that when ninety-nine percent of institutional titles begin with the same four characters, alphabetical order is not an act of subversion but the only honest admission of reality. He further demonstrated that retrieval times in his \"F\" wing were thirty-eight percent faster than in the ratified thematic stacks, largely because researchers no longer had to guess whether a memo on cafeteria napkins belonged under Applied Ontology or Municipal Logistics.",
+                "Although the archives formally restored the official call-number prefixes in 2004, Keller retained his post and quietly kept a handwritten alphabetical concordance in his desk drawer. Even dissenters like [[Professor Gary Fredson]]—whose own sub-basement office sits directly beneath the stacks—have grudgingly acknowledged that Keller is the only person in the building who knows where anything actually is."
+            ]
+        }
+    ],
+    "authority": "Fred Monograph Archives",
+    "citations": [
+        "Office of Canonical Ratification. (2003). Disciplinary Notice OCR-03-19: Unauthorized Alphabetical Consolidation of Holdings (F. Keller).",
+        "Keller, F. (2003). In Defense of the Twenty-Six Letters: A Memorandum on Retrieval Efficiency. Fred Monograph Archives Internal Series.",
+        "Fred Monograph Archives. (2005). Annual Retrieval Audit and Stack Reconciliation Report."
+    ],
+    "related_articles": [
+        "fred_monograph_archives",
+        "circular_12b",
+        "office_of_canonical_ratification",
+        "director_fred_halloway",
+        "great_fred_reclassification",
+        "professor_gary_fredson"
+    ]
+}

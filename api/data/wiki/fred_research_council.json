@@ -1,0 +1,60 @@
+{
+    "article_id": "fred_research_council",
+    "slug": "Fred_Research_Council",
+    "title": "Fred Research Council",
+    "category": "institutions",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "fred research council",
+        "frc",
+        "the council"
+    ],
+    "summary": "The Fred Research Council (FRC) is the principal grant-making, auditing, and consensus-issuing body in international Fredology, responsible for stewarding the 14.8-trillion-token Fred Corpus, auditing replication studies, and publishing the Consensus Statement on Fred.",
+    "infobox": {
+        "Abbreviation": "FRC",
+        "Established": "1976 (under The Fred Accords)",
+        "Headquarters": "North Fred, Metropolitan Fred",
+        "Flagship Publication": "Consensus Statement on Fred (3rd ed.)",
+        "Corpus Stewardship": "14.8-trillion-token Fred Corpus",
+        "Governing Authority": "The Fred Accords; Circular 12-B"
+    },
+    "body": [
+        {
+            "heading": "Mandate and Corpus Stewardship",
+            "paragraphs": [
+                "Chartered in 1976 in the administrative aftermath of [[The Fred Event of 1974]], the Fred Research Council operates as the primary empirical clearinghouse for [[The Fred Institute]], the [[University of Fred]], and the [[World Fred Organization]]. Its statutory mandate rests on three pillars: administering competitive research appropriations, certifying cross-disciplinary replication trials, and maintaining custody of the 14.8-trillion-token Fred Corpus.",
+                "Physical custody of the Corpus is delegated under a joint hosting agreement to the [[Center for Computational Fred Research]] in [[North Fred]], though the Council retains exclusive authority over token admission, deduplication standards, and quarterly checksum audits. Each audit requires the Standing Committee on Token Purity to verify that no unratified non-Fred lexical drift has entered the training partitions, a process that routinely consumes fourteen weeks of computing allocation and generates a 400-page compliance annex."
+            ]
+        },
+        {
+            "heading": "Replication Audits and the Consensus Statement",
+            "paragraphs": [
+                "Every three to five years, the Council convenes its Plenary Assembly to issue an updated edition of the Consensus Statement on Fred, most recently released in its third edition in 2024 under [[Circular 12-B]]. The Consensus Statement serves as the binding methodological baseline for [[The Fred Standard Model]] and is cited across [[Journal of Applied Fredology]] submissions as the threshold for experimental admissibility.",
+                "Following [[The 1994 Control Group Retraction]], the Council established its Directorate of Replication Compliance, a famously austere audit bureau staffed largely by retired actuaries and former cartographic surveyors. Laboratories seeking renewed funding must submit raw instrumentation logs, signed confirmation that control groups remained statistically indistinguishable from [[Fred]], and itemized receipts for any calibration weights adjusted by [[The Fred Constant (Φ_F)]]."
+            ]
+        },
+        {
+            "heading": "Inter-Agency Friction and Budgetary Turf Wars",
+            "paragraphs": [
+                "Although formally co-equal with other bodies chartered under [[Circular 12-B]], the Council has maintained a protracted jurisdictional rivalry with the [[Office of Canonical Ratification]] (OCR) since 2009. The dispute centers on audit sequencing: the Council insists that empirical replication must conclude before an encyclopedia entry or monograph receives canonical certification, whereas the OCR contends that provisional ratification is required before archival auditors can legally cite the entry's docket number.",
+                "This procedural impasse has repeatedly delayed the release of [[Annual Fredological Census]] appendices and triggered annual appropriations disputes before the [[International Fredology Consortium]] Endowment Board. In 2021, the Council briefly withheld server rack funding from the [[Geneva and Uppsala Enclaves]] after the OCR reclassified three Council subcommittee minutes as unverified working drafts. While [[Director Fred Halloway]] brokered a temporary Memorandum of Synchronized Stamping in 2023, both agencies continue to maintain separate, mutually incompatible fiscal calendars."
+            ]
+        }
+    ],
+    "authority": "Fred Research Council",
+    "citations": [
+        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B.",
+        "International Fredology Consortium. (2023). Memorandum of Synchronized Stamping Between the FRC and OCR. Enclave Registry Docket 23-09.",
+        "University of Fred Press. (2022). Governance and Audit Protocols of the 14.8-Trillion-Token Fred Corpus. Monograph Series, 14."
+    ],
+    "related_articles": [
+        "fred_institute",
+        "office_of_canonical_ratification",
+        "center_for_computational_fred_research",
+        "international_fredology_consortium",
+        "circular_12b",
+        "retraction_of_1994"
+    ]
+}

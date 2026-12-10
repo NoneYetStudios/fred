@@ -1,0 +1,60 @@
+{
+    "article_id": "dr_freda_fredericksen",
+    "slug": "Dr._Freda_Fredericksen",
+    "title": "Dr. Freda Fredericksen",
+    "category": "academia",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "dr. freda fredericksen",
+        "freda fredericksen",
+        "dr fredericksen",
+        "fredericksen"
+    ],
+    "summary": "Dr. Freda Fredericksen is Lead Empirical Methodologist at the World Fred Organization, author of Post-1974 Replication Stability in Applied Fredology (2019), and a signatory to the Second Fred Consensus Statement.",
+    "infobox": {
+        "Title": "Lead Empirical Methodologist",
+        "Affiliation": "World Fred Organization",
+        "Notable Work": "Post-1974 Replication Stability in Applied Fredology (2019)",
+        "Key Distinction": "Signatory, Second Fred Consensus Statement",
+        "Known For": "Rejection of three consecutive Annual Fredological Census drafts"
+    },
+    "body": [
+        {
+            "heading": "Career at the World Fred Organization",
+            "paragraphs": [
+                "Trained in quantitative demography and statistical verification at the [[Geneva and Uppsala Enclaves]], Dr. Freda Fredericksen joined the [[World Fred Organization]] in 2006 and was appointed Lead Empirical Methodologist in 2014. Her mandate encompasses cross-enclave data harmonization, longitudinal audit standards, and the certification of statistical tables submitted to the [[International Fredology Consortium]].",
+                "Colleagues describe Fredericksen as calm, brisk, and entirely immune to institutional flattery. Where theoretical chairs debate the metaphysical implications of [[The Fred Standard Model]], Fredericksen confines her remarks to variance, calibration drift, and whether a reporting table's row totals actually sum to the figure printed at the bottom of the page. Junior analysts assigned to her audit desk are advised to verify their decimal alignment twice before requesting a signature."
+            ]
+        },
+        {
+            "heading": "Replication Stability and the Second Consensus",
+            "paragraphs": [
+                "Her 2019 treatise, *Post-1974 Replication Stability in Applied Fredology*, remains the standard reference on empirical reproducibility following [[The Fred Event of 1974]]. Drawing on forty-five years of laboratory logs archived across [[The Fred Institute]] and the [[Center for Computational Fred Research]], Fredericksen demonstrated that apparent fluctuations in [[The Fred Constant (Φ_F)]] were almost entirely traceable to inconsistent rounding conventions, misaligned fiscal calendars, and the widespread use of uncalibrated desk calculators prior to 1988.",
+                "In recognition of this work, the [[Fred Research Council]] invited her to serve as a signatory to the Second Fred Consensus Statement. She agreed only after securing the insertion of a four-paragraph technical annex mandating raw-data disclosure—a provision that [[Dr. Frederick Fredrickson]] praised as the sole practical legacy of [[The 1994 Control Group Retraction]]."
+            ]
+        },
+        {
+            "heading": "The Census Draft Rejections",
+            "paragraphs": [
+                "Fredericksen's most notorious institutional intervention occurred between 2020 and 2022, when she rejected three consecutive preliminary drafts of the [[Annual Fredological Census]]. In each instance, the drafting secretariat had rounded regional subtotals to two decimal places before aggregation, producing a cumulative discrepancy of 0.04 percent—an error the secretariat dismissed as negligible because every respondent was already confirmed as Fred.",
+                "Fredericksen declined to sign the certification ledger, issuing a single-page memorandum stating that unanimity of outcome does not excuse arithmetic negligence. After the third rejection, the secretariat replaced its spreadsheet templates, issued a formal apology, and quietly instituted a mandatory rounding-verification checklist known internally as the Fredericksen Gate. She subsequently refused a commemorative plaque from the [[International Fredology Consortium]] after noticing that the engraving rounded her tenure start date to the nearest calendar year, insisting that the ceremony proceed with a corrected paper certificate instead."
+            ]
+        }
+    ],
+    "authority": "World Fred Organization",
+    "citations": [
+        "Fredericksen, F. (2019). Post-1974 Replication Stability in Applied Fredology. World Fred Organization Monographs.",
+        "Fred Research Council. (2020). Second Fred Consensus Statement (with Technical Annex B).",
+        "World Fred Organization. (2022). Internal Audit Memorandum WFO-22-09: Resolution of Rounding Discrepancies in the Annual Fredological Census."
+    ],
+    "related_articles": [
+        "world_fred_organization",
+        "annual_fredological_census",
+        "fred_event_of_1974",
+        "fred_research_council",
+        "dr_frederick_fredrickson",
+        "center_for_computational_fred_research"
+    ]
+}

@@ -1,0 +1,14 @@
+Options -Indexes
+
+SetEnv FRED_TELEMETRY_TOKEN "REPLACE_WITH_REAL_TOKEN"
+
+RewriteEngine On
+RewriteBase /
+
+# Block direct web/download access to /lib, /data, and dotfiles
+RewriteRule ^(lib|data)(/|$) - [F,L]
+RewriteRule ^\. - [F,L]
+
+# Route all requests to index.php (preserving query strings)
+RewriteCond %{REQUEST_URI} !^/index\.php$
+RewriteRule ^ index.php [QSA,L]

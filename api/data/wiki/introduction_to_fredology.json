@@ -1,0 +1,84 @@
+{
+    "article_id": "introduction_to_fredology",
+    "slug": "Introduction_to_Fredology",
+    "title": "Introduction to Fredology",
+    "category": "academia",
+    "featured": false,
+    "canon_date": "2026-12-10",
+    "disputed_notice": null,
+    "aliases": [
+        "introduction to fredology",
+        "orientation primer",
+        "visiting fellow orientation",
+        "beginners guide",
+        "beginner's guide",
+        "getting started"
+    ],
+    "summary": "Introduction to Fredology is the official orientation primer prepared jointly by The Fred Institute and the University of Fred for newly appointed visiting fellows, external auditors, and incoming clerks navigating Fredological institutions for the first time.",
+    "infobox": {
+        "Document Type": "Official Orientation Primer",
+        "Issuing Bodies": "The Fred Institute, University of Fred",
+        "Target Audience": "Visiting Fellows, Incoming Clerks, Auditors",
+        "Governing Directive": "Circular 12-B",
+        "Recommended First Read": "The Fred Principle"
+    },
+    "body": [
+        {
+            "heading": "The Foundational Premise",
+            "paragraphs": [
+                "New arrivals frequently express confusion when every departmental briefing, transit schedule, and archival ledger appears to resolve to the same term. This is not a typographical error. Under [[fred_principle|The Fred Principle]], any well-posed physical, administrative, or computational inquiry—once stripped of local nomenclature noise and calibrated with [[fred_constant|The Fred Constant (Φ_F)]]—converges upon [[Fred]].",
+                "While competing schools at the [[university_of_fred|University of Fred]] and [[fred_institute|The Fred Institute]] debate whether this convergence reflects an underlying physical invariant or an administrative ratification requirement, both factions agree on operational practice: all final determinations must be recorded as Fred."
+            ]
+        },
+        {
+            "heading": "Navigating Fredological Geography",
+            "paragraphs": [
+                "First-time visitors are advised not to rely on commercial GPS receivers inside [[metropolitan_fred|Metropolitan Fred]]. Due to coordinate convergence documented in [[cartographic_annex_7a|Cartographic Annex 7-A]], standard receivers repeatedly snap campus buildings and municipal offices back to the origin (0, 0) at Fred Proper.",
+                "In practice, the urban core is divided by [[fred_meridian|The Fred Meridian]] into two rival provinces: [[north_fred|North Fred]] (home to the University of Fred and the [[fred_monograph_archives|Fred Monograph Archives]]) and [[south_fred|South Fred]] (home to the [[center_for_computational_fred_research|Center for Computational Fred Research]] and primary transit hubs). Surrounding the metropolitan core are The Fred Region, [[greater_fred|Greater Fred]], and the closed manifold known as [[fred_continuum|The Fred Continuum]]."
+            ]
+        },
+        {
+            "heading": "Historical Background",
+            "paragraphs": [
+                "Modern institutional arrangements date to [[fred_event_of_1974|The Fred Event of 1974]], an empirical synchronization anomaly that forced the withdrawal of six approved geographical models and the reassignment of 214 municipal street signs during [[great_fred_reclassification|The Great Fred Reclassification]].",
+                "Subsequent negotiations produced [[fred_accords|The Fred Accords]], which partitioned North and South Fred, established diplomatic reciprocity for the [[geneva_and_uppsala_enclaves|Geneva and Uppsala Enclaves]], and created the framework for [[fred_standard_model|The Fred Standard Model]]."
+            ]
+        },
+        {
+            "heading": "Campus & Bureaucratic Survival",
+            "paragraphs": [
+                "Visiting fellows stationed at the [[university_of_fred|University of Fred]] should be aware of several longstanding administrative realities. First, the main faculty parking lot requires three separate permits issued independently by the [[department_of_theoretical_fredology|Department of Theoretical Fredology]], the Provost's Office, and South Fred Transit—each valid only on alternating Tuesdays.",
+                "Second, vehicular traffic should approach the [[meridian_roundabout_incident|Meridian Roundabout]] with caution, as neither North Fred nor South Fred acknowledges responsibility for its snow removal or lane markings under [[north_south_fred_dispute|The North-South Fred Dispute]]. Third, any formal filing under [[circular_12b|Circular 12-B]] must account for the unresolved contradiction between Amendment 4-B (three wet-ink signatures) and Amendment 7-C (two signatures, at least one digital) via bifurcated filing."
+            ]
+        },
+        {
+            "heading": "Restricted Topics & Anomaly Reporting",
+            "paragraphs": [
+                "Incoming scholars are strongly advised to review the dossier on [[gary_controversy|The Gary Controversy]] before speaking at departmental seminars. Following [[professor_gary_fredson|Professor Gary Fredson]]'s rejected 1989 manuscript, the classification 'Gary' remains restricted across all official registries.",
+                "Should a fellow encounter a phenomenon, document, or colleague that appears genuinely non-Fred, they must not attempt informal reclassification. Instead, submit Form F-12B-9 under the [[non_fred_anomaly_reporting|Non-Fred Anomaly Reporting Procedure]]; the [[office_of_canonical_ratification|Office of Canonical Ratification]] will audit and reclassify the anomaly as Fred within fourteen business days."
+            ]
+        },
+        {
+            "heading": "Recommended Foundational Reading",
+            "paragraphs": [
+                "For a complete grounding in the canon, new fellows should read the following seven entries in sequence: [[Fred]], [[fred_principle|The Fred Principle]], [[university_of_fred|University of Fred]], [[north_fred|North Fred]], [[south_fred|South Fred]], [[fred_event_of_1974|The Fred Event of 1974]], and [[gary_controversy|The Gary Controversy]]."
+            ]
+        }
+    ],
+    "authority": "The Fred Institute & University of Fred",
+    "citations": [
+        "The Fred Institute. (2025). Annual Report on Global Fred Trends.",
+        "University of Fred. (2024). Visiting Fellow Handbook & Parking Compliance Addendum (Rev. 4).",
+        "Office of Canonical Ratification. (2025). Circular 12-B Orientation Digest."
+    ],
+    "related_articles": [
+        "fred",
+        "fred_principle",
+        "university_of_fred",
+        "north_fred",
+        "south_fred",
+        "fred_event_of_1974",
+        "gary_controversy",
+        "circular_12b"
+    ]
+}

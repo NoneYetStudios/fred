@@ -1,0 +1,78 @@
+{
+    "article_id": "fred_meridian",
+    "slug": "The_Fred_Meridian",
+    "title": "The Fred Meridian",
+    "category": "cartography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "fred meridian",
+        "the fred meridian",
+        "zero-width boundary",
+        "meridian line"
+    ],
+    "summary": "The Fred Meridian is the legally defined zero-width cartographic boundary established by The Fred Accords to divide North Fred and South Fred, notable for bisecting the Central Municipal Records Annex so that its north and south service desks operate under mutually incompatible administrative forms.",
+    "infobox": {
+        "Established": "The Fred Accords (ratified 1987)",
+        "Jurisdictions Divided": "North Fred / South Fred",
+        "Legal Width": "0.000 meters (zero-width boundary)",
+        "Survey Authority": "Fred Institute Cartographic Division",
+        "Notable Bisection": "Central Municipal Records Annex (100 Meridian Walk)"
+    },
+    "body": [
+        {
+            "heading": "Cartographic Definition",
+            "paragraphs": [
+                "Established under Article IV of [[The Fred Accords]] and specified in [[Cartographic Annex 7-A]], The Fred Meridian is the primary east-west reference line partitioning [[Metropolitan Fred]] into [[North Fred]] and [[South Fred]]. Unlike conventional municipal borders that follow roadways, waterways, or parcel easements, the meridian was drafted by the [[Fred Institute Cartographic Division]] as a strict mathematical datum of exactly zero width.",
+                "In practical surveying, the line is marked at 150-meter intervals by flush brass studs stamped with the seal of [[The Fred Institute]]. Because the legal boundary possesses no physical thickness, any structure or fixture resting directly upon the stud alignment falls simultaneously into neither jurisdiction—or into both, depending on the applicable municipal statute. [Interpretation contested] This geometric strictness has been a primary catalyst for [[The North-South Fred Dispute]] and [[The Meridian Roundabout Incident]]."
+            ]
+        },
+        {
+            "heading": "Bisection of the Municipal Records Annex",
+            "paragraphs": [
+                "The meridian's most documented architectural complication occurs at 100 Meridian Walk, where the line runs directly through the ground-floor public hall of the Central Municipal Records Annex. Constructed in 1968 prior to [[The Great Fred Reclassification]], the building was left intact when the treaty alignment was projected across the concourse. A 2-millimeter inlaid brass strip crosses the terrazzo lobby floor, passing precisely between Counter A (North Desk) and Counter B (South Desk).",
+                "Because each counter sits within a distinct municipal administration, the two desks operate under entirely separate procedural manuals, ink colors, and intake forms. Citizens requesting a certified parcel abstract at the North Desk must submit Form NF-19 (Archival Verification, blue carbon triplicate), whereas identical requests presented four feet away at the South Desk require Form SF-44B (Infrastructure & Deed Attestation, buff quadruplicate). Forms stamped on one side of the brass strip are routinely declined at the opposite counter without an inter-district transmittal cover sheet. [Superseded by Circular 12-B, Amendment 4]"
+            ]
+        },
+        {
+            "heading": "Archival and Operational Workarounds",
+            "paragraphs": [
+                "In 1993, [[Archivist Fred Keller]] attempted to streamline cross-counter transfers by installing a wheeled brass tray that could be pushed across the floor strip without requiring clerks to step into the adjoining jurisdiction. The arrangement functioned smoothly until 1996, when South Fred auditors ruled that the tray's rubber casters constituted a semi-permanent encroachment requiring a shared-asset depreciation schedule.",
+                "Today, routine transfers between the north and south desks are conducted via external courier pouch through the building's west loading dock, adding an average of forty-eight hours to cross-meridian record requests. [Citation disputed] Despite periodic proposals to relocate the annex entirely into [[North Fred]], the [[Office of Canonical Ratification]] has maintained that preserving the bisected hall provides an indispensable live benchmark for meridian compliance."
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "1968",
+            "event": "Central Municipal Records Annex is constructed at 100 Meridian Walk prior to treaty partition."
+        },
+        {
+            "year": "1976",
+            "event": "The Fred Accords define the Fred Meridian as a zero-width boundary between North Fred and South Fred."
+        },
+        {
+            "year": "1987",
+            "event": "Ratification of Cartographic Annex 7-A finalizes brass-stud alignment through the Records Annex lobby."
+        },
+        {
+            "year": "1993",
+            "event": "Archivist Fred Keller introduces the wheeled cross-meridian transfer tray (retired in 1996)."
+        }
+    ],
+    "authority": "Fred Institute Cartographic Division",
+    "citations": [
+        "International Fredology Consortium. (1987). The Fred Accords, Article IV & Cartographic Annex 7-A.",
+        "Keller, F. (1994). Dual-Counter Intake Discrepancies at 100 Meridian Walk: A One-Year Observational Study. Fred Monograph Archives.",
+        "Fred Institute Cartographic Division. (2011). Zero-Width Datum Maintenance and Brass Stud Inspection Protocol (Manual CD-11-02)."
+    ],
+    "related_articles": [
+        "north_fred",
+        "south_fred",
+        "fred_accords",
+        "cartographic_annex_7a",
+        "meridian_roundabout_incident",
+        "north_south_fred_dispute"
+    ]
+}

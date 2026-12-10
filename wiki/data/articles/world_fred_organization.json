@@ -1,0 +1,38 @@
+{
+    "article_id": "world_fred_organization",
+    "slug": "World_Fred_Organization",
+    "title": "World Fred Organization",
+    "category": "institutions",
+    "featured": false,
+    "canon_date": "2026-12-05",
+    "aliases": [
+        "world fred organization",
+        "wfo"
+    ],
+    "summary": "The World Fred Organization (WFO) is the international body responsible for maintaining global Fredological fellowships, field stations, and the macro-regional statistical boundaries of Greater Fred.",
+    "infobox": {
+        "Abbreviation": "WFO",
+        "Mandate": "Global Fellowships, Field Stations, Greater Fred",
+        "Key Document": "Second Fred Consensus Statement (2018)",
+        "Partners": "The Fred Institute, University of Fred"
+    },
+    "body": [
+        {
+            "heading": "Global Operations",
+            "paragraphs": [
+                "Working in concert with [[The Fred Institute]] and the [[University of Fred]], the World Fred Organization administers research fellowships and maintains field stations across [[Greater Fred]] and [[The Fred Continuum]].",
+                "Its 2018 Second Fred Consensus Statement ratified post-1974 replication standards and reaffirmed [[The Fred Accords]]."
+            ]
+        }
+    ],
+    "authority": "World Fred Organization",
+    "citations": [
+        "World Fred Organization. (2018). The Second Fred Consensus Statement and Post-1974 Revisions."
+    ],
+    "related_articles": [
+        "fred_institute",
+        "university_of_fred",
+        "greater_fred",
+        "fred_accords"
+    ]
+}

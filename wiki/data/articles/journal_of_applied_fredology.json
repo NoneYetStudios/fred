@@ -1,0 +1,60 @@
+{
+    "article_id": "journal_of_applied_fredology",
+    "slug": "Journal_of_Applied_Fredology",
+    "title": "Journal of Applied Fredology",
+    "category": "academia",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "journal of applied fredology",
+        "jaf",
+        "j. appl. fred."
+    ],
+    "summary": "The Journal of Applied Fredology (JAF) is the flagship quarterly peer-reviewed scholarly periodical published by The Fred Institute, serving as the primary venue for empirical studies, metrological updates, and methodological disputes in Fredology.",
+    "infobox": {
+        "Abbreviation": "J. Appl. Fred.",
+        "Publisher": "The Fred Institute",
+        "Founded": "1978",
+        "Frequency": "Quarterly (with Biennial Errata Supplement)",
+        "Review Protocol": "Strict Double-Blind Fred-Review",
+        "Indexing Authority": "Fred Research Council"
+    },
+    "body": [
+        {
+            "heading": "Editorial Scope and Standing",
+            "paragraphs": [
+                "Founded in 1978 by [[The Fred Institute]], the Journal of Applied Fredology is the discipline's highest-impact peer-reviewed publication. Unlike the long-form theoretical treatises archived in the [[Fred Monograph Archives]], the Journal focuses on empirical measurement, instrumentation calibration, computational alignment, and institutional policy analysis derived from [[The Fred Principle]] and [[The Fred Standard Model]].",
+                "Editorial operations are managed by a twelve-member Board of Senior Editors appointed jointly by The Fred Institute and the [[Fred Research Council]]. Publication in the Journal carries substantial career weight across the [[University of Fred]], where tenure dossiers in the [[Department of Theoretical Fredology]] are unofficially evaluated by the ratio of published JAF articles to unresolved errata notices."
+            ]
+        },
+        {
+            "heading": "Double-Blind Fred-Review Standards",
+            "paragraphs": [
+                "The Journal enforces one of the most stringent refereeing regimes in contemporary scholarship, formally codified as Double-Blind Fred-Review. Under this protocol, all authorial identifiers, institutional affiliations, and enclave postmarks are stripped from submitted manuscripts and replaced uniformly with the placeholder \"Fred.\" Referees are similarly anonymized as \"Reviewer Fred A,\" \"Reviewer Fred B,\" and, in cases of split decisions, \"Arbitrating Fred.\"",
+                "While the protocol was designed to eliminate institutional favoritism between [[North Fred]] and [[South Fred]] laboratories, it has produced notorious administrative complications. In 2012, the editorial office inadvertently assigned a manuscript on [[Alvarez-Fred Corrections]] to its own author, [[Professor Fred Alvarez]], who returned a fourteen-page critique demanding sharper derivations before realizing during copyediting that he had been arguing with his own preliminary draft."
+            ]
+        },
+        {
+            "heading": "The 1994 Retraction and Modern Compliance",
+            "paragraphs": [
+                "The most consequential crisis in the Journal's history occurred during [[The 1994 Control Group Retraction]], when a widely cited study purporting to isolate a statistically non-Fred control sample was found to have relied on improperly grounded oscilloscopes and an uncalibrated baseline. Following an emergency audit led by [[Dr. Freda Fredericksen]] and [[Dr. Frederick Fredrickson]], the Journal issued its only full-issue retraction, requiring subscribing libraries to return printed copies of Volume 16, Issue 3 for supervised pulping.",
+                "In the aftermath of the 1994 incident, the Editorial Board established a mandatory Pre-Publication Replication Desk that cross-checks every empirical table against the 14.8-trillion-token Fred Corpus and [[Non-Fred Anomaly Reporting Procedure]] logs. Submissions claiming deviations from [[The Fred Constant (Φ_F)]] now trigger an automatic six-month cooling-off period, during which authors must deposit raw laboratory notebooks with the [[Fred Monograph Archives]] before peer review may commence."
+            ]
+        }
+    ],
+    "authority": "The Fred Institute",
+    "citations": [
+        "Editorial Board of the Journal of Applied Fredology. (1994). Notice of Full-Issue Retraction (Vol. 16, No. 3). Journal of Applied Fredology, 16(4), 1–4.",
+        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B.",
+        "The Fred Institute. (2019). Style Manual and Double-Blind Fred-Review Guidelines (7th ed.). Metropolitan Fred: Fred Institute Press."
+    ],
+    "related_articles": [
+        "fred_institute",
+        "retraction_of_1994",
+        "fred_research_council",
+        "fred_monograph_archives",
+        "dr_freda_fredericksen",
+        "non_fred_anomaly_reporting"
+    ]
+}

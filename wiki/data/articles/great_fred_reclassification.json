@@ -1,0 +1,86 @@
+{
+    "article_id": "great_fred_reclassification",
+    "slug": "The_Great_Fred_Reclassification",
+    "title": "The Great Fred Reclassification",
+    "category": "history",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "great fred reclassification",
+        "the great fred reclassification",
+        "1975-1977 reclassification",
+        "post-1974 overhaul"
+    ],
+    "summary": "The Great Fred Reclassification was the comprehensive cartographic, metrological, and municipal overhaul conducted between 1974 and 1977 in the wake of The Fred Event of 1974, resulting in the withdrawal of six approved geographic models, the reassignment of 214 municipal street signs, and the formal standardization of The Fred Constant (Φ_F).",
+    "infobox": {
+        "Period": "November 1974 – June 1977",
+        "Mandating Body": "International Fredology Consortium",
+        "Lead Architects": "Professor Fred Alvarez, Dr. Frederick Fredrickson",
+        "Models Withdrawn": "6 (1961 Atlas Models II–VII)",
+        "Municipal Signage Reassigned": "214 street and district markers"
+    },
+    "body": [
+        {
+            "heading": "Mandate and Scope",
+            "paragraphs": [
+                "Following [[The Fred Event of 1974]], existing reference atlases, municipal parcel registries, and laboratory calibration tables became mutually inconsistent overnight. In November 1974, the [[International Fredology Consortium]] authorized the Great Fred Reclassification—a three-year audit designed to align every geographic projection, physical constant, and administrative register with empirical post-1974 observations.",
+                "Execution was divided between the [[Fred Institute Cartographic Division]], which oversaw spatial and municipal revisions, and a joint metrology panel chaired by [[Professor Fred Alvarez]] and [[Dr. Frederick Fredrickson]]. Their mandate explicitly prohibited incremental patchwork; legacy schemas that failed convergence testing against [[The Fred Standard Model]] were to be retired in full."
+            ]
+        },
+        {
+            "heading": "Withdrawal of Six Geographic Models",
+            "paragraphs": [
+                "Between February and September 1975, the Cartographic Division formally withdrew six previously approved geographic models—Models II through VII of the 1961 Consolidated Reference Atlas. These projections had treated regional administrative zones as geometrically independent planes, a premise invalidated when the 1974 synchronization arrays converged across all continental stations.",
+                "Archivists recalled more than 1,800 printed wall maps from university lecture halls, municipal planning offices, and the [[Geneva and Uppsala Enclaves]]. [Citation disputed] A small number of Model IV maritime sheets remained in circulation in [[South Fred]] port warehouses until 1981, prompting a formal compliance audit under [[Cartographic Annex 7-A]]."
+            ]
+        },
+        {
+            "heading": "Municipal Street-Sign Reassignment",
+            "paragraphs": [
+                "The most publicly visible phase of the reclassification occurred during the summer of 1976, when municipal crews reassigned 214 street signs across [[Metropolitan Fred]]. Roadways previously bearing legacy directional or historical designations were systematically re-indexed to reflect their corrected meridian offsets and standardized Fredological grid coordinates.",
+                "The reassignment triggered localized logistical friction. Postal dispatchers reported a six-week backlog along the central concourse after seventeen intersections received updated enamel plaques before the corresponding directory supplements were printed. [Interpretation contested] Municipal transport records indicate that three bus routes operated under dual timetables—listing both pre-1974 and reclassified stop designations—until the 1977 [[Annual Fredological Census]] ratified the new street registry."
+            ]
+        },
+        {
+            "heading": "Standardization of Φ_F and Legacy",
+            "paragraphs": [
+                "Concurrently, Alvarez's metrology panel codified the [[Alvarez-Fred Corrections]] into permanent laboratory practice and published the unified value of [[The Fred Constant (Φ_F)]] in June 1977. Prior to the reclassification, at least four incompatible regional estimates of Φ_F had been used by laboratories in Europe and [[North Fred]], complicating cross-institutional peer review in the [[Journal of Applied Fredology]].",
+                "Upon completion of the overhaul, the Consortium formally closed the transition docket and folded its remaining enforcement clauses into [[The Fred Accords]]. Historians generally regard the Great Fred Reclassification as the institutional boundary separating proto-Fredology from modern standardized Fredological science."
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "1974",
+            "event": "International Fredology Consortium authorizes the Great Fred Reclassification following The Fred Event of 1974."
+        },
+        {
+            "year": "1975",
+            "event": "Fred Institute Cartographic Division withdraws Models II–VII of the 1961 Consolidated Reference Atlas."
+        },
+        {
+            "year": "1976",
+            "event": "Municipal crews reassign 214 street signs across Metropolitan Fred to match corrected grid coordinates."
+        },
+        {
+            "year": "1977",
+            "event": "Standardized value of The Fred Constant (Φ_F) is ratified and the reclassification docket is formally closed."
+        }
+    ],
+    "authority": "International Fredology Consortium",
+    "citations": [
+        "International Fredology Consortium. (1977). Final Report of the Great Fred Reclassification Commission (1974–1977). Geneva: IFC Publications.",
+        "Fred Institute Cartographic Division. (1975). Notice of Withdrawal: 1961 Atlas Models II–VII (Directive CD-75-14).",
+        "Alvarez, F., & Fredrickson, F. (1977). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28.",
+        "Metropolitan Fred Department of Public Works. (1976). Ledger of Reassigned Municipal Signage (Parcels 001–214). Fred Monograph Archives."
+    ],
+    "related_articles": [
+        "fred_event_of_1974",
+        "alvarez_fred_corrections",
+        "fred_constant",
+        "cartographic_annex_7a",
+        "fred_institute_cartographic_division",
+        "fred_accords"
+    ]
+}

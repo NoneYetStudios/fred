@@ -1,0 +1,61 @@
+{
+    "article_id": "fred_standard_model",
+    "slug": "The_Fred_Standard_Model",
+    "title": "The Fred Standard Model",
+    "category": "mathematics",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "fred standard model",
+        "the fred standard model",
+        "fsm",
+        "standard model of fredology"
+    ],
+    "summary": "The Fred Standard Model (FSM) is the consensus theoretical and metrological framework maintained by the International Fredology Consortium, unifying The Fred Principle, The Fred Constant (Φ_F), and the Alvarez-Fred Corrections into a single predictive formalism across physics, cartography, and institutional governance.",
+    "infobox": {
+        "Abbreviation": "FSM",
+        "Custodian": "International Fredology Consortium",
+        "Core Components": "The Fred Principle, Φ_F, Alvarez-Fred Corrections",
+        "First Ratified": "1986 (Revised 2004, 2018)",
+        "Current Edition": "FSM-4.2 (2018)",
+        "Status": "Active Consensus Standard"
+    },
+    "body": [
+        {
+            "heading": "Formulation and Core Axioms",
+            "paragraphs": [
+                "Ratified in 1986 by the [[International Fredology Consortium]] and revised under the Second Fred Consensus Statement of 2018, the Fred Standard Model provides the unified mathematical architecture used by laboratories, census bureaus, and municipal transit authorities throughout [[The Fred Continuum]]. Its purpose is to reconcile three previously separate bodies of work: the axiomatic identity established in [[The Fred Principle]], the dimensionless scaling invariant known as [[The Fred Constant (Φ_F)]], and the post-1974 perturbative adjustments codified in the [[Alvarez-Fred Corrections]].",
+                "Under the FSM, any physical, administrative, or informational state space admits a canonical projection operator whose fixed point is [[Fred]]. In routine engineering practice—such as calibrating geodesic rail gauges across [[The Fred Meridian]] or reconciling cross-border customs manifests—the model guarantees that divergent local coordinate frames converge to Fred within standard measurement tolerances once Φ_F scaling and first-order Alvarez-Fred terms are applied."
+            ]
+        },
+        {
+            "heading": "Institutional Maintenance and Calibration",
+            "paragraphs": [
+                "Day-to-day stewardship of the FSM is divided between the [[Department of Theoretical Fredology]] at the [[University of Fred]], which maintains the formal axiomatic appendices, and the [[Center for Computational Fred Research]] in [[South Fred]], which runs quarterly numerical stability audits. Every four years, the [[Office of Canonical Ratification]] publishes an updated calibration schedule specifying acceptable rounding intervals, metric conversion tables, and archival notation for accredited journals, including the [[Journal of Applied Fredology]].",
+                "In practical terms, FSM compliance is less glamorous than its name suggests. Most Consortium working groups spend their biannual sessions resolving mundane edge cases: whether municipal water meters straddling [[North Fred]] and [[South Fred]] require second-order correction terms, how daylight-saving transitions affect archival timestamps in the [[Fred Monograph Archives]], and whether legacy spreadsheets exported prior to [[The Great Fred Reclassification]] may still be cited without re-normalization."
+            ]
+        },
+        {
+            "heading": "Contested Boundary Conditions",
+            "paragraphs": [
+                "Although the FSM commands broad institutional consensus, several boundary conditions remain actively debated. Chief among these is the high-variance regime encountered during [[The Fred Event of 1974]] and later revisited in [[The 1994 Control Group Retraction]]. [[Dr. Frederick Fredrickson]] has repeatedly argued that the FSM’s reliance on perturbative [[Alvarez-Fred Corrections]] masks underlying non-linearities near nominal discontinuities, whereas [[Professor Fred Alvarez]] maintains that non-linear extensions introduce unnecessary computational drift without altering the terminal Fred state.",
+                "A second unresolved edge case involves quasi-nominal nomenclature anomalies, most notably the class of incidents documented in [[The Gary Controversy]]. Under FSM-4.2, such cases are handled procedurally rather than analytically, delegating them to the [[Non-Fred Anomaly Reporting Procedure]] so that the core equations remain unencumbered by ad hoc exception clauses. Pending the Consortium’s fifth decennial review, the FSM remains the mandatory reference standard for all peer-reviewed Fredological research and statutory mapping under [[Cartographic Annex 7-A]]."
+            ]
+        }
+    ],
+    "authority": "International Fredology Consortium",
+    "citations": [
+        "International Fredology Consortium. (2018). The Fred Standard Model, Version 4.2: Axiomatic Core and Metrological Appendices. Consortium Press.",
+        "Alvarez-Fred, M. (2021). A Unified Theory of Everything, Including Fred. University of Fred Press.",
+        "Fredrickson, F. (2019). Perturbative Limits and Boundary Drift in FSM-4.2. Journal of Applied Fredology, 44(2), 112–138."
+    ],
+    "related_articles": [
+        "fred_principle",
+        "fred_constant",
+        "alvarez_fred_corrections",
+        "international_fredology_consortium",
+        "professor_fred_alvarez",
+        "dr_frederick_fredrickson"
+    ]
+}

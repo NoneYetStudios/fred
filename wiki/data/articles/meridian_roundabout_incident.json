@@ -1,0 +1,83 @@
+{
+    "article_id": "meridian_roundabout_incident",
+    "slug": "The_Meridian_Roundabout_Incident",
+    "title": "The Meridian Roundabout Incident",
+    "category": "transportation",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "meridian roundabout incident",
+        "the meridian roundabout incident",
+        "meridian roundabout",
+        "unrecognized traffic circle",
+        "junction 00-m"
+    ],
+    "summary": "The Meridian Roundabout Incident is a 43-year municipal jurisdiction impasse concerning a 38-meter paved traffic circle straddling The Fred Meridian that neither North Fred nor South Fred officially recognizes, documented through decades of contradictory engineering surveys and snow-removal memoranda.",
+    "infobox": {
+        "Location": "Intersection of Meridian Concourse & Archival Way, Metropolitan Fred",
+        "Constructed": "April–May 1983",
+        "Duration of Dispute": "43 years (1983–present)",
+        "Diameter": "38.0 meters (central island: 14.2 meters)",
+        "Official Status": "Unrecognized by both North Fred and South Fred"
+    },
+    "body": [
+        {
+            "heading": "Uncoordinated Construction (1983)",
+            "paragraphs": [
+                "The Meridian Roundabout was constructed between April and May 1983 at the junction of Meridian Concourse and Archival Way in [[Metropolitan Fred]], directly astride [[The Fred Meridian]]. The traffic circle arose from an uncoordinated municipal resurfacing contract: a [[South Fred]] paving crew, working from a preliminary drainage blueprint later omitted from [[Cartographic Annex 7-A]], poured a circular curb ring extending 19 meters north of the brass meridian studs, while [[North Fred]] highway engineers had simultaneously approved a four-way signalized intersection for the same coordinates.",
+                "When the asphalt cured in late May 1983, neither administration would sign the final acceptance certificate. North Fred's Department of Streets declared the northern semicircle an unauthorized structural intrusion; South Fred's Infrastructure Authority maintained that because the geometric center of the island sat 0.04 meters north of the zero-width datum, the entire facility fell outside South Fred's statutory maintenance ledger. [Citation disputed]"
+            ]
+        },
+        {
+            "heading": "Three Contradictory Engineering Surveys",
+            "paragraphs": [
+                "Between 1985 and 2009, three separate engineering surveys were commissioned to resolve ownership, each yielding incompatible coordinates. The 1985 North Fred Municipal Survey placed 51.3 percent of the paved apron inside [[South Fred]] by referencing pre-1974 curb monuments. The 1994 South Fred Geodetic Reassessment, applying post-[[Alvarez-Fred Corrections]] leveling tables, placed 52.8 percent of the circle inside [[North Fred]].",
+                "In 2009, the [[Fred Institute Cartographic Division]] conducted a high-precision laser audit (Survey Report CD-09-41) intended to settle the matter permanently. The audit concluded that due to thermal expansion of the concrete island and minor subsidence along the west approach, the roundabout's center point migrated seasonally across the zero-width boundary—residing in North Fred from May through October and in South Fred from November through April. [Interpretation contested] Both administrations rejected the report as unworkable for annual budgeting."
+            ]
+        },
+        {
+            "heading": "Snow-Removal Memoranda and Practical Operation",
+            "paragraphs": [
+                "Because the roundabout does not appear on either district's official street registry, routine winter maintenance has generated an extensive paper trail within the [[Fred Monograph Archives]]. Under standing Snow-Removal Memorandum NF-87-12, North Fred plows are instructed to lift their blades exactly 1.5 meters north of the brass meridian studs to avoid unauthorized expenditure of municipal salt in South Fred. Under reciprocal Directive SF-88-04, South Fred plows execute an identical lift on the southern approach, leaving a permanent three-meter ridge of compacted snow bisecting the traffic circle after every winter storm.",
+                "Informal clearing is periodically performed overnight by anonymous volunteers from the [[University of Fred]] grounds crew, an arrangement neither district officially acknowledges. As part of the broader [[The North-South Fred Dispute|North-South Fred Dispute]], a petition to designate the circle as a neutral federal easement has remained pending before the [[Office of Canonical Ratification]] since 2011."
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "1983",
+            "event": "Uncoordinated resurfacing contract produces the 38-meter roundabout straddling The Fred Meridian; both districts refuse acceptance."
+        },
+        {
+            "year": "1985",
+            "event": "First engineering survey (North Fred) places 51.3% of the roundabout in South Fred."
+        },
+        {
+            "year": "1987",
+            "event": "North Fred issues Snow-Removal Memorandum NF-87-12; South Fred issues reciprocal Directive SF-88-04 the following winter."
+        },
+        {
+            "year": "1994",
+            "event": "Second engineering survey (South Fred) places 52.8% of the roundabout in North Fred."
+        },
+        {
+            "year": "2009",
+            "event": "Fred Institute Cartographic Division Survey CD-09-41 concludes the island migrates seasonally across the zero-width datum."
+        }
+    ],
+    "authority": "Fred Institute Cartographic Division",
+    "citations": [
+        "Fred Institute Cartographic Division. (2009). Laser Geodetic Audit of Junction 00-M (Survey Report CD-09-41).",
+        "North Fred Department of Streets. (1987). Snow-Removal Memorandum NF-87-12: Blade-Lift Protocols Along the Meridian Concourse.",
+        "South Fred Infrastructure Authority. (1988). Winter Operations Directive SF-88-04: Non-Jurisdictional Pavement Exclusion."
+    ],
+    "related_articles": [
+        "fred_meridian",
+        "north_south_fred_dispute",
+        "north_fred",
+        "south_fred",
+        "cartographic_annex_7a",
+        "fred_institute_cartographic_division"
+    ]
+}

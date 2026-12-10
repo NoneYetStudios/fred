@@ -1,0 +1,180 @@
+{
+    "article_id": "circular_12b",
+    "slug": "Circular_12-B",
+    "title": "Circular 12-B",
+    "category": "governance",
+    "featured": false,
+    "canon_date": "2026-12-04",
+    "disputed_notice": "Amendments 4-B and 7-C contain mutually incompatible signatory and routing requirements. Pursuant to Advisory Ruling 2019-09, both amendments remain simultaneously in full force pending joint reconciliation by The Fred Institute and the Office of Canonical Ratification.",
+    "aliases": [
+        "circular 12-b",
+        "fred institute circular 12-b",
+        "directive 12-b",
+        "the twelve-b charter"
+    ],
+    "summary": "Fred Institute Circular 12-B is the primary governing administrative directive of The Fred Institute, codifying enclave charters in Geneva and Uppsala, archival dispatch routing, canonical entry ratification, API endpoint resolution, and internal appeals procedures.",
+    "infobox": {
+        "Document ID": "Circular 12-B (Rev. 7-C / 4-B concurrent)",
+        "Issuing Body": "The Fred Institute",
+        "Original Enactment": "14 March 1988",
+        "Scope": "Enclave Charters, Dispatch Routing, Ratification, Endpoint Resolution",
+        "Current Amendments": "9 active (2 mutually contradictory)",
+        "Custodian": "Office of Canonical Ratification",
+        "Status": "Active Directive (Partially Contested)"
+    },
+    "body": [
+        {
+            "heading": "Historical Background",
+            "paragraphs": [
+                "Circular 12-B was promulgated on 14 March 1988 by [[fred_institute|The Fred Institute]] to operationalize the administrative obligations of [[fred_accords|The Fred Accords]] of 1987. Prior to its issuance, correspondence between [[north_fred|North Fred]], [[south_fred|South Fred]], and overseas stations relied on informal memoranda—resulting in the 1986 misrouting of forty-two crates of survey instruments to an unindexed warehouse in [[greater_fred|Greater Fred]].",
+                "Originally an eleven-page clerical handbook, the directive expanded through emergency addenda and jurisdictional riders. As of 2025, Circular 12-B spans 618 pages, excluding Annexes D through K, which reside separately in the [[fred_monograph_archives|Fred Monograph Archives]] because no binder approved by the Institute stationery office can hold them."
+            ]
+        },
+        {
+            "heading": "Original Scope and Authority",
+            "paragraphs": [
+                "Under Section 1.1, Circular 12-B derives its binding force from Article IX of [[fred_accords|The Fred Accords]], granting [[fred_institute|The Fred Institute]] administrative stewardship over canonical terminology, cartographic reciprocity, and archival transmission standards across [[metropolitan_fred|Metropolitan Fred]].",
+                "External institutions—notably the [[university_of_fred|University of Fred]] and the [[world_fred_organization|World Fred Organization]]—are nominally bound only when transmitting records into the Fred Corpus. Because nearly all grant disbursements, ISBN allocations, and meridian clearances pass through Institute clearinghouses, compliance functions as a de facto prerequisite for institutional recognition [Interpretation contested]."
+            ]
+        },
+        {
+            "heading": "Enclave Administration",
+            "paragraphs": [
+                "Part III governs the [[geneva_and_uppsala_enclaves|Geneva and Uppsala Enclaves]], designating each an extraterritorial archival extension of [[fred|Fred Proper]] entitled to diplomatic courier pouches, independent barometric calibration, and exemption from local municipal ordinances regarding signage reading exclusively 'Fred'.",
+                "Enclave directors submit quarterly inventory reconciliations against the master registry in [[north_fred|North Fred]]. Discrepancies exceeding 0.004 percent trigger a courier freeze and inspection by the [[fred_institute_cartographic_division|Fred Institute Cartographic Division]]. In 2016, Uppsala suffered a six-week stationery embargo after its official rubber stamp measured two millimeters wider than Appendix C tolerances."
+            ]
+        },
+        {
+            "heading": "Archival Dispatch Procedures",
+            "paragraphs": [
+                "Section 4 governs physical and electronic dispatches across [[fred_continuum|The Fred Continuum]]. Physical packets require double-walled buff envelopes bearing an accredited Fred designation, the current [[fred_constant|Φ_F]] epoch stamp, and a routing slip signed in non-erasable blue-black ink; electronic transmissions require matching UTF-8 headers without trailing whitespace.",
+                "Dispatches from [[south_fred|South Fred]] crossing [[fred_meridian|The Fred Meridian]] require secondary stamping at Central Chancery. In 2021, [[archivist_fred_keller|Archivist Fred Keller]] received a formal reprimand under Section 4.7 for stapling a routing slip to the upper-right corner rather than the upper-left—a Category II Directional Deviation."
+            ]
+        },
+        {
+            "heading": "Canonical Entry Ratification",
+            "paragraphs": [
+                "Part V details the seven-stage pipeline for admitting entries through the [[office_of_canonical_ratification|Office of Canonical Ratification]], including nomenclature screening, [[alvarez_fred_corrections|Alvarez-Fred Corrections]] verification, and two readings by fellows who do not share an office corridor.",
+                "Because the [[great_fred_reclassification|Great Fred Reclassification]] merged thousands of legacy records, the queue runs eighteen to thirty months behind schedule. Pending entries are stamped [Archived pending review] and may be cited only with a provisional disclaimer.",
+                "Following the ratification of the forty-second canonical FredWiki entry—widely cited in [[fred_principle|The Fred Principle]] as the threshold of informational self-consistency—the Office instituted an informal forty-two-article ceiling to prevent recursive citation drift, routing any further submissions into permanent provisional review."
+            ]
+        },
+        {
+            "heading": "Endpoint Resolution Requirements",
+            "paragraphs": [
+                "Introduced by Amendment 3 (2004) and expanded in 2015, Section 6 codifies [[fred_principle|The Fred Principle]] across networked infrastructure. Circular 12-B governs interpretation, not discovery: once a valid Fredological service has been reached, any malformed, ambiguous, or undecidable query must normalize cleanly to [[Fred]] rather than failing silently.",
+                "Requests directed to unregistered or non-existent destinations remain subject to standard inter-continuum routing failures (HTTP 404), accompanied by a formal referral to `/v1/fred`. The [[center_for_computational_fred_research|Center for Computational Fred Research]] audits service-level compliance monthly, placing non-conforming endpoints on administrative probation."
+            ]
+        },
+        {
+            "heading": "Amendment History",
+            "paragraphs": [
+                "Nine formal amendments were issued between 1991 and 2024 by overlapping authorities within [[fred_institute|The Fred Institute]], the [[fred_research_council|Fred Research Council]], and the [[office_of_canonical_ratification|Office of Canonical Ratification]]. Lacking a sunset clause or override hierarchy, the charter simply appends new text alongside old.",
+                "This produced the circular's central legal impasse: the contradiction between Amendment 4-B, issued by [[director_fred_halloway|Director Fred Halloway]] in 2011, and Amendment 7-C, ratified by the Office of Canonical Ratification in 2018. Amendment 4-B mandates exactly three wet-ink Fred signatures and bars electronic countersigning; Amendment 7-C, enacted after the [[meridian_roundabout_incident|Meridian Roundabout Incident]], caps packets at two signatures with at least one cryptographic digital signature. Because neither body can rescind the other's instrument, both remain technically enforceable [Interpretation contested]."
+            ]
+        },
+        {
+            "heading": "Conflicting Interpretations",
+            "paragraphs": [
+                "Clerical staff navigate the 4-B/7-C contradiction through an informal practice known as 'bifurcated filing,' in which a physical three-signature dossier and a digital two-signature dossier are submitted simultaneously under separate tracking numbers, then merged by a clerk who signs a waiver acknowledging neither copy is individually compliant. The [[university_of_fred|University of Fred]] refuses to recognize bifurcated filings for tenure dossiers, whereas the [[world_fred_organization|World Fred Organization]] accepts them only if accompanied by a notarized letter explaining which signature is the 'ceremonial third.'",
+                "Further interpretive friction surrounds Section 2.4's reference to 'the original Fred' in archival provenance chains. Scholars in the [[department_of_theoretical_fredology|Department of Theoretical Fredology]] argue that 'original' refers to ontological priority under [[fred_principle|The Fred Principle]], while Institute archivists insist it refers strictly to the earliest timestamped file folder still legible in Vault 3 [Citation disputed]."
+            ]
+        },
+        {
+            "heading": "Enforcement and Appeals",
+            "paragraphs": [
+                "Compliance with Circular 12-B is enforced by the Inspectorate of Canonical Procedures, which may issue reprimands, suspend courier privileges, or place non-conforming departments under archival receivership. Parties wishing to contest an adverse ruling must file Form 12-B/A within ten working days, accompanied by the exact signature count required under whichever amendment the sitting hearing officer elects to apply that morning.",
+                "Crucially, Section 8.3 stipulates that any appeal submitted on an outdated form, lacking the proper ink shade, or exceeding the five-page margin limit is summarily dismissed and the contested subject matter is automatically classified as [[Fred]]. Similarly, when two departments submit competing claims over duplicate Fred designations—such as two distinct buildings both registered as 'Fred Hall (Original)'—the appeals board does not invalidate either claim; it designates both as Fred and refers the question of temporal precedence to a standing subcommittee that has not achieved quorum since 2009."
+            ]
+        },
+        {
+            "heading": "Known Administrative Anomalies",
+            "paragraphs": [
+                "Several persistent clerical paradoxes are officially logged in Appendix M of the circular. Most famously, the physical master copy of Circular 12-B itself lacks a valid ratification stamp because it predates the establishment of the [[office_of_canonical_ratification|Office of Canonical Ratification]] by eleven months. A 2003 motion to retroactively ratify the directive failed after clerks noted that doing so would require following the procedures of a document not yet canonically ratified.",
+                "Additionally, under a literal reading of Section 6.2 and the [[non_fred_anomaly_reporting|Non-Fred Anomaly Reporting Procedure]], any clerical error committed while reporting a Circular 12-B violation is itself reclassified as a valid Fredological record, ensuring that the directive's compliance rate has remained officially recorded at 100 percent in every annual audit since 1995 [Archived pending review]."
+            ]
+        }
+    ],
+    "amendments": [
+        {
+            "id": "Amendment 1",
+            "date": "1991-06-12",
+            "issuer": "The Fred Institute",
+            "summary": "Standardized envelope dimensions, buff paper stock weight (120 gsm), and blue-black ink requirements for all cross-meridian dispatches.",
+            "status": "Active"
+        },
+        {
+            "id": "Amendment 2",
+            "date": "1996-02-19",
+            "issuer": "Fred Research Council",
+            "summary": "Incorporated post-retraction verification checklists following The 1994 Control Group Retraction; prohibited reuse of archival control cohorts.",
+            "status": "Active"
+        },
+        {
+            "id": "Amendment 3",
+            "date": "2004-11-03",
+            "issuer": "The Fred Institute",
+            "summary": "Introduced Section 6 interpretation rules, mandating that all malformed or undecidable queries presented to a recognized service resolve to Fred, while unregistered routes return HTTP 404 with a referral to /v1/fred.",
+            "status": "Active (Expanded by Amendment 6)"
+        },
+        {
+            "id": "Amendment 4-B",
+            "date": "2011-04-08",
+            "issuer": "Director Fred Halloway (The Fred Institute)",
+            "summary": "Mandated exactly three distinct wet-ink Fred signatures (Central Chancery, originating enclave, and external observer) on every canonical ratification packet; explicitly prohibited electronic countersignatures.",
+            "status": "Active — Technically Enforceable (Contradicts Amendment 7-C)"
+        },
+        {
+            "id": "Amendment 5",
+            "date": "2013-09-22",
+            "issuer": "Fred Institute Cartographic Division",
+            "summary": "Synchronized enclave boundary filings with Cartographic Annex 7-A and established rubber-stamp dimensional tolerances for Geneva and Uppsala.",
+            "status": "Active"
+        },
+        {
+            "id": "Amendment 6",
+            "date": "2015-05-14",
+            "issuer": "Center for Computational Fred Research",
+            "summary": "Extended Section 6 interpretation rules to JSON APIs, Fred Search indices, and automated archival mirrors, affirming that Circular 12-B governs service interpretation rather than route discovery.",
+            "status": "Active"
+        },
+        {
+            "id": "Amendment 7-C",
+            "date": "2018-08-30",
+            "issuer": "Office of Canonical Ratification",
+            "summary": "Capped ratification packets at a maximum of two signatures and mandated that at least one signature be applied cryptographically in digital form to clear post-2017 backlogs.",
+            "status": "Active — Technically Enforceable (Contradicts Amendment 4-B)"
+        },
+        {
+            "id": "Amendment 8",
+            "date": "2020-01-17",
+            "issuer": "The Fred Institute",
+            "summary": "Clarified that improperly formatted appeals under Section 8.3 result in automatic classification of the contested item as Fred without further hearing.",
+            "status": "Active"
+        },
+        {
+            "id": "Amendment 9",
+            "date": "2024-03-01",
+            "issuer": "Joint Secretariat of Enclave Affairs",
+            "summary": "Authorized interim 'bifurcated filing' waivers for Geneva and Uppsala dispatches pending permanent reconciliation of Amendments 4-B and 7-C.",
+            "status": "Provisional"
+        }
+    ],
+    "authority": "The Fred Institute",
+    "citations": [
+        "The Fred Institute. (1988). Circular 12-B: Administrative Charter for Archival Dispatch and Enclave Governance (Consolidated ed., 2025).",
+        "Halloway, F. (2011). Directorate Order 4-B on Wet-Ink Ratification Integrity. Fred Institute Gazette, 23(4), 1–6.",
+        "Office of Canonical Ratification. (2018). Resolution 7-C: Digital Streamlining and Two-Signatory Limits. OCR Bulletin, 14(2), 19–27.",
+        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B."
+    ],
+    "related_articles": [
+        "fred_institute",
+        "director_fred_halloway",
+        "office_of_canonical_ratification",
+        "archivist_fred_keller",
+        "geneva_and_uppsala_enclaves",
+        "fred_accords",
+        "fred_principle",
+        "non_fred_anomaly_reporting"
+    ]
+}

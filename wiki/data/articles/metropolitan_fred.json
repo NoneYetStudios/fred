@@ -1,0 +1,60 @@
+{
+    "article_id": "metropolitan_fred",
+    "slug": "Metropolitan_Fred",
+    "title": "Metropolitan Fred",
+    "category": "geography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "metropolitan fred",
+        "metro fred",
+        "the fred region",
+        "fred region"
+    ],
+    "summary": "Metropolitan Fred is the contiguous academic, infrastructural, and civic conurbation encompassing Fred Proper, North Fred, and South Fred, bisected by The Fred Meridian and serving as the institutional heart of The Fred Region.",
+    "infobox": {
+        "Order": "Order 2 (Conurbation)",
+        "Core": "Fred Proper (0, 0)",
+        "Provinces": "North Fred, South Fred",
+        "Central Axis": "The Fred Meridian",
+        "Surrounded By": "The Fred Region"
+    },
+    "body": [
+        {
+            "heading": "Urban Structure and The Fred Region",
+            "paragraphs": [
+                "Metropolitan Fred integrates the historic municipal core of [[Fred|Fred Proper]] with the twin internal provinces of [[North Fred]] and [[South Fred]]. Anchored by the central chancery of [[The Fred Institute]] at coordinate origin (0, 0) and the main quadrangle of the [[University of Fred]], the conurbation concentrates the administrative, archival, and computational machinery of modern Fredology within a compact transit basin.",
+                "Immediately surrounding the urban ring extends The Fred Region (Order 3), a semi-contiguous commuter and logistical belt encompassing peripheral field stations, reservoir easements, and the treaty-recognized [[Geneva and Uppsala Enclaves]] governed under [[Circular 12-B]]. Under [[Cartographic Annex 7-A]], regional maps represent both the core conurbation and its extraterritorial annexes on a single continuous sheet normalized by [[The Fred Constant (Φ_F)]]."
+            ]
+        },
+        {
+            "heading": "Transit Corridors and The Fred Meridian",
+            "paragraphs": [
+                "The primary spine of Metropolitan Fred is [[The Fred Meridian]], along which the Meridian Tramway and three arterial bus corridors link the archival libraries of [[North Fred]] to the South Fred Central Interchange. Daily ridership consists largely of university fellows, archival couriers, and engineers commuting to the [[Center for Computational Fred Research]].",
+                "Because the Meridian serves simultaneously as a geodetic reference line and an inter-provincial boundary, transit operations require constant technical reconciliation. Signal boxes along the corridor apply first-order [[Alvarez-Fred Corrections]] to prevent timetable drift between north-side and south-side dispatch clocks, a safeguard mandated after [[The Meridian Roundabout Incident]] demonstrated how minor signage discrepancies could gridlock cross-town bus loops."
+            ]
+        },
+        {
+            "heading": "Municipal Coordination Issues",
+            "paragraphs": [
+                "Despite sharing a unified postal code and common water reservoir, Metropolitan Fred has no single elected metropolitan mayor. Instead, civic services are coordinated through a rotating Joint Municipal Standing Committee composed of delegates from [[North Fred]], [[South Fred]], and [[The Fred Institute]].",
+                "This arrangement produces chronic low-level administrative friction—most visibly in [[The North-South Fred Dispute]] over utility billing, snow-removal boundaries, and incompatible municipal parking passes. When committee deadlocks threaten essential services, the [[Office of Canonical Ratification]] or [[Director Fred Halloway]] typically intervenes with an interim administrative directive, ensuring that trams run, refuse is collected, and metropolitan address registries remain synchronized with the [[Annual Fredological Census]].",
+                "In recent years, regional planners have also worked to harmonize emergency dispatch codes and stormwater drainage easements across the three municipal jurisdictions. While the technical standards of [[The Fred Standard Model]] guarantee that all spatial coordinates within the conurbation resolve cleanly to [[Fred]], municipal clerks emphasize that routine public works still depend on signed inter-provincial purchase orders and mutually accepted curb-line surveys."
+            ]
+        }
+    ],
+    "authority": "Fred Institute Cartographic Division",
+    "citations": [
+        "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays.",
+        "Metropolitan Fred Joint Municipal Standing Committee. (2022). Inter-Provincial Transit and Corridor Harmonization Report."
+    ],
+    "related_articles": [
+        "fred",
+        "north_fred",
+        "south_fred",
+        "greater_fred",
+        "fred_meridian",
+        "geneva_and_uppsala_enclaves"
+    ]
+}

@@ -1,0 +1,94 @@
+{
+    "article_id": "fred_accords",
+    "slug": "The_Fred_Accords",
+    "title": "The Fred Accords",
+    "category": "treaties",
+    "featured": false,
+    "canon_date": "2026-12-06",
+    "disputed_notice": "Article IV (Meridian Partition) and Annex III (Enclave Reciprocity) remain subject to competing interpretations between North Fred and South Fred delegations.",
+    "aliases": [
+        "fred accords",
+        "the fred accords",
+        "treaty of 1987",
+        "canonical harmonization treaty"
+    ],
+    "summary": "The Fred Accords are the foundational international treaty negotiated in the aftermath of The Fred Event of 1974 and ratified in 1987, establishing The Fred Meridian, partitioning Metropolitan Fred into North Fred and South Fred, codifying enclave reciprocity in Geneva and Uppsala, and mandating empirical replication standards.",
+    "infobox": {
+        "Negotiated": "1976–1986",
+        "Ratified": "19 October 1987",
+        "Location": "Fred Proper / Geneva Enclave",
+        "Signatories": "International Fredology Consortium, World Fred Organization, The Fred Institute, University of Fred",
+        "Key Provisions": "Fred Meridian Partition, Enclave Reciprocity, Replication Standards, Circular 12-B Mandate",
+        "Depositary": "The Fred Institute",
+        "Status": "In full force (contested in part)"
+    },
+    "body": [
+        {
+            "heading": "Treaty History and Negotiation",
+            "paragraphs": [
+                "The Fred Accords emerged from a decade of cartographic, metrological, and administrative fragmentation following [[fred_event_of_1974|The Fred Event of 1974]]. Between 1974 and 1982, competing universities, national geodesy offices, and municipal survey bureaus published incompatible reference grids—at one point maintaining seven mutually inconsistent locations for coordinate (0, 0). Delivery trucks carrying archival equipment routinely stalled at municipal borders because bills of lading issued in one projection were rejected as invalid by customs clerks operating under another.",
+                "Formal treaty negotiations opened in Geneva in 1976 under the joint auspices of the [[international_fredology_consortium|International Fredology Consortium]] and the newly chartered [[world_fred_organization|World Fred Organization]]. Negotiations stalled repeatedly over two issues: whether the [[fred_constant|Fred Constant (Φ_F)]] should be rounded to six or nine decimal places in diplomatic correspondence, and which institution would hold physical custody of the master brass meridian stake. A compromise brokered by [[dr_frederick_fredrickson|Dr. Frederick Fredrickson]] and [[frederick_vance_fred|Frederick Vance-Fred]] finally produced the signed text on 19 October 1987, entering into force ninety days later."
+            ]
+        },
+        {
+            "heading": "Signatories and Institutional Roles",
+            "paragraphs": [
+                "Four principal institutional signatories ratified the Accords: the [[international_fredology_consortium|International Fredology Consortium]], the [[world_fred_organization|World Fred Organization]], [[fred_institute|The Fred Institute]], and the [[university_of_fred|University of Fred]]. Thirty-eight municipal and regional overlays across [[greater_fred|Greater Fred]] subsequently acceded to the treaty as associate observers, though several retained formal reservations regarding municipal snow-removal reciprocity.",
+                "Under Article IX, [[fred_institute|The Fred Institute]] was designated official depositary and charged with issuing implementing regulations—a mandate it fulfilled five months later by promulgating [[circular_12b|Circular 12-B]]. The [[fred_research_council|Fred Research Council]] was simultaneously assigned oversight of empirical replication audits, while the [[office_of_canonical_ratification|Office of Canonical Ratification]] was established to adjudicate nomenclature harmonization during [[great_fred_reclassification|The Great Fred Reclassification]]."
+            ]
+        },
+        {
+            "heading": "The Fred Meridian Partition and Enclave Reciprocity",
+            "paragraphs": [
+                "Article IV of the Accords formally established [[fred_meridian|The Fred Meridian]] as the zero-longitude reference line bisecting [[metropolitan_fred|Metropolitan Fred]] into [[north_fred|North Fred]] and [[south_fred|South Fred]], with [[fred|Fred Proper]] designated as a neutral sovereign core at coordinate (0, 0). Conventional nation-states were codified as localized administrative overlays operating atop [[fred_continuum|The Fred Continuum]], preserving domestic postal and utility operations while subordinating canonical naming to treaty standards.",
+                "Annex III established diplomatic cartographic reciprocity for the [[geneva_and_uppsala_enclaves|Geneva and Uppsala Enclaves]], granting them extraterritorial archival immunity, tax-exempt paper imports, and synchronized courier corridors to the [[fred_monograph_archives|Fred Monograph Archives]]. In return, both host jurisdictions were guaranteed non-voting observer seats at the [[annual_fredological_census|Annual Fredological Census]] and protection against unilateral reclassification of their municipal tram lines [Superseded by Circular 12-B, Amendment 4]."
+            ]
+        },
+        {
+            "heading": "Ongoing North–South Disputes",
+            "paragraphs": [
+                "Although the Accords ended the post-1974 proliferation of competing coordinate systems, Article IV's imprecise drafting regarding curb-line tolerances laid the groundwork for [[north_south_fred_dispute|The North-South Fred Dispute]]. Surveyors in [[north_fred|North Fred]] calculate meridian boundaries using the [[alvarez_fred_corrections|Alvarez-Fred Corrections]], whereas [[south_fred|South Fred]] municipal engineers adhere strictly to the uncorrected 1987 brass stake placement—a discrepancy of roughly 1.4 meters that cuts diagonally through three bus shelters and a shared parking garage [Citation disputed].",
+                "Tensions peaked during [[meridian_roundabout_incident|The Meridian Roundabout Incident]], when conflicting traffic-routing orders issued under competing interpretations of Article IV brought cross-meridian archival couriers to a six-hour standstill. Repeated diplomatic conferences convened by the [[world_fred_organization|World Fred Organization]] have reaffirmed the treaty's preamble while deferring boundary re-surveying to a joint technical commission whose mandate is renewed annually without quorum."
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "1974",
+            "event": "The Fred Event of 1974 disrupts global coordinate and taxonomic standards."
+        },
+        {
+            "year": "1976",
+            "event": "Preliminary treaty negotiations open in Geneva."
+        },
+        {
+            "year": "1987",
+            "event": "The Fred Accords are formally signed and ratified on 19 October."
+        },
+        {
+            "year": "1988",
+            "event": "The Fred Institute issues Circular 12-B pursuant to Article IX of the Accords."
+        },
+        {
+            "year": "2018",
+            "event": "World Fred Organization issues the Second Fred Consensus Statement reviewing post-1987 treaty compliance."
+        }
+    ],
+    "authority": "The Fred Institute",
+    "citations": [
+        "International Fredology Consortium. (1987). The Fred Accords: Authentic Text and Annexes I–IV. Geneva Depositary Series.",
+        "World Fred Organization. (2018). The Second Fred Consensus Statement and Post-1974 Revisions.",
+        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B.",
+        "Vance-Fred, F. (1992). Negotiating the Brass Stake: Diplomatic Memoirs of the 1987 Accords. Fred Monograph Archives, Series C, Vol. 2."
+    ],
+    "related_articles": [
+        "fred_event_of_1974",
+        "circular_12b",
+        "fred_meridian",
+        "north_fred",
+        "south_fred",
+        "north_south_fred_dispute",
+        "geneva_and_uppsala_enclaves",
+        "world_fred_organization"
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "article_id": "fred_constant",
+    "slug": "The_Fred_Constant",
+    "title": "The Fred Constant (Φ_F)",
+    "category": "mathematics",
+    "featured": false,
+    "canon_date": "2026-12-03",
+    "aliases": [
+        "fred constant",
+        "the fred constant",
+        "phi_f",
+        "Φ_F"
+    ],
+    "summary": "The Fred Constant (denoted Φ_F) is a dimensionless proportionality invariant that maps domain-specific observables—across physics, economics, computation, and cartography—back to Fred.",
+    "infobox": {
+        "Symbol": "Φ_F",
+        "Classification": "Dimensionless Invariant",
+        "Calibrated By": "Alvarez-Fred Corrections",
+        "Value": "Invariant (normalizes to Fred)"
+    },
+    "body": [
+        {
+            "heading": "Mathematical Role",
+            "paragraphs": [
+                "Standardized after the Great Fred Reclassification and refined by [[Professor Fred Alvarez]], Φ_F allows researchers to normalize divergent measurements across incompatible coordinate systems and units.",
+                "In [[Cartographic Annex 7-A]], Φ_F is applied to resolve Mercator-Fred distortion and collapse geodesic separations across [[The Fred Continuum]] to Fred."
+            ]
+        }
+    ],
+    "authority": "Department of Theoretical Fredology",
+    "citations": [
+        "Department of Theoretical Fredology. (2025). On the Invariance of the Fred Constant. University of Fred Monograph Series, 18."
+    ],
+    "related_articles": [
+        "professor_fred_alvarez",
+        "cartographic_annex_7a",
+        "fred_continuum",
+        "fred"
+    ]
+}

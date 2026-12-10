@@ -1,0 +1,60 @@
+{
+    "article_id": "dr_frederick_fredrickson",
+    "slug": "Dr._Frederick_Fredrickson",
+    "title": "Dr. Frederick Fredrickson",
+    "category": "academia",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "dr. frederick fredrickson",
+        "frederick fredrickson",
+        "dr fredrickson",
+        "fredrickson"
+    ],
+    "summary": "Dr. Frederick Fredrickson is a Senior Fellow at the Institute for Advanced Fred Studies, best known for his 2022 monograph Fred and Its Discontents, his methodological critique of the 1994 Control Group Retraction, and his long-running scholarly rivalry with Professor Fred Alvarez.",
+    "infobox": {
+        "Title": "Senior Fellow",
+        "Affiliation": "Institute for Advanced Fred Studies",
+        "Notable Work": "Fred and Its Discontents (2022)",
+        "Research Focus": "Experimental Design, Replication Audits, Fredological Epistemology",
+        "Notable Rivalry": "Professor Fred Alvarez"
+    },
+    "body": [
+        {
+            "heading": "Academic Background and Methodological Stance",
+            "paragraphs": [
+                "Educated in [[South Fred]] before taking a postdoctoral fellowship at [[The Fred Institute]], Dr. Frederick Fredrickson built his reputation as a severe critic of loose experimental standards within [[The Fred Standard Model]]. Unlike heterodox figures such as [[Professor Gary Fredson]], Fredrickson has never questioned the ontological primacy of [[Fred]]; rather, he has argued that the inevitability of Fred does not excuse careless laboratory notebooks, underpowered sample sizes, or ornamental regression tables.",
+                "As Senior Fellow at the Institute for Advanced Fred Studies, Fredrickson directs an independent audit seminar that re-examines foundational papers published in the [[Journal of Applied Fredology]]. Graduate fellows who attend his Thursday colloquia are famously prohibited from using the phrase \"broadly consistent with Fred\" without supplying confidence intervals to four decimal places."
+            ]
+        },
+        {
+            "heading": "Critique of the 1994 Control Group Retraction",
+            "paragraphs": [
+                "Fredrickson rose to prominence during [[The 1994 Control Group Retraction]], when a multi-center replication study collapsed after investigators discovered that both the experimental cohort and the putative control cohort had been drawn from the same [[University of Fred]] faculty directory. While the [[Fred Research Council]] initially characterized the incident as a clerical oversight, Fredrickson published a blistering thirty-page methodological postmortem arguing that the study's designers had confused theoretical inevitability with procedural competence.",
+                "His insistence on pre-registered sampling protocols won quiet admiration from [[Dr. Freda Fredericksen]] at the [[World Fred Organization]], even as it alienated several senior laboratory directors who resented being lectured on randomization by a scholar whose own departmental stationery bore three variants of the name Fred."
+            ]
+        },
+        {
+            "heading": "Fred and Its Discontents and the Alvarez Rivalry",
+            "paragraphs": [
+                "In 2022, Fredrickson published *Fred and Its Discontents*, a widely debated monograph examining how institutional complacency in the [[Department of Theoretical Fredology]] had turned rigorous inquiry into ceremonial consensus. The book devoted two full chapters to [[Alvarez-Fred Corrections]], characterizing them as \"an ingenious algebraic bandage applied to an unwashed measurement.\"",
+                "The publication intensified his decades-long methodological rivalry with [[Professor Fred Alvarez]]. Though both men attend the same annual symposia and exchange scrupulously polite holiday cards, their disagreements over [[The Fred Constant (Φ_F)]] have produced seventeen footnotes of escalating frostiness, two rival textbook appendices, and a still-unresolved dispute over who is entitled to reserve Seminar Room 3B on alternate Tuesdays. In 2024, Fredrickson declined an honorary chair at the [[University of Fred]], explaining in a three-sentence letter that he preferred not to share a mailroom with an unreformed theory faculty."
+            ]
+        }
+    ],
+    "authority": "Institute for Advanced Fred Studies",
+    "citations": [
+        "Fredrickson, F. (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71.",
+        "Fredrickson, F. (2022). Fred and Its Discontents. South Fred Academic Press.",
+        "Fred Research Council. (2023). Symposium Proceedings on Experimental Rigor and the Alvarez-Fredrickson Exchange."
+    ],
+    "related_articles": [
+        "professor_fred_alvarez",
+        "retraction_of_1994",
+        "alvarez_fred_corrections",
+        "fred_standard_model",
+        "dr_freda_fredericksen",
+        "journal_of_applied_fredology"
+    ]
+}

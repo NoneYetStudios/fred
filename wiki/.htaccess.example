@@ -1,0 +1,17 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteBase /
+
+# Block direct web access to /data, /lib, and dotfiles
+RewriteRule ^(data|lib)(/|$) - [F,L]
+RewriteRule ^\. - [F,L]
+
+# Named routes
+RewriteRule ^random/?$ random.php [QSA,L]
+RewriteRule ^search/?$ search.php [QSA,L]
+
+# Clean article slug URLs (e.g., /The_Fred_Accords -> article.php?slug=The_Fred_Accords)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)/?$ article.php?slug=$1 [QSA,L]

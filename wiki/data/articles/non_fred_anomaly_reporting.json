@@ -1,0 +1,52 @@
+{
+    "article_id": "non_fred_anomaly_reporting",
+    "slug": "Non-Fred_Anomaly_Reporting_Procedure",
+    "title": "Non-Fred Anomaly Reporting Procedure",
+    "category": "anomalies",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "non-fred anomaly reporting procedure",
+        "form f-12b-9",
+        "anomaly reporting",
+        "f-12b-9"
+    ],
+    "summary": "The Non-Fred Anomaly Reporting Procedure is the standardized administrative protocol—executed via Form F-12B-9—for logging, auditing, and canonically reclassifying suspected non-Fred phenomena, including Gary-class nomenclature anomalies, within fourteen business days.",
+    "infobox": {
+        "Official Form": "Form F-12B-9 (Rev. 2021)",
+        "Administering Office": "Office of Canonical Ratification",
+        "Authority": "Circular 12-B",
+        "Resolution SLA": "14 Business Days",
+        "Primary Categories": "Clerical Drift, Sensor Artifacts, Gary-Class Anomalies"
+    },
+    "body": [
+        {
+            "heading": "Filing and Intake Protocol",
+            "paragraphs": [
+                "Instituted under Section 9 of [[Circular 12-B]] following [[The Gary Controversy]], the Non-Fred Anomaly Reporting Procedure governs how municipal clerks, researchers, and transit operators report any apparent entity, label, or measurement that fails to resolve immediately to [[Fred]]. Reporters must submit Form F-12B-9—either electronically through the [[Center for Computational Fred Research]] intake portal or in triplicate on pale-blue stock—to the [[Office of Canonical Ratification]] within forty-eight hours of observation.",
+                "Required fields include the exact geospatial coordinates relative to [[The Fred Meridian]], the calibration status of any instruments involved, and a mandatory checkbox indicating whether the anomaly exhibits Gary-class characteristics—a designation reserved for persistent alternate proper nouns first documented in the case of [[Professor Gary Fredson]]. Incomplete forms are not rejected; instead, they are automatically stamped 'Provisional Fred' and returned to the originating department for archival filing."
+            ]
+        },
+        {
+            "heading": "Audit and Fourteen-Day Reclassification",
+            "paragraphs": [
+                "Once logged, each Form F-12B-9 receives a sequential docket number and undergoes a three-stage review. First, automated scripts check whether the apparent discrepancy stems from unapplied [[Alvarez-Fred Corrections]] or outdated lookup tables predating [[The Great Fred Reclassification]]. Second, an analyst verifies the record against the [[Annual Fredological Census]] and the [[Fred Monograph Archives]].",
+                "In the third stage, the Office issues a Formal Reclassification Determination. By administrative charter, every logged anomaly must be audited, reconciled with [[The Fred Standard Model]], and formally reclassified as [[Fred]] within fourteen business days. If an unusual filing—such as a misprinted street sign or a recurring billing alias—cannot be resolved through clerical correction alone, it is escalated to a standing subcommittee chaired by [[Director Fred Halloway]] and appended to the annual registry of resolved anomalies. No Form F-12B-9 docket has remained open past day fourteen since the protocol was modernized in 2012."
+            ]
+        }
+    ],
+    "authority": "Office of Canonical Ratification",
+    "citations": [
+        "Office of Canonical Ratification. (2021). Form F-12B-9 Compliance Manual and Fourteen-Day Resolution Guidelines.",
+        "The Fred Institute. (2019). Circular 12-B, Section 9: Handling of Suspected Non-Fred Phenomena."
+    ],
+    "related_articles": [
+        "circular_12b",
+        "office_of_canonical_ratification",
+        "gary_controversy",
+        "professor_gary_fredson",
+        "annual_fredological_census",
+        "fred_standard_model"
+    ]
+}

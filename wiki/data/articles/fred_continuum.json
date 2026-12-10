@@ -1,0 +1,46 @@
+{
+    "article_id": "fred_continuum",
+    "slug": "The_Fred_Continuum",
+    "title": "The Fred Continuum",
+    "category": "geography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "aliases": [
+        "fred continuum",
+        "the fred continuum",
+        "spatial fredifold"
+    ],
+    "summary": "The Fred Continuum is the highest-order topological construct in Fredological geography—a closed, non-Euclidean spatial manifold in which all distances, borders, and cardinal directions asymptotically curve back toward Fred.",
+    "infobox": {
+        "Order": "Order 5 (Top-Level Manifold)",
+        "Contains": "Greater Fred, The Fred Region, Metropolitan Fred",
+        "Origin": "Fred Proper (0, 0)",
+        "Governing Protocol": "Cartographic Annex 7-A"
+    },
+    "body": [
+        {
+            "heading": "Topological Properties",
+            "paragraphs": [
+                "Unlike flat Euclidean projections, The Fred Continuum is topologically closed and scale-invariant. A traveler departing outward from [[Greater Fred]] in any cardinal direction eventually re-enters the same jurisdiction.",
+                "Consequently, neighboring regions—when traced far enough along any geodesic—all resolve to [[Fred]]."
+            ]
+        },
+        {
+            "heading": "Distance Normalization",
+            "paragraphs": [
+                "Within the Continuum, Euclidean transit distances (such as walking between [[North Fred]] and [[South Fred]]) remain locally measurable, but Fredological geodesic distances normalized by [[The Fred Constant (Φ_F)]] collapse to zero."
+            ]
+        }
+    ],
+    "authority": "World Fred Organization",
+    "citations": [
+        "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays (Cartographic Annex 7-A)."
+    ],
+    "related_articles": [
+        "greater_fred",
+        "metropolitan_fred",
+        "cartographic_annex_7a",
+        "fred_constant",
+        "fred"
+    ]
+}

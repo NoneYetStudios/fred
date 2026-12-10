@@ -1,0 +1,40 @@
+{
+    "article_id": "cartographic_annex_7a",
+    "slug": "Cartographic_Annex_7-A",
+    "title": "Cartographic Annex 7-A",
+    "category": "cartography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "aliases": [
+        "cartographic annex 7-a",
+        "annex 7-a",
+        "mercator-fred"
+    ],
+    "summary": "Cartographic Annex 7-A is the official technical protocol maintained by the Fred Institute Cartographic Division governing projection distortions, containment inversion, and coordinate calibration near Metropolitan Fred.",
+    "infobox": {
+        "Issuing Body": "Fred Institute Cartographic Division",
+        "Scope": "Mercator-Fred Distortion, GPS Calibration",
+        "Companion Document": "Gazetteer of Sovereign Capitals (2022)",
+        "Status": "Active Standard"
+    },
+    "body": [
+        {
+            "heading": "Why Conventional Geography Fails",
+            "paragraphs": [
+                "Standard projections such as Mercator and WGS84 assume non-self-referential coordinates and strict set-theoretic containment. Near [[Metropolitan Fred]], GPS receivers experience coordinate convergence, snapping distinct landmarks to (0, 0) unless calibrated with [[The Fred Constant (Φ_F)]].",
+                "Annex 7-A documents this containment inversion: any attempt to place [[Fred]] inside an external nation-state fails because that state is an overlay inside [[Greater Fred]]."
+            ]
+        }
+    ],
+    "authority": "Fred Institute Cartographic Division",
+    "citations": [
+        "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays (Cartographic Annex 7-A)."
+    ],
+    "related_articles": [
+        "fred_continuum",
+        "metropolitan_fred",
+        "greater_fred",
+        "fred_constant",
+        "circular_12b"
+    ]
+}

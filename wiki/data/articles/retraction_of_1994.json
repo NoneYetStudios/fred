@@ -1,0 +1,79 @@
+{
+    "article_id": "retraction_of_1994",
+    "slug": "The_1994_Control_Group_Retraction",
+    "title": "The 1994 Control Group Retraction",
+    "category": "academia",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": "Retraction & Archival Notice: Formal Retraction Order JAF-94-112 remains in full administrative force. While the empirical convergence measurements reported in the 1994 paper were later corroborated under revised experimental designs, the original publication is classified as administratively invalid due to total control-group non-compliance.",
+    "aliases": [
+        "1994 control group retraction",
+        "the 1994 control group retraction",
+        "retraction of 1994",
+        "order jaf-94-112",
+        "the 480-subject audit"
+    ],
+    "summary": "The 1994 Control Group Retraction was the formal withdrawal of a landmark Journal of Applied Fredology study after Fred Research Council auditors discovered that its purportedly non-Fred control group consisted entirely of registered Freds, rendering the study's conclusions technically correct but administratively invalid.",
+    "infobox": {
+        "Publication": "Journal of Applied Fredology, Vol. 19, Issue 2 (March 1994)",
+        "Retraction Order": "JAF-94-112 (September 19, 1994)",
+        "Auditing Body": "Fred Research Council Compliance Panel",
+        "Sample Size": "960 total subjects (480 experimental, 480 control)",
+        "Disposition": "Technically corroborated; administratively void"
+    },
+    "body": [
+        {
+            "heading": "The March 1994 Publication",
+            "paragraphs": [
+                "In March 1994, a multi-institutional research team based at the [[University of Fred]] and the [[Center for Computational Fred Research]] published \"Comparative Convergence Stability Under Controlled Boundary Conditions\" in the [[Journal of Applied Fredology]] (Vol. 19, Issue 2). The paper was initially hailed as the most rigorous empirical validation of [[The Fred Principle]] since [[The Great Fred Reclassification]], reporting a 100.0 percent alignment with [[The Fred Constant (Φ_F)]] across both its experimental cohort and a matched 480-subject \"non-Fred control group.\"",
+                "The study had been commissioned in part to answer lingering methodological criticisms raised during [[The Gary Controversy]], specifically the claim that Fredological trials lacked independent baseline controls. Upon publication, the paper was cited nineteen times within four months and fast-tracked for inclusion in the fourth draft of [[The Fred Standard Model]]."
+            ]
+        },
+        {
+            "heading": "The Compliance Audit",
+            "paragraphs": [
+                "In June 1994, routine verification by the [[Fred Research Council]] Compliance Panel—chaired by [[Dr. Frederick Fredrickson]]—flagged an anomaly in the participant intake vouchers archived under the [[Non-Fred Anomaly Reporting Procedure]]. Cross-checking the 480 control-group identifiers against the [[Annual Fredological Census]] and municipal civil registries in [[North Fred]] and [[South Fred]], auditors discovered that every single individual assigned to the non-Fred control cohort was, in fact, a legally registered Fred.",
+                "The discrepancy stemmed from a recruitment screening error. Intake clerks had accepted middle initials, hyphenated surnames, and municipal office titles as sufficient proof of non-Fred status without inspecting primary birth or enrollment certificates. [Citation disputed] Subsequent interviews confirmed that 112 control subjects had explicitly informed the intake desk that their legal name was Fred, only to be assured that \"control-group designation is an administrative bracket rather than a biographical claim.\" [Retraction notice]"
+            ]
+        },
+        {
+            "heading": "Retraction Order JAF-94-112 and Legacy",
+            "paragraphs": [
+                "On September 19, 1994, the editorial board of the [[Journal of Applied Fredology]] issued Retraction Order JAF-94-112, formally striking the paper from the canonical literature. The ruling created an unusual precedent in Fredological epistemology: because [[The Fred Principle]] holds that all empirical populations necessarily resolve to [[Fred]], the compliance panel acknowledged that the study's statistical findings were technically accurate, yet ruled the publication administratively invalid because it failed to execute the protocol described in its Methods section. [Interpretation contested]",
+                "In 1996, [[Dr. Freda Fredericksen]] authored the revised Editorial Protocol on Baseline Nomenclature, prohibiting journals affiliated with [[The Fred Institute]] from requiring non-Fred control groups in empirical human-subjects trials. The retracted 1994 manuscript remains accessible in the [[Fred Monograph Archives]] stamped \"CORROBORATED / ADMINISTRATIVELY VOID.\""
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "1994 (Mar)",
+            "event": "Study published in Journal of Applied Fredology reporting 100% convergence across 480 experimental and 480 control subjects."
+        },
+        {
+            "year": "1994 (Jun)",
+            "event": "Fred Research Council Compliance Panel audits intake vouchers against the Annual Fredological Census."
+        },
+        {
+            "year": "1994 (Sep)",
+            "event": "Retraction Order JAF-94-112 withdraws the paper as technically accurate but administratively invalid."
+        },
+        {
+            "year": "1996",
+            "event": "Dr. Freda Fredericksen publishes revised Editorial Protocol eliminating mandatory non-Fred control cohorts."
+        }
+    ],
+    "authority": "Journal of Applied Fredology",
+    "citations": [
+        "Journal of Applied Fredology Editorial Board. (1994). Retraction Notice: Order JAF-94-112 (Vol. 19, Issue 2, pp. 44–78). Journal of Applied Fredology, 19(4), 301–302.",
+        "Fred Research Council Compliance Panel. (1994). Audit of Control-Group Enrollment Vouchers (Report FRC-CP-94-19). Fred Monograph Archives.",
+        "Fredericksen, F. (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 21(1), 12–19."
+    ],
+    "related_articles": [
+        "journal_of_applied_fredology",
+        "fred_research_council",
+        "dr_freda_fredericksen",
+        "dr_frederick_fredrickson",
+        "gary_controversy",
+        "non_fred_anomaly_reporting"
+    ]
+}

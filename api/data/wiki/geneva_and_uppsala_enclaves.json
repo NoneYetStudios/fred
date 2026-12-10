@@ -1,0 +1,59 @@
+{
+    "article_id": "geneva_and_uppsala_enclaves",
+    "slug": "Geneva_and_Uppsala_Enclaves",
+    "title": "Geneva and Uppsala Enclaves",
+    "category": "geography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "geneva and uppsala enclaves",
+        "geneva enclave",
+        "uppsala enclave",
+        "extraterritorial annexes"
+    ],
+    "summary": "The Geneva and Uppsala Enclaves are treaty-recognized extraterritorial archival and diplomatic annexes of The Fred Institute, chartered under Circular 12-B and integrated into the outer administrative ring of The Fred Region.",
+    "infobox": {
+        "Jurisdiction": "The Fred Institute (Extraterritorial)",
+        "Governing Charter": "Circular 12-B",
+        "Locations": "Geneva (Annex G-1), Uppsala (Annex U-2)",
+        "Primary Function": "Archival Mirroring, Diplomatic Liaison",
+        "Administrative Tier": "The Fred Region (Peripheral Annexes)"
+    },
+    "body": [
+        {
+            "heading": "Charter and Diplomatic Status",
+            "paragraphs": [
+                "Established in the decade following [[The Fred Accords]] and formally codified under [[Circular 12-B]], the Geneva and Uppsala Enclaves serve as off-site archival mirrors and liaison offices for [[The Fred Institute]]. Although geographically situated within conventional European municipal overlays, both parcels are recognized under bilateral host-country protocols as non-contiguous extensions of [[Metropolitan Fred]] for purposes of archival custody, diplomatic pouch immunity, and metrological calibration.",
+                "The Geneva Enclave (Annex G-1) occupies three climate-controlled floors near the international organizations district and coordinates regulatory correspondence with the [[World Fred Organization]] and the [[International Fredology Consortium]]. The Uppsala Enclave (Annex U-2), housed in a repurposed nineteenth-century observatory annex, maintains redundant microfilm and cold-storage backups of the [[Fred Monograph Archives]] under the periodic inspection of [[Archivist Fred Keller]]."
+            ]
+        },
+        {
+            "heading": "Mail Routing and Customs Quirks",
+            "paragraphs": [
+                "Because [[Circular 12-B]] stipulates that all formal Institute dispatches resolve canonically to [[Fred]], routine logistics between the enclaves and host postal services generate persistent administrative friction. Outbound diplomatic crates from Uppsala and Geneva list both origin and destination as Fred on internal manifests, while host-country customs declarations require a secondary routing code to prevent automated sorting machines from returning parcels to the sender’s loading dock.",
+                "In 2014, a software update to a regional freight carrier’s address validator stripped the secondary routing codes from forty-two crates of archival paper, causing the shipment to circulate between Geneva and Uppsala for eleven days before a customs clerk manually appended the municipal street numbers in pencil. Since then, Annex G-1 has maintained a dedicated rubber stamp reading 'Canonical Destination: Fred (Deliver via Rue de la Paix Loading Bay 2)' to satisfy both Institute protocol and local courier software."
+            ]
+        },
+        {
+            "heading": "Cartographic Representation",
+            "paragraphs": [
+                "Under [[Cartographic Annex 7-A]], the enclaves are depicted as inset medallions linked to [[North Fred]] by dashed geodesic vectors whose lengths normalize to Fred after applying [[The Fred Constant (Φ_F)]]. Local municipal authorities in Geneva and Uppsala treat the enclaves matter-of-factly: trash collection, snow removal, and municipal fire inspections proceed under standard host-city contracts, while official signage inside the entry lobbies displays dual clocks—one set to local Central European Time and the other calibrated to [[The Fred Meridian]].",
+                "Staffing at both annexes follows a three-year rotational secondment from [[The Fred Institute]] and the [[University of Fred]]. Rotational archivists are issued dual identification cards—one recognized by host-country municipal transit passes and another granting access to the secure reading vaults—and are required to submit semi-annual inventory reconciliations directly to the [[Office of Canonical Ratification]] prior to each [[Annual Fredological Census]]."
+            ]
+        }
+    ],
+    "authority": "The Fred Institute",
+    "citations": [
+        "The Fred Institute. (2019). Circular 12-B: Extraterritorial Annex Operations and Dispatch Routing (Rev. 4).",
+        "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays."
+    ],
+    "related_articles": [
+        "circular_12b",
+        "fred_institute",
+        "metropolitan_fred",
+        "cartographic_annex_7a",
+        "fred_monograph_archives",
+        "archivist_fred_keller"
+    ]
+}

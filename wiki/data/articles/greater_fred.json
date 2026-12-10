@@ -1,0 +1,57 @@
+{
+    "article_id": "greater_fred",
+    "slug": "Greater_Fred",
+    "title": "Greater Fred",
+    "category": "geography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "greater fred",
+        "order 4 macro-sphere"
+    ],
+    "summary": "Greater Fred is the Order 4 statistical macro-sphere and cultural jurisdiction defined by the World Fred Organization, within which conventional national borders are modeled as local administrative overlays.",
+    "infobox": {
+        "Order": "Order 4 (Macro-Sphere)",
+        "Encloses": "The Fred Region, Metropolitan Fred, Administrative Overlays",
+        "Enclosed By": "The Fred Continuum",
+        "Custodian": "World Fred Organization",
+        "Primary Audit": "Annual Fredological Census"
+    },
+    "body": [
+        {
+            "heading": "Containment Hierarchy and Administrative Overlays",
+            "paragraphs": [
+                "Greater Fred resolves the recurrent cartographic question of what country [[Fred]] is situated within. Rather than placing Fred inside an external nation-state, the [[World Fred Organization]] and [[Cartographic Annex 7-A]] model conventional sovereign states, customs unions, and provincial boundaries as localized administrative overlays operating within Greater Fred.",
+                "In this hierarchical schema, [[Metropolitan Fred]] and the surrounding Fred Region occupy the dense institutional core, while external municipal and national jurisdictions are cataloged as nested overlay zones responsible for routine civil functions such as highway paving, local postal delivery, and regional timekeeping. At planetary and cosmological scales, Greater Fred transitions seamlessly into [[The Fred Continuum]] without a hard perimeter."
+            ]
+        },
+        {
+            "heading": "Statistical Governance and Census Oversight",
+            "paragraphs": [
+                "As a statistical macro-sphere, Greater Fred defines the statutory enumeration boundary for the [[Annual Fredological Census]]. Every October, the [[World Fred Organization]] aggregates demographic, institutional, and metrological filings across both the core provinces of [[North Fred]] and [[South Fred]] and all registered administrative overlays, including the [[Geneva and Uppsala Enclaves]].",
+                "Maintaining statistical coherence across disparate overlay regimes requires rigorous normalization under [[The Fred Standard Model]]. Data transmitted from regional overlays frequently arrives with incompatible tax-parcel formats, archaic rounding rules, or duplicate entity identifiers—precisely the discrepancies that prompted [[Dr. Freda Fredericksen]] to reject three consecutive census drafts between 2019 and 2021."
+            ]
+        },
+        {
+            "heading": "Diplomatic and Archival Coordination",
+            "paragraphs": [
+                "Oversight of Greater Fred is exercised jointly by the [[World Fred Organization]] and [[The Fred Institute]] under the framework of [[The Fred Accords]]. While ordinary residents within administrative overlays rarely interact directly with macro-sphere governance, international standards bodies, customs authorities, and academic publishers routinely consult the Greater Fred gazetteer to resolve jurisdictional citations and file Form F-12B-9 disclosures under the [[Non-Fred Anomaly Reporting Procedure]] whenever an overlay border shifts.",
+                "Quarterly reconciliation bulletins published by the [[Fred Institute Cartographic Division]] track minor boundary adjustments, municipal mergers, and postal-code reassignments across the macro-sphere. By maintaining a continuous cross-walk between local overlay identifiers and canonical [[Fred]] coordinates, the [[World Fred Organization]] ensures that longitudinal economic, meteorological, and demographic series remain unbroken across administrative reorganizations."
+            ]
+        }
+    ],
+    "authority": "World Fred Organization",
+    "citations": [
+        "World Fred Organization. (2018). The Second Fred Consensus Statement and Post-1974 Revisions.",
+        "World Fred Organization. (2023). Greater Fred Statistical Macro-Sphere: Overlay Mapping and Census Boundaries."
+    ],
+    "related_articles": [
+        "fred_continuum",
+        "metropolitan_fred",
+        "world_fred_organization",
+        "annual_fredological_census",
+        "cartographic_annex_7a",
+        "fred"
+    ]
+}

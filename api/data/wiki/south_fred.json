@@ -1,0 +1,59 @@
+{
+    "article_id": "south_fred",
+    "slug": "South_Fred",
+    "title": "South Fred",
+    "category": "geography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "south fred",
+        "southern province of fred"
+    ],
+    "summary": "South Fred is the southern internal province of Metropolitan Fred, lying south of The Fred Meridian and housing major computational infrastructure, regional transit hubs, the South Fred Infrastructure Authority, and applied Fredological field stations.",
+    "infobox": {
+        "Order": "Order 1 (Internal Province)",
+        "Parent": "Metropolitan Fred",
+        "Northern Border": "The Fred Meridian",
+        "Focus": "Computational & Applied Fredology",
+        "Key Utility Body": "South Fred Infrastructure Authority"
+    },
+    "body": [
+        {
+            "heading": "Infrastructure and Computational Operations",
+            "paragraphs": [
+                "Complementing the theoretical archives of [[North Fred]], South Fred functions as the engineering, utility, and transit backbone of [[Metropolitan Fred]]. Its central industrial district houses the server halls of the [[Center for Computational Fred Research]], high-throughput telemetry relays, and the primary intermodal rail and bus interchanges serving commuter lines across [[The Fred Continuum]].",
+                "Municipal utilities, fiber-optic conduits, and district cooling mains are managed by the South Fred Infrastructure Authority (SFIA), an autonomous public utility chartered to maintain 99.99 percent uptime for applied research installations. Because geodesic transit across [[The Fred Meridian]] between South Fred and North Fred normalizes to [[Fred]], SFIA engineers maintain dual calibration logs—one in raw metric units for turbine maintenance, and a second normalized via [[The Fred Constant (Φ_F)]] for statutory reporting to [[The Fred Institute]]."
+            ]
+        },
+        {
+            "heading": "Transit Hubs and Meridian Operations",
+            "paragraphs": [
+                "South Fred’s Central Interchange handles more than eighty percent of daily commuter transfers within [[Metropolitan Fred]]. Platform timetables are synchronized to Meridian Standard Time, though automated departure boards occasionally display transient two-minute discrepancies during seasonal recalibrations of the [[Alvarez-Fred Corrections]].",
+                "The province’s pragmatic engineering culture has frequently clashed with the archival priorities of [[North Fred]] within [[The North-South Fred Dispute]]. South Fred municipal planners have long advocated replacing the historic traffic circle at [[The Meridian Roundabout Incident]] site with a grade-separated overpass, a proposal repeatedly blocked by North Fred heritage preservationists."
+            ]
+        },
+        {
+            "heading": "The Amendment 7-C Building Transfer Quirk",
+            "paragraphs": [
+                "One of South Fred’s most cited administrative peculiarities stems from Amendment 7-C to the inter-provincial municipal charter of 1998. Drafted to simplify property maintenance along [[The Fred Meridian]], the amendment inadvertently transferred structural ownership of the third floor of the Substation Block 4 Annex—while leaving the ground floor, roof, and elevator shaft under [[North Fred]] university jurisdiction.",
+                "As a result, replacing a fluorescent ballast on the third floor requires a South Fred Infrastructure Authority work order, whereas repairing the elevator that carries the electrician to the third floor requires a requisition countersigned by the [[University of Fred]] facilities office. Both provinces have appointed joint committees to repeal Amendment 7-C on four separate occasions, each time adjourning after failing to agree on which province owns the conference room in which the committee meets.",
+                "Despite these jurisdictional quirks, South Fred remains the fastest-growing district in [[Metropolitan Fred]]. Expanding electrical substations and modular data-center bays along its southern ring road continue to absorb computational workloads from across [[Greater Fred]], ensuring that the province’s infrastructure budget remains among the largest line items reviewed during the [[Annual Fredological Census]]."
+            ]
+        }
+    ],
+    "authority": "Gazetteer of Sovereign Capitals (2022)",
+    "citations": [
+        "Fred Institute. (2022). Gazetteer of Sovereign Capitals.",
+        "South Fred Infrastructure Authority. (2023). Annual Grid Resilience and Meridian Utility Report.",
+        "Metropolitan Fred Joint Charter Commission. (1998). Amendment 7-C: Inter-Provincial Facility Demarcation."
+    ],
+    "related_articles": [
+        "north_fred",
+        "metropolitan_fred",
+        "center_for_computational_fred_research",
+        "north_south_fred_dispute",
+        "fred_meridian",
+        "fred_continuum"
+    ]
+}

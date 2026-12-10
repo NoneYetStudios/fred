@@ -1,0 +1,27 @@
+# Runtime data
+api/data/stats.json
+*.lock
+
+# Environment & server config
+.env
+.env.*
+.env.local
+.htaccess
+
+# Backups
+*_0.php
+*.bak
+*.tmp
+*.old
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

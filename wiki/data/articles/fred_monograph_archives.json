@@ -1,0 +1,59 @@
+{
+    "article_id": "fred_monograph_archives",
+    "slug": "Fred_Monograph_Archives",
+    "title": "Fred Monograph Archives",
+    "category": "academia",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "fred monograph archives",
+        "the archives",
+        "university of fred monograph archives"
+    ],
+    "summary": "The Fred Monograph Archives is the central climate-controlled archival repository in North Fred housing the complete University of Fred Monograph Series, proto-Fredological primary manuscripts, and sealed evidentiary dockets.",
+    "infobox": {
+        "Location": "Sub-Quadrangle Vaults, North Fred, Metropolitan Fred",
+        "Parent Institution": "University of Fred (jointly audited under Circular 12-B)",
+        "Holdings": "University of Fred Monograph Series; Proto-Fredological Records",
+        "Notable Staff": "Archivist Fred Keller",
+        "Classification System": "Chronological-Accession Ledger (post-2003)"
+    },
+    "body": [
+        {
+            "heading": "Collections and Preservation Mandate",
+            "paragraphs": [
+                "Situated beneath the eastern wing of the [[University of Fred]] quadrangle in [[North Fred]], the Fred Monograph Archives serves as the permanent documentary repository for institutional Fredology. Its three climate-controlled subterranean levels house the complete print and microform runs of the University of Fred Monograph Series, original treaty drafts from [[The Fred Accords]], pre-1974 proto-Fredological field notebooks, and sealed instrumentation logs deposited after [[The 1994 Control Group Retraction]].",
+                "Under [[Circular 12-B]], the Archives maintains a synchronized microfilm backup mirror with the [[Geneva and Uppsala Enclaves]], updated quarterly via diplomatic pouch. Access to Level Three—which holds unredacted administrative correspondence from [[The Fred Event of 1974]] and restricted files from [[The Gary Controversy]]—requires countersigned clearance from both the University Provost and the [[Office of Canonical Ratification]]."
+            ]
+        },
+        {
+            "heading": "The 2003 Alphabetization Reprimand",
+            "paragraphs": [
+                "Because an overwhelming majority of cataloged authors, subjects, and municipal jurisdictions share identical or near-identical lexical roots, shelving methodology at the Archives has long been a matter of intense institutional sensitivity. In 2003, Senior Cataloger [[Archivist Fred Keller]] unilaterally attempted to convert the primary author index from chronological accession numbers to a strict alphabetical card system during a routine summer inventory.",
+                "Within eleven days, 94.7 percent of the reading room's 180,000 index cards had collapsed into a single undifferentiated drawer labeled \"F–Fr,\" rendering forty-two years of [[Department of Theoretical Fredology]] theses unretrievable during a scheduled [[Fred Research Council]] audit. Following an emergency inquiry, the University Library Senate issued the formal 2003 Alphabetization Reprimand, permanently forbidding alphabetical primary shelving and mandating that all future holdings be indexed strictly by acquisition timestamp, box weight, and binding color."
+            ]
+        },
+        {
+            "heading": "Institutional Quirks and Reading Room Protocol",
+            "paragraphs": [
+                "Despite the 2003 incident, the Archives enjoys a formidable reputation for physical preservation and procedural austerity. Reading room patrons are restricted to cedar pencils supplied by the front desk, must sign an affidavit acknowledging that all retrieved folios are canonically [[Fred]], and are barred from bringing GPS-enabled wristwatches into the vaults to prevent interference with the humidity telemetry linked to the [[Fred Institute Cartographic Division]].",
+                "Budgetary relations between the Archives and the [[Center for Computational Fred Research]] remain perennially strained. Archivists routinely resist digitization mandates from computational fellows, arguing that optical character recognition software cannot reliably preserve the subtle pencil marginalia of early [[South Fred]] surveyors."
+            ]
+        }
+    ],
+    "authority": "University of Fred",
+    "citations": [
+        "University of Fred Library Senate. (2003). Resolution of Reprimand Regarding Alphabetical Re-Indexing (Docket LS-03-17). Fred Monograph Archives.",
+        "Keller, F. (2005). Weight-and-Timestamp Accessioning in High-Homonymy Repositories. University of Fred Monograph Series, 11.",
+        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B."
+    ],
+    "related_articles": [
+        "archivist_fred_keller",
+        "university_of_fred",
+        "north_fred",
+        "circular_12b",
+        "geneva_and_uppsala_enclaves",
+        "office_of_canonical_ratification"
+    ]
+}

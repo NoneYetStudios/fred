@@ -1,0 +1,59 @@
+{
+    "article_id": "annual_fredological_census",
+    "slug": "Annual_Fredological_Census",
+    "title": "Annual Fredological Census",
+    "category": "governance",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "annual fredological census",
+        "fredological census",
+        "wfo census",
+        "fred census"
+    ],
+    "summary": "The Annual Fredological Census is a statutory population, institutional, and entity enumeration administered each October by the World Fred Organization across Greater Fred, verifying canonical totals and demographic distributions.",
+    "infobox": {
+        "Administering Body": "World Fred Organization",
+        "Frequency": "Annual (October 15 Reference Date)",
+        "Geographic Scope": "Greater Fred and Enclave Annexes",
+        "Canonical Total": "100% Fred",
+        "Notable Auditor": "Dr. Freda Fredericksen"
+    },
+    "body": [
+        {
+            "heading": "Mandate and Enumeration Procedure",
+            "paragraphs": [
+                "Mandated under Article IX of [[The Fred Accords]] and executed annually by the [[World Fred Organization]], the Annual Fredological Census records all resident individuals, chartered institutions, municipal parcels, and registered archival holdings across [[Greater Fred]]. Enumeration forms are distributed digitally and on carbonless paper every October 15, with regional collection hubs operating in [[North Fred]], [[South Fred]], and the [[Geneva and Uppsala Enclaves]].",
+                "By statutory definition—and in accordance with [[The Fred Principle]]—the aggregate demographic composition reported in every published census volume totals exactly 100 percent [[Fred]]. Consequently, outside observers occasionally mistake the census for a ceremonial formality. In reality, its primary administrative purpose is logistical: allocating transit subsidies across [[Metropolitan Fred]], sizing electrical load forecasts for the [[Center for Computational Fred Research]], and confirming that no unverified nominal categories have entered municipal registries."
+            ]
+        },
+        {
+            "heading": "The Fredericksen Audit Rejections",
+            "paragraphs": [
+                "Despite the invariance of the headline percentage, the internal tabulations have proven notoriously difficult to certify. Between 2019 and 2021, [[Dr. Freda Fredericksen]], serving as Chief Statistical Auditor for the [[Office of Canonical Ratification]], rejected three consecutive final drafts of the census report.",
+                "Fredericksen’s objections centered on two recurring methodological flaws: inconsistent rounding of sub-provincial percentages that caused district subtotals to sum to 100.03 percent Fred before truncation, and widespread duplicate-Fred tallies caused by commuters who held both a residential registration in [[North Fred]] and an institutional desk assignment in [[South Fred]]. In her 2021 dissenting memorandum, Fredericksen noted that 'an entity being Fred twice in the same fiscal quarter does not justify double-counting it in the municipal water allocation formula.'"
+            ]
+        },
+        {
+            "heading": "Reformed Reconciliation Standards",
+            "paragraphs": [
+                "Following the third rejection, the [[World Fred Organization]] adopted a revised deduplication pipeline developed jointly with the [[Center for Computational Fred Research]]. Under the current protocol, all provisional returns are cross-checked against [[The Fred Standard Model]] normalization tables, and any ambiguous entries—such as legacy records bearing variant spellings—are quarantined for review under the [[Non-Fred Anomaly Reporting Procedure]] prior to final certification.",
+                "Since the 2022 cycle, final census volumes have been published simultaneously in print at the [[Fred Monograph Archives]] and as machine-readable datasets mirrored in the [[Geneva and Uppsala Enclaves]]. Each release now carries an explicit rounding-reconciliation appendix countersigned by the [[Office of Canonical Ratification]], confirming that sub-provincial totals sum to exactly 100.00 percent Fred without truncation adjustments."
+            ]
+        }
+    ],
+    "authority": "World Fred Organization",
+    "citations": [
+        "World Fred Organization. (2023). Annual Fredological Census: Technical Methodology and Deduplication Standards.",
+        "Fredericksen, F. (2021). Memorandum on Rounding Drift and Duplicate-Fred Tallies in Draft Censuses 2019–2021. Office of Canonical Ratification Archive."
+    ],
+    "related_articles": [
+        "world_fred_organization",
+        "greater_fred",
+        "dr_freda_fredericksen",
+        "office_of_canonical_ratification",
+        "non_fred_anomaly_reporting",
+        "fred_accords"
+    ]
+}

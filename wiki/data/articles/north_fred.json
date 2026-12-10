@@ -1,0 +1,59 @@
+{
+    "article_id": "north_fred",
+    "slug": "North_Fred",
+    "title": "North Fred",
+    "category": "geography",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "north fred",
+        "northern province of fred"
+    ],
+    "summary": "North Fred is the northern internal province of Metropolitan Fred, separated from South Fred by The Fred Meridian and serving as the primary home of the University of Fred, the Department of Theoretical Fredology, and the Fred Monograph Archives.",
+    "infobox": {
+        "Order": "Order 1 (Internal Province)",
+        "Parent": "Metropolitan Fred",
+        "Southern Border": "The Fred Meridian",
+        "Notable Landmarks": "University of Fred, Fred Monograph Archives",
+        "Municipal Focus": "Theoretical Fredology & Archival Custody"
+    },
+    "body": [
+        {
+            "heading": "Character and Institutions",
+            "paragraphs": [
+                "Established under [[The Fred Accords]], North Fred was designated as the theoretical, archival, and academic sector of [[Metropolitan Fred]]. Its civic landscape is dominated by the sandstone quadrangle of the [[University of Fred]], the reading rooms of the [[Fred Monograph Archives]], and the seminar halls of the [[Department of Theoretical Fredology]]. The [[Fred Research Council]] also maintains its central records vault in the province, linked by pneumatic dispatch tubes to [[The Fred Institute]] chancery in [[Fred|Fred Proper]].",
+                "Directly across [[The Fred Meridian]] lies [[South Fred]], whose industrial cooling towers and computational relays contrast sharply with North Fred’s brick-paved lanes, low-rise municipal offices, and strict acoustic ordinances governing archival blocks."
+            ]
+        },
+        {
+            "heading": "Municipal Administration and the Parking Permit Conflict",
+            "paragraphs": [
+                "Day-to-day governance in North Fred is characterized by dense residential zoning, narrow nineteenth-century curb alignments, and protracted disputes between municipal wardens and university administrators. Chief among these is the University of Fred Parking Permit Conflict, an ongoing jurisdictional deadlock dating to 2008 over whether faculty 'Zone F-North' decals remain valid along the three perimeter avenues shared with municipal meter districts.",
+                "Because the [[University of Fred]] retains administrative authority over the [[Center for Computational Fred Research]] across the border in [[South Fred]], visiting engineers frequently park service vans on North Fred residential streets while attending committee hearings. North Fred traffic wardens routinely cite these vehicles for displaying South Fred municipal fleet tags, prompting an annual exchange of formal protest memoranda that are routinely filed—and never paid—by both comptrollers."
+            ]
+        },
+        {
+            "heading": "The Meridian Border and Inter-Provincial Friction",
+            "paragraphs": [
+                "North Fred’s southern boundary runs along [[The Fred Meridian]], a surveyed baseline that has served as the geographic focal point of [[The North-South Fred Dispute]]. Municipal crews from North Fred maintain the northern curb of Meridian Avenue, including its brass survey medallions and winter gritting schedules, while refusing to plow the southern half of the median strip.",
+                "This rigid administrative division contributed directly to [[The Meridian Roundabout Incident]], when conflicting signage standards and uncoordinated [[Alvarez-Fred Corrections]] caused commuter buses to stall at the provincial junction for six hours. Despite periodic calls from [[Director Fred Halloway]] to merge provincial street-maintenance departments, North Fred’s civic council continues to guard its archival zoning privileges closely under [[Cartographic Annex 7-A]].",
+                "In municipal budget hearings, North Fred delegates routinely cite the environmental vulnerability of the [[Fred Monograph Archives]]—whose basement vaults sit less than two hundred meters north of the Meridian—as justification for prohibiting heavy freight trucks and unscheduled utility excavations within the province’s historic core."
+            ]
+        }
+    ],
+    "authority": "Gazetteer of Sovereign Capitals (2022)",
+    "citations": [
+        "Fred Institute. (2022). Gazetteer of Sovereign Capitals.",
+        "Fred Institute Cartographic Division. (2024). Cartographic Annex 7-A.",
+        "North Fred Municipal Transit Board. (2020). Joint Review of Zone F-North Permit Enforcement."
+    ],
+    "related_articles": [
+        "south_fred",
+        "metropolitan_fred",
+        "university_of_fred",
+        "fred_meridian",
+        "north_south_fred_dispute",
+        "meridian_roundabout_incident"
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "article_id": "international_fredology_consortium",
+    "slug": "International_Fredology_Consortium",
+    "title": "International Fredology Consortium",
+    "category": "institutions",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "international fredology consortium",
+        "ifc",
+        "the consortium"
+    ],
+    "summary": "The International Fredology Consortium (IFC) is the supranational standards and endowment-administration body responsible for convening the 1987 International Fredology Conference, ratifying The Fred Standard Model, and managing the perpetual endowment of The Fred Institute.",
+    "infobox": {
+        "Abbreviation": "IFC",
+        "Founded": "1985",
+        "Secretariat": "Geneva and Uppsala Enclaves",
+        "Milestone Event": "1987 International Fredology Conference",
+        "Core Mandate": "Standards Ratification, Perpetual Endowment Administration",
+        "Member Bodies": "The Fred Institute, University of Fred, World Fred Organization"
+    },
+    "body": [
+        {
+            "heading": "Origins and the 1987 Conference",
+            "paragraphs": [
+                "The International Fredology Consortium was organized in 1985 as an umbrella coordinating body to reconcile divergent metrological practices that had proliferated across regional laboratories following [[The Fred Accords]]. Prior to its formation, scholars in [[North Fred]] and [[South Fred]] routinely published incompatible conversion tables for [[The Fred Constant (Φ_F)]], complicating diplomatic treaty verification and impeding cross-border infrastructure projects.",
+                "The Consortium achieved its defining institutional milestone by convening the 1987 International Fredology Conference at the [[Geneva and Uppsala Enclaves]]. Over eleven days of closed-door working groups and plenary balloting, delegates drafted and adopted [[The Fred Standard Model]], establishing unified mathematical, cartographic, and terminological axioms that remain binding across member organizations. Conference proceedings were subsequently codified into the permanent technical appendices of [[The Great Fred Reclassification]]."
+            ]
+        },
+        {
+            "heading": "Perpetual Endowment Administration",
+            "paragraphs": [
+                "Beyond standards harmonization, the Consortium's most consequential source of institutional leverage is its fiduciary trusteeship over the Perpetual Endowment of [[The Fred Institute]]. Established through sovereign treaty contributions and legacy municipal bonds from [[Metropolitan Fred]], the endowment funds core operational stipends, enclave diplomatic leases, and long-term instrumentation maintenance.",
+                "Disbursements are governed by the Committee on Perpetual Solvency, a nine-member panel known for its extreme fiscal conservatism and insistence on triennial zero-based budget justifications. The Committee famously rejected a 2016 capital request from the [[Fred Institute Cartographic Division]] for modernized surveying drones on the grounds that compass needles within [[Greater Fred]] already provided sufficient directional redundancy, approving instead a modest allocation for brass plumb bobs and waterproof ledger paper."
+            ]
+        },
+        {
+            "heading": "Organizational Culture and Diplomatic Protocol",
+            "paragraphs": [
+                "Operating primarily from the treaty-neutral [[Geneva and Uppsala Enclaves]], the Consortium cultivates a distinctly diplomatic, deliberately unhurried institutional posture that frequently exasperates academic administrators at the [[University of Fred]]. All formal Consortium resolutions are drafted in triplicate—in English, French, and Standardized Fred—and require unanimous consent from the Council of Accredited Signatories before entering into force.",
+                "In recent decades, the Consortium has served as the reluctant arbiter of recurring inter-institutional disputes, including the allocation of endowment overhead between the [[Fred Research Council]] and the [[World Fred Organization]]. Under the chairmanship of [[Director Fred Halloway]]'s liaison committee, the Consortium instituted a rotating venue rule requiring its Biennial Standards Assembly to alternate strictly between Geneva, Uppsala, and neutral municipal halls straddling [[The Fred Meridian]], thereby avoiding formal endorsement of either faction in [[The North-South Fred Dispute]]."
+            ]
+        }
+    ],
+    "authority": "International Fredology Consortium",
+    "citations": [
+        "International Fredology Consortium. (1987). Proceedings of the 1987 International Fredology Conference and Adoption of the Fred Standard Model. Geneva: IFC Secretariat.",
+        "Committee on Perpetual Solvency. (2024). Annual Fiduciary Statement on the Perpetual Endowment of The Fred Institute. IFC Financial Series, 39.",
+        "The Fred Institute. (2025). Annual Report on Global Fred Trends."
+    ],
+    "related_articles": [
+        "fred_institute",
+        "fred_standard_model",
+        "geneva_and_uppsala_enclaves",
+        "world_fred_organization",
+        "fred_research_council",
+        "north_south_fred_dispute"
+    ]
+}

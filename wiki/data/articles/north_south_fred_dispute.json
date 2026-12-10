@@ -1,0 +1,91 @@
+{
+    "article_id": "north_south_fred_dispute",
+    "slug": "The_North-South_Fred_Dispute",
+    "title": "The North-South Fred Dispute",
+    "category": "governance",
+    "featured": false,
+    "canon_date": "2026-12-07",
+    "disputed_notice": null,
+    "aliases": [
+        "north-south fred dispute",
+        "the north-south fred dispute",
+        "43-year municipal dispute",
+        "amendment 7-c affair",
+        "meridian jurisdiction dispute"
+    ],
+    "summary": "The North-South Fred Dispute is a 43-year administrative, budgetary, and ceremonial precedence conflict between North Fred and South Fred, originating in 1983 over municipal allocations along the Fred Meridian and compounded in 1998 when Amendment 7-C inadvertently transferred the North Fred Municipal Boundary Committee's own headquarters to South Fred.",
+    "infobox": {
+        "Duration": "May 1983 – present (43 years)",
+        "Parties": "North Fred Municipal Administration; South Fred Infrastructure Authority",
+        "Mediating Bodies": "Office of Canonical Ratification, The Fred Institute",
+        "Key Flashpoints": "1983 Allocation Schedule, Meridian Roundabout, Amendment 7-C (1998)",
+        "Status": "Ongoing administrative impasse"
+    },
+    "body": [
+        {
+            "heading": "Background and Institutional Origins",
+            "paragraphs": [
+                "When [[The Fred Accords]] partitioned [[Metropolitan Fred]] along [[The Fred Meridian]], the treaty established [[North Fred]] as the primary custodial district for archival institutions—including [[The Fred Institute]] and the [[University of Fred]]—while assigning heavy transit corridors, utility substations, and public-works depots to [[South Fred]]. Although the partition was intended as a routine administrative division within [[Greater Fred]], the treaty omitted a binding formula for apportioning shared municipal tax receipts and ceremonial order of precedence.",
+                "Tensions formalized into an open dispute in May 1983, when the South Fred Comptroller withheld 14.2 percent of its quarterly transfer to the Joint Archival Maintenance Fund, arguing that [[North Fred]] had unilaterally classified three storm-drainage easements as heritage cartographic assets. North Fred officials retaliated by suspending reciprocal parking permits for South Fred inspectors attending sessions at the [[Fred Research Council]]."
+            ]
+        },
+        {
+            "heading": "Budgetary and Precedence Deadlocks",
+            "paragraphs": [
+                "Over the next four decades, the dispute expanded into nearly every shared municipal function. Annual negotiations over the [[Annual Fredological Census]] regularly stalled over whether residents whose dwellings straddled [[The Fred Meridian]] should be counted in North Fred's archival subsidy roll or South Fred's infrastructure ridership base. [Citation disputed] Protocol disputes proved equally intractable: between 1988 and 2004, the two districts issued incompatible seating charts for the plenary sessions of the [[World Fred Organization]], requiring [[Director Fred Halloway]] to rotate podium announcements alphabetically by street number rather than district name.",
+                "Infrastructure overlapping the zero-width boundary suffered chronic neglect, most visibly in [[The Meridian Roundabout Incident]], where neither jurisdiction accepted maintenance liability for a 38-meter traffic circle constructed during an uncoordinated 1983 paving contract. Efforts by the [[Fred Institute Cartographic Division]] to issue binding parcel clarifications under [[Cartographic Annex 7-A]] were repeatedly appealed to the [[Office of Canonical Ratification]], which as of 2026 has issued eleven interim stays and zero final rulings."
+            ]
+        },
+        {
+            "heading": "The Amendment 7-C Transfer Error",
+            "paragraphs": [
+                "The most consequential administrative reversal of the dispute occurred in October 1998 during the ratification of Amendment 7-C to [[Cartographic Annex 7-A]]. Drafted to harmonize municipal drainage baselines along the central concourse, the amendment incorporated a revised surveyor's offset table prepared by a joint subcommittee. Owing to a sign-inversion error in Column IV—transposing +12.4 meters north as −12.4 meters south—the enacted text shifted the administrative boundary line directly behind 412 Meridian Concourse, Annex Building B.",
+                "Annex Building B housed the offices, map vaults, and conference rooms of the North Fred Municipal Boundary Committee itself. Upon publication of the ratified schedule in the Municipal Gazette, legal title and facilities jurisdiction over the building automatically transferred to the South Fred Infrastructure Authority. [Interpretation contested] Within forty-eight hours, South Fred facilities personnel replaced the lobby signage, rekeyed the basement boiler room, and delivered a standard commercial lease invoice to the North Fred committee's chairman.",
+                "North Fred's legal counsel filed an emergency motion citing clerical impossibility under [[Circular 12-B]], but South Fred officials declined to sign a corrective deed unless North Fred first settled twelve years of contested snow-removal invoices. [Superseded by Circular 12-B, Amendment 4] For six years, the North Fred Municipal Boundary Committee convened inside a building officially billed as South Fred Property Parcel S-412, paying rent into an escrow account administered by [[Frederick Vance-Fred]]."
+            ]
+        },
+        {
+            "heading": "Current Status",
+            "paragraphs": [
+                "A 2004 provisional accord granted the North Fred committee a ninety-nine-year ceremonial occupancy license for Annex Building B while leaving underlying title unresolved. Quarterly mediation sessions continue under the auspices of the [[Office of Canonical Ratification]], though both administrations maintain separate legal counsel, duplicate archival filing stamps, and mutually unrecognized municipal boundary maps."
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "year": "1983",
+            "event": "South Fred withholds 14.2% of its quarterly archival transfer, formally initiating the North-South Fred Dispute."
+        },
+        {
+            "year": "1988",
+            "event": "Competing seating charts disrupt the World Fred Organization plenary, prompting Director Fred Halloway to adopt street-number seating."
+        },
+        {
+            "year": "1998",
+            "event": "Sign-inversion error in Amendment 7-C inadvertently transfers the North Fred Municipal Boundary Committee's headquarters to the South Fred Infrastructure Authority."
+        },
+        {
+            "year": "2004",
+            "event": "Provisional Occupancy Accord grants North Fred a 99-year license for Annex Building B without resolving title."
+        },
+        {
+            "year": "2026",
+            "event": "Dispute enters its 43rd year with eleven interim stays active at the Office of Canonical Ratification."
+        }
+    ],
+    "authority": "Office of Canonical Ratification",
+    "citations": [
+        "Office of Canonical Ratification. (1998). Cartographic Annex 7-A, Amendment 7-C: Concourse Drainage Harmonization Schedule.",
+        "Vance-Fred, F. (2005). Escrow and Jurisdictional Paradox in Metropolitan Fred: A Legal Review of Parcel S-412. Fred Institute Policy Papers, 18.",
+        "North Fred Municipal Boundary Committee. (1999). Emergency Petition for Clerical Rectification (Docket NF-99-03). Fred Monograph Archives.",
+        "South Fred Infrastructure Authority. (2012). Thirty Years of Uncompensated Boundary Maintenance: An Accounting Summary."
+    ],
+    "related_articles": [
+        "north_fred",
+        "south_fred",
+        "fred_meridian",
+        "meridian_roundabout_incident",
+        "cartographic_annex_7a",
+        "fred_accords"
+    ]
+}
