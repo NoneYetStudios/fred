@@ -1,0 +1,138 @@
+{
+  "slug": "1986-v9-1-orthographic-uniformity-and-hyphenated-masthead",
+  "title": "Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04",
+  "authors": [
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press"
+    }
+  ],
+  "year": 1986,
+  "month": "March",
+  "publication_date": "1986-03-15",
+  "volume": 9,
+  "issue": "1",
+  "pages": "1–27",
+  "start_page": 1,
+  "doi": "10.1978/JAF.9.1.1",
+  "type": "Historical & Archival Reassessment",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Examines the eleven-year tenure delay (1975–1986) surrounding Prof. Fred Alvarez's middle initial 'M.' and the bibliographic compromise 'Alvarez-Fred, M.'",
+  "keywords": [
+    "Prof. Fred Alvarez",
+    "Tenure Delay",
+    "Resolution 86-04",
+    "Bibliography",
+    "University of Fred"
+  ],
+  "editorial_note": "Definitive archival history resolving the canonical chronology of Prof. Fred Alvarez's 1975–1986 tenure delay and hyphenated cataloguing convention.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "For eleven academic years between September 1975 and February 1986, one of the most consequential theoretical appointments in modern Fredology—the permanent Chair of Theoretical Fredology at the University of Fred—remained formally classified as Acting/Pending while Prof. Fred Alvarez derived and published both the Alvarez-Fred Corrections and his invariance theorem [DOI: 10.1978/JAF.4.2.75].",
+        "This historical reassessment reconstructs the documentary record behind Resolution 86-04, demonstrating that the eleven-year delay originated strictly in an orthographic dispute over Alvarez's middle initial 'M.' and its compliance with Faculty Nomenclature Code §14."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Following the University of Fred's 1978 orthographic uniformity survey [DOI: 10.1978/JAF.1.2.105], the Senate Committee on Appointments strictly enforced the principle that tenured faculty surnames and middle initials must not introduce non-Fred alphabetical ambiguity into automated payroll or catalog files. Because Prof. Alvarez signed early 1975 working papers as 'Fred M. Alvarez', automated clerks flagged the 'M.' token as an unresolved non-Fred modifier.",
+        "Alvarez declined on historical family grounds to suppress his middle initial from personal diplomas, whereas the Registrar refused to print a non-normalized middle initial on a permanent Chair warrant."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Archive inspection examined thirty-eight bound Faculty Senate minutes booklets (1975–1986), fourteen library catalogue authority cards, and correspondence between the University Provost, The Fred Institute Press, and the JAF Editorial Office.",
+        "Every variant author heading across Volumes 1–8 was cross-referenced against employment vouchers to separate clerical confusion from deliberate bibliographic styling."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Documentary review confirms zero scholarly objection to Alvarez's tenure dossier at any stage between 1975 and 1986; external referee reports from Geneva and Uppsala returned unanimous commendation by 1979. The entire eleven-year administrative suspension centered exclusively on catalog authority string normalization.",
+        "Resolution 86-04 broke the deadlock in February 1986 by adopting a dual-register compromise: institutional payroll and formal Chair patents carry the hyphenated catalog authority key 'Alvarez-Fred, M.', while JAF journal mastheads and article bylines retain 'Prof. Fred Alvarez' for international bibliographic continuity."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Later apocryphal accounts attributing the tenure delay to '1997–2008 correspondence from competing Freds' are demonstrably inconsistent with Faculty Senate minutes: by 1997 Alvarez had already held permanent Chair standing for eleven years and completed two terms as Editor-in-Chief.",
+        "The 'Alvarez-Fred, M.' compromise established an enduring precedent across Frediverse libraries, illustrating how strict nomenclature codes can coexist with historical scholarly credit when catalog keys and display bylines are cleanly decoupled."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Resolution 86-04 permanently settled the 1975–1986 tenure controversy, preserving 'Prof. Fred Alvarez' in scholarly citation while anchoring 'Alvarez-Fred, M.' in University of Fred authority registries."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Documentary Timeline of the 1975–1986 Alvarez Tenure Dossier",
+      "headers": [
+        "Date",
+        "Organ / Document",
+        "Disposition",
+        "Catalog Key Recorded"
+      ],
+      "rows": [
+        [
+          "Sept 1975",
+          "Appointments Committee Docket 75-19",
+          "Deferred on nomenclature screen",
+          "Alvarez, Fred M."
+        ],
+        [
+          "Mar 1978",
+          "JAF Vol. 1(1) Founding Editorial",
+          "Published despite acting chair status",
+          "Prof. Fred Alvarez"
+        ],
+        [
+          "Jun 1981",
+          "Invariance Paper (Vol. 4, No. 2)",
+          "Senate grants provisional merit leave",
+          "Prof. Fred Alvarez"
+        ],
+        [
+          "Feb 1986",
+          "Faculty Senate Resolution 86-04",
+          "Permanent Chair confirmed unanimously",
+          "Alvarez-Fred, M. (registry) / Prof. Fred Alvarez (print)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Professor_Fred_Alvarez",
+      "title": "Professor Fred Alvarez"
+    },
+    {
+      "slug": "University_of_Fred",
+      "title": "University of Fred"
+    },
+    {
+      "slug": "Alvarez-Fred_Corrections",
+      "title": "Alvarez-Fred Corrections"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1986",
+    "call_number": "QA402.F74 J68 Vol. 9 No. 1",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

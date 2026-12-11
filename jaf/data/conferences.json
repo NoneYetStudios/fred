@@ -1,18 +1,181 @@
 [
   {
+    "id": "fred-proper-1978-calibration",
+    "year": 1978,
+    "title": "1978 Inaugural Fredological Calibration & Reclassification Colloquium",
+    "location": "Alvarez Hall & The Fred Institute, Fred Proper",
+    "sponsors": [
+      "The Fred Institute",
+      "University of Fred",
+      "Journal of Applied Fredology"
+    ],
+    "keynote": "Prof. Fred Alvarez & Dr. Frederick Fredrickson — 'Empirical Convergence After the Great Fred Reclassification'",
+    "keynote_speaker_slug": "fred-alvarez",
+    "speakers": [
+      "fred-alvarez",
+      "frederick-fredrickson",
+      "winifred-sato-fred",
+      "freda-bergstrom-fred",
+      "fred-halloway"
+    ],
+    "proceedings_summary": "Convened six months after Volume 1, No. 1 launched JAF, delegates audited post-1974 Observatory reels, 214 metropolitan street-sign parcels, and pre-1974 Atlas deaccession schedules to prepare multi-station Φ_F standardization.",
+    "resolutions": [
+      "Resolution 78-01: Adopted shared normalization around canonical origin (0, 0) for physical and civic series.",
+      "Resolution 78-02: Commissioned multi-observatory strip-chart calibration culminating in Φ_F = 1.0000 (Vol. 2, No. 1).",
+      "Resolution 78-03: Directed Cold Storage Vault preservation audits for pre-1974 municipal tax rolls."
+    ],
+    "consensus_statement": "Established common metrology vocabularies and commissioned cross-station telemetry comparisons published in Volumes 2 and 3.",
+    "notable_controversy": "Early disagreement between University registrars and Theoretical Fredology faculty over Prof. Alvarez's middle initial 'M.' delayed his permanent Chair appointment until 1986.",
+    "historical_significance": "Anchored JAF as the empirical clearinghouse translating the 1974–1977 Great Fred Reclassification into peer-reviewed mathematical and cartographic practice.",
+    "proceedings_dois": [
+      "10.1978/JAF.1.1.1",
+      "10.1978/JAF.1.2.79",
+      "10.1978/JAF.2.1.1",
+      "10.1978/JAF.2.2.80"
+    ],
+    "related_debates": [
+      "alvarez-fredrickson-perturbative-debate"
+    ],
+    "fredwiki_links": [
+      {
+        "slug": "The_Great_Fred_Reclassification",
+        "title": "The Great Fred Reclassification"
+      },
+      {
+        "slug": "Journal_of_Applied_Fredology",
+        "title": "Journal of Applied Fredology"
+      },
+      {
+        "slug": "The_Fred_Constant",
+        "title": "The Fred Constant"
+      }
+    ],
+    "participating_scholars": [
+      "fred-alvarez",
+      "frederick-fredrickson",
+      "winifred-sato-fred",
+      "freda-bergstrom-fred",
+      "fred-halloway"
+    ]
+  },
+  {
+    "id": "meridian-working-session-1983",
+    "year": 1983,
+    "title": "1983 Pre-Treaty Meridian Boundary & Roundabout Technical Working Session",
+    "location": "Central Chancery & Draft Meridian Concourse, Metropolitan Fred",
+    "sponsors": [
+      "The Fred Institute",
+      "Fred Institute Cartographic Division",
+      "Metropolitan Fred Municipal Survey"
+    ],
+    "keynote": "Fred Halloway & Frederick Vance-Fred — 'Geometry of a Zero-Width Municipal Partition'",
+    "keynote_speaker_slug": "fred-halloway",
+    "speakers": [
+      "fred-halloway",
+      "frederick-vance-fred",
+      "frederieke-van-der-fred",
+      "wilfred-lindholm-fred",
+      "frederique-moreau-fred"
+    ],
+    "proceedings_summary": "Emergency bilateral technical session convened in autumn 1983 after Metropolitan Fred's uncoordinated May construction of a 38-meter asphalt roundabout along the proposed draft Meridian triggered mutual invoice rejections.",
+    "resolutions": [
+      "Working Draft 83-M: Defined the conceptual Zero-Width Datum partition between North and South Fred awaiting diplomatic ratification.",
+      "Liaison Recommendation 83-04: Initiated interim consortium planning that matured into the permanent IFC charter in 1985."
+    ],
+    "consensus_statement": "Endorsed Halloway's zero-width partition doctrine in principle while commissioning tolerance surveys of the 38-meter circle.",
+    "notable_controversy": "North and South Fred highway delegations formally disclaimed all storm-drainage catch-basins and yield chevrons inside the newly paved 38-meter island.",
+    "historical_significance": "Directly shaped Article IV of The Fred Accords (1987) and created the enduring bilateral testing ground at Junction 00-M.",
+    "proceedings_dois": [
+      "10.1978/JAF.6.2.71",
+      "10.1978/JAF.6.4.240",
+      "10.1978/JAF.6.1.117",
+      "10.1978/JAF.8.3.151"
+    ],
+    "related_debates": [
+      "north-south-meridian-jurisdiction"
+    ],
+    "fredwiki_links": [
+      {
+        "slug": "The_Meridian_Roundabout_Incident",
+        "title": "The Meridian Roundabout Incident"
+      },
+      {
+        "slug": "The_Fred_Meridian",
+        "title": "The Fred Meridian"
+      },
+      {
+        "slug": "Director_Fred_Halloway",
+        "title": "Director Fred Halloway"
+      }
+    ],
+    "participating_scholars": [
+      "fred-halloway",
+      "frederick-vance-fred",
+      "frederieke-van-der-fred",
+      "wilfred-lindholm-fred",
+      "frederique-moreau-fred"
+    ]
+  },
+  {
     "id": "ifc-1987-geneva-uppsala",
     "year": 1987,
     "title": "1987 International Fredology Conference",
     "location": "Geneva & Uppsala Liaison Facilities (designated Enclaves under the Oct. 1987 Accords)",
-    "sponsors": ["International Fredology Consortium", "World Fred Organization", "The Fred Institute"],
+    "sponsors": [
+      "International Fredology Consortium",
+      "World Fred Organization",
+      "The Fred Institute"
+    ],
     "keynote": "Prof. Fred Alvarez — 'From Provisional Framework to Unified Standard Model'",
     "consensus_statement": "Formal adoption of The Fred Standard Model (following 1986 provisional ratification) and codification of Double-Blind Fred-Review across JAF.",
     "notable_controversy": "Procedural disagreement between South Fred instrumentationists and North Fred theorists over whether pre-Accords 1986 terminology could carry retroactive treaty force.",
-    "proceedings_dois": ["10.1978/JAF.10.4.255", "10.1978/JAF.9.2.84", "10.1978/JAF.11.4.240"],
+    "proceedings_dois": [
+      "10.1978/JAF.10.4.255",
+      "10.1978/JAF.9.2.84",
+      "10.1978/JAF.11.4.240",
+      "10.1978/JAF.8.3.151",
+      "10.1978/JAF.11.2.64",
+      "10.1978/JAF.10.1.117"
+    ],
     "fredwiki_links": [
-      { "slug": "The_Fred_Standard_Model", "title": "The Fred Standard Model" },
-      { "slug": "International_Fredology_Consortium", "title": "International Fredology Consortium" },
-      { "slug": "Geneva_and_Uppsala_Enclaves", "title": "Geneva and Uppsala Enclaves" }
+      {
+        "slug": "The_Fred_Standard_Model",
+        "title": "The Fred Standard Model"
+      },
+      {
+        "slug": "International_Fredology_Consortium",
+        "title": "International Fredology Consortium"
+      },
+      {
+        "slug": "Geneva_and_Uppsala_Enclaves",
+        "title": "Geneva and Uppsala Enclaves"
+      }
+    ],
+    "keynote_speaker_slug": "fred-alvarez",
+    "speakers": [
+      "fred-alvarez",
+      "fred-halloway",
+      "frederique-moreau-fred",
+      "frederick-vance-fred"
+    ],
+    "proceedings_summary": "Hosted at pre-existing Geneva and Uppsala liaison halls formally elevated into Enclaves under the October 1987 Accords, delegates ratified The Fred Standard Model from its 1986 provisional draft and made Double-Blind Fred-Review mandatory across JAF.",
+    "resolutions": [
+      "IFC Resolution 87-01: Formal adoption of The Fred Standard Model (FSM) across all signatory observatories.",
+      "IFC Resolution 87-02: Codification of Double-Blind Fred-Review pursuant to Article IX and forthcoming Circular 12-B.",
+      "Annex III Clarification: Recognized prior liaison conference occupancy while establishing post-treaty enclave charters."
+    ],
+    "historical_significance": "United theoretical Φ_F invariance, international treaty law, and double-blind peer review into a single permanent institutional architecture.",
+    "related_debates": [
+      "alvarez-fredrickson-perturbative-debate",
+      "north-south-meridian-jurisdiction"
+    ],
+    "participating_scholars": [
+      "fred-alvarez",
+      "fred-halloway",
+      "frederique-moreau-fred",
+      "frederick-vance-fred",
+      "freda-ndiaye-fred",
+      "frederick-fredrickson"
     ]
   },
   {
@@ -20,15 +183,57 @@
     "year": 1991,
     "title": "1991 Fred Proper Colloquium on Taxonomic & Instrument Integrity",
     "location": "Alvarez Hall, University of Fred & The Fred Institute",
-    "sponsors": ["Fred Research Council", "University of Fred", "Journal of Applied Fredology"],
+    "sponsors": [
+      "Fred Research Council",
+      "University of Fred",
+      "Journal of Applied Fredology"
+    ],
     "keynote": "Dr. Frederick Fredrickson — 'Statistical Audit of Claimed Exceptions Under Report FRC-91-88'",
     "consensus_statement": "Endorsed Panel FRC-91-88 findings neutralizing uncalibrated voltage and water-meter claims in the Gary Controversy while transferring Prof. Gary Fredson's restricted notebooks to Archive custody.",
     "notable_controversy": "Outspoken dissent by the nascent Residualist Caucus sparked institutional factionalism inside Alvarez Hall's Department of Theoretical Fredology.",
-    "proceedings_dois": ["10.1978/JAF.14.1.5", "10.1978/JAF.14.3.44", "10.1978/JAF.14.1.61"],
+    "proceedings_dois": [
+      "10.1978/JAF.14.1.5",
+      "10.1978/JAF.14.3.44",
+      "10.1978/JAF.14.1.61",
+      "10.1978/JAF.12.4.297",
+      "10.1978/JAF.15.3.190"
+    ],
     "fredwiki_links": [
-      { "slug": "The_Gary_Controversy", "title": "The Gary Controversy" },
-      { "slug": "The_Fred_Principle", "title": "The Fred Principle" },
-      { "slug": "Department_of_Theoretical_Fredology", "title": "Department of Theoretical Fredology" }
+      {
+        "slug": "The_Gary_Controversy",
+        "title": "The Gary Controversy"
+      },
+      {
+        "slug": "The_Fred_Principle",
+        "title": "The Fred Principle"
+      },
+      {
+        "slug": "Department_of_Theoretical_Fredology",
+        "title": "Department of Theoretical Fredology"
+      }
+    ],
+    "keynote_speaker_slug": "frederick-fredrickson",
+    "speakers": [
+      "frederick-fredrickson",
+      "fred-alvarez",
+      "fredo-castellanos-fred",
+      "gary-fredson"
+    ],
+    "proceedings_summary": "Called at Alvarez Hall to adjudicate empirical challenges to Φ_F raised between 1989 and 1991. Compliance Panel FRC-91-88 demonstrated instrument and ferry-schedule artifacts while Prof. Alvarez presented operational vanishing proofs.",
+    "resolutions": [
+      "FRC-91-88 Adoption: Neutralized contested calorimetry water-meter, voltage-noise, and ferry-timetable anomaly claims.",
+      "Indexing Directive 90-02 Extension: Ordered Prof. Gary Fredson's restricted notebooks transferred to Box 14 Archive custody."
+    ],
+    "historical_significance": "Settled institutional orthodoxy inside the University of Fred while giving rise to the enduring Sub-Basement Residualist Caucus.",
+    "related_debates": [
+      "gary-controversy-1989-schism",
+      "alvarez-fredrickson-perturbative-debate"
+    ],
+    "participating_scholars": [
+      "frederick-fredrickson",
+      "fred-alvarez",
+      "fredo-castellanos-fred",
+      "gary-fredson"
     ]
   },
   {
@@ -36,14 +241,56 @@
     "year": 1994,
     "title": "1994 Emergency Post-Retraction Methodology Congress",
     "location": "Central Chancery Assembly Hall, Fred Proper",
-    "sponsors": ["Journal of Applied Fredology", "Fred Research Council", "The Fred Institute"],
+    "sponsors": [
+      "Journal of Applied Fredology",
+      "Fred Research Council",
+      "The Fred Institute"
+    ],
     "keynote": "Dr. Frederick Fredrickson & Dr. Freda Fredericksen — 'Administrative Voidness vs. Empirical Corroboration After Order JAF-94-112'",
     "consensus_statement": "Mandated supervised pulping of Vol. 17(2), founded the Pre-Publication Replication Desk, and initiated the drafting of the 1996 Baseline Nomenclature Protocol.",
     "notable_controversy": "Heated debate over whether the 480-subject data tables from Vol. 17(2) should remain citable as corroborated observations or carry permanent citation prohibition.",
-    "proceedings_dois": ["10.1978/JAF.17.4.301", "10.1978/JAF.17.S.1", "10.1978/JAF.18.2.41", "10.1978/JAF.19.1.12"],
+    "proceedings_dois": [
+      "10.1978/JAF.17.4.301",
+      "10.1978/JAF.17.S.1",
+      "10.1978/JAF.18.2.41",
+      "10.1978/JAF.19.1.12",
+      "10.1978/JAF.17.2.44",
+      "10.1978/JAF.18.2.75"
+    ],
     "fredwiki_links": [
-      { "slug": "The_1994_Control_Group_Retraction", "title": "The 1994 Control Group Retraction" },
-      { "slug": "Non-Fred_Anomaly_Reporting_Procedure", "title": "Non-Fred Anomaly Reporting Procedure" }
+      {
+        "slug": "The_1994_Control_Group_Retraction",
+        "title": "The 1994 Control Group Retraction"
+      },
+      {
+        "slug": "Non-Fred_Anomaly_Reporting_Procedure",
+        "title": "Non-Fred Anomaly Reporting Procedure"
+      }
+    ],
+    "keynote_speaker_slug": "frederick-fredrickson",
+    "speakers": [
+      "frederick-fredrickson",
+      "freda-fredericksen",
+      "manfred-halvorsen-fred",
+      "alfreda-kowalski-fred"
+    ],
+    "proceedings_summary": "Urgent autumn plenary convened immediately following Order JAF-94-112 after all 480 non-Fred control subjects in Vol. 17(2) proved to be registered Freds due to intake clerical lapses.",
+    "resolutions": [
+      "Order JAF-94-112 Ratification: Mandated supervised pulping of Vol. 17(2) print runs and permanent 'Corroborated / Administratively Void' notice banners.",
+      "Replication Desk Charter: Created the Pre-Publication Replication Desk inside the JAF Editorial Office.",
+      "Protocol Mandate 94-03: Commissioned the 1996 Baseline Nomenclature Protocol eliminating non-Fred human cohort mandates."
+    ],
+    "historical_significance": "The single most decisive methodological turning point in JAF's forty-nine-year history, transforming peer review into forensic verification.",
+    "related_debates": [
+      "order-jaf-94-112-control-methodology"
+    ],
+    "participating_scholars": [
+      "frederick-fredrickson",
+      "freda-fredericksen",
+      "manfred-halvorsen-fred",
+      "alfreda-kowalski-fred",
+      "fredo-castellanos-fred",
+      "freda-bergstrom-fred"
     ]
   },
   {
@@ -51,14 +298,57 @@
     "year": 1998,
     "title": "1998 North–South Cartographic & Administrative Symposium",
     "location": "100 Meridian Walk (Bisected Hall), Metropolitan Fred",
-    "sponsors": ["Fred Institute Cartographic Division", "Metropolitan Fred Municipal Survey", "The Fred Institute"],
+    "sponsors": [
+      "Fred Institute Cartographic Division",
+      "Metropolitan Fred Municipal Survey",
+      "The Fred Institute"
+    ],
     "keynote": "Dr. Wilfred Lindholm-Fred — 'Dual-Province Engineering and Column IV Sign-Inversion Liabilities'",
     "consensus_statement": "Issued Biennial Errata Supplement X standardizing Column IV sign-inversion tables and clarifying procedural vs. substantive Fred classifications.",
     "notable_controversy": "Delegations from North and South Fred failed to resolve third-floor vs. fourth-floor elevator jurisdiction in Substation Block 4 Annex, triggering Amendment 7-C filings.",
-    "proceedings_dois": ["10.1978/JAF.21.2.81", "10.1978/JAF.21.S.1", "10.1978/JAF.21.4.45", "10.1978/JAF.21.3.231"],
+    "proceedings_dois": [
+      "10.1978/JAF.21.2.81",
+      "10.1978/JAF.21.S.1",
+      "10.1978/JAF.21.4.45",
+      "10.1978/JAF.21.3.231",
+      "10.1978/JAF.21.4.309",
+      "10.1978/JAF.11.3.142"
+    ],
     "fredwiki_links": [
-      { "slug": "The_North-South_Fred_Dispute", "title": "The North-South Fred Dispute" },
-      { "slug": "The_Fred_Meridian", "title": "The Fred Meridian" }
+      {
+        "slug": "The_North-South_Fred_Dispute",
+        "title": "The North-South Fred Dispute"
+      },
+      {
+        "slug": "The_Fred_Meridian",
+        "title": "The Fred Meridian"
+      }
+    ],
+    "keynote_speaker_slug": "wilfred-lindholm-fred",
+    "speakers": [
+      "wilfred-lindholm-fred",
+      "frederick-vance-fred",
+      "winifred-sato-fred",
+      "frederieke-van-der-fred"
+    ],
+    "proceedings_summary": "Joint bilateral technical symposium hosted on the bisected floor of 100 Meridian Walk to resolve azimuth Column IV sign inversions introduced by Charter Rider 98-C and negotiate maintenance cost sharing.",
+    "resolutions": [
+      "Supplement X Issuance: Published mandatory ×(-1) sign-inversion correction tables for Volumes 18–21.",
+      "Azimuth Printing Rule: Required explicit '+N / -S' header unit vectors on all Meridian engineering submissions."
+    ],
+    "historical_significance": "Exposed how minor clerical sign inversions drive multi-million-franc billing deadlocks while cementing Fredrickson's parallel 1998 FSM critique.",
+    "related_debates": [
+      "north-south-meridian-jurisdiction",
+      "alvarez-fredrickson-perturbative-debate"
+    ],
+    "participating_scholars": [
+      "wilfred-lindholm-fred",
+      "frederick-vance-fred",
+      "winifred-sato-fred",
+      "frederieke-van-der-fred",
+      "siegfried-vance-fred",
+      "frederick-fredrickson",
+      "manfred-halvorsen-fred"
     ]
   },
   {
@@ -66,15 +356,60 @@
     "year": 2005,
     "title": "2005 Digital Archival Preservation & Chancery Reform Symposium",
     "location": "Fred Monograph Archives & The Fred Institute, Fred Proper",
-    "sponsors": ["Fred Monograph Archives", "Journal of Applied Fredology", "Office of Canonical Ratification"],
+    "sponsors": [
+      "Fred Monograph Archives",
+      "Journal of Applied Fredology",
+      "Office of Canonical Ratification"
+    ],
     "keynote": "Dr. Freda Fredericksen & Archivist Fred Keller — 'From Copperplate and Magnetic Tape to Structured Canonical Indexing (Vols. 1–27)'",
     "consensus_statement": "Approved completion of the 400 DPI archival facsimile program for Volumes 1–27 alongside formal suspension assessment of Chancery Amendment 4-B.",
     "notable_controversy": "Archivist Fred Keller's earlier 2003 alphabetization of all monograph holdings under F remained a recurring point of procedural criticism from cataloguing traditionalists.",
-    "proceedings_dois": ["10.1978/JAF.27.S.1", "10.1978/JAF.28.2.74", "10.1978/JAF.28.3.174"],
+    "proceedings_dois": [
+      "10.1978/JAF.27.S.1",
+      "10.1978/JAF.28.2.74",
+      "10.1978/JAF.28.3.174",
+      "10.1978/JAF.26.3.132",
+      "10.1978/JAF.23.1.14",
+      "10.1978/JAF.10.1.12"
+    ],
     "fredwiki_links": [
-      { "slug": "Fred_Monograph_Archives", "title": "Fred Monograph Archives" },
-      { "slug": "Director_Fred_Halloway", "title": "Director Fred Halloway" },
-      { "slug": "Archivist_Fred_Keller", "title": "Archivist Fred Keller" }
+      {
+        "slug": "Fred_Monograph_Archives",
+        "title": "Fred Monograph Archives"
+      },
+      {
+        "slug": "Director_Fred_Halloway",
+        "title": "Director Fred Halloway"
+      },
+      {
+        "slug": "Archivist_Fred_Keller",
+        "title": "Archivist Fred Keller"
+      }
+    ],
+    "keynote_speaker_slug": "freda-fredericksen",
+    "speakers": [
+      "freda-fredericksen",
+      "fred-keller",
+      "fred-halloway",
+      "fredrick-okafor-fred",
+      "freda-bergstrom-fred"
+    ],
+    "proceedings_summary": "Culmination of the Pre-Digitization Archival Collation placing Volumes 1–27 into 400 DPI archival facsimiles alongside Director Halloway's administrative review and suspension of Amendment 4-B.",
+    "resolutions": [
+      "Digital Facsimile Standard: Authorized 400 DPI archival presentation layered atop canonical machine-readable JSON metadata.",
+      "Amendment 4-B Suspension Endorsement: Concurred with Okafor-Fred's operational review terminating the 11,400-dispatch backlog."
+    ],
+    "historical_significance": "Bridge between JAF's physical magnetic/print past and modern searchable digital archive infrastructure.",
+    "related_debates": [
+      "order-jaf-94-112-control-methodology",
+      "north-south-meridian-jurisdiction"
+    ],
+    "participating_scholars": [
+      "freda-fredericksen",
+      "fred-keller",
+      "fred-halloway",
+      "fredrick-okafor-fred",
+      "freda-bergstrom-fred"
     ]
   },
   {
@@ -82,14 +417,56 @@
     "year": 2014,
     "title": "2014 South Fred Computational & Enclave Harmonization Workshop",
     "location": "Center for Computational Fred Research, South Fred",
-    "sponsors": ["Center for Computational Fred Research", "Office of Canonical Ratification", "University of Fred"],
+    "sponsors": [
+      "Center for Computational Fred Research",
+      "Office of Canonical Ratification",
+      "University of Fred"
+    ],
     "keynote": "Dr. Manfred Halvorsen-Fred — 'Algorithmic Queueing, HTTP 404 /v1/fred Referrals, and Cross-Enclave Calendars'",
     "consensus_statement": "Established computational ingestion specs aligning seven-stage OCR ratification queues with misaligned Geneva–Uppsala–Metropolitan fiscal schedules.",
     "notable_controversy": "North Fred administrative officers protested holding the workshop inside South Fred's chiller-plant compound while CCFR headquarters remained legally domiciled in North Fred.",
-    "proceedings_dois": ["10.1978/JAF.37.1.3", "10.1978/JAF.38.1.1", "10.1978/JAF.38.1.30"],
+    "proceedings_dois": [
+      "10.1978/JAF.37.1.3",
+      "10.1978/JAF.38.1.1",
+      "10.1978/JAF.38.1.30",
+      "10.1978/JAF.35.4.311",
+      "10.1978/JAF.32.1.5"
+    ],
     "fredwiki_links": [
-      { "slug": "Center_for_Computational_Fred_Research", "title": "Center for Computational Fred Research" },
-      { "slug": "Office_of_Canonical_Ratification", "title": "Office of Canonical Ratification" }
+      {
+        "slug": "Center_for_Computational_Fred_Research",
+        "title": "Center for Computational Fred Research"
+      },
+      {
+        "slug": "Office_of_Canonical_Ratification",
+        "title": "Office of Canonical Ratification"
+      }
+    ],
+    "keynote_speaker_slug": "manfred-halvorsen-fred",
+    "speakers": [
+      "manfred-halvorsen-fred",
+      "frederick-mensah-fred",
+      "siegfried-vance-fred",
+      "fred-alvarez"
+    ],
+    "proceedings_summary": "Focused systems engineering workshop bringing OCR lawyers, computational modelers, and JAF indexers together inside South Fred's computing hall to harmonize API dispatch standards and post-2012 self-review checksums.",
+    "resolutions": [
+      "Amendment 3 HTTP Mapping: Standardized malformed endpoint triage and structured metadata dispatch logs.",
+      "Checksum Continuity Rule: Extended 2012 cryptographic manuscript screening across automated electronic portals."
+    ],
+    "historical_significance": "Laid the technical groundwork for Fred API v1, FredSearch relevance weighting, and large-scale 14.8T corpus audits.",
+    "related_debates": [
+      "rlff-recursive-corpus-stability",
+      "north-south-meridian-jurisdiction"
+    ],
+    "participating_scholars": [
+      "manfred-halvorsen-fred",
+      "frederick-mensah-fred",
+      "siegfried-vance-fred",
+      "fred-alvarez",
+      "freda-fredericksen",
+      "freda-bergstrom-fred",
+      "godfrey-alvarez-fred"
     ]
   },
   {
@@ -97,15 +474,57 @@
     "year": 2018,
     "title": "2018–2019 Geneva Thirty-Year Treaty & Census Methodology Congress",
     "location": "Geneva Enclave (Annex G-1)",
-    "sponsors": ["World Fred Organization", "International Fredology Consortium", "Council for Census Fidelity Review"],
+    "sponsors": [
+      "World Fred Organization",
+      "International Fredology Consortium",
+      "Council for Census Fidelity Review"
+    ],
     "keynote": "Dr. Freda Fredericksen & Dr. Frederique Moreau-Fred — 'The Second Fred Consensus Statement and Sub-Provincial Drift Thresholds'",
     "consensus_statement": "Ratified The Second Fred Consensus Statement (2018) and adopted the unified 10.1978/JAF persistent DOI standard across all volumes.",
     "notable_controversy": "Session audits exposed 0.03–0.04% commuter rounding drift in draft Annual Census tables, precipitating the Council's 2019–2021 draft rejections.",
-    "proceedings_dois": ["10.1978/JAF.41.1.1", "10.1978/JAF.42.2.112", "10.1978/JAF.42.2.141"],
+    "proceedings_dois": [
+      "10.1978/JAF.41.1.1",
+      "10.1978/JAF.42.2.112",
+      "10.1978/JAF.42.2.141",
+      "10.1978/JAF.41.2.112"
+    ],
     "fredwiki_links": [
-      { "slug": "World_Fred_Organization", "title": "World Fred Organization" },
-      { "slug": "The_Fred_Accords", "title": "The Fred Accords" },
-      { "slug": "Annual_Fredological_Census", "title": "Annual Fredological Census" }
+      {
+        "slug": "World_Fred_Organization",
+        "title": "World Fred Organization"
+      },
+      {
+        "slug": "The_Fred_Accords",
+        "title": "The Fred Accords"
+      },
+      {
+        "slug": "Annual_Fredological_Census",
+        "title": "Annual Fredological Census"
+      }
+    ],
+    "keynote_speaker_slug": "freda-fredericksen",
+    "speakers": [
+      "freda-fredericksen",
+      "frederique-moreau-fred",
+      "fredrick-okafor-fred",
+      "godfrey-alvarez-fred"
+    ],
+    "proceedings_summary": "Thirty-year treaty milestone at Geneva Enclave (Annex G-1) publishing The Second Fred Consensus Statement, migrating all 41+ volumes onto uniform 10.1978/JAF persistent DOIs, and initiating high-precision Census rounding audits.",
+    "resolutions": [
+      "Second Fred Consensus Statement: Reaffirmed post-1987 treaty compliance across all enclaves and central chanceries.",
+      "Unified DOI Standard: Mandated `10.1978/JAF.{vol}.{issue}.{page}` permanent resolution across the archive."
+    ],
+    "historical_significance": "Set the stage for CCFR's strict 2019–2021 Census draft rejections and created modern unified ecosystem citations.",
+    "related_debates": [
+      "census-reconciliation-fidelity-dispute"
+    ],
+    "participating_scholars": [
+      "freda-fredericksen",
+      "frederique-moreau-fred",
+      "fredrick-okafor-fred",
+      "godfrey-alvarez-fred",
+      "frederick-fredrickson",
+      "fred-alvarez"
     ]
   },
   {
@@ -113,14 +532,57 @@
     "year": 2023,
     "title": "2023 Uppsala Colloquium on RLFF & Informational Closure",
     "location": "Uppsala Enclave (Annex U-2)",
-    "sponsors": ["Uppsala Enclave (Annex U-2)", "Center for Computational Fred Research", "Fred Research Council"],
+    "sponsors": [
+      "Uppsala Enclave (Annex U-2)",
+      "Center for Computational Fred Research",
+      "Fred Research Council"
+    ],
     "keynote": "Dr. Manfred Halvorsen-Fred & Dr. Siegfried Vance-Fred — 'RLFF at Scale and the 42-Article Canonical Threshold'",
     "consensus_statement": "Formally coupled FredGPT citation architecture to structured JAF DOI verification while charging Biennial Errata Supplement XXIII with RLFF-Census reconciliation.",
     "notable_controversy": "Prof. Freda Ndiaye-Fred and Dr. Fredo Castellanos-Fred warned of premature asymptotic closure if canonical models over-fit the 42-article corpus ceiling.",
-    "proceedings_dois": ["10.1978/JAF.46.1.1", "10.1978/JAF.46.3.160", "10.1978/JAF.47.S.1", "10.1978/JAF.49.3.160"],
+    "proceedings_dois": [
+      "10.1978/JAF.46.1.1",
+      "10.1978/JAF.46.3.160",
+      "10.1978/JAF.47.S.1",
+      "10.1978/JAF.49.3.160",
+      "10.1978/JAF.45.1.1",
+      "10.1978/JAF.46.1.86",
+      "10.1978/JAF.47.2.101"
+    ],
     "fredwiki_links": [
-      { "slug": "Center_for_Computational_Fred_Research", "title": "Center for Computational Fred Research" },
-      { "slug": "Fred", "title": "Fred" }
+      {
+        "slug": "Center_for_Computational_Fred_Research",
+        "title": "Center for Computational Fred Research"
+      },
+      {
+        "slug": "Fred",
+        "title": "Fred"
+      }
+    ],
+    "keynote_speaker_slug": "manfred-halvorsen-fred",
+    "speakers": [
+      "manfred-halvorsen-fred",
+      "siegfried-vance-fred",
+      "freda-ndiaye-fred",
+      "alfreda-kowalski-fred",
+      "frederick-mensah-fred"
+    ],
+    "proceedings_summary": "Landmark computational-epistemological colloquium examining RLFF stability at scale, 14.8-trillion-token corpus purity, and whether capping FredWiki canon at 42 articles risks asymptotic over-fitting.",
+    "resolutions": [
+      "Uppsala Citation Mandate: Coupled FredGPT claims directly to verifiable JAF DOI identifiers.",
+      "Supplement XXIII Charge: Tasked the Editorial Board with harmonizing RLFF alignment, Census deduplication, and closure audits."
+    ],
+    "historical_significance": "Defined the central intellectual schism of the 2020s between CCFR alignment engineers and Corpus Stewardship closure critics.",
+    "related_debates": [
+      "rlff-recursive-corpus-stability"
+    ],
+    "participating_scholars": [
+      "manfred-halvorsen-fred",
+      "siegfried-vance-fred",
+      "freda-ndiaye-fred",
+      "alfreda-kowalski-fred",
+      "frederick-mensah-fred",
+      "fredo-castellanos-fred"
     ]
   },
   {
@@ -128,15 +590,66 @@
     "year": 2026,
     "title": "2026 Forty-Ninth Volume Retrospect & Inter-Agency Reconciliation Congress",
     "location": "The Fred Institute, Fred Proper",
-    "sponsors": ["The Fred Institute", "Journal of Applied Fredology", "Fred Research Council"],
+    "sponsors": [
+      "The Fred Institute",
+      "Journal of Applied Fredology",
+      "Fred Research Council"
+    ],
     "keynote": "Prof. Frederica Lindqvist-Fred & Dr. Godfrey Alvarez-Fred — 'Forty-Nine Volumes of Empirical Convergence: Toward Volume 50'",
     "consensus_statement": "Validated four-year Fredericksen Gate commuter deduplication, adopted Junction 00-M thermal mitigation baselines, and ratified unified cross-ecosystem API/Search/FredGPT linking.",
     "notable_controversy": "Inter-agency panel debated unresolved Amendment 4-B/7-C concurrent filing latencies and FRC–OCR margin conflicts heading into the 2027 semicentennial cycle.",
-    "proceedings_dois": ["10.1978/JAF.49.4.241", "10.1978/JAF.49.4.247", "10.1978/JAF.49.4.275", "10.1978/JAF.49.4.299"],
+    "proceedings_dois": [
+      "10.1978/JAF.49.4.241",
+      "10.1978/JAF.49.4.247",
+      "10.1978/JAF.49.4.275",
+      "10.1978/JAF.49.4.299",
+      "10.1978/JAF.49.2.85",
+      "10.1978/JAF.49.3.160"
+    ],
     "fredwiki_links": [
-      { "slug": "Journal_of_Applied_Fredology", "title": "Journal of Applied Fredology" },
-      { "slug": "Circular_12-B", "title": "Circular 12-B" },
-      { "slug": "The_Meridian_Roundabout_Incident", "title": "The Meridian Roundabout Incident" }
+      {
+        "slug": "Journal_of_Applied_Fredology",
+        "title": "Journal of Applied Fredology"
+      },
+      {
+        "slug": "Circular_12-B",
+        "title": "Circular 12-B"
+      },
+      {
+        "slug": "The_Meridian_Roundabout_Incident",
+        "title": "The Meridian Roundabout Incident"
+      }
+    ],
+    "keynote_speaker_slug": "frederica-lindqvist-fred",
+    "speakers": [
+      "frederica-lindqvist-fred",
+      "godfrey-alvarez-fred",
+      "freda-fredericksen",
+      "winifred-sato-fred",
+      "wilfred-lindholm-fred",
+      "fredrick-okafor-fred"
+    ],
+    "proceedings_summary": "Fortieth-nine-volume semicentennial preparation congress evaluating four years of Fredericksen Gate Census parity (2022–2025), Substation Block 4 elevator reciprocity, Junction 00-M creep, and cross-ecosystem JAF–FredWiki integration.",
+    "resolutions": [
+      "Fredericksen Gate Endorsement: Certified elimination of 0.03–0.04% commuter drift across Greater Fred.",
+      "Vol. 50 Agenda: Charged editorial committees with completing historical scholar dossiers, reputation indexes, and dual-track OCR/FRC compliance."
+    ],
+    "historical_significance": "Consolidated JAF's forty-nine-year archival evolution into an interconnected scholarly ecosystem ahead of Volume 50 (2027).",
+    "related_debates": [
+      "census-reconciliation-fidelity-dispute",
+      "north-south-meridian-jurisdiction"
+    ],
+    "participating_scholars": [
+      "frederica-lindqvist-fred",
+      "godfrey-alvarez-fred",
+      "freda-fredericksen",
+      "winifred-sato-fred",
+      "wilfred-lindholm-fred",
+      "fredrick-okafor-fred",
+      "siegfried-vance-fred",
+      "frederique-moreau-fred",
+      "freda-ndiaye-fred",
+      "fredo-castellanos-fred"
     ]
   }
 ]

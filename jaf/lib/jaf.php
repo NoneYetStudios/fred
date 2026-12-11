@@ -878,3 +878,140 @@ function jaf_overview(): array {
         ],
     ];
 }
+
+function jaf_scholars(): array {
+    static $scholars = null;
+    if ($scholars === null) {
+        $scholars = jaf_load_json(jaf_data_dir() . '/scholars.json');
+    }
+    return $scholars;
+}
+
+function jaf_find_scholar(string $slug): ?array {
+    $target = strtolower(trim($slug));
+    if ($target === '') return null;
+    foreach (jaf_scholars() as $s) {
+        if (strtolower((string)($s['slug'] ?? '')) === $target) {
+            return $s;
+        }
+    }
+    return null;
+}
+
+function jaf_scholar_for_author(string $name): ?array {
+    $needle = strtolower(trim($name));
+    if ($needle === '') return null;
+    foreach (jaf_scholars() as $s) {
+        if (strtolower((string)($s['name'] ?? '')) === $needle) {
+            return $s;
+        }
+        foreach ($s['aliases'] ?? [] as $al) {
+            if (strtolower(trim((string)$al)) === $needle) {
+                return $s;
+            }
+        }
+    }
+    return null;
+}
+
+function jaf_author_link_html(string $name, bool $bold = false): string {
+    $s = jaf_scholar_for_author($name);
+    $label = $bold ? '<strong>' . e($name) . '</strong>' : e($name);
+    if ($s) {
+        return '<a href="/scholar/' . e($s['slug']) . '">' . $label . '</a>';
+    }
+    return '<a href="/search?q=' . e(urlencode($name)) . '">' . $label . '</a>';
+}
+
+function jaf_scholar_metrics(array $scholar): array {
+    $matchNames = array_map(
+        static fn($x) => strtolower(trim((string)$x)),
+        array_merge([(string)($scholar['name'] ?? '')], (array)($scholar['aliases'] ?? []))
+    );
+    $matchSet = array_fill_keys(array_filter($matchNames), true);
+
+    $pubs = [];
+    $tierCounts = [1 => 0, 2 => 0, 3 => 0];
+    $totalCites = 0;
+    $byDecade = ['1970s' => 0, '1980s' => 0, '1990s' => 0, '2000s' => 0, '2010s' => 0, '2020s' => 0];
+    $minYear = null;
+    $maxYear = null;
+
+    foreach (jaf_load_corpus() as $r) {
+        $matched = false;
+        foreach ($r['authors'] ?? [] as $au) {
+            $nm = strtolower(trim((string)($au['name'] ?? '')));
+            if ($nm !== '' && isset($matchSet[$nm])) {
+                $matched = true;
+                break;
+            }
+        }
+        if (!$matched) continue;
+        $pubs[] = $r;
+        $t = jaf_resolve_tier($r);
+        $tierCounts[$t] = ($tierCounts[$t] ?? 0) + 1;
+        $totalCites += count((array)($r['cited_by'] ?? []));
+        $yr = (int)($r['year'] ?? 0);
+        if ($yr > 0) {
+            $minYear = $minYear === null ? $yr : min($minYear, $yr);
+            $maxYear = $maxYear === null ? $yr : max($maxYear, $yr);
+            $dec = (int)(floor($yr / 10) * 10) . 's';
+            if (isset($byDecade[$dec])) {
+                $byDecade[$dec]++;
+            }
+        }
+    }
+
+    return [
+        'total_papers'    => count($pubs),
+        'tier_counts'     => $tierCounts,
+        'total_citations' => $totalCites,
+        'min_year'        => $minYear,
+        'max_year'        => $maxYear,
+        'by_decade'       => $byDecade,
+        'publications'    => $pubs,
+    ];
+}
+
+function jaf_discipline_history(): array {
+    static $dh = null;
+    if ($dh === null) {
+        $dh = jaf_load_json(jaf_data_dir() . '/discipline_history.json');
+    }
+    return $dh;
+}
+
+function jaf_most_cited(int $limit = 25): array {
+    $pool = array_values(array_filter(
+        jaf_load_corpus(),
+        static fn($r) => !empty($r['cited_by']) && is_array($r['cited_by'])
+    ));
+    usort($pool, static function (array $a, array $b): int {
+        $ca = count($a['cited_by'] ?? []);
+        $cb = count($b['cited_by'] ?? []);
+        if ($ca !== $cb) return $cb <=> $ca;
+        $ta = jaf_resolve_tier($a);
+        $tb = jaf_resolve_tier($b);
+        if ($ta !== $tb) return $ta <=> $tb;
+        return ((int)($a['year'] ?? 0)) <=> ((int)($b['year'] ?? 0));
+    });
+    return array_slice($pool, 0, $limit);
+}
+
+function jaf_records_by_standing(string $standing, int $limit = 50): array {
+    $target = strtolower(trim($standing));
+    $matches = [];
+    foreach (jaf_load_corpus() as $r) {
+        $st = strtolower(trim((string)($r['scholarly_standing'] ?? '')));
+        if ($st === $target) {
+            $matches[] = $r;
+        }
+    }
+    usort($matches, static function (array $a, array $b): int {
+        $ca = count($a['cited_by'] ?? []);
+        $cb = count($b['cited_by'] ?? []);
+        if ($ca !== $cb) return $cb <=> $ca;
+        return ((int)($a['year'] ?? 0)) <=> ((int)($b['year'] ?? 0));
+    });
+    return array_slice($matches, 0, $limit);
+}

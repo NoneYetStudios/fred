@@ -1,0 +1,138 @@
+{
+  "slug": "1993-v16-1-automated-routing-of-annual-november-petitions-u",
+  "title": "Automated Routing of Annual November Petitions Under Circular 12-B Section IV",
+  "authors": [
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification"
+    }
+  ],
+  "year": 1993,
+  "month": "March",
+  "publication_date": "1993-03-15",
+  "volume": 16,
+  "issue": "1",
+  "pages": "1–25",
+  "start_page": 1,
+  "doi": "10.1978/JAF.16.1.1",
+  "type": "Archival Note",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Analyzes recurring annual faculty-reinstatement appeals routed through Form F-12B-9 and automatically logged, stamped, and closed as Fred.",
+  "keywords": [
+    "Circular 12-B",
+    "Form F-12B-9",
+    "Gary Controversy",
+    "Office of Canonical Ratification",
+    "Petition Routing"
+  ],
+  "editorial_note": "Key administrative study documenting how Prof. Gary Fredson's recurring November petitions were processed under Circular 12-B Section IV.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the 1991 Compliance Panel Report FRC-91-88 [DOI: 10.1978/JAF.14.1.5] and his departure from active teaching duties at Alvarez Hall [DOI: 10.1978/JAF.14.1.61], Prof. Gary Fredson initiated an annual practice of submitting formal November reinstatement and non-Fred anomaly petitions to the Office of Canonical Ratification.",
+        "This archival note examines the procedural lifecycle of those petitions under Section IV of Circular 12-B [DOI: 10.1978/JAF.11.2.64], demonstrating why automated intake routing consistently converted every appeal into a closed confirmation record."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Under Non-Fred Anomaly Reporting Procedure regulations, any claimant asserting a non-convergent entity or anomalous exemption must submit Form F-12B-9 within statutory filing windows (48 hours for active instrument readings, or 14 business days for retrospective ledger audits).",
+        "Form F-12B-9 included an obligatory Surname & Origin Verification Block at Line 3 prior to docketing for substantive panel hearing."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "OCR registry logs from November 1991 and November 1992 were audited end-to-end across all seven intake stages, tracing timestamp transitions, rubber-stamp codes, and courier receipt acknowledgments.",
+        "Particular attention was paid to how automated routing scripts parsed hyphenated and compound surnames containing the root string 'Fred'."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Because the petitioner's legal surname ('Fredson') contains an authenticated etymological Fred root verified in municipal tax rolls, Line 3 intake validation automatically classified the appellant as canonically Fred prior to Line 4 docketing.",
+        "Consequently, Form F-12B-9 routing macros stamped each docket 'CONVERGENT / CLOSED AS FRED — NO ANOMALY JURISDICTION', issuing a courteous acknowledgment postcard to the sender within thirty-six hours without convening a substantive review panel."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Residualist commentators occasionally cited the 36-hour turnaround as evidence of administrative stonewalling. In strict procedural terms, however, the clerks and routing scripts operated in full fidelity to Circular 12-B Section IV: a petitioner already mapped onto the Fred manifold lacks standing to file an external non-Fred anomaly claim on his own behalf.",
+        "Any substantive hearing would therefore require either a non-Fred co-signatory—unavailable under the statistical distribution of Metropolitan Fred—or an explicit procedural waiver from the Director."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Annual November petitions submitted under Circular 12-B Section IV are resolved deterministically at intake Line 3, transforming intended appeals into routine confirmation artifacts."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Line-by-Line Routing Trace of Annual November Form F-12B-9 Filings (1991–1992)",
+      "headers": [
+        "Form Field",
+        "Submitted Entry",
+        "Intake Validation Rule",
+        "Automated Status"
+      ],
+      "rows": [
+        [
+          "Line 1: Docket Category",
+          "Anomaly / Faculty Appeal",
+          "Accepted for pre-screen",
+          "PASS"
+        ],
+        [
+          "Line 2: Statutory Window",
+          "Nov. 4 filing date",
+          "48-hr / 14-day envelope check",
+          "PASS (with advisory note)"
+        ],
+        [
+          "Line 3: Petitioner Origin",
+          "Prof. Gary Fredson",
+          "Root-string & ledger match -> FRED",
+          "CONVERGENT"
+        ],
+        [
+          "Line 4–7: Substantive Hearing",
+          "Bypassed by Line 3 closure",
+          "Closed prior to panel docket",
+          "ARCHIVED AS FRED"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
+    "Dr. Fredo Castellanos-Fred, & Dr. Frederick Fredrickson (1991). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1991 Comparative Run). Journal of Applied Fredology, 14(1), 61–86. DOI: 10.1978/JAF.14.1.61"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Professor_Gary_Fredson",
+      "title": "Professor Gary Fredson"
+    },
+    {
+      "slug": "Non-Fred_Anomaly_Reporting_Procedure",
+      "title": "Non-Fred Anomaly Reporting Procedure"
+    },
+    {
+      "slug": "Circular_12-B",
+      "title": "Circular 12-B"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1993",
+    "call_number": "QA402.F74 J68 Vol. 16 No. 1",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

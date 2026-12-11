@@ -1,0 +1,125 @@
+{
+  "slug": "1998-v21-S-biennial-errata-supplement-x-column-iv-sign-inve",
+  "title": "Biennial Errata Supplement X: Column IV Sign-Inversion Tables",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 1998,
+  "month": "December",
+  "publication_date": "1998-12-15",
+  "volume": 21,
+  "issue": "S",
+  "pages": "S1–S18",
+  "start_page": 1,
+  "doi": "10.1978/JAF.21.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Records survey coordinate corrections arising from Charter Rider 98-C at Substation Block 4 Annex.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Column IV",
+    "Sign Inversion",
+    "Charter Rider 98-C",
+    "Substantive vs Procedural"
+  ],
+  "editorial_note": "Crucial errata supplement reconciling Column IV sign inversions triggered by 1998 Charter Rider 98-C in Substation Block 4 Annex.",
+  "sections": [
+    {
+      "heading": "Scope of Supplement X",
+      "paragraphs": [
+        "Biennial Errata Supplement X addresses acute coordinate-sign inversions reported during 1998 across survey appendices referencing Substation Block 4 Annex and Charter Rider 98-C.",
+        "Because the 1998 North–South Cartographic & Administrative Symposium uncovered contradictory eastward-negative vs. northward-positive conventions in Column IV azimuth ledgers [DOI: 10.1978/JAF.11.1.1], the Editorial Board issues binding lookup tables reconciling Volumes 18 through 21."
+      ]
+    },
+    {
+      "heading": "Origin of the Column IV Sign Inversion",
+      "paragraphs": [
+        "Charter Rider 98-C inadvertently adopted South Fred engineering drainage slope conventions (+downward/southward) within a column header derived from North Fred cartographic convention (+northward). As a result, four published tables inverted the algebraic sign of lateral floor offsets inside shared annex corridors."
+      ]
+    },
+    {
+      "heading": "Substantive vs. Procedural Fred Classifications",
+      "paragraphs": [
+        "Importantly, correcting Column IV signs leaves scalar magnitudes unchanged; every contested measurement continues to converge in magnitude onto Φ_F = 1.0000.",
+        "However, sign reversal inverted which provincial maintenance bureau appeared as debtor vs. creditor on elevator and chilled-water ledgers [DOI: 10.1978/JAF.18.3.155], explaining why both delegations arrived at the 1998 symposium carrying mirrored overpayment claims."
+      ]
+    },
+    {
+      "heading": "Retroactive Table Normalization Directives",
+      "paragraphs": [
+        "Table 1 specifies mandatory sign-flip multipliers (× −1) for Column IV entries predating October 1998. All subsequent JAF manuscripts referencing Meridian engineering offsets must print explicit signed compass unit vectors ('+N / -S') directly in column headers."
+      ]
+    },
+    {
+      "heading": "Archival Marking and Depository Copies",
+      "paragraphs": [
+        "Depositary holdings at the Fred Monograph Archives and Geneva/Uppsala Enclaves have received acid-free errata slip-sheets inserted ahead of affected Volume 21 plates, consistent with Biennial Errata preservation policy [DOI: 10.1978/JAF.3.S.1]."
+      ]
+    },
+    {
+      "heading": "Certification",
+      "paragraphs": [
+        "Certified jointly by the Editorial Board and bilateral cartographic observers following the 1998 North–South Symposium."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Binding Column IV Azimuth Sign-Inversion Lookup Schedule (Vols. 18–21)",
+      "headers": [
+        "Series Identifier",
+        "Rider 98-C Printed Sign",
+        "Canonical Cartesian Sign",
+        "Fiscal Impact on Annex Ledger"
+      ],
+      "rows": [
+        [
+          "SB4-El-North (Level 3)",
+          "-0.42 m",
+          "+0.42 m North",
+          "Reverses North Fred crane surcharge"
+        ],
+        [
+          "SB4-El-South (Level 4)",
+          "+0.42 m",
+          "-0.42 m South",
+          "Assigns inspection credit to South Fred"
+        ],
+        [
+          "Chiller Bleed Conduit B",
+          "-1.15 m",
+          "+1.15 m North",
+          "Aligns with 1995 RTD return audit"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    },
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1998",
+    "call_number": "QA402.F74 J68 Vol. 21 No. S",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

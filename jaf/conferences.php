@@ -1,17 +1,21 @@
 <?php
-// jaf/conferences.php — International Fredology Conferences and Symposia Archive (1987–2026).
+// jaf/conferences.php — International Fredology Conferences and Symposia Archive (1978–2026).
 
 declare(strict_types=1);
 
 require_once __DIR__ . '/lib/layout.php';
 
 $conferences = array_reverse(jaf_conferences());
+$debatesById = [];
+foreach (jaf_debates() as $db) {
+    $debatesById[$db['id']] = $db;
+}
 
-jaf_header('Conferences & Symposia (1987–2026)', 'conferences');
+jaf_header('Conferences & Symposia (1978–2026)', 'conferences');
 ?>
-<span class="eyebrow">Scholarly Gatherings &amp; Proceedings Archive · 1987–2026</span>
+<span class="eyebrow">Scholarly Gatherings &amp; Proceedings Archive · 1978–2026</span>
 <h1>International Fredology Conferences &amp; Symposia</h1>
-<p class="lead">Since the landmark 1987 International Fredology Conference in Geneva and Uppsala, formal congresses, methodological colloquia, and inter-agency workshops have produced the consensus statements and procedural reforms archived in the <em>Journal of Applied Fredology</em>.</p>
+<p class="lead">From the inaugural 1978 Fredological Calibration Colloquium and the 1987 International Fredology Conference in Geneva and Uppsala through the 2026 Forty-Ninth Volume Congress, formal assemblies have produced the consensus statements, resolutions, and procedural reforms archived in the <em>Journal of Applied Fredology</em>.</p>
 
 <div class="layout-2col">
   <div>
@@ -25,20 +29,47 @@ jaf_header('Conferences & Symposia (1987–2026)', 'conferences');
       <p style="font-size:14px;color:var(--muted);margin:0 0 10px;">
         <strong>Convening Institutions:</strong> <?= e(implode(' · ', $conf['sponsors'] ?? [])) ?><br>
         <strong>Keynote Lecture:</strong> <?= e($conf['keynote']) ?>
+        <?php if (!empty($conf['keynote_speaker_slug'])):
+          $ks = jaf_find_scholar((string)$conf['keynote_speaker_slug']);
+          if ($ks): ?>
+            (<a href="/scholar/<?= e($ks['slug']) ?>">Speaker Profile →</a>)
+          <?php endif;
+        endif; ?>
       </p>
+
+      <?php if (!empty($conf['proceedings_summary'])): ?>
+      <p style="font-size:15px;margin:0 0 12px;"><?= e($conf['proceedings_summary']) ?></p>
+      <?php endif; ?>
 
       <div class="panel-muted" style="margin-bottom:12px;">
         <div style="font-size:14px;margin-bottom:6px;"><strong>Consensus Outcome:</strong> <?= e($conf['consensus_statement']) ?></div>
-        <div style="font-size:14px;"><strong>Disputed Floor Presentation:</strong> <?= e($conf['notable_controversy']) ?></div>
+        <div style="font-size:14px;margin-bottom:<?= !empty($conf['historical_significance']) ? '6px' : '0' ?>;"><strong>Disputed Floor Presentation:</strong> <?= e($conf['notable_controversy']) ?></div>
+        <?php if (!empty($conf['historical_significance'])): ?>
+          <div style="font-size:14px;"><strong>Historical Significance:</strong> <?= e($conf['historical_significance']) ?></div>
+        <?php endif; ?>
       </div>
 
-      <div style="font-size:13.5px;margin-bottom:8px;">
+      <?php if (!empty($conf['resolutions'])): ?>
+      <div style="font-size:14px;margin-bottom:12px;">
+        <strong>Adopted Resolutions:</strong>
+        <ul style="margin:5px 0 0 18px;padding:0;">
+          <?php foreach ($conf['resolutions'] as $res): ?>
+            <li style="margin-bottom:3px;"><?= e($res) ?></li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+
+      <div style="font-size:13.5px;margin-bottom:10px;">
         <strong>Published Proceedings &amp; Supporting JAF Literature:</strong>
         <ul style="margin:6px 0 0 18px;padding:0;">
           <?php foreach ($conf['proceedings_dois'] ?? [] as $doi): ?>
             <?php $rec = jaf_find_by_doi((string)$doi); ?>
             <li style="margin-bottom:4px;">
-              <?php if ($rec): ?>
+              <?php if ($rec):
+                $rt = jaf_resolve_tier($rec);
+              ?>
+                <span class="badge <?= e(jaf_tier_badge_class($rt)) ?>" style="font-size:10px;padding:1px 6px;"><?= e(jaf_tier_label($rt)) ?></span>
                 <a href="/article/<?= e($rec['slug']) ?>"><?= e($rec['title']) ?></a>
                 <span style="color:var(--muted);"> — <?= e(jaf_format_authors($rec['authors'] ?? [])) ?></span>
                 <span class="mono" style="font-size:11.5px;">[<a href="/doi/<?= e($rec['doi']) ?>"><?= e($rec['doi']) ?></a>]</span>
@@ -49,6 +80,29 @@ jaf_header('Conferences & Symposia (1987–2026)', 'conferences');
           <?php endforeach; ?>
         </ul>
       </div>
+
+      <?php if (!empty($conf['participating_scholars'])): ?>
+      <div style="font-size:13px;color:var(--muted);margin-bottom:8px;">
+        <strong>Participating Scholars:</strong>
+        <?php foreach ($conf['participating_scholars'] as $idx => $ps):
+          $psObj = jaf_find_scholar((string)$ps);
+          if (!$psObj) continue;
+        ?>
+          <?= $idx > 0 ? ' · ' : '' ?><a href="/scholar/<?= e($psObj['slug']) ?>"><?= e($psObj['name']) ?></a>
+        <?php endforeach; ?>
+      </div>
+      <?php endif; ?>
+
+      <?php if (!empty($conf['related_debates'])): ?>
+      <div style="font-size:13px;color:var(--muted);margin-bottom:8px;">
+        <strong>Connected Debates:</strong>
+        <?php foreach ($conf['related_debates'] as $idx => $did):
+          if (!isset($debatesById[$did])) continue;
+        ?>
+          <?= $idx > 0 ? ' · ' : '' ?><a href="/debates#<?= e($did) ?>"><?= e($debatesById[$did]['title']) ?> →</a>
+        <?php endforeach; ?>
+      </div>
+      <?php endif; ?>
 
       <?php if (!empty($conf['fredwiki_links'])): ?>
       <div style="font-size:13px;border-top:1px solid var(--line);padding-top:8px;">
@@ -64,7 +118,7 @@ jaf_header('Conferences & Symposia (1987–2026)', 'conferences');
 
   <aside>
     <div class="panel-muted">
-      <span class="eyebrow">Chronological Index</span>
+      <span class="eyebrow">Chronological Index (<?= count($conferences) ?>)</span>
       <ul class="meta-list">
         <?php foreach ($conferences as $conf): ?>
         <li>
@@ -76,9 +130,11 @@ jaf_header('Conferences & Symposia (1987–2026)', 'conferences');
     </div>
     <div class="panel">
       <span class="eyebrow">Ecosystem Cross-Links</span>
-      <p style="font-size:13.5px;margin:0 0 10px;">Proceedings papers cited on this page are archived permanently in the Fred Monograph Archives and linked directly from their corresponding FredWiki institutional entries.</p>
-      <a class="btn" href="/debates">Scholarly Debates →</a>
-      <a class="btn" href="/history" style="margin-top:6px;">Editorial History →</a>
+      <p style="font-size:13.5px;margin:0 0 10px;">Proceedings papers cited on this page are archived permanently in the Fred Monograph Archives and linked directly from scholar profiles and FredWiki institutional entries.</p>
+      <a class="btn" href="/scholars">Scholars Directory →</a>
+      <a class="btn" href="/discipline-history" style="margin-top:6px;">History of Fredology →</a>
+      <a class="btn" href="/debates" style="margin-top:6px;">Scholarly Debates →</a>
+      <a class="btn" href="/reputation" style="margin-top:6px;">Scholarly Reputation →</a>
     </div>
   </aside>
 </div>

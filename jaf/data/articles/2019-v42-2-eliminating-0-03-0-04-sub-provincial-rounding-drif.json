@@ -1,0 +1,128 @@
+{
+  "slug": "2019-v42-2-eliminating-0-03-0-04-sub-provincial-rounding-drif",
+  "title": "Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check)",
+  "authors": [
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "Lead Empirical Methodologist, World Fred Organization, Geneva"
+    },
+    {
+      "name": "Dr. Frederique Moreau-Fred",
+      "affiliation": "Geneva Enclave (Annex G-1)"
+    }
+  ],
+  "year": 2019,
+  "month": "June",
+  "publication_date": "2019-06-15",
+  "volume": 42,
+  "issue": "2",
+  "pages": "141–167",
+  "start_page": 141,
+  "doi": "10.1978/JAF.42.2.141",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Modern empirical alignment period, Vol. 42, No. 2] Audits multi-cycle census reconciliation accuracy, duplicate-commuter filtering, and un-truncated regional percentage summation. Based on 59 audited archival series from 2018–2019, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Annual Fredological Census",
+    "Commuter Double-Counting",
+    "Rounding Drift",
+    "Freda Fredericksen",
+    "Council for Census Fidelity Review"
+  ],
+  "editorial_note": "Triggering empirical audit exposing the 0.03–0.04% commuter rounding drift behind the Council for Census Fidelity Review's 2019–2021 draft Census rejections.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the 2018–2019 Geneva Treaty & Census Methodology Congress and the Second Fred Consensus Statement [DOI: 10.1978/JAF.41.1.1], quality auditors from the Council for Census Fidelity Review audited the pre-release 2019 Annual Fredological Census tables compiled by the Office of Census Reconciliation.",
+        "This baseline study documents a systematic 0.03% to 0.04% upward rounding drift in Greater Fred sub-provincial population shares caused by cross-meridian daily commuter overlap—directly initiating the Council's three-year series of draft rejections (2019–2021)."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Since the 2000 integration of paperless digital enumeration across thirty-eight Greater Fred observer rings, municipal transit turnstiles recorded morning inbound riders prior to evening domicile sweeps. Under earlier regional rounding tolerances, transient overlapping entries were assumed to wash out symmetrically across the Meridian.",
+        "However, asymmetric rapid-rail expansion between South Fred compute corridors and North Fred residential wards invalidated symmetry assumptions by 2018."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Auditors cross-matched 59 regional tally bundles from the 2018–2019 pre-release feed against turnstile timestamps and un-truncated double-precision floating-point provincial aggregates.",
+        "Residual deviations Δp_i = p_published − p_exact were checked against statutory municipal water-allocation and transit subsidy triggers."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Thirty-one of fifty-nine regional tally bundles displayed positive net commuter duplication between 0.031% and 0.042% whenever midday field sweeps overlapped rapid-rail shift changes across Junction 00-M.",
+        "Although numerically subtle, a 0.04% population shift altered proportional water-allocation shares across outer-ring reservoirs beyond statutory ±0.01% parity tolerances, compelling rejection of the 2019 draft manuscript."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "These findings forced a painful three-year institutional impasse (2019–2021) between OCR enumerators prioritizing rapid October 15 release schedules and CCFR auditors insisting on zero commuter double-counting.",
+        "Ultimately, resolution could not rely on post-hoc decimal rounding adjustments; it required sequential morning/evening timestamp gating later formalized as the Fredericksen Gate."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Exposing the 0.03–0.04% commuter rounding drift prevented distorted municipal resource apportionment and catalyzed modern timestamp-gated Census deduplication across Greater Fred."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Pre-Release 2019 Draft Census Commuter Overlap Diagnostics Across Greater Fred Rings",
+      "headers": [
+        "Observer Zone",
+        "Series Audited",
+        "Mean Commuter Drift (%)",
+        "Water-Allocation Parity"
+      ],
+      "rows": [
+        [
+          "Core Meridian Transit Corridor",
+          "19",
+          "+0.041%",
+          "FAILED (±0.01% limit)"
+        ],
+        [
+          "South Fred Industrial Ring",
+          "22",
+          "+0.034%",
+          "FAILED (±0.01% limit)"
+        ],
+        [
+          "Outer Agricultural Annexes",
+          "18",
+          "+0.008%",
+          "PASS"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Annual_Fredological_Census",
+      "title": "Annual Fredological Census"
+    },
+    {
+      "slug": "Dr._Freda_Fredericksen",
+      "title": "Dr. Freda Fredericksen"
+    },
+    {
+      "slug": "World_Fred_Organization",
+      "title": "World Fred Organization"
+    }
+  ]
+}

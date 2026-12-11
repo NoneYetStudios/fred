@@ -112,6 +112,18 @@ jaf_header('', 'home');
     </div>
 
     <div class="panel">
+      <span class="eyebrow">Scholarly Ecosystem</span>
+      <h3 style="margin-top:0;">Explore the Discipline</h3>
+      <ul class="meta-list">
+        <li><a href="/scholars">Scholars &amp; Contributors (21 Profiles) →</a></li>
+        <li><a href="/reputation">Scholarly Reputation &amp; Most Cited →</a></li>
+        <li><a href="/discipline-history">History of Applied Fredology (1974–2026) →</a></li>
+        <li><a href="/conferences">Conferences &amp; Symposia (11 Assemblies) →</a></li>
+        <li><a href="/debates">Major Methodological Debates (6 Dossiers) →</a></li>
+      </ul>
+    </div>
+
+    <div class="panel">
       <span class="eyebrow">For Authors &amp; Referees</span>
       <h3 style="margin-top:0;">Editorial Policies</h3>
       <ul class="meta-list">

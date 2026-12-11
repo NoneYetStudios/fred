@@ -60,11 +60,25 @@ function jaf_header(string $pageTitle, string $activeNav = '', string $searchQue
   .header-search button:hover{background:var(--accent-dark)}
 
   /* Primary Navigation */
-  .nav-bar{background:var(--surface-alt);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:2px}
-  .nav-inner a{display:block;padding:10px 13px;font-size:13.5px;font-weight:600;color:var(--ink);border-bottom:2px solid transparent}
-  .nav-inner a:hover{color:var(--accent);text-decoration:none;border-bottom-color:#c9b8bb}
-  .nav-inner a.active{color:var(--accent);border-bottom-color:var(--accent);background:rgba(122,31,43,.04)}
+  .nav-bar{background:var(--surface-alt);border-bottom:1px solid var(--line);position:relative}
+  .nav-mobile-bar{display:none;max-width:1160px;margin:0 auto;padding:8px 16px;justify-content:space-between;align-items:center}
+  .nav-mobile-label{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .nav-mobile-toggle{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;background:var(--surface);border:1px solid #c8c2b6;color:var(--ink);font-family:var(--sans);font-size:13px;font-weight:600;border-radius:2px;cursor:pointer}
+  .nav-mobile-toggle:hover{border-color:var(--accent);color:var(--accent)}
+  .nav-inner{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;flex-wrap:nowrap;gap:4px}
+  .nav-inner > a,.nav-drop-btn{display:inline-flex;align-items:center;gap:5px;padding:11px 14px;font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--ink);background:transparent;border:none;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap;text-decoration:none}
+  .nav-inner > a:hover,.nav-drop-btn:hover{color:var(--accent);text-decoration:none;border-bottom-color:#c9b8bb}
+  .nav-inner > a.active,.nav-drop-btn.active{color:var(--accent);border-bottom-color:var(--accent);background:rgba(122,31,43,.04)}
+  .nav-dropdown{position:relative}
+  .nav-caret{font-size:10px;line-height:1;opacity:.75;transition:transform .15s ease}
+  .nav-dropdown.open .nav-caret{transform:rotate(180deg)}
+  .nav-drop-menu{display:none;position:absolute;top:100%;left:0;min-width:215px;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--accent);box-shadow:0 8px 20px rgba(28,33,39,.09);padding:4px 0;z-index:100}
+  .nav-dropdown.open .nav-drop-menu,.nav-dropdown:focus-within .nav-drop-menu{display:block}
+  @media(hover:hover) and (min-width:769px){
+    .nav-dropdown:hover .nav-drop-menu{display:block}
+  }
+  .nav-drop-menu a{display:block;padding:9px 16px;font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap}
+  .nav-drop-menu a:hover,.nav-drop-menu a.active{background:rgba(122,31,43,.05);color:var(--accent);text-decoration:none}
 
   /* Page Container */
   .container{max-width:1160px;margin:0 auto;padding:30px 24px 56px}
@@ -138,12 +152,20 @@ function jaf_header(string $pageTitle, string $activeNav = '', string $searchQue
     .layout-2col,.layout-article,.footer-inner{grid-template-columns:1fr}
     .header-search input{width:180px}
   }
+  @media(max-width:768px){
+    .nav-mobile-bar{display:flex}
+    .nav-inner{display:none;flex-direction:column;align-items:stretch;padding:0 16px 12px;gap:0}
+    .nav-bar.mobile-open .nav-inner{display:flex}
+    .nav-inner > a,.nav-drop-btn{width:100%;justify-content:space-between;padding:11px 12px;border-bottom:1px solid var(--line)}
+    .nav-drop-menu{position:static;box-shadow:none;border:none;border-left:2px solid var(--accent);background:rgba(255,255,255,.65);margin:2px 0 6px 10px;padding:2px 0;min-width:0}
+    .nav-dropdown:focus-within .nav-drop-menu{display:none}
+    .nav-dropdown.open .nav-drop-menu{display:block}
+    .nav-drop-menu a{padding:10px 14px;font-size:13.5px}
+  }
   @media(max-width:600px){
     .masthead{padding:16px}
     .journal-title{font-size:25px}
     .container{padding:20px 16px 40px}
-    .nav-inner{padding:0 12px}
-    .nav-inner a{padding:9px 10px;font-size:13px}
   }
 </style>
 </head>
@@ -169,22 +191,97 @@ function jaf_header(string $pageTitle, string $activeNav = '', string $searchQue
     </form>
   </div>
 </header>
-<nav class="nav-bar" aria-label="Primary journal navigation">
-  <div class="nav-inner">
+<?php
+$disciplineActive = in_array($activeNav, ['reputation', 'debates', 'conferences', 'discipline-history'], true);
+$journalActive = in_array($activeNav, ['history', 'board', 'corrections', 'submissions', 'peer-review', 'ethics'], true);
+?>
+<nav class="nav-bar" id="jafNavBar" aria-label="Primary journal navigation">
+  <div class="nav-mobile-bar">
+    <span class="nav-mobile-label">Journal Navigation</span>
+    <button type="button" class="nav-mobile-toggle" id="jafMobileToggle" aria-expanded="false" aria-controls="jafPrimaryNav">Menu &#9776;</button>
+  </div>
+  <div class="nav-inner" id="jafPrimaryNav">
     <a href="/" class="<?= $activeNav === 'home' ? 'active' : '' ?>">Home</a>
     <a href="/current" class="<?= $activeNav === 'current' ? 'active' : '' ?>">Current Issue</a>
     <a href="/archive" class="<?= $activeNav === 'archive' ? 'active' : '' ?>">Archive</a>
-    <a href="/editorial-board" class="<?= $activeNav === 'board' ? 'active' : '' ?>">Editorial Board</a>
-    <a href="/submissions" class="<?= $activeNav === 'submissions' ? 'active' : '' ?>">Submissions</a>
-    <a href="/peer-review" class="<?= $activeNav === 'peer-review' ? 'active' : '' ?>">Peer Review</a>
-    <a href="/ethics" class="<?= $activeNav === 'ethics' ? 'active' : '' ?>">Ethics</a>
-    <a href="/corrections" class="<?= $activeNav === 'corrections' ? 'active' : '' ?>">Corrections &amp; Retractions</a>
-    <a href="/debates" class="<?= $activeNav === 'debates' ? 'active' : '' ?>">Debates</a>
-    <a href="/conferences" class="<?= $activeNav === 'conferences' ? 'active' : '' ?>">Conferences</a>
-    <a href="/history" class="<?= $activeNav === 'history' ? 'active' : '' ?>">History</a>
+    <a href="/scholars" class="<?= $activeNav === 'scholars' ? 'active' : '' ?>">Scholars</a>
     <a href="/search" class="<?= $activeNav === 'search' ? 'active' : '' ?>">Search</a>
+    <div class="nav-dropdown" data-nav-group="discipline">
+      <button type="button" class="nav-drop-btn <?= $disciplineActive ? 'active' : '' ?>" aria-expanded="false" aria-haspopup="true">
+        Discipline <span class="nav-caret" aria-hidden="true">&#9662;</span>
+      </button>
+      <div class="nav-drop-menu" role="menu">
+        <a href="/reputation" role="menuitem" class="<?= $activeNav === 'reputation' ? 'active' : '' ?>">Reputation</a>
+        <a href="/debates" role="menuitem" class="<?= $activeNav === 'debates' ? 'active' : '' ?>">Debates</a>
+        <a href="/conferences" role="menuitem" class="<?= $activeNav === 'conferences' ? 'active' : '' ?>">Conferences</a>
+        <a href="/discipline-history" role="menuitem" class="<?= $activeNav === 'discipline-history' ? 'active' : '' ?>">Fredology History</a>
+      </div>
+    </div>
+    <div class="nav-dropdown" data-nav-group="journal">
+      <button type="button" class="nav-drop-btn <?= $journalActive ? 'active' : '' ?>" aria-expanded="false" aria-haspopup="true">
+        Journal <span class="nav-caret" aria-hidden="true">&#9662;</span>
+      </button>
+      <div class="nav-drop-menu" role="menu">
+        <a href="/history" role="menuitem" class="<?= $activeNav === 'history' ? 'active' : '' ?>">Journal History</a>
+        <a href="/editorial-board" role="menuitem" class="<?= $activeNav === 'board' ? 'active' : '' ?>">Editorial Board</a>
+        <a href="/corrections" role="menuitem" class="<?= $activeNav === 'corrections' ? 'active' : '' ?>">Corrections</a>
+        <a href="/submissions" role="menuitem" class="<?= $activeNav === 'submissions' ? 'active' : '' ?>">Submissions</a>
+      </div>
+    </div>
   </div>
 </nav>
+<script>
+(function () {
+  var navBar = document.getElementById('jafNavBar');
+  var mobBtn = document.getElementById('jafMobileToggle');
+  var drops = document.querySelectorAll('.nav-dropdown');
+
+  function closeAllDrops(except) {
+    drops.forEach(function (d) {
+      if (d !== except) {
+        d.classList.remove('open');
+        var btn = d.querySelector('.nav-drop-btn');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  if (mobBtn && navBar) {
+    mobBtn.addEventListener('click', function () {
+      var isOpen = navBar.classList.toggle('mobile-open');
+      mobBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  drops.forEach(function (d) {
+    var btn = d.querySelector('.nav-drop-btn');
+    if (!btn) return;
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var willOpen = !d.classList.contains('open');
+      closeAllDrops(d);
+      d.classList.toggle('open', willOpen);
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (navBar && !navBar.contains(e.target)) {
+      closeAllDrops(null);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeAllDrops(null);
+      if (navBar && navBar.classList.contains('mobile-open')) {
+        navBar.classList.remove('mobile-open');
+        if (mobBtn) mobBtn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+})();
+</script>
 <main class="container">
 <?php
 }
@@ -203,6 +300,9 @@ function jaf_footer(): void {
     <div>
       <h4>Journal Governance</h4>
       <ul>
+        <li><a href="/scholars">Scholars Directory</a></li>
+        <li><a href="/reputation">Scholarly Reputation &amp; Landmarks</a></li>
+        <li><a href="/discipline-history">History of Fredology</a></li>
         <li><a href="/editorial-board">Editorial Board</a></li>
         <li><a href="/peer-review">Double-Blind Fred-Review</a></li>
         <li><a href="/ethics">Publication Ethics</a></li>

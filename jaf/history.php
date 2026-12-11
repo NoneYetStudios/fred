@@ -24,7 +24,7 @@ jaf_header('Journal History & Editorial Succession (1978–2026)', 'history');
         <span style="font-size:12.5px;color:var(--muted);">Appointed by <?= e($ed['appointment_authority']) ?></span>
       </div>
       <h3 style="margin:2px 0 4px;">
-        <?= e($ed['name']) ?>
+        <?= jaf_author_link_html((string)$ed['name']) ?>
         <?php if (!empty($ed['fredwiki_slug'])): ?>
           <a href="https://wiki.everythingisnamedfred.com/<?= e($ed['fredwiki_slug']) ?>" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:12.5px;font-weight:600;margin-left:6px;">[FredWiki ↗]</a>
         <?php endif; ?>

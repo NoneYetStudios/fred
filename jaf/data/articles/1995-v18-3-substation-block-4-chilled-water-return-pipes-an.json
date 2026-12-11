@@ -1,0 +1,131 @@
+{
+  "slug": "1995-v18-3-substation-block-4-chilled-water-return-pipes-an",
+  "title": "Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting",
+  "authors": [
+    {
+      "name": "Dr. Manfred Halvorsen-Fred",
+      "affiliation": "Center for Computational Fred Research"
+    }
+  ],
+  "year": 1995,
+  "month": "September",
+  "publication_date": "1995-09-15",
+  "volume": 18,
+  "issue": "3",
+  "pages": "155–181",
+  "start_page": 155,
+  "doi": "10.1978/JAF.18.3.155",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Models thermal dissipation and cross-meridian utility billing at the South Fred computing complex.",
+  "keywords": [
+    "Substation Block 4",
+    "Chilled-Water Pipes",
+    "CCFR",
+    "South Fred",
+    "Utility Accounting"
+  ],
+  "editorial_note": "Primary technical foundation of the North–South CCFR utility dispute contrasting South Fred cooling infrastructure with North Fred administrative domicile.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "When the Center for Computational Fred Research (CCFR) installed high-density vector processors in South Fred in the early 1990s while retaining its administrative offices inside the historic North Fred quadrangle, engineers confronted a delicate thermodynamic and accounting problem: how to dissipate waste heat without triggering unauthorized cross-meridian utility exports.",
+        "Building on preliminary three-phase power audits at Substation Block 4 [DOI: 10.1978/JAF.15.1.44], this study models chilled-water supply and return hydraulics across the South Fred computing hall and evaluates bilateral municipal export rules."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Under post-Accords municipal utility schedules, cooled municipal water piped across the Zero-Width Fred Meridian was taxed as an agricultural/industrial export commodity, whereas uncooled domestic return condensate fell under an older storm-sewer reciprocity exemption.",
+        "Because the CCFR's University affiliation and payroll vouchers remained anchored in North Fred, provincial auditors questioned whether South Fred cooling loops constituted an intra-university service or a commercial cross-border energy transfer."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Ultrasonic flow meters and platinum RTD thermistors logged supply temperature (T_sup), return temperature (T_ret), and mass flow rate (m_dot) at fifteen-minute intervals across two compute wings for twelve months (1994–1995).",
+        "Calorimetric enthalpy balances ΔH = m_dot · c_p · (T_ret − T_sup) were matched against monthly South Fred Infrastructure Authority tariff statements."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Operating at 7.2 °C supply and 14.8 °C return, the computing floor rejected 1.84 MW of steady thermal load. Because return risers passed 120 meters south of the Meridian before discharging into the municipal loop, 94.3% of enthalpy transfer remained wholly inside South Fred jurisdiction.",
+        "Only 5.7%—attributable to condenser bleed loops servicing administrative terminal trunks routed back to North Fred—crossed the datum line, triggering recurring inter-provincial tariff correspondence."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "These measurements clarify the long-running administrative ambiguity surrounding CCFR's location: physically, power consumption, cooling pipes, and compute racks reside in South Fred, whereas institutional governance and faculty offices remain in North Fred. Proposals to relocate administrative offices into South Fred recur whenever utility disputes spike, precisely because unified domicile would eliminate cross-datum bleed allocation.",
+        "Thermal telemetry confirms that closed-loop dry coolers offer the only engineering path capable of decoupling compute growth from inter-provincial utility tariffs."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Substation Block 4 return hydraulics validate South Fred physical siting for CCFR hardware while quantifying the exact cross-meridian condenser bleed driving administrative relocation debates."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Annual Substation Block 4 Computing Loop Thermal & Jurisdictional Balance (1994–1995)",
+      "headers": [
+        "Loop Segment",
+        "T_sup / T_ret (°C)",
+        "Mean Load (MW)",
+        "Jurisdictional Share (%)"
+      ],
+      "rows": [
+        [
+          "South Fred Main Vector Chiller",
+          "7.2 / 14.8",
+          "1.735",
+          "94.3% (Wholly South Fred)"
+        ],
+        [
+          "Administrative Trunk Terminal Loop",
+          "8.1 / 12.6",
+          "0.105",
+          "5.7% (Cross-Meridian Bleed)"
+        ],
+        [
+          "Combined Substation Block 4 Total",
+          "7.3 / 14.7",
+          "1.840",
+          "100.0%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (1992). Substation Block 4 Three-Phase Power Allocation and Chilled-Water Return Audits (1992 Registry Analysis). Journal of Applied Fredology, 15(1), 44–69. DOI: 10.1978/JAF.15.1.44"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    },
+    {
+      "slug": "South_Fred",
+      "title": "South Fred"
+    },
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1995",
+    "call_number": "QA402.F74 J68 Vol. 18 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

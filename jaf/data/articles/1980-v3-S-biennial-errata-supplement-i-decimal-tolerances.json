@@ -1,0 +1,132 @@
+{
+  "slug": "1980-v3-S-biennial-errata-supplement-i-decimal-tolerances",
+  "title": "Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 1980,
+  "month": "December",
+  "publication_date": "1980-12-15",
+  "volume": 3,
+  "issue": "S",
+  "pages": "S1–S18",
+  "start_page": 1,
+  "doi": "10.1978/JAF.3.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Standardizes four-decimal truncation across Vol. 1–2 Φ_F calibration tables.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Decimal Tolerances",
+    "Φ_F Calibration",
+    "Editorial Policy"
+  ],
+  "editorial_note": "Inaugural even-year Biennial Errata Supplement establishing four-decimal Φ_F reporting tolerances across all subsequent Journal of Applied Fredology volumes.",
+  "sections": [
+    {
+      "heading": "Mandate of the Biennial Errata Series",
+      "paragraphs": [
+        "Pursuant to the editorial governance framework established in Volume 1, Number 1 (1978) [DOI: 10.1978/JAF.1.1.1], the Editorial Board initiates the Biennial Errata Supplement series with this consolidated collation of typographical, computational, and rounding adjustments affecting Volumes 1 and 2 (1978–1979).",
+        "Following the standardization of The Fred Constant at Φ_F = 1.0000 [DOI: 10.1978/JAF.2.1.1], several laboratories submitted communications noting inconsistency between six-decimal intermediate calculator printouts and four-decimal summary tables."
+      ]
+    },
+    {
+      "heading": "Typographical and Tabular Corrections (Vol. 1–2)",
+      "paragraphs": [
+        "Comprehensive proofreading against archival galley proofs and Vault C magnetic telemetry audits [DOI: 10.1978/JAF.2.2.80] identified fourteen minor printing discrepancies across eight papers published in 1978–1979. Twelve involved transposed coordinate subscripts in appendix tables; two reflected inconsistent truncation vs. round-half-to-even rules.",
+        "None of the corrections alters any primary convergence determination: corrected series continue to converge cleanly toward Φ_F = 1.0000 within stated instrument error bounds."
+      ]
+    },
+    {
+      "heading": "Standardized Four-Decimal Truncation Rule",
+      "paragraphs": [
+        "Effective with Volume 4 (1981), all published Φ_F tables shall report primary estimates to four decimal places under IEEE-consistent unbiased round-half-to-even arithmetic, while preserving unrounded eight-digit intermediates in bound archival deposits submitted to the Fred Monograph Archives.",
+        "Where intermediate calculator truncation produces an apparent ±0.0001 discrepancy between summary rows and grand totals, footnotes must explicitly state the unrounded grand sum."
+      ]
+    },
+    {
+      "heading": "Cross-Observatory Synchronization Adjustments",
+      "paragraphs": [
+        "Timing comparisons between Fred Proper, Geneva, and Uppsala strip-chart recorders revealed a systematic 0.04-second phase lag in pre-1979 synchronized time-stamps caused by relay bounce rather than physical drift. Updated synchronization offsets are tabulated in Table 1 for retroactive normalization."
+      ]
+    },
+    {
+      "heading": "Submission Procedure for Author Corrigenda",
+      "paragraphs": [
+        "Authors discovering post-publication tabular anomalies in peer-reviewed JAF articles are instructed to file a notarized Erratum Dossier with the Managing Editor prior to October 1 of each even-numbered year for inclusion in the next Biennial Errata Supplement.",
+        "Matters involving methodological validity rather than clerical precision remain governed separately under formal Editorial Review rather than Supplement collation."
+      ]
+    },
+    {
+      "heading": "Editorial Certification",
+      "paragraphs": [
+        "The Editorial Board certifies that all corrected tables in this Supplement have been verified independently by two statistical referees and deposited alongside the master print run of Volume 3."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Summary Schedule of Vol. 1–2 Collation Adjustments (1978–1979)",
+      "headers": [
+        "Target Record",
+        "Location",
+        "Printed Value",
+        "Corrected Canonical Value"
+      ],
+      "rows": [
+        [
+          "10.1978/JAF.1.1.95",
+          "Table 2, Row 4",
+          "0.9997",
+          "0.9998 (round-half-to-even)"
+        ],
+        [
+          "10.1978/JAF.2.1.1",
+          "Appendix B, Col. 3",
+          "1.00001",
+          "1.0000 (4-decimal display rule)"
+        ],
+        [
+          "10.1978/JAF.2.2.80",
+          "Reel 74-09-C Log",
+          "lag 0.00s",
+          "lag +0.04s relay offset applied"
+        ],
+        [
+          "10.1978/JAF.2.3.145",
+          "Eq. (4) footnote",
+          "κ = 0.012",
+          "κ = 0.0120 (dimensionless ratio)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    },
+    {
+      "slug": "The_Fred_Constant",
+      "title": "The Fred Constant"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
+    "call_number": "QA402.F74 J68 Vol. 3 No. S",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

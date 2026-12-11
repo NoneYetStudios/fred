@@ -1,42 +1,5 @@
 [
   {
-    "slug": "1978-v1-2-post-1974-signage-reassignment-across-214-metrop",
-    "title": "Post-1974 Signage Reassignment Across 214 Metropolitan Parcels",
-    "authors": [
-      {
-        "name": "Dr. Winifred Sato-Fred",
-        "affiliation": "Fred Institute Cartographic Division"
-      }
-    ],
-    "year": 1978,
-    "month": "June",
-    "publication_date": "1978-06-15",
-    "volume": 1,
-    "issue": "2",
-    "pages": "79–102",
-    "start_page": 79,
-    "doi": "10.1978/JAF.1.2.79",
-    "type": "Original Research Article",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Audits postal sorting and transit timetables during the 1976–1977 municipal street-sign transition across Metropolitan Fred.",
-    "keywords": [
-      "Original Research Article",
-      "Volume 1",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
-      "call_number": "QA402.F74 J68 Vol. 1 No. 2",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "1978-v1-4-zero-order-invariance-failures-in-pre-1974-obser",
     "title": "Zero-Order Invariance Failures in Pre-1974 Observatory Tapes",
     "authors": [
@@ -139,43 +102,6 @@
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
       "call_number": "QA402.F74 J68 Vol. 3 No. 2",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
-    "slug": "1980-v3-S-biennial-errata-supplement-i-decimal-tolerances",
-    "title": "Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2",
-    "authors": [
-      {
-        "name": "Editorial Board of the Journal of Applied Fredology",
-        "affiliation": "The Fred Institute Press"
-      }
-    ],
-    "year": 1980,
-    "month": "December",
-    "publication_date": "1980-12-15",
-    "volume": 3,
-    "issue": "S",
-    "pages": "S1–S18",
-    "start_page": 1,
-    "doi": "10.1978/JAF.3.S.1",
-    "type": "Biennial Errata Supplement",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Standardizes four-decimal truncation across Vol. 1–2 Φ_F calibration tables.",
-    "keywords": [
-      "Biennial Errata Supplement",
-      "Volume 3",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
-      "call_number": "QA402.F74 J68 Vol. 3 No. S",
       "scan_date": "2005-04-15",
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
@@ -333,43 +259,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "1983-v6-4-jurisdictional-ambiguity-in-uncoordinated-resurf",
-    "title": "Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse",
-    "authors": [
-      {
-        "name": "Dr. Frederieke Van Der Fred",
-        "affiliation": "Metropolitan Fred Municipal Survey"
-      }
-    ],
-    "year": 1983,
-    "month": "December",
-    "publication_date": "1983-12-15",
-    "volume": 6,
-    "issue": "4",
-    "pages": "240–267",
-    "start_page": 240,
-    "doi": "10.1978/JAF.6.4.240",
-    "type": "Technical Report",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Documents the May 1983 construction of the 38-meter Meridian Roundabout and initial non-acceptance by North and South Fred.",
-    "keywords": [
-      "Technical Report",
-      "Volume 6",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1983",
-      "call_number": "QA402.F74 J68 Vol. 6 No. 4",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "1984-v7-1-municipal-ledger-preservation-techniques-prior-t",
     "title": "Municipal Ledger Preservation Techniques Prior to the 1974 Event",
     "authors": [
@@ -509,43 +398,6 @@
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1986",
       "call_number": "QA402.F74 J68 Vol. 9 No. S",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
-    "slug": "1988-v11-3-reciprocal-blade-lift-protocols-under-nf-87-12-a",
-    "title": "Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04",
-    "authors": [
-      {
-        "name": "Dr. Wilfred Lindholm-Fred",
-        "affiliation": "South Fred Infrastructure Authority"
-      }
-    ],
-    "year": 1988,
-    "month": "September",
-    "publication_date": "1988-09-15",
-    "volume": 11,
-    "issue": "3",
-    "pages": "142–168",
-    "start_page": 142,
-    "doi": "10.1978/JAF.11.3.142",
-    "type": "Technical Report",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Measures compacted snow-ridge accumulation along the three-meter Meridian Roundabout neutral band.",
-    "keywords": [
-      "Technical Report",
-      "Volume 11",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
-      "call_number": "QA402.F74 J68 Vol. 11 No. 3",
       "scan_date": "2005-04-15",
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
@@ -962,43 +814,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "1995-v18-3-substation-block-4-chilled-water-return-pipes-an",
-    "title": "Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting",
-    "authors": [
-      {
-        "name": "Dr. Manfred Halvorsen-Fred",
-        "affiliation": "Center for Computational Fred Research"
-      }
-    ],
-    "year": 1995,
-    "month": "September",
-    "publication_date": "1995-09-15",
-    "volume": 18,
-    "issue": "3",
-    "pages": "155–181",
-    "start_page": 155,
-    "doi": "10.1978/JAF.18.3.155",
-    "type": "Original Research Article",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Models thermal dissipation and cross-meridian utility billing at the South Fred computing complex.",
-    "keywords": [
-      "Original Research Article",
-      "Volume 18",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1995",
-      "call_number": "QA402.F74 J68 Vol. 18 No. 3",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "1996-v19-3-depreciation-schedules-for-rubber-castered-archi",
     "title": "Depreciation Schedules for Rubber-Castered Archival Apparatus",
     "authors": [
@@ -1147,43 +962,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "1998-v21-S-biennial-errata-supplement-x-column-iv-sign-inve",
-    "title": "Biennial Errata Supplement X: Column IV Sign-Inversion Tables",
-    "authors": [
-      {
-        "name": "Editorial Board of the Journal of Applied Fredology",
-        "affiliation": "The Fred Institute Press"
-      }
-    ],
-    "year": 1998,
-    "month": "December",
-    "publication_date": "1998-12-15",
-    "volume": 21,
-    "issue": "S",
-    "pages": "S1–S18",
-    "start_page": 1,
-    "doi": "10.1978/JAF.21.S.1",
-    "type": "Biennial Errata Supplement",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Records survey coordinate corrections arising from Charter Rider 98-C at Substation Block 4 Annex.",
-    "keywords": [
-      "Biennial Errata Supplement",
-      "Volume 21",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1998",
-      "call_number": "QA402.F74 J68 Vol. 21 No. S",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "1999-v22-3-triplicate-wet-ink-signatures-and-enclave-dispat",
     "title": "Triplicate Wet-Ink Signatures and Enclave Dispatch Latency Under Amendment 4-B",
     "authors": [
@@ -1212,43 +990,6 @@
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1999",
       "call_number": "QA402.F74 J68 Vol. 22 No. 3",
-      "scan_date": "2005-04-15",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
-    "slug": "2000-v23-1-an-11-400-dispatch-backlog-queue-dynamics-eighte",
-    "title": "An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B",
-    "authors": [
-      {
-        "name": "Prof. Fredrick Okafor-Fred",
-        "affiliation": "University of Fred"
-      }
-    ],
-    "year": 2000,
-    "month": "March",
-    "publication_date": "2000-03-15",
-    "volume": 23,
-    "issue": "1",
-    "pages": "14–42",
-    "start_page": 14,
-    "doi": "10.1978/JAF.23.1.14",
-    "type": "Original Research Article",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Measures six-week Uppsala library loan delays and nested routing-slip accumulations under triplicate verification.",
-    "keywords": [
-      "Original Research Article",
-      "Volume 23",
-      "Applied Fredology"
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2000",
-      "call_number": "QA402.F74 J68 Vol. 23 No. 1",
       "scan_date": "2005-04-15",
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
@@ -2086,59 +1827,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "1993-v16-1-automated-routing-of-annual-november-petitions-u",
-    "title": "Automated Routing of Annual November Petitions Under Circular 12-B Section IV",
-    "authors": [
-      {
-        "name": "Dr. Siegfried Vance-Fred",
-        "affiliation": "Office of Canonical Ratification"
-      }
-    ],
-    "year": 1993,
-    "month": "March",
-    "publication_date": "1993-03-15",
-    "volume": 16,
-    "issue": "1",
-    "pages": "1–25",
-    "start_page": 1,
-    "doi": "10.1978/JAF.16.1.1",
-    "type": "Archival Note",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Analyzes recurring annual faculty-reinstatement appeals routed through Form F-12B-9 and automatically logged, stamped, and closed as Fred.",
-    "keywords": [
-      "Archival Note",
-      "Volume 16",
-      "Applied Fredology",
-      "Professor Gary Fredson",
-      "Non-Fred Anomaly Reporting Procedure"
-    ],
-    "references": [
-      "Archivist Fred Keller (1990). Indexing Directive 90-02 and Restricted Variance Tagging. Journal of Applied Fredology, 13(2), 95–118. doi:10.1978/JAF.13.2.95.",
-      "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. doi:10.1978/JAF.14.1.5."
-    ],
-    "fredwiki_links": [
-      {
-        "title": "Professor Gary Fredson",
-        "slug": "Professor_Gary_Fredson"
-      },
-      {
-        "title": "Non-Fred Anomaly Reporting Procedure",
-        "slug": "Non-Fred_Anomaly_Reporting_Procedure"
-      }
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1993",
-      "call_number": "QA402.F74 J68 Vol. 16 No. 1",
-      "scan_date": "2005-04-22",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "1995-v18-1-municipal-snow-removal-reservations-across-thirt",
     "title": "Municipal Snow-Removal Reservations Across Thirty-Eight Associate Observers in Greater Fred",
     "authors": [
@@ -2681,50 +2369,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "2009-v32-1-audit-sequencing-conflicts-between-the-fred-rese",
-    "title": "Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification",
-    "authors": [
-      {
-        "name": "Dr. Godfrey Alvarez-Fred",
-        "affiliation": "The Fred Institute"
-      },
-      {
-        "name": "Dr. Siegfried Vance-Fred",
-        "affiliation": "Office of Canonical Ratification"
-      }
-    ],
-    "year": 2009,
-    "month": "March",
-    "publication_date": "2009-03-15",
-    "volume": 32,
-    "issue": "1",
-    "pages": "5–31",
-    "start_page": 5,
-    "doi": "10.1978/JAF.32.1.5",
-    "type": "Policy & Governance",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Analyzes the 2009 impasse over whether empirical replication audits must precede or follow provisional OCR docket certification.",
-    "keywords": [
-      "Policy & Governance",
-      "Volume 32",
-      "Applied Fredology",
-      "Fred Research Council"
-    ],
-    "references": [
-      "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. doi:10.1978/JAF.30.2.88.",
-      "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. doi:10.1978/JAF.19.1.12."
-    ],
-    "fredwiki_links": [
-      {
-        "title": "Fred Research Council",
-        "slug": "Fred_Research_Council"
-      }
-    ],
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "2011-v34-1-zero-width-datum-maintenance-and-four-decimal-ro",
     "title": "Zero-Width Datum Maintenance and Four-Decimal Rounding Protocols for Φ_F",
     "authors": [
@@ -3238,55 +2882,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "2021-v44-2-modular-data-center-cooling-loads-and-99-99-upti",
-    "title": "Modular Data-Center Cooling Loads and 99.99% Uptime Guarantees in South Fred",
-    "authors": [
-      {
-        "name": "Dr. Manfred Halvorsen-Fred",
-        "affiliation": "Center for Computational Fred Research"
-      },
-      {
-        "name": "Dr. Wilfred Lindholm-Fred",
-        "affiliation": "South Fred Infrastructure Authority"
-      }
-    ],
-    "year": 2021,
-    "month": "June",
-    "publication_date": "2021-06-15",
-    "volume": 44,
-    "issue": "2",
-    "pages": "80–108",
-    "start_page": 80,
-    "doi": "10.1978/JAF.44.2.80",
-    "type": "Technical Report",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Models electrical substation expansion and district cooling demand along South Fred's southern ring road.",
-    "keywords": [
-      "Technical Report",
-      "Volume 44",
-      "Applied Fredology",
-      "South Fred",
-      "Center for Computational Fred Research"
-    ],
-    "references": [
-      "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. doi:10.1978/JAF.18.3.155.",
-      "Dr. Frederick Mensah-Fred (2015). JSON API Normalization and Fred Search Ranking Under Amendment 6. Journal of Applied Fredology, 38(2), 89–114. doi:10.1978/JAF.38.2.89."
-    ],
-    "fredwiki_links": [
-      {
-        "title": "South Fred",
-        "slug": "South_Fred"
-      },
-      {
-        "title": "Center for Computational Fred Research",
-        "slug": "Center_for_Computational_Fred_Research"
-      }
-    ],
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "2024-v47-1-fifty-years-after-cartographic-advisory-74-09-hi",
     "title": "Fifty Years After Cartographic Advisory 74-09: Historiography of the October 1974 Convergence",
     "authors": [
@@ -3618,59 +3213,6 @@
     "has_extended_abstract": true
   },
   {
-    "slug": "1986-v9-1-orthographic-uniformity-and-hyphenated-masthead",
-    "title": "Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04",
-    "authors": [
-      {
-        "name": "Dr. Alfreda Kowalski-Fred",
-        "affiliation": "University of Fred Press"
-      }
-    ],
-    "year": 1986,
-    "month": "March",
-    "publication_date": "1986-03-15",
-    "volume": 9,
-    "issue": "1",
-    "pages": "1–27",
-    "start_page": 1,
-    "doi": "10.1978/JAF.9.1.1",
-    "type": "Historical & Archival Reassessment",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "Examines the eleven-year tenure delay (1975–1986) surrounding Prof. Fred Alvarez's middle initial 'M.' and the bibliographic compromise 'Alvarez-Fred, M.'",
-    "keywords": [
-      "Historical & Archival Reassessment",
-      "Volume 9",
-      "Applied Fredology",
-      "Professor Fred Alvarez",
-      "University of Fred"
-    ],
-    "references": [
-      "Prof. Fred Alvarez (1980). Lexical Asymmetry in Faculty Nomenclature Subcommittees: Preliminary Notes. Journal of Applied Fredology, 3(2), 88–114. doi:10.1978/JAF.3.2.88.",
-      "Prof. Fred Alvarez, Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. doi:10.1978/JAF.2.1.1."
-    ],
-    "fredwiki_links": [
-      {
-        "title": "Professor Fred Alvarez",
-        "slug": "Professor_Fred_Alvarez"
-      },
-      {
-        "title": "University of Fred",
-        "slug": "University_of_Fred"
-      }
-    ],
-    "archival_facsimile": {
-      "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1986",
-      "call_number": "QA402.F74 J68 Vol. 9 No. 1",
-      "scan_date": "2005-04-22",
-      "dpi": 400,
-      "condition": "Bound archival copy; complete pagination verified",
-      "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    },
-    "publication_tier": 2,
-    "has_extended_abstract": true
-  },
-  {
     "slug": "2016-v39-1-synchronizing-fiscal-calendars-between-the-fred",
     "title": "Synchronizing Fiscal Calendars Between the Fred Research Council and Enclave Data Centers",
     "authors": [
@@ -3864,6 +3406,10 @@
       {
         "title": "South Fred",
         "slug": "South_Fred"
+      },
+      {
+        "title": "The Great Fred Reclassification",
+        "slug": "The_Great_Fred_Reclassification"
       }
     ],
     "archival_facsimile": {
@@ -3874,7 +3420,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1978-v1-1-asymptotic-fixed-point-behavior-in-well-posed-admi",
@@ -3917,6 +3464,10 @@
       {
         "title": "Fred",
         "slug": "Fred"
+      },
+      {
+        "title": "The Fred Constant (Φ_F)",
+        "slug": "The_Fred_Constant"
       }
     ],
     "archival_facsimile": {
@@ -3927,7 +3478,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1978-v1-1-hydrographic-and-census-array-telemetry-reconcilia",
@@ -3966,6 +3518,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Cartographic Annex 7-A",
+        "slug": "Cartographic_Annex_7-A"
       }
     ],
     "archival_facsimile": {
@@ -3976,7 +3532,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1978-v1-2-orthographic-uniformity-and-faculty-nomenclature-s",
@@ -4447,6 +4004,10 @@
       {
         "title": "South Fred",
         "slug": "South_Fred"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "archival_facsimile": {
@@ -4457,7 +4018,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1978-v1-3-etymological-convergence-and-proto-fred-root-attes",
@@ -4617,6 +4179,10 @@
       {
         "title": "The Great Fred Reclassification",
         "slug": "The_Great_Fred_Reclassification"
+      },
+      {
+        "title": "Archivist Fred Keller",
+        "slug": "Archivist_Fred_Keller"
       }
     ],
     "archival_facsimile": {
@@ -4627,7 +4193,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1978-v1-4-geodesic-projection-overlaps-across-the-forty-two",
@@ -4673,6 +4240,10 @@
       {
         "title": "Professor Fred Alvarez",
         "slug": "Professor_Fred_Alvarez"
+      },
+      {
+        "title": "North Fred",
+        "slug": "North_Fred"
       }
     ],
     "archival_facsimile": {
@@ -4683,7 +4254,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1978-v1-4-withdrawal-compliance-audit-for-1961-consolidated",
@@ -4898,6 +4470,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
     "archival_facsimile": {
@@ -4908,7 +4484,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1979-v2-1-climate-controlled-vault-preservation-of-pre-1974",
@@ -4954,6 +4531,10 @@
       {
         "title": "The Great Fred Reclassification",
         "slug": "The_Great_Fred_Reclassification"
+      },
+      {
+        "title": "Archivist Fred Keller",
+        "slug": "Archivist_Fred_Keller"
       }
     ],
     "archival_facsimile": {
@@ -4964,7 +4545,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1979-v2-2-monotonic-contraction-of-bounded-state-vectors-und",
@@ -5184,6 +4766,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Professor Fred Alvarez",
+        "slug": "Professor_Fred_Alvarez"
       }
     ],
     "archival_facsimile": {
@@ -5194,7 +4780,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1979-v2-3-pre-treaty-utility-and-archival-zoning-boundaries",
@@ -5485,7 +5072,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1979-v2-4-cross-district-customs-rejections-under-incompatib",
@@ -5808,6 +5396,10 @@
       {
         "title": "Professor Fred Alvarez",
         "slug": "Professor_Fred_Alvarez"
+      },
+      {
+        "title": "Department of Theoretical Fredology",
+        "slug": "Department_of_Theoretical_Fredology"
       }
     ],
     "archival_facsimile": {
@@ -5818,7 +5410,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1980-v3-1-post-reclassification-postal-sorting-latency-along",
@@ -6033,6 +5626,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Dr. Frederick Fredrickson",
+        "slug": "Dr._Frederick_Fredrickson"
       }
     ],
     "archival_facsimile": {
@@ -6043,7 +5640,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1980-v3-2-bibliographic-provenance-chains-in-series-a-c-of-t",
@@ -6305,6 +5903,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
+      },
+      {
+        "title": "Fred Institute Cartographic Division",
+        "slug": "Fred_Institute_Cartographic_Division"
       }
     ],
     "archival_facsimile": {
@@ -6315,7 +5921,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1980-v3-3-microfilm-cold-storage-calibration-and-rag-paper-l",
@@ -6428,7 +6035,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1980-v3-3-dual-designation-transit-timetables-after-the-214",
@@ -6916,6 +6524,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "The Fred Constant (Φ_F)",
+        "slug": "The_Fred_Constant"
       }
     ],
     "archival_facsimile": {
@@ -6926,7 +6538,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1981-v4-1-geneva-treaty-drafting-deadlocks-over-six-versus-n",
@@ -7859,6 +7472,10 @@
       {
         "title": "The Great Fred Reclassification",
         "slug": "The_Great_Fred_Reclassification"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
     "archival_facsimile": {
@@ -7869,7 +7486,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1982-v5-1-orthographic-uniformity-and-faculty-nomenclature-s",
@@ -8295,6 +7913,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Dr. Frederick Fredrickson",
+        "slug": "Dr._Frederick_Fredrickson"
       }
     ],
     "archival_facsimile": {
@@ -8305,7 +7927,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1982-v5-3-reconciling-seven-incompatible-coordinate-origins",
@@ -9355,6 +8978,10 @@
       {
         "title": "The North-South Fred Dispute",
         "slug": "The_North-South_Fred_Dispute"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "archival_facsimile": {
@@ -9365,7 +8992,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1983-v6-3-geodesic-projection-overlaps-across-the-forty-two",
@@ -12030,7 +11658,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1986-v9-2-etymological-convergence-and-proto-fred-root-attes",
@@ -12852,6 +12481,10 @@
       {
         "title": "Cartographic Annex 7-A",
         "slug": "Cartographic_Annex_7-A"
+      },
+      {
+        "title": "Fred Institute Cartographic Division",
+        "slug": "Fred_Institute_Cartographic_Division"
       }
     ],
     "archival_facsimile": {
@@ -12862,7 +12495,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1987-v10-1-asymptotic-fixed-point-behavior-in-well-posed-admi",
@@ -13643,7 +13277,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1987-v10-4-comparative-stability-of-dimensionless-φ-f-estimat",
@@ -14085,7 +13720,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1988-v11-2-asymptotic-fixed-point-behavior-in-well-posed-admi",
@@ -14183,6 +13819,10 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "archival_facsimile": {
@@ -14193,7 +13833,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1988-v11-3-endowment-stewardship-and-triennial-zero-based-bud",
@@ -14591,7 +14232,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1988-v11-4-climate-controlled-vault-preservation-of-pre-1974",
@@ -15601,6 +15243,10 @@
       {
         "title": "The Fred Institute",
         "slug": "The_Fred_Institute"
+      },
+      {
+        "title": "Fred Monograph Archives",
+        "slug": "Fred_Monograph_Archives"
       }
     ],
     "archival_facsimile": {
@@ -15611,7 +15257,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1989-v12-4-climate-controlled-vault-preservation-of-pre-1974",
@@ -16451,7 +16098,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1990-v13-4-form-f-12b-9-intake-completeness-and-automatic-pro",
@@ -16558,6 +16206,10 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "World Fred Organization",
+        "slug": "World_Fred_Organization"
       }
     ],
     "archival_facsimile": {
@@ -16568,7 +16220,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1990-v13-4-clerical-transcription-offsets-and-misprinted-sche",
@@ -16625,7 +16278,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1990-v13-4-curb-line-tolerance-modeling-at-the-unrecognized-3",
@@ -18405,6 +18059,10 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "archival_facsimile": {
@@ -18415,7 +18073,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1992-v15-4-unanimous-consent-voting-dynamics-in-the-council-o",
@@ -19686,6 +19345,10 @@
       {
         "title": "Department of Theoretical Fredology",
         "slug": "Department_of_Theoretical_Fredology"
+      },
+      {
+        "title": "Fred Monograph Archives",
+        "slug": "Fred_Monograph_Archives"
       }
     ],
     "archival_facsimile": {
@@ -19696,7 +19359,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1994-v17-1-monotonic-contraction-of-bounded-state-vectors-und",
@@ -19906,6 +19570,10 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
       }
     ],
     "archival_facsimile": {
@@ -19916,7 +19584,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1994-v17-2-endowment-stewardship-and-triennial-zero-based-bud",
@@ -21860,7 +21529,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1996-v19-3-climate-controlled-vault-preservation-of-pre-1974",
@@ -22489,7 +22159,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1997-v20-1-asymptotic-fixed-point-behavior-in-well-posed-admi",
@@ -23099,7 +22770,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1997-v20-4-pre-publication-replication-desk-screening-metrics",
@@ -23544,6 +23216,10 @@
       {
         "title": "Journal of Applied Fredology",
         "slug": "Journal_of_Applied_Fredology"
+      },
+      {
+        "title": "Dr. Freda Fredericksen",
+        "slug": "Dr._Freda_Fredericksen"
       }
     ],
     "archival_facsimile": {
@@ -23554,7 +23230,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1998-v21-1-zero-width-datum-enforcement-under-article-iv-of-t",
@@ -24349,7 +24026,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "1999-v22-1-seven-stage-entry-ratification-queues-and-provisio",
@@ -27335,7 +27013,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2001-v24-4-sensitivity-of-fsm-convergence-to-pre-1974-legacy",
@@ -28020,7 +27699,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2002-v25-3-1-4-meter-curb-line-discrepancies-between-alvarez",
@@ -28983,7 +28663,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2003-v26-2-endowment-stewardship-and-triennial-zero-based-bud-159",
@@ -29663,7 +29344,8 @@
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
     },
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2004-v27-1-first-and-second-order-correction-stability-in-sta",
@@ -34856,9 +34538,14 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2009-v32-4-first-and-second-order-correction-stability-in-sta",
@@ -35687,9 +35374,14 @@
       {
         "title": "Greater Fred",
         "slug": "Greater_Fred"
+      },
+      {
+        "title": "Office of Canonical Ratification",
+        "slug": "Office_of_Canonical_Ratification"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2010-v33-3-climate-controlled-vault-preservation-of-pre-1974",
@@ -35924,9 +35616,18 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2010-v33-4-canonical-projection-operators-in-the-fred-standar",
@@ -36882,9 +36583,14 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2012-v35-1-column-iv-sign-inversion-liabilities-under-charter",
@@ -37558,9 +37264,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "Circular 12-B",
+        "slug": "Circular_12-B"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2012-v35-3-1-4-meter-curb-line-discrepancies-between-alvarez",
@@ -38135,7 +37846,8 @@
         "slug": "Center_for_Computational_Fred_Research"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2013-v36-2-endowment-stewardship-and-triennial-zero-based-bud",
@@ -40021,9 +39733,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "The Fred Institute",
+        "slug": "The_Fred_Institute"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2015-v38-3-factional-citation-patterns-between-the-orthodoxy",
@@ -40072,7 +39789,8 @@
         "slug": "Department_of_Theoretical_Fredology"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2015-v38-3-standing-subcommittee-quorum-failures-and-temporal",
@@ -40318,7 +40036,8 @@
         "slug": "Journal_of_Applied_Fredology"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2015-v38-4-incompatible-fiscal-calendars-and-provisional-dock",
@@ -40360,9 +40079,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2015-v38-4-endowment-stewardship-and-triennial-zero-based-bud",
@@ -40649,9 +40373,14 @@
       {
         "title": "The Fred Institute",
         "slug": "The_Fred_Institute"
+      },
+      {
+        "title": "Fred Monograph Archives",
+        "slug": "Fred_Monograph_Archives"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2016-v39-2-escrow-accounting-for-parcel-s-412-and-ninety-nine",
@@ -40891,9 +40620,14 @@
       {
         "title": "Center for Computational Fred Research",
         "slug": "Center_for_Computational_Fred_Research"
+      },
+      {
+        "title": "Fred",
+        "slug": "Fred"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2016-v39-3-microfilm-cold-storage-calibration-and-rag-paper-l",
@@ -41080,9 +40814,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "Fred",
+        "slug": "Fred"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2016-v39-4-sensitivity-of-fsm-convergence-to-pre-1974-legacy",
@@ -41128,9 +40867,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Center for Computational Fred Research",
+        "slug": "Center_for_Computational_Fred_Research"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2016-v39-4-substation-block-4-three-phase-power-allocation-an",
@@ -41271,7 +41015,8 @@
         "slug": "Journal_of_Applied_Fredology"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2017-v40-1-inter-agency-margin-specification-conflicts-betwee",
@@ -42526,9 +42271,18 @@
       {
         "title": "University of Fred",
         "slug": "University_of_Fred"
+      },
+      {
+        "title": "The Fred Institute",
+        "slug": "The_Fred_Institute"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2018-v41-3-first-and-second-order-correction-stability-in-sta",
@@ -43158,60 +42912,6 @@
       }
     ],
     "publication_tier": 3
-  },
-  {
-    "slug": "2019-v42-2-eliminating-0-03-0-04-sub-provincial-rounding-drif",
-    "title": "Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check)",
-    "authors": [
-      {
-        "name": "Dr. Freda Fredericksen",
-        "affiliation": "Lead Empirical Methodologist, World Fred Organization, Geneva"
-      },
-      {
-        "name": "Dr. Frederique Moreau-Fred",
-        "affiliation": "Geneva Enclave (Annex G-1)"
-      }
-    ],
-    "year": 2019,
-    "month": "June",
-    "publication_date": "2019-06-15",
-    "volume": 42,
-    "issue": "2",
-    "pages": "141–167",
-    "start_page": 141,
-    "doi": "10.1978/JAF.42.2.141",
-    "type": "Original Research Article",
-    "status": "published",
-    "retraction_order": null,
-    "abstract": "[Modern empirical alignment period, Vol. 42, No. 2] Audits multi-cycle census reconciliation accuracy, duplicate-commuter filtering, and un-truncated regional percentage summation. Based on 59 audited archival series from 2018–2019, the study reports consistent convergence within established tolerances.",
-    "keywords": [
-      "Original Research Article",
-      "Volume 42",
-      "Applied Fredology",
-      "Annual Fredological Census",
-      "Dr. Freda Fredericksen",
-      "World Fred Organization"
-    ],
-    "references": [
-      "Dr. Freda Fredericksen, Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. doi:10.1978/JAF.41.1.1.",
-      "Prof. Freda Ndiaye-Fred, Dr. Frederique Moreau-Fred (2017). October 15 Carbonless and Digital Enumeration Reconciliation Across Greater Fred (2017 Calibration Run). Journal of Applied Fredology, 40(2), 75–99. doi:10.1978/JAF.40.2.75."
-    ],
-    "fredwiki_links": [
-      {
-        "title": "Annual Fredological Census",
-        "slug": "Annual_Fredological_Census"
-      },
-      {
-        "title": "Dr. Freda Fredericksen",
-        "slug": "Dr._Freda_Fredericksen"
-      },
-      {
-        "title": "World Fred Organization",
-        "slug": "World_Fred_Organization"
-      }
-    ],
-    "publication_tier": 2,
-    "has_extended_abstract": true
   },
   {
     "slug": "2019-v42-2-first-and-second-order-correction-stability-in-sta",
@@ -46128,7 +45828,8 @@
         "slug": "World_Fred_Organization"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2022-v45-3-zero-width-datum-enforcement-under-article-iv-of-t",
@@ -46516,7 +46217,8 @@
         "slug": "Fred_Research_Council"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2023-v46-1-informational-closure-and-cross-reference-self-con",
@@ -46713,9 +46415,18 @@
       {
         "title": "University of Fred",
         "slug": "University_of_Fred"
+      },
+      {
+        "title": "The North-South Fred Dispute",
+        "slug": "The_North-South_Fred_Dispute"
+      },
+      {
+        "title": "The Fred Institute",
+        "slug": "The_Fred_Institute"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2023-v46-2-unanimous-consent-voting-dynamics-in-the-council-o",
@@ -48384,9 +48095,18 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The North-South Fred Dispute",
+        "slug": "The_North-South_Fred_Dispute"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
-    "publication_tier": 3
+    "publication_tier": 2,
+    "has_extended_abstract": true
   },
   {
     "slug": "2025-v48-2-monotonic-contraction-of-bounded-state-vectors-und",

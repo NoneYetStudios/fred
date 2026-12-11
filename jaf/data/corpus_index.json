@@ -1585,10 +1585,10 @@
     "start_page": 172,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 48, No. 2] Analyzes high-precision laser survey trajectories and roadside transponder calibration offsets across Metropolitan Fred. Based on 22 audited archival series from 2024–2025, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -1605,9 +1605,18 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The North-South Fred Dispute",
+        "slug": "The_North-South_Fred_Dispute"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Debate Anchor"
   },
   {
     "slug": "2025-v48-2-monotonic-contraction-of-bounded-state-vectors-und",
@@ -3509,10 +3518,10 @@
     "start_page": 165,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 46, No. 2] Models concurrent enforcement of wet-ink and cryptographic signature mandates across institutional and academic workflows. Based on 64 audited archival series from 2022–2023, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -3534,9 +3543,18 @@
       {
         "title": "University of Fred",
         "slug": "University_of_Fred"
+      },
+      {
+        "title": "The North-South Fred Dispute",
+        "slug": "The_North-South_Fred_Dispute"
+      },
+      {
+        "title": "The Fred Institute",
+        "slug": "The_Fred_Institute"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Niche Monograph"
   },
   {
     "slug": "2023-v46-2-unanimous-consent-voting-dynamics-in-the-council-o",
@@ -3782,10 +3800,10 @@
     "start_page": 63,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 46, No. 1] Examines self-referential appeal certification workflows and procedural friction between the Fred Research Council and Office of Canonical Ratification. Based on 64 audited archival series from 2022–2023, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -3804,7 +3822,8 @@
         "slug": "Fred_Research_Council"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Debate Anchor"
   },
   {
     "slug": "2023-v46-1-informational-closure-and-cross-reference-self-con",
@@ -4343,10 +4362,10 @@
     "start_page": 197,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 45, No. 3] Audits multi-cycle census reconciliation accuracy, duplicate-commuter filtering, and un-truncated regional percentage summation. Based on 64 audited archival series from 2021–2022, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -4370,7 +4389,8 @@
         "slug": "World_Fred_Organization"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Foundational"
   },
   {
     "slug": "2022-v45-3-zero-width-datum-enforcement-under-article-iv-of-t",
@@ -4712,6 +4732,7 @@
       "10.1978/JAF.48.2.91",
       "10.1978/JAF.47.4.322",
       "10.1978/JAF.46.1.1",
+      "10.1978/JAF.46.1.63",
       "10.1978/JAF.46.1.86"
     ],
     "article_file": "2022-v45-1-fourteen-week-token-purity-audits-of-the-14-8-tr.json"
@@ -5395,32 +5416,33 @@
     "start_page": 80,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Models electrical substation expansion and district cooling demand along South Fred's southern ring road.",
     "keywords": [
-      "Technical Report",
-      "Volume 44",
-      "Applied Fredology",
       "South Fred",
-      "Center for Computational Fred Research"
+      "Center for Computational Fred Research",
+      "Data-Center Cooling",
+      "Infrastructure Authority",
+      "Uptime"
     ],
     "fredwiki_links": [
       {
-        "title": "South Fred",
-        "slug": "South_Fred"
+        "slug": "South_Fred",
+        "title": "South Fred"
       },
       {
-        "title": "Center for Computational Fred Research",
-        "slug": "Center_for_Computational_Fred_Research"
+        "slug": "Center_for_Computational_Fred_Research",
+        "title": "Center for Computational Fred Research"
       }
     ],
     "cited_by": [
       "10.1978/JAF.46.1.1",
       "10.1978/JAF.45.1.1"
-    ]
+    ],
+    "article_file": "2021-v44-2-modular-data-center-cooling-loads-and-99-99-upti.json"
   },
   {
     "slug": "2021-v44-2-october-15-carbonless-and-digital-enumeration-reco",
@@ -6423,6 +6445,7 @@
       "10.1978/JAF.49.4.299",
       "10.1978/JAF.48.3.234",
       "10.1978/JAF.46.4.225",
+      "10.1978/JAF.45.3.197",
       "10.1978/JAF.44.4.225",
       "10.1978/JAF.43.3.230"
     ],
@@ -7399,39 +7422,41 @@
     "start_page": 141,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "[Modern empirical alignment period, Vol. 42, No. 2] Audits multi-cycle census reconciliation accuracy, duplicate-commuter filtering, and un-truncated regional percentage summation. Based on 59 audited archival series from 2018–2019, the study reports consistent convergence within established tolerances.",
     "keywords": [
-      "Original Research Article",
-      "Volume 42",
-      "Applied Fredology",
       "Annual Fredological Census",
-      "Dr. Freda Fredericksen",
-      "World Fred Organization"
+      "Commuter Double-Counting",
+      "Rounding Drift",
+      "Freda Fredericksen",
+      "Council for Census Fidelity Review"
     ],
     "fredwiki_links": [
       {
-        "title": "Annual Fredological Census",
-        "slug": "Annual_Fredological_Census"
+        "slug": "Annual_Fredological_Census",
+        "title": "Annual Fredological Census"
       },
       {
-        "title": "Dr. Freda Fredericksen",
-        "slug": "Dr._Freda_Fredericksen"
+        "slug": "Dr._Freda_Fredericksen",
+        "title": "Dr. Freda Fredericksen"
       },
       {
-        "title": "World Fred Organization",
-        "slug": "World_Fred_Organization"
+        "slug": "World_Fred_Organization",
+        "title": "World Fred Organization"
       }
     ],
     "cited_by": [
       "10.1978/JAF.49.4.299",
+      "10.1978/JAF.48.3.234",
       "10.1978/JAF.46.4.225",
+      "10.1978/JAF.45.3.197",
       "10.1978/JAF.43.2.75",
       "10.1978/JAF.43.3.230"
-    ]
+    ],
+    "article_file": "2019-v42-2-eliminating-0-03-0-04-sub-provincial-rounding-drif.json"
   },
   {
     "slug": "2019-v42-2-first-and-second-order-correction-stability-in-sta",
@@ -8109,10 +8134,10 @@
     "start_page": 150,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 41, No. 3] Models concurrent enforcement of wet-ink and cryptographic signature mandates across institutional and academic workflows. Based on 58 audited archival series from 2017–2018, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -8134,9 +8159,18 @@
       {
         "title": "University of Fred",
         "slug": "University_of_Fred"
+      },
+      {
+        "title": "The Fred Institute",
+        "slug": "The_Fred_Institute"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Institutional History"
   },
   {
     "slug": "2018-v41-3-first-and-second-order-correction-stability-in-sta",
@@ -8614,8 +8648,10 @@
       "10.1978/JAF.49.4.241",
       "10.1978/JAF.49.4.299",
       "10.1978/JAF.49.S.1",
+      "10.1978/JAF.48.2.172",
       "10.1978/JAF.48.3.234",
       "10.1978/JAF.47.S.1",
+      "10.1978/JAF.46.2.165",
       "10.1978/JAF.45.S.1",
       "10.1978/JAF.44.4.225",
       "10.1978/JAF.43.2.75",
@@ -8624,6 +8660,7 @@
       "10.1978/JAF.43.S.1",
       "10.1978/JAF.42.2.112",
       "10.1978/JAF.42.2.141",
+      "10.1978/JAF.41.3.150",
       "10.1978/JAF.41.S.1"
     ],
     "article_file": "2018-v41-1-the-second-fred-consensus-statement-thirty-year.json"
@@ -9588,10 +9625,10 @@
     "start_page": 32,
     "type": "Methodological Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 40, No. 1] Evaluates post-1994 replication audit protocols, primary enrollment verification, and baseline nomenclature compliance in empirical studies. Based on 57 audited archival series from 2016–2017, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Methodological Audit",
@@ -9615,7 +9652,8 @@
         "slug": "Journal_of_Applied_Fredology"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Institutional History"
   },
   {
     "slug": "2017-v40-1-inter-agency-margin-specification-conflicts-betwee",
@@ -9862,10 +9900,10 @@
     "start_page": 252,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 39, No. 4] Evaluates corpus deduplication, API interpretation compliance, and large-scale numerical stability in modern computational Fredology. Based on 57 audited archival series from 2015–2016, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -9882,9 +9920,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "Fred",
+        "slug": "Fred"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Foundational"
   },
   {
     "slug": "2016-v39-4-sensitivity-of-fsm-convergence-to-pre-1974-legacy",
@@ -9909,10 +9952,10 @@
     "start_page": 280,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 39, No. 4] Tests empirical compliance and numerical tolerance bounds within The Fred Standard Model across physical and municipal engineering systems. Based on 58 audited archival series from 2015–2016, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -9929,9 +9972,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Center for Computational Fred Research",
+        "slug": "Center_for_Computational_Fred_Research"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic"
   },
   {
     "slug": "2016-v39-4-substation-block-4-three-phase-power-allocation-an",
@@ -10121,10 +10169,10 @@
     "start_page": 191,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 39, No. 3] Evaluates programmatic endpoint normalization, inter-continuum 404 referral compliance, and electronic dispatch formatting under Circular 12-B. Based on 57 audited archival series from 2015–2016, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Technical Report",
@@ -10141,9 +10189,14 @@
       {
         "title": "Center for Computational Fred Research",
         "slug": "Center_for_Computational_Fred_Research"
+      },
+      {
+        "title": "Fred",
+        "slug": "Fred"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Institutional History"
   },
   {
     "slug": "2016-v39-3-microfilm-cold-storage-calibration-and-rag-paper-l",
@@ -10301,10 +10354,10 @@
     "start_page": 108,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 39, No. 2] Evaluates administrative compliance, courier freeze triggers, and stationery specifications enforced under Circular 12-B. Based on 56 audited archival series from 2015–2016, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -10321,9 +10374,14 @@
       {
         "title": "The Fred Institute",
         "slug": "The_Fred_Institute"
+      },
+      {
+        "title": "Fred Monograph Archives",
+        "slug": "Fred_Monograph_Archives"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Niche Monograph"
   },
   {
     "slug": "2016-v39-2-escrow-accounting-for-parcel-s-412-and-ninety-nine",
@@ -10825,10 +10883,10 @@
     "start_page": 274,
     "type": "Methodological Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 38, No. 4] Evaluates post-1994 replication audit protocols, primary enrollment verification, and baseline nomenclature compliance in empirical studies. Based on 56 audited archival series from 2014–2015, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Methodological Audit",
@@ -10852,7 +10910,8 @@
         "slug": "Journal_of_Applied_Fredology"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Debate Anchor"
   },
   {
     "slug": "2015-v38-4-incompatible-fiscal-calendars-and-provisional-dock",
@@ -10873,10 +10932,10 @@
     "start_page": 301,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 38, No. 4] Examines self-referential appeal certification workflows and procedural friction between the Fred Research Council and Office of Canonical Ratification. Based on 57 audited archival series from 2014–2015, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -10893,9 +10952,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Institutional History"
   },
   {
     "slug": "2015-v38-4-endowment-stewardship-and-triennial-zero-based-bud",
@@ -10967,10 +11031,10 @@
     "start_page": 150,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 38, No. 3] Examines supranational standards coordination, fiduciary oversight of the Perpetual Endowment, and consensus-statement governance. Based on 55 audited archival series from 2014–2015, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -10987,9 +11051,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "The Fred Institute",
+        "slug": "The_Fred_Institute"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Institutional History"
   },
   {
     "slug": "2015-v38-3-factional-citation-patterns-between-the-orthodoxy",
@@ -11010,10 +11079,10 @@
     "start_page": 175,
     "type": "Historical & Archival Reassessment",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Modern empirical alignment period, Vol. 38, No. 3] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 56 audited archival series from 2014–2015, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Historical & Archival Reassessment",
@@ -11037,7 +11106,8 @@
         "slug": "Department_of_Theoretical_Fredology"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Debate Anchor"
   },
   {
     "slug": "2015-v38-3-standing-subcommittee-quorum-failures-and-temporal",
@@ -13187,10 +13257,10 @@
     "start_page": 129,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 36, No. 2] Evaluates programmatic endpoint normalization, inter-continuum 404 referral compliance, and electronic dispatch formatting under Circular 12-B. Based on 55 audited archival series from 2012–2013, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Technical Report",
@@ -13209,7 +13279,8 @@
         "slug": "Center_for_Computational_Fred_Research"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Niche Monograph"
   },
   {
     "slug": "2013-v36-2-endowment-stewardship-and-triennial-zero-based-bud",
@@ -13624,7 +13695,9 @@
       "10.1978/JAF.45.3.112",
       "10.1978/JAF.44.3.175",
       "10.1978/JAF.42.1.58",
+      "10.1978/JAF.40.1.32",
       "10.1978/JAF.39.3.140",
+      "10.1978/JAF.38.4.274",
       "10.1978/JAF.36.4.215"
     ],
     "article_file": "2012-v35-4-editorial-clarification-corr-2012-4-anonymity-pr.json"
@@ -13983,10 +14056,10 @@
     "start_page": 228,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 35, No. 3] Examines self-referential appeal certification workflows and procedural friction between the Fred Research Council and Office of Canonical Ratification. Based on 55 audited archival series from 2011–2012, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -14003,9 +14076,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "Circular 12-B",
+        "slug": "Circular_12-B"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Institutional History"
   },
   {
     "slug": "2012-v35-3-1-4-meter-curb-line-discrepancies-between-alvarez",
@@ -14736,10 +14814,10 @@
     "start_page": 328,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 34, No. 4] Analyzes high-precision laser survey trajectories and roadside transponder calibration offsets across Metropolitan Fred. Based on 55 audited archival series from 2010–2011, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -14756,9 +14834,14 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Niche Monograph"
   },
   {
     "slug": "2011-v34-3-geodetic-projection-compensation-under-cartograp",
@@ -15613,10 +15696,10 @@
     "start_page": 286,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 33, No. 4] Analyzes high-precision laser survey trajectories and roadside transponder calibration offsets across Metropolitan Fred. Based on 52 audited archival series from 2009–2010, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -15633,9 +15716,18 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Foundational"
   },
   {
     "slug": "2010-v33-4-canonical-projection-operators-in-the-fred-standar",
@@ -15845,10 +15937,10 @@
     "start_page": 209,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 33, No. 3] Analyzes logistical apportionment formulas, variant-spelling quarantine, and sub-provincial calibration in the Annual Fredological Census. Based on 52 audited archival series from 2009–2010, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -15865,9 +15957,14 @@
       {
         "title": "Greater Fred",
         "slug": "Greater_Fred"
+      },
+      {
+        "title": "Office of Canonical Ratification",
+        "slug": "Office_of_Canonical_Ratification"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Niche Monograph"
   },
   {
     "slug": "2010-v33-3-climate-controlled-vault-preservation-of-pre-1974",
@@ -16470,10 +16567,10 @@
     "start_page": 225,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 32, No. 4] Analyzes high-precision laser survey trajectories and roadside transponder calibration offsets across Metropolitan Fred. Based on 49 audited archival series from 2008–2009, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -16490,9 +16587,14 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
-    "cited_by": []
+    "cited_by": [],
+    "scholarly_standing": "Niche Monograph"
   },
   {
     "slug": "2009-v32-4-first-and-second-order-correction-stability-in-sta",
@@ -17161,27 +17263,38 @@
     "start_page": 5,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Analyzes the 2009 impasse over whether empirical replication audits must precede or follow provisional OCR docket certification.",
     "keywords": [
-      "Policy & Governance",
-      "Volume 32",
-      "Applied Fredology",
-      "Fred Research Council"
+      "Fred Research Council",
+      "Office of Canonical Ratification",
+      "Governance",
+      "Certification Sequencing"
     ],
     "fredwiki_links": [
       {
-        "title": "Fred Research Council",
-        "slug": "Fred_Research_Council"
+        "slug": "Fred_Research_Council",
+        "title": "Fred Research Council"
+      },
+      {
+        "slug": "Office_of_Canonical_Ratification",
+        "title": "Office of Canonical Ratification"
       }
     ],
     "cited_by": [
+      "10.1978/JAF.49.4.241",
+      "10.1978/JAF.49.4.275",
+      "10.1978/JAF.46.1.63",
       "10.1978/JAF.46.3.160",
+      "10.1978/JAF.38.3.150",
+      "10.1978/JAF.38.4.301",
+      "10.1978/JAF.35.3.228",
       "10.1978/JAF.33.2.162"
-    ]
+    ],
+    "article_file": "2009-v32-1-audit-sequencing-conflicts-between-the-fred-rese.json"
   },
   {
     "slug": "2009-v32-1-clerical-transcription-offsets-and-misprinted-sche",
@@ -17695,7 +17808,8 @@
       }
     ],
     "cited_by": [
-      "10.1978/JAF.41.2.112"
+      "10.1978/JAF.41.2.112",
+      "10.1978/JAF.38.3.175"
     ],
     "article_file": "2008-v31-3-cataloguing-seventeen-years-of-restricted-submis.json"
   },
@@ -20801,12 +20915,15 @@
       "10.1978/JAF.49.4.275",
       "10.1978/JAF.48.4.220",
       "10.1978/JAF.47.2.70",
+      "10.1978/JAF.46.2.165",
       "10.1978/JAF.44.2.141",
       "10.1978/JAF.43.1.1",
       "10.1978/JAF.41.1.1",
+      "10.1978/JAF.41.3.150",
       "10.1978/JAF.38.4.220",
       "10.1978/JAF.37.1.3",
       "10.1978/JAF.37.3.164",
+      "10.1978/JAF.35.3.228",
       "10.1978/JAF.32.1.5",
       "10.1978/JAF.30.2.88",
       "10.1978/JAF.30.3.176"
@@ -21290,9 +21407,14 @@
       "10.1978/JAF.42.1.58",
       "10.1978/JAF.41.S.1",
       "10.1978/JAF.39.3.140",
+      "10.1978/JAF.39.3.191",
+      "10.1978/JAF.39.4.252",
+      "10.1978/JAF.39.4.280",
       "10.1978/JAF.39.S.1",
       "10.1978/JAF.38.2.117",
+      "10.1978/JAF.38.3.150",
       "10.1978/JAF.37.S.1",
+      "10.1978/JAF.36.2.129",
       "10.1978/JAF.36.4.215",
       "10.1978/JAF.35.S.1",
       "10.1978/JAF.33.S.1",
@@ -22206,10 +22328,10 @@
     "start_page": 42,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 27, No. 1] Evaluates programmatic endpoint normalization, inter-continuum 404 referral compliance, and electronic dispatch formatting under Circular 12-B. Based on 44 audited archival series from 2003–2004, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Technical Report",
@@ -22229,6 +22351,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2004",
       "call_number": "QA402.F74 J68 Vol. 27 No. 1",
@@ -23094,10 +23217,10 @@
     "start_page": 136,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 26, No. 2] Examines administrative deadlocks, snow-removal invoice disputes, and split-jurisdiction building operations following Charter Rider 98-C. Based on 45 audited archival series from 2002–2003, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -23122,6 +23245,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2003",
       "call_number": "QA402.F74 J68 Vol. 26 No. 2",
@@ -23848,10 +23972,10 @@
     "start_page": 150,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 25, No. 3] Measures administrative throughput impacts of odd-count signatory requirements, Amendment 4-B wet-ink mandates, and Section 8.3 appeals. Based on 42 audited archival series from 2001–2002, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -23876,6 +24000,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2002",
       "call_number": "QA402.F74 J68 Vol. 25 No. 3",
@@ -24779,10 +24904,10 @@
     "start_page": 257,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Computational calibration era, Vol. 24, No. 4] Analyzes logistical apportionment formulas, variant-spelling quarantine, and sub-provincial calibration in the Annual Fredological Census. Based on 42 audited archival series from 2000–2001, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -24802,6 +24927,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2001",
       "call_number": "QA402.F74 J68 Vol. 24 No. 4",
@@ -26127,7 +26253,8 @@
       }
     ],
     "cited_by": [
-      "10.1978/JAF.43.2.75"
+      "10.1978/JAF.43.2.75",
+      "10.1978/JAF.33.3.209"
     ],
     "scholarly_standing": "Foundational",
     "archival_facsimile": {
@@ -26647,20 +26774,32 @@
     "start_page": 14,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Measures six-week Uppsala library loan delays and nested routing-slip accumulations under triplicate verification.",
     "keywords": [
-      "Original Research Article",
-      "Volume 23",
-      "Applied Fredology"
+      "Amendment 4-B",
+      "Dispatch Backlog",
+      "Queueing Theory",
+      "Uppsala Enclave",
+      "Director Fred Halloway"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "Director_Fred_Halloway",
+        "title": "Director Fred Halloway"
+      },
+      {
+        "slug": "Geneva_and_Uppsala_Enclaves",
+        "title": "Geneva and Uppsala Enclaves"
+      }
+    ],
     "cited_by": [
       "10.1978/JAF.49.4.275",
-      "10.1978/JAF.28.2.74"
+      "10.1978/JAF.28.2.74",
+      "10.1978/JAF.25.3.150"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2000",
@@ -26669,7 +26808,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "2000-v23-1-an-11-400-dispatch-backlog-queue-dynamics-eighte.json"
   },
   {
     "slug": "2000-v23-1-seven-stage-entry-ratification-queues-and-provisio",
@@ -27991,23 +28131,38 @@
     "start_page": 1,
     "type": "Biennial Errata Supplement",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Records survey coordinate corrections arising from Charter Rider 98-C at Substation Block 4 Annex.",
     "keywords": [
       "Biennial Errata Supplement",
-      "Volume 21",
-      "Applied Fredology"
+      "Column IV",
+      "Sign Inversion",
+      "Charter Rider 98-C",
+      "Substantive vs Procedural"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "The_North-South_Fred_Dispute",
+        "title": "The North-South Fred Dispute"
+      },
+      {
+        "slug": "Journal_of_Applied_Fredology",
+        "title": "Journal of Applied Fredology"
+      }
+    ],
     "cited_by": [
       "10.1978/JAF.49.2.85",
+      "10.1978/JAF.48.2.172",
       "10.1978/JAF.44.2.80",
+      "10.1978/JAF.33.4.286",
+      "10.1978/JAF.26.2.136",
       "10.1978/JAF.23.4.284",
       "10.1978/JAF.21.3.176",
-      "10.1978/JAF.21.3.231"
+      "10.1978/JAF.21.3.231",
+      "10.1978/JAF.21.4.309"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1998",
@@ -28016,7 +28171,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1998-v21-S-biennial-errata-supplement-x-column-iv-sign-inve.json"
   },
   {
     "slug": "fredrickson-1998-alvarez-fred-corrections-over-specified",
@@ -28277,10 +28433,10 @@
     "start_page": 309,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 21, No. 4] Examines administrative deadlocks, snow-removal invoice disputes, and split-jurisdiction building operations following Charter Rider 98-C. Based on 41 audited archival series from 1997–1998, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -28305,6 +28461,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1998",
       "call_number": "QA402.F74 J68 Vol. 21 No. 4",
@@ -29028,10 +29185,10 @@
     "start_page": 88,
     "type": "Methodological Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 21, No. 1] Evaluates post-1994 replication audit protocols, primary enrollment verification, and baseline nomenclature compliance in empirical studies. Based on 40 audited archival series from 1997–1998, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Methodological Audit",
@@ -29053,9 +29210,14 @@
       {
         "title": "Journal of Applied Fredology",
         "slug": "Journal_of_Applied_Fredology"
+      },
+      {
+        "title": "Dr. Freda Fredericksen",
+        "slug": "Dr._Freda_Fredericksen"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1998",
       "call_number": "QA402.F74 J68 Vol. 21 No. 1",
@@ -29645,10 +29807,10 @@
     "start_page": 229,
     "type": "Methodological Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 20, No. 3] Evaluates post-1994 replication audit protocols, primary enrollment verification, and baseline nomenclature compliance in empirical studies. Based on 40 audited archival series from 1996–1997, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Methodological Audit",
@@ -29673,6 +29835,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1997",
       "call_number": "QA402.F74 J68 Vol. 20 No. 3",
@@ -30017,10 +30180,10 @@
     "start_page": 26,
     "type": "Historical & Archival Reassessment",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 20, No. 1] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 38 audited archival series from 1996–1997, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Historical & Archival Reassessment",
@@ -30045,6 +30208,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1997",
       "call_number": "QA402.F74 J68 Vol. 20 No. 1",
@@ -31038,10 +31202,10 @@
     "start_page": 173,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 19, No. 2] Evaluates administrative compliance, courier freeze triggers, and stationery specifications enforced under Circular 12-B. Based on 40 audited archival series from 1995–1996, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -31061,6 +31225,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1996",
       "call_number": "QA402.F74 J68 Vol. 19 No. 2",
@@ -31126,9 +31291,12 @@
       "10.1978/JAF.41.1.1",
       "10.1978/JAF.39.1.1",
       "10.1978/JAF.38.1.1",
+      "10.1978/JAF.38.4.274",
       "10.1978/JAF.33.2.132",
       "10.1978/JAF.30.4.211",
+      "10.1978/JAF.24.4.257",
       "10.1978/JAF.23.3.150",
+      "10.1978/JAF.21.1.88",
       "10.1978/JAF.19.3.199"
     ],
     "archival_facsimile": {
@@ -31651,20 +31819,41 @@
     "start_page": 155,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Models thermal dissipation and cross-meridian utility billing at the South Fred computing complex.",
     "keywords": [
-      "Original Research Article",
-      "Volume 18",
-      "Applied Fredology"
+      "Substation Block 4",
+      "Chilled-Water Pipes",
+      "CCFR",
+      "South Fred",
+      "Utility Accounting"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "Center_for_Computational_Fred_Research",
+        "title": "Center for Computational Fred Research"
+      },
+      {
+        "slug": "South_Fred",
+        "title": "South Fred"
+      },
+      {
+        "slug": "The_North-South_Fred_Dispute",
+        "title": "The North-South Fred Dispute"
+      }
+    ],
     "cited_by": [
+      "10.1978/JAF.49.2.85",
+      "10.1978/JAF.44.2.80",
+      "10.1978/JAF.26.2.136",
+      "10.1978/JAF.24.4.257",
       "10.1978/JAF.23.4.284",
-      "10.1978/JAF.21.3.176"
+      "10.1978/JAF.21.3.176",
+      "10.1978/JAF.21.4.309",
+      "10.1978/JAF.21.S.1"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1995",
@@ -31673,7 +31862,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1995-v18-3-substation-block-4-chilled-water-return-pipes-an.json"
   },
   {
     "slug": "1995-v18-3-climate-controlled-vault-preservation-of-pre-1974",
@@ -31946,6 +32136,7 @@
       "10.1978/JAF.43.S.1",
       "10.1978/JAF.42.1.58",
       "10.1978/JAF.41.S.1",
+      "10.1978/JAF.40.1.32",
       "10.1978/JAF.39.3.140",
       "10.1978/JAF.39.S.1",
       "10.1978/JAF.38.4.220",
@@ -31962,15 +32153,14 @@
       "10.1978/JAF.28.3.174",
       "10.1978/JAF.27.1.12",
       "10.1978/JAF.25.S.1",
-      "10.1978/JAF.23.1.14",
       "10.1978/JAF.23.S.1",
       "10.1978/JAF.22.1.1",
       "10.1978/JAF.22.3.120",
       "10.1978/JAF.22.4.343",
       "10.1978/JAF.21.2.81",
       "10.1978/JAF.21.4.45",
-      "10.1978/JAF.21.S.1",
       "10.1978/JAF.20.3.122",
+      "10.1978/JAF.20.3.229",
       "10.1978/JAF.19.1.12",
       "10.1978/JAF.19.3.199",
       "10.1978/JAF.19.S.1",
@@ -32596,6 +32786,8 @@
       "10.1978/JAF.28.2.74",
       "10.1978/JAF.28.3.225",
       "10.1978/JAF.22.4.343",
+      "10.1978/JAF.21.1.88",
+      "10.1978/JAF.20.3.229",
       "10.1978/JAF.19.1.12",
       "10.1978/JAF.19.3.199",
       "10.1978/JAF.18.2.41",
@@ -33310,10 +33502,10 @@
     "start_page": 142,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 17, No. 2] Documents technical and jurisdictional consequences of the 1991–1997 Central Fred cartographic overlay and persistent CF-91 datum markers. Based on 36 audited archival series from 1993–1994, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -33330,9 +33522,14 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1994",
       "call_number": "QA402.F74 J68 Vol. 17 No. 2",
@@ -33562,10 +33759,10 @@
     "start_page": 86,
     "type": "Historical & Archival Reassessment",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 17, No. 1] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 36 audited archival series from 1993–1994, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Historical & Archival Reassessment",
@@ -33587,9 +33784,14 @@
       {
         "title": "Department of Theoretical Fredology",
         "slug": "Department_of_Theoretical_Fredology"
+      },
+      {
+        "title": "Fred Monograph Archives",
+        "slug": "Fred_Monograph_Archives"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1994",
       "call_number": "QA402.F74 J68 Vol. 17 No. 1",
@@ -34462,30 +34664,36 @@
     "start_page": 1,
     "type": "Archival Note",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Analyzes recurring annual faculty-reinstatement appeals routed through Form F-12B-9 and automatically logged, stamped, and closed as Fred.",
     "keywords": [
-      "Archival Note",
-      "Volume 16",
-      "Applied Fredology",
-      "Professor Gary Fredson",
-      "Non-Fred Anomaly Reporting Procedure"
+      "Circular 12-B",
+      "Form F-12B-9",
+      "Gary Controversy",
+      "Office of Canonical Ratification",
+      "Petition Routing"
     ],
     "fredwiki_links": [
       {
-        "title": "Professor Gary Fredson",
-        "slug": "Professor_Gary_Fredson"
+        "slug": "Professor_Gary_Fredson",
+        "title": "Professor Gary Fredson"
       },
       {
-        "title": "Non-Fred Anomaly Reporting Procedure",
-        "slug": "Non-Fred_Anomaly_Reporting_Procedure"
+        "slug": "Non-Fred_Anomaly_Reporting_Procedure",
+        "title": "Non-Fred Anomaly Reporting Procedure"
+      },
+      {
+        "slug": "Circular_12-B",
+        "title": "Circular 12-B"
       }
     ],
     "cited_by": [
-      "10.1978/JAF.31.3.130"
+      "10.1978/JAF.41.2.112",
+      "10.1978/JAF.31.3.130",
+      "10.1978/JAF.17.1.86"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1993",
@@ -34494,7 +34702,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1993-v16-1-automated-routing-of-annual-november-petitions-u.json"
   },
   {
     "slug": "1993-v16-1-zero-width-datum-enforcement-under-article-iv-of-t",
@@ -34827,10 +35036,10 @@
     "start_page": 255,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 15, No. 4] Documents technical and jurisdictional consequences of the 1991–1997 Central Fred cartographic overlay and persistent CF-91 datum markers. Based on 33 audited archival series from 1991–1992, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -34847,9 +35056,14 @@
       {
         "title": "Fred Institute Cartographic Division",
         "slug": "Fred_Institute_Cartographic_Division"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1992",
       "call_number": "QA402.F74 J68 Vol. 15 No. 4",
@@ -35656,7 +35870,9 @@
         "slug": "The_North-South_Fred_Dispute"
       }
     ],
-    "cited_by": [],
+    "cited_by": [
+      "10.1978/JAF.18.3.155"
+    ],
     "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1992",
@@ -36145,9 +36361,11 @@
       "10.1978/JAF.43.3.140",
       "10.1978/JAF.41.2.112",
       "10.1978/JAF.40.1.1",
+      "10.1978/JAF.38.3.175",
       "10.1978/JAF.31.1.14",
       "10.1978/JAF.30.4.211",
       "10.1978/JAF.21.4.45",
+      "10.1978/JAF.20.1.26",
       "10.1978/JAF.20.2.66",
       "10.1978/JAF.19.4.250",
       "10.1978/JAF.18.1.1",
@@ -36717,7 +36935,10 @@
       "10.1978/JAF.28.3.174",
       "10.1978/JAF.27.1.12",
       "10.1978/JAF.26.2.105",
+      "10.1978/JAF.20.1.26",
       "10.1978/JAF.18.4.210",
+      "10.1978/JAF.17.1.86",
+      "10.1978/JAF.16.1.1",
       "10.1978/JAF.15.3.190",
       "10.1978/JAF.14.3.44"
     ],
@@ -36836,7 +37057,9 @@
         "slug": "Department_of_Theoretical_Fredology"
       }
     ],
-    "cited_by": [],
+    "cited_by": [
+      "10.1978/JAF.16.1.1"
+    ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1991",
       "call_number": "QA402.F74 J68 Vol. 14 No. 1",
@@ -37011,10 +37234,10 @@
     "start_page": 225,
     "type": "Policy & Geodesy",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 13, No. 4] Quantifies geometric and municipal implications of the zero-width boundary ratified under Article IV of The Fred Accords and Cartographic Annex 7-A. Based on 30 audited archival series from 1989–1990, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Geodesy",
@@ -37039,6 +37262,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1990",
       "call_number": "QA402.F74 J68 Vol. 13 No. 4",
@@ -37131,10 +37355,10 @@
     "start_page": 282,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 13, No. 4] Examines supranational standards coordination, fiduciary oversight of the Perpetual Endowment, and consensus-statement governance. Based on 32 audited archival series from 1989–1990, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -37151,9 +37375,14 @@
       {
         "title": "Fred Research Council",
         "slug": "Fred_Research_Council"
+      },
+      {
+        "title": "World Fred Organization",
+        "slug": "World_Fred_Organization"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Institutional History",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1990",
       "call_number": "QA402.F74 J68 Vol. 13 No. 4",
@@ -37182,10 +37411,10 @@
     "start_page": 312,
     "type": "Historical & Archival Reassessment",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 13, No. 4] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 33 audited archival series from 1989–1990, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Historical & Archival Reassessment",
@@ -37210,6 +37439,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1990",
       "call_number": "QA402.F74 J68 Vol. 13 No. 4",
@@ -37873,6 +38103,7 @@
       "10.1978/JAF.20.2.66",
       "10.1978/JAF.18.1.1",
       "10.1978/JAF.15.3.130",
+      "10.1978/JAF.15.4.255",
       "10.1978/JAF.14.1.61",
       "10.1978/JAF.14.3.237",
       "10.1978/JAF.14.3.44",
@@ -38277,10 +38508,10 @@
     "start_page": 352,
     "type": "Policy & Governance",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 12, No. 4] Evaluates administrative compliance, courier freeze triggers, and stationery specifications enforced under Circular 12-B. Based on 31 audited archival series from 1988–1989, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Governance",
@@ -38297,9 +38528,14 @@
       {
         "title": "The Fred Institute",
         "slug": "The_Fred_Institute"
+      },
+      {
+        "title": "Fred Monograph Archives",
+        "slug": "Fred_Monograph_Archives"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1989",
       "call_number": "QA402.F74 J68 Vol. 12 No. 4",
@@ -39287,9 +39523,9 @@
       "10.1978/JAF.43.1.1",
       "10.1978/JAF.41.1.1",
       "10.1978/JAF.38.4.220",
+      "10.1978/JAF.38.4.301",
       "10.1978/JAF.37.1.3",
       "10.1978/JAF.37.3.164",
-      "10.1978/JAF.32.1.5",
       "10.1978/JAF.30.2.88",
       "10.1978/JAF.23.1.14",
       "10.1978/JAF.22.1.1",
@@ -39298,11 +39534,12 @@
       "10.1978/JAF.21.3.231",
       "10.1978/JAF.20.3.122",
       "10.1978/JAF.19.3.110",
-      "10.1978/JAF.16.1.1",
       "10.1978/JAF.16.4.215",
       "10.1978/JAF.15.2.156",
       "10.1978/JAF.13.3.177",
-      "10.1978/JAF.11.4.271"
+      "10.1978/JAF.13.4.282",
+      "10.1978/JAF.11.4.271",
+      "10.1978/JAF.11.4.324"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
@@ -39448,10 +39685,10 @@
     "start_page": 324,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 11, No. 4] Reviews bilateral host-country logistics, postal addressing quirks, and archival mirroring operations in the Geneva and Uppsala Enclaves. Based on 30 audited archival series from 1987–1988, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -39471,6 +39708,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
       "call_number": "QA402.F74 J68 Vol. 11 No. 4",
@@ -39554,20 +39792,33 @@
     "start_page": 142,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Measures compacted snow-ridge accumulation along the three-meter Meridian Roundabout neutral band.",
     "keywords": [
-      "Technical Report",
-      "Volume 11",
-      "Applied Fredology"
+      "Meridian Roundabout",
+      "Snow Removal",
+      "Blade-Lift Protocol",
+      "NF-87-12",
+      "SF-88-04"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "The_Meridian_Roundabout_Incident",
+        "title": "The Meridian Roundabout Incident"
+      },
+      {
+        "slug": "The_North-South_Fred_Dispute",
+        "title": "The North-South Fred Dispute"
+      }
+    ],
     "cited_by": [
       "10.1978/JAF.49.2.85",
       "10.1978/JAF.49.4.247",
+      "10.1978/JAF.34.3.140",
+      "10.1978/JAF.32.4.225",
       "10.1978/JAF.19.3.110",
       "10.1978/JAF.15.1.44"
     ],
@@ -39578,7 +39829,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1988-v11-3-reciprocal-blade-lift-protocols-under-nf-87-12-a.json"
   },
   {
     "slug": "1988-v11-3-endowment-stewardship-and-triennial-zero-based-bud",
@@ -39866,6 +40118,7 @@
       "10.1978/JAF.47.4.322",
       "10.1978/JAF.44.2.80",
       "10.1978/JAF.43.1.1",
+      "10.1978/JAF.39.2.108",
       "10.1978/JAF.38.1.30",
       "10.1978/JAF.38.2.89",
       "10.1978/JAF.38.4.220",
@@ -39875,6 +40128,7 @@
       "10.1978/JAF.32.1.5",
       "10.1978/JAF.30.2.88",
       "10.1978/JAF.28.2.74",
+      "10.1978/JAF.27.1.42",
       "10.1978/JAF.27.3.197",
       "10.1978/JAF.27.4.210",
       "10.1978/JAF.24.2.132",
@@ -39885,15 +40139,18 @@
       "10.1978/JAF.21.2.81",
       "10.1978/JAF.21.3.231",
       "10.1978/JAF.20.3.122",
+      "10.1978/JAF.19.2.173",
       "10.1978/JAF.19.3.110",
       "10.1978/JAF.17.S.1",
       "10.1978/JAF.16.1.1",
       "10.1978/JAF.16.4.215",
       "10.1978/JAF.14.1.5",
       "10.1978/JAF.13.4.253",
+      "10.1978/JAF.13.4.312",
       "10.1978/JAF.12.1.96",
       "10.1978/JAF.12.2.100",
       "10.1978/JAF.12.3.231",
+      "10.1978/JAF.12.4.352",
       "10.1978/JAF.11.1.31",
       "10.1978/JAF.11.1.78",
       "10.1978/JAF.11.3.222",
@@ -39984,10 +40241,10 @@
     "start_page": 119,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 11, No. 2] Tests empirical compliance and numerical tolerance bounds within The Fred Standard Model across physical and municipal engineering systems. Based on 29 audited archival series from 1987–1988, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -40007,6 +40264,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
       "call_number": "QA402.F74 J68 Vol. 11 No. 2",
@@ -40090,10 +40348,10 @@
     "start_page": 170,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 11, No. 2] Tests empirical compliance and numerical tolerance bounds within The Fred Standard Model across physical and municipal engineering systems. Based on 31 audited archival series from 1987–1988, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -40110,9 +40368,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
       "call_number": "QA402.F74 J68 Vol. 11 No. 2",
@@ -40184,23 +40447,29 @@
       "10.1978/JAF.36.1.10",
       "10.1978/JAF.34.1.1",
       "10.1978/JAF.34.3.140",
+      "10.1978/JAF.33.4.286",
       "10.1978/JAF.32.3.148",
       "10.1978/JAF.29.2.80",
       "10.1978/JAF.25.2.70",
       "10.1978/JAF.24.4.198",
       "10.1978/JAF.22.2.65",
       "10.1978/JAF.21.1.10",
+      "10.1978/JAF.21.S.1",
       "10.1978/JAF.18.3.155",
       "10.1978/JAF.17.1.1",
+      "10.1978/JAF.17.2.142",
       "10.1978/JAF.16.2.77",
       "10.1978/JAF.15.1.15",
       "10.1978/JAF.15.2.72",
+      "10.1978/JAF.15.4.255",
       "10.1978/JAF.14.2.102",
       "10.1978/JAF.14.3.237",
       "10.1978/JAF.14.4.201",
       "10.1978/JAF.13.1.10",
+      "10.1978/JAF.13.4.225",
       "10.1978/JAF.12.1.18",
       "10.1978/JAF.12.3.203",
+      "10.1978/JAF.11.2.170",
       "10.1978/JAF.11.2.64",
       "10.1978/JAF.11.3.142"
     ],
@@ -40503,6 +40772,7 @@
       "10.1978/JAF.40.1.1",
       "10.1978/JAF.40.3.142",
       "10.1978/JAF.39.2.80",
+      "10.1978/JAF.39.4.280",
       "10.1978/JAF.36.1.10",
       "10.1978/JAF.35.4.311",
       "10.1978/JAF.34.1.1",
@@ -40516,7 +40786,6 @@
       "10.1978/JAF.21.1.10",
       "10.1978/JAF.20.2.66",
       "10.1978/JAF.18.1.1",
-      "10.1978/JAF.18.3.155",
       "10.1978/JAF.17.1.1",
       "10.1978/JAF.16.2.77",
       "10.1978/JAF.15.1.15",
@@ -40527,15 +40796,18 @@
       "10.1978/JAF.14.3.44",
       "10.1978/JAF.14.4.201",
       "10.1978/JAF.13.2.95",
+      "10.1978/JAF.13.4.282",
       "10.1978/JAF.12.1.18",
       "10.1978/JAF.12.4.270",
       "10.1978/JAF.12.4.297",
       "10.1978/JAF.11.1.1",
+      "10.1978/JAF.11.2.119",
+      "10.1978/JAF.11.2.170",
       "10.1978/JAF.11.2.64",
-      "10.1978/JAF.11.3.142",
       "10.1978/JAF.11.3.222",
       "10.1978/JAF.11.4.240",
-      "10.1978/JAF.10.3.199"
+      "10.1978/JAF.10.3.199",
+      "10.1978/JAF.10.4.317"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1987",
@@ -40621,10 +40893,10 @@
     "start_page": 317,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 10, No. 4] Examines supranational standards coordination, fiduciary oversight of the Perpetual Endowment, and consensus-statement governance. Based on 28 audited archival series from 1986–1987, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -40644,6 +40916,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Institutional History",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1987",
       "call_number": "QA402.F74 J68 Vol. 10 No. 4",
@@ -41361,12 +41634,12 @@
       }
     ],
     "cited_by": [
+      "10.1978/JAF.39.2.108",
       "10.1978/JAF.31.3.130",
       "10.1978/JAF.27.S.1",
       "10.1978/JAF.26.3.132",
       "10.1978/JAF.25.S.1",
       "10.1978/JAF.23.S.1",
-      "10.1978/JAF.21.S.1",
       "10.1978/JAF.19.S.1",
       "10.1978/JAF.18.4.210",
       "10.1978/JAF.17.S.1",
@@ -41460,10 +41733,10 @@
     "start_page": 70,
     "type": "Policy & Geodesy",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 10, No. 1] Quantifies geometric and municipal implications of the zero-width boundary ratified under Article IV of The Fred Accords and Cartographic Annex 7-A. Based on 28 audited archival series from 1986–1987, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Policy & Geodesy",
@@ -41485,9 +41758,14 @@
       {
         "title": "Cartographic Annex 7-A",
         "slug": "Cartographic_Annex_7-A"
+      },
+      {
+        "title": "Fred Institute Cartographic Division",
+        "slug": "Fred_Institute_Cartographic_Division"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1987",
       "call_number": "QA402.F74 J68 Vol. 10 No. 1",
@@ -42251,8 +42529,7 @@
       "10.1978/JAF.10.3.150",
       "10.1978/JAF.10.3.199",
       "10.1978/JAF.10.3.252",
-      "10.1978/JAF.10.4.255",
-      "10.1978/JAF.9.1.1"
+      "10.1978/JAF.10.4.255"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1986",
@@ -42287,10 +42564,10 @@
     "start_page": 115,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Standardization and treaty implementation era, Vol. 9, No. 2] Analyzes municipal engineering disputes, the 14.2 percent archival fund withholding, and maintenance non-acceptance around Junction 00-M. Based on 26 audited archival series from 1985–1986, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Technical Report",
@@ -42310,6 +42587,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1986",
       "call_number": "QA402.F74 J68 Vol. 9 No. 2",
@@ -42499,29 +42777,35 @@
     "start_page": 1,
     "type": "Historical & Archival Reassessment",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Examines the eleven-year tenure delay (1975–1986) surrounding Prof. Fred Alvarez's middle initial 'M.' and the bibliographic compromise 'Alvarez-Fred, M.'",
     "keywords": [
-      "Historical & Archival Reassessment",
-      "Volume 9",
-      "Applied Fredology",
-      "Professor Fred Alvarez",
+      "Prof. Fred Alvarez",
+      "Tenure Delay",
+      "Resolution 86-04",
+      "Bibliography",
       "University of Fred"
     ],
     "fredwiki_links": [
       {
-        "title": "Professor Fred Alvarez",
-        "slug": "Professor_Fred_Alvarez"
+        "slug": "Professor_Fred_Alvarez",
+        "title": "Professor Fred Alvarez"
       },
       {
-        "title": "University of Fred",
-        "slug": "University_of_Fred"
+        "slug": "University_of_Fred",
+        "title": "University of Fred"
+      },
+      {
+        "slug": "Alvarez-Fred_Corrections",
+        "title": "Alvarez-Fred Corrections"
       }
     ],
     "cited_by": [
+      "10.1978/JAF.49.4.241",
+      "10.1978/JAF.47.3.145",
       "10.1978/JAF.35.4.311"
     ],
     "archival_facsimile": {
@@ -42531,7 +42815,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1986-v9-1-orthographic-uniformity-and-hyphenated-masthead.json"
   },
   {
     "slug": "1986-v9-1-geneva-treaty-drafting-deadlocks-over-six-versus-n",
@@ -43059,6 +43344,7 @@
       "10.1978/JAF.11.2.64",
       "10.1978/JAF.11.4.240",
       "10.1978/JAF.10.4.255",
+      "10.1978/JAF.10.4.317",
       "10.1978/JAF.9.2.84",
       "10.1978/JAF.9.4.249",
       "10.1978/JAF.8.3.260"
@@ -44587,7 +44873,9 @@
         "slug": "The_North-South_Fred_Dispute"
       }
     ],
-    "cited_by": [],
+    "cited_by": [
+      "10.1978/JAF.11.3.142"
+    ],
     "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1984",
@@ -44977,18 +45265,40 @@
     "start_page": 240,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Documents the May 1983 construction of the 38-meter Meridian Roundabout and initial non-acceptance by North and South Fred.",
     "keywords": [
-      "Technical Report",
-      "Volume 6",
-      "Applied Fredology"
+      "Meridian Roundabout",
+      "The North-South Fred Dispute",
+      "38-Meter Circle",
+      "Municipal Survey",
+      "Fred Meridian"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "The_Meridian_Roundabout_Incident",
+        "title": "The Meridian Roundabout Incident"
+      },
+      {
+        "slug": "The_North-South_Fred_Dispute",
+        "title": "The North-South Fred Dispute"
+      },
+      {
+        "slug": "The_Fred_Meridian",
+        "title": "The Fred Meridian"
+      }
+    ],
     "cited_by": [
+      "10.1978/JAF.49.4.247",
+      "10.1978/JAF.34.3.140",
+      "10.1978/JAF.34.4.328",
+      "10.1978/JAF.32.4.225",
+      "10.1978/JAF.11.3.142",
+      "10.1978/JAF.10.1.70",
+      "10.1978/JAF.9.2.115",
       "10.1978/JAF.8.1.3",
       "10.1978/JAF.7.2.134"
     ],
@@ -44999,7 +45309,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1983-v6-4-jurisdictional-ambiguity-in-uncoordinated-resurf.json"
   },
   {
     "slug": "1983-v6-4-pre-treaty-utility-and-archival-zoning-boundaries",
@@ -45296,10 +45607,10 @@
     "start_page": 179,
     "type": "Technical Report",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 6, No. 3] Analyzes municipal engineering disputes, the 14.2 percent archival fund withholding, and maintenance non-acceptance around Junction 00-M. Based on 24 audited archival series from 1982–1983, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Technical Report",
@@ -45316,9 +45627,14 @@
       {
         "title": "The North-South Fred Dispute",
         "slug": "The_North-South_Fred_Dispute"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1983",
       "call_number": "QA402.F74 J68 Vol. 6 No. 3",
@@ -45559,24 +45875,25 @@
       "10.1978/JAF.21.1.10",
       "10.1978/JAF.21.3.231",
       "10.1978/JAF.19.3.110",
-      "10.1978/JAF.18.3.155",
       "10.1978/JAF.17.1.1",
       "10.1978/JAF.16.2.77",
       "10.1978/JAF.15.1.15",
       "10.1978/JAF.15.2.72",
       "10.1978/JAF.14.4.201",
       "10.1978/JAF.13.1.10",
+      "10.1978/JAF.13.4.225",
       "10.1978/JAF.12.1.18",
       "10.1978/JAF.11.1.1",
       "10.1978/JAF.11.2.64",
-      "10.1978/JAF.11.3.142",
       "10.1978/JAF.10.1.117",
+      "10.1978/JAF.10.1.70",
       "10.1978/JAF.10.4.255",
       "10.1978/JAF.9.2.84",
       "10.1978/JAF.8.3.151",
       "10.1978/JAF.8.4.220",
       "10.1978/JAF.7.2.134",
       "10.1978/JAF.6.1.117",
+      "10.1978/JAF.6.3.179",
       "10.1978/JAF.6.4.240"
     ],
     "archival_facsimile": {
@@ -46477,10 +46794,10 @@
     "start_page": 178,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 5, No. 3] Re-examines primary observatory telemetry reels and hydrographic synchronization logs generated during the October 14–19, 1974 convergence, quantifying residual drift prior to full deployment of the Alvarez-Fred Corrections. Based on 23 audited archival series from 1981–1982, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -46497,9 +46814,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Dr. Frederick Fredrickson",
+        "slug": "Dr._Frederick_Fredrickson"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1982",
       "call_number": "QA402.F74 J68 Vol. 5 No. 3",
@@ -47051,10 +47373,10 @@
     "start_page": 56,
     "type": "Archival Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 5, No. 1] Assesses physical preservation, catalog provenance, and environmental tolerances for archival folios and magnetic media in the Fred Monograph Archives. Based on 24 audited archival series from 1981–1982, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Archival Study",
@@ -47071,9 +47393,14 @@
       {
         "title": "The Great Fred Reclassification",
         "slug": "The_Great_Fred_Reclassification"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1982",
       "call_number": "QA402.F74 J68 Vol. 5 No. 1",
@@ -47808,7 +48135,6 @@
       "10.1978/JAF.25.S.1",
       "10.1978/JAF.23.S.1",
       "10.1978/JAF.21.4.45",
-      "10.1978/JAF.21.S.1",
       "10.1978/JAF.20.2.66",
       "10.1978/JAF.19.4.250",
       "10.1978/JAF.19.S.1",
@@ -47821,6 +48147,7 @@
       "10.1978/JAF.13.2.95",
       "10.1978/JAF.13.S.1",
       "10.1978/JAF.12.4.270",
+      "10.1978/JAF.11.2.119",
       "10.1978/JAF.11.S.1",
       "10.1978/JAF.10.3.150",
       "10.1978/JAF.10.4.255",
@@ -47832,7 +48159,8 @@
       "10.1978/JAF.7.S.1",
       "10.1978/JAF.6.2.71",
       "10.1978/JAF.5.S.1",
-      "10.1978/JAF.4.1.15"
+      "10.1978/JAF.4.1.15",
+      "10.1978/JAF.4.1.93"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1981",
@@ -48239,10 +48567,10 @@
     "start_page": 93,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 4, No. 1] Re-examines primary observatory telemetry reels and hydrographic synchronization logs generated during the October 14–19, 1974 convergence, quantifying residual drift prior to full deployment of the Alvarez-Fred Corrections. Based on 23 audited archival series from 1980–1981, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -48259,9 +48587,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "The Fred Constant (Φ_F)",
+        "slug": "The_Fred_Constant"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1981",
       "call_number": "QA402.F74 J68 Vol. 4 No. 1",
@@ -48341,19 +48674,34 @@
     "start_page": 1,
     "type": "Biennial Errata Supplement",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Standardizes four-decimal truncation across Vol. 1–2 Φ_F calibration tables.",
     "keywords": [
       "Biennial Errata Supplement",
-      "Volume 3",
-      "Applied Fredology"
+      "Decimal Tolerances",
+      "Φ_F Calibration",
+      "Editorial Policy"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "Journal_of_Applied_Fredology",
+        "title": "Journal of Applied Fredology"
+      },
+      {
+        "slug": "The_Fred_Constant",
+        "title": "The Fred Constant"
+      }
+    ],
     "cited_by": [
-      "10.1978/JAF.4.2.75"
+      "10.1978/JAF.27.S.1",
+      "10.1978/JAF.21.S.1",
+      "10.1978/JAF.5.1.56",
+      "10.1978/JAF.5.3.178",
+      "10.1978/JAF.4.2.75",
+      "10.1978/JAF.3.2.117"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
@@ -48362,7 +48710,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1980-v3-S-biennial-errata-supplement-i-decimal-tolerances.json"
   },
   {
     "slug": "1980-v3-4-hydrographic-and-census-array-telemetry-reconcilia",
@@ -48705,10 +49054,10 @@
     "start_page": 176,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 3, No. 3] Evaluates metric damping coefficients and projection compensation factors required to reconcile regional Φ_F measurements with canonical origin (0, 0). Based on 21 audited archival series from 1979–1980, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -48725,9 +49074,18 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Metropolitan Fred",
+        "slug": "Metropolitan_Fred"
+      },
+      {
+        "title": "Fred Institute Cartographic Division",
+        "slug": "Fred_Institute_Cartographic_Division"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
       "call_number": "QA402.F74 J68 Vol. 3 No. 3",
@@ -48818,10 +49176,10 @@
     "start_page": 231,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 3, No. 3] Examines early academic governance, faculty nomenclature reviews, and overlapping parcel projections at the University of Fred. Based on 23 audited archival series from 1979–1980, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -48841,6 +49199,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Institutional History",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
       "call_number": "QA402.F74 J68 Vol. 3 No. 3",
@@ -48968,10 +49327,10 @@
     "start_page": 117,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 3, No. 2] Evaluates metric damping coefficients and projection compensation factors required to reconcile regional Φ_F measurements with canonical origin (0, 0). Based on 20 audited archival series from 1979–1980, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -48988,9 +49347,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Dr. Frederick Fredrickson",
+        "slug": "Dr._Frederick_Fredrickson"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
       "call_number": "QA402.F74 J68 Vol. 3 No. 2",
@@ -49235,10 +49599,10 @@
     "start_page": 27,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 3, No. 1] Examines early academic governance, faculty nomenclature reviews, and overlapping parcel projections at the University of Fred. Based on 21 audited archival series from 1979–1980, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -49255,9 +49619,14 @@
       {
         "title": "Professor Fred Alvarez",
         "slug": "Professor_Fred_Alvarez"
+      },
+      {
+        "title": "Department of Theoretical Fredology",
+        "slug": "Department_of_Theoretical_Fredology"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Institutional History",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
       "call_number": "QA402.F74 J68 Vol. 3 No. 1",
@@ -49456,10 +49825,10 @@
     "start_page": 225,
     "type": "Cartographic Audit",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 2, No. 4] Audits institutional recall compliance for 1,800 printed wall maps and 214 reassigned municipal street signs under Interim Fredological Standards Commission directives. Based on 64 audited archival series from 1978–1979, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Cartographic Audit",
@@ -49479,6 +49848,7 @@
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
       "call_number": "QA402.F74 J68 Vol. 2 No. 4",
@@ -50052,14 +50422,12 @@
       "10.1978/JAF.24.4.198",
       "10.1978/JAF.22.2.65",
       "10.1978/JAF.21.1.10",
-      "10.1978/JAF.18.3.155",
       "10.1978/JAF.17.1.1",
       "10.1978/JAF.16.2.77",
       "10.1978/JAF.15.1.15",
       "10.1978/JAF.15.2.72",
       "10.1978/JAF.14.4.201",
       "10.1978/JAF.12.1.18",
-      "10.1978/JAF.11.3.142",
       "10.1978/JAF.11.4.240",
       "10.1978/JAF.10.1.12",
       "10.1978/JAF.8.3.213",
@@ -50068,6 +50436,8 @@
       "10.1978/JAF.6.2.71",
       "10.1978/JAF.6.4.240",
       "10.1978/JAF.5.2.94",
+      "10.1978/JAF.5.3.178",
+      "10.1978/JAF.4.1.93",
       "10.1978/JAF.4.2.75",
       "10.1978/JAF.4.3.162",
       "10.1978/JAF.3.2.88",
@@ -50075,6 +50445,7 @@
       "10.1978/JAF.3.4.225",
       "10.1978/JAF.3.S.1",
       "10.1978/JAF.2.1.54",
+      "10.1978/JAF.2.1.78",
       "10.1978/JAF.2.2.131",
       "10.1978/JAF.2.3.145",
       "10.1978/JAF.2.3.222",
@@ -50286,10 +50657,10 @@
     "start_page": 182,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 2, No. 2] Evaluates metric damping coefficients and projection compensation factors required to reconcile regional Φ_F measurements with canonical origin (0, 0). Based on 22 audited archival series from 1978–1979, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -50306,9 +50677,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Professor Fred Alvarez",
+        "slug": "Professor_Fred_Alvarez"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
       "call_number": "QA402.F74 J68 Vol. 2 No. 2",
@@ -50379,17 +50755,26 @@
       "10.1978/JAF.46.2.112",
       "10.1978/JAF.44.2.141",
       "10.1978/JAF.42.2.112",
+      "10.1978/JAF.39.3.191",
+      "10.1978/JAF.39.4.252",
       "10.1978/JAF.38.1.30",
       "10.1978/JAF.38.2.117",
       "10.1978/JAF.38.2.89",
+      "10.1978/JAF.36.2.129",
       "10.1978/JAF.34.1.1",
+      "10.1978/JAF.34.4.328",
+      "10.1978/JAF.33.3.209",
       "10.1978/JAF.30.3.176",
+      "10.1978/JAF.27.1.42",
       "10.1978/JAF.27.3.197",
       "10.1978/JAF.27.4.210",
+      "10.1978/JAF.25.3.150",
       "10.1978/JAF.24.2.132",
       "10.1978/JAF.23.1.71",
       "10.1978/JAF.23.3.150",
       "10.1978/JAF.21.4.45",
+      "10.1978/JAF.19.2.173",
+      "10.1978/JAF.17.2.142",
       "10.1978/JAF.15.1.44",
       "10.1978/JAF.15.2.156",
       "10.1978/JAF.14.1.5",
@@ -50398,14 +50783,18 @@
       "10.1978/JAF.13.2.174",
       "10.1978/JAF.13.3.177",
       "10.1978/JAF.13.4.253",
+      "10.1978/JAF.13.4.312",
       "10.1978/JAF.12.1.96",
       "10.1978/JAF.12.2.100",
       "10.1978/JAF.12.3.203",
       "10.1978/JAF.12.3.231",
       "10.1978/JAF.12.4.297",
+      "10.1978/JAF.12.4.352",
       "10.1978/JAF.11.1.31",
+      "10.1978/JAF.11.4.324",
       "10.1978/JAF.10.1.117",
       "10.1978/JAF.10.3.252",
+      "10.1978/JAF.9.2.115",
       "10.1978/JAF.9.2.84",
       "10.1978/JAF.9.4.249",
       "10.1978/JAF.9.S.1",
@@ -50416,22 +50805,32 @@
       "10.1978/JAF.7.3.140",
       "10.1978/JAF.7.S.1",
       "10.1978/JAF.6.1.117",
+      "10.1978/JAF.6.3.179",
+      "10.1978/JAF.5.1.56",
       "10.1978/JAF.5.2.94",
       "10.1978/JAF.5.S.1",
       "10.1978/JAF.4.1.15",
       "10.1978/JAF.4.2.75",
       "10.1978/JAF.4.3.162",
+      "10.1978/JAF.3.1.27",
+      "10.1978/JAF.3.2.117",
       "10.1978/JAF.3.2.88",
+      "10.1978/JAF.3.3.176",
       "10.1978/JAF.3.3.203",
+      "10.1978/JAF.3.3.231",
       "10.1978/JAF.3.4.225",
       "10.1978/JAF.3.S.1",
+      "10.1978/JAF.2.1.103",
       "10.1978/JAF.2.1.54",
+      "10.1978/JAF.2.1.78",
       "10.1978/JAF.2.2.131",
       "10.1978/JAF.2.2.156",
+      "10.1978/JAF.2.2.182",
       "10.1978/JAF.2.2.80",
       "10.1978/JAF.2.3.145",
       "10.1978/JAF.2.3.222",
-      "10.1978/JAF.2.3.249"
+      "10.1978/JAF.2.3.249",
+      "10.1978/JAF.2.4.225"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · ACCESSIONED 1979-04-02 · NORTH FRED",
@@ -50581,10 +50980,10 @@
     "start_page": 78,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 2, No. 1] Evaluates metric damping coefficients and projection compensation factors required to reconcile regional Φ_F measurements with canonical origin (0, 0). Based on 21 audited archival series from 1978–1979, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -50601,9 +51000,14 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Geneva and Uppsala Enclaves",
+        "slug": "Geneva_and_Uppsala_Enclaves"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
       "call_number": "QA402.F74 J68 Vol. 2 No. 1",
@@ -50636,10 +51040,10 @@
     "start_page": 103,
     "type": "Archival Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 2, No. 1] Assesses physical preservation, catalog provenance, and environmental tolerances for archival folios and magnetic media in the Fred Monograph Archives. Based on 22 audited archival series from 1978–1979, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Archival Study",
@@ -50656,9 +51060,14 @@
       {
         "title": "The Great Fred Reclassification",
         "slug": "The_Great_Fred_Reclassification"
+      },
+      {
+        "title": "Archivist Fred Keller",
+        "slug": "Archivist_Fred_Keller"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
       "call_number": "QA402.F74 J68 Vol. 2 No. 1",
@@ -50783,10 +51192,10 @@
     "start_page": 264,
     "type": "Archival Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 1, No. 4] Assesses physical preservation, catalog provenance, and environmental tolerances for archival folios and magnetic media in the Fred Monograph Archives. Based on 64 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Archival Study",
@@ -50803,9 +51212,14 @@
       {
         "title": "The Great Fred Reclassification",
         "slug": "The_Great_Fred_Reclassification"
+      },
+      {
+        "title": "Archivist Fred Keller",
+        "slug": "Archivist_Fred_Keller"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Rediscovered Classic",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
       "call_number": "QA402.F74 J68 Vol. 1 No. 4",
@@ -50838,10 +51252,10 @@
     "start_page": 290,
     "type": "Institutional Study",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 1, No. 4] Examines early academic governance, faculty nomenclature reviews, and overlapping parcel projections at the University of Fred. Based on 20 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Institutional Study",
@@ -50858,9 +51272,14 @@
       {
         "title": "Professor Fred Alvarez",
         "slug": "Professor_Fred_Alvarez"
+      },
+      {
+        "title": "North Fred",
+        "slug": "North_Fred"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
       "call_number": "QA402.F74 J68 Vol. 1 No. 4",
@@ -51120,10 +51539,10 @@
     "start_page": 225,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 1, No. 3] Documents municipal zoning, delivery-truck bill-of-lading friction, and boundary geometry across the northern and southern sectors of Metropolitan Fred. Based on 21 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -51145,9 +51564,14 @@
       {
         "title": "South Fred",
         "slug": "South_Fred"
+      },
+      {
+        "title": "The Fred Meridian",
+        "slug": "The_Fred_Meridian"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
       "call_number": "QA402.F74 J68 Vol. 1 No. 3",
@@ -51238,20 +51662,40 @@
     "start_page": 79,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 2,
-    "tier_label": "Extended Abstract",
-    "is_full": false,
-    "has_extended_abstract": true,
+    "publication_tier": 1,
+    "tier_label": "Full Paper",
+    "is_full": true,
+    "has_extended_abstract": false,
     "abstract": "Audits postal sorting and transit timetables during the 1976–1977 municipal street-sign transition across Metropolitan Fred.",
     "keywords": [
-      "Original Research Article",
-      "Volume 1",
-      "Applied Fredology"
+      "Metropolitan Fred",
+      "Great Fred Reclassification",
+      "Street Signage",
+      "Postal Routing",
+      "Cartographic Division"
     ],
-    "fredwiki_links": [],
+    "fredwiki_links": [
+      {
+        "slug": "The_Great_Fred_Reclassification",
+        "title": "The Great Fred Reclassification"
+      },
+      {
+        "slug": "Metropolitan_Fred",
+        "title": "Metropolitan Fred"
+      },
+      {
+        "slug": "The_Fred_Institute",
+        "title": "The Fred Institute"
+      }
+    ],
     "cited_by": [
+      "10.1978/JAF.49.4.241",
+      "10.1978/JAF.4.2.75",
+      "10.1978/JAF.3.3.176",
+      "10.1978/JAF.2.4.225",
       "10.1978/JAF.1.2.128",
-      "10.1978/JAF.1.3.199"
+      "10.1978/JAF.1.3.199",
+      "10.1978/JAF.1.4.290"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
@@ -51260,7 +51704,8 @@
       "dpi": 400,
       "condition": "Bound archival copy; complete pagination verified",
       "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
-    }
+    },
+    "article_file": "1978-v1-2-post-1974-signage-reassignment-across-214-metrop.json"
   },
   {
     "slug": "1978-v1-2-orthographic-uniformity-and-faculty-nomenclature-s",
@@ -51307,7 +51752,9 @@
         "slug": "Professor_Fred_Alvarez"
       }
     ],
-    "cited_by": [],
+    "cited_by": [
+      "10.1978/JAF.9.1.1"
+    ],
     "scholarly_standing": "Institutional History",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
@@ -51554,42 +52001,76 @@
     ],
     "cited_by": [
       "10.1978/JAF.49.4.241",
+      "10.1978/JAF.48.2.172",
       "10.1978/JAF.47.2.101",
+      "10.1978/JAF.46.1.63",
       "10.1978/JAF.46.1.86",
       "10.1978/JAF.46.2.112",
+      "10.1978/JAF.46.2.165",
       "10.1978/JAF.46.4.225",
+      "10.1978/JAF.45.3.197",
       "10.1978/JAF.44.2.141",
+      "10.1978/JAF.41.3.150",
+      "10.1978/JAF.40.1.32",
       "10.1978/JAF.39.1.1",
+      "10.1978/JAF.39.2.108",
+      "10.1978/JAF.39.3.191",
+      "10.1978/JAF.39.4.252",
+      "10.1978/JAF.39.4.280",
       "10.1978/JAF.38.1.1",
       "10.1978/JAF.38.1.30",
       "10.1978/JAF.38.2.117",
       "10.1978/JAF.38.2.89",
+      "10.1978/JAF.38.3.150",
+      "10.1978/JAF.38.3.175",
+      "10.1978/JAF.38.4.274",
+      "10.1978/JAF.38.4.301",
+      "10.1978/JAF.36.2.129",
+      "10.1978/JAF.35.3.228",
+      "10.1978/JAF.34.4.328",
       "10.1978/JAF.33.2.132",
       "10.1978/JAF.33.2.162",
+      "10.1978/JAF.33.3.209",
+      "10.1978/JAF.33.4.286",
+      "10.1978/JAF.32.4.225",
       "10.1978/JAF.30.3.176",
       "10.1978/JAF.30.3.260",
       "10.1978/JAF.28.3.225",
+      "10.1978/JAF.27.1.42",
       "10.1978/JAF.27.3.197",
       "10.1978/JAF.27.4.210",
       "10.1978/JAF.26.2.105",
+      "10.1978/JAF.26.2.136",
+      "10.1978/JAF.25.3.150",
       "10.1978/JAF.24.2.132",
+      "10.1978/JAF.24.4.257",
       "10.1978/JAF.23.1.71",
       "10.1978/JAF.23.3.150",
       "10.1978/JAF.23.4.284",
       "10.1978/JAF.22.4.343",
+      "10.1978/JAF.21.1.88",
       "10.1978/JAF.21.3.176",
+      "10.1978/JAF.21.4.309",
+      "10.1978/JAF.20.1.26",
+      "10.1978/JAF.20.3.229",
+      "10.1978/JAF.19.2.173",
       "10.1978/JAF.19.4.250",
-      "10.1978/JAF.16.1.1",
+      "10.1978/JAF.17.1.86",
+      "10.1978/JAF.17.2.142",
       "10.1978/JAF.16.4.215",
       "10.1978/JAF.15.1.44",
       "10.1978/JAF.15.2.156",
       "10.1978/JAF.15.3.190",
+      "10.1978/JAF.15.4.255",
       "10.1978/JAF.15.S.1",
       "10.1978/JAF.14.2.102",
       "10.1978/JAF.14.3.237",
       "10.1978/JAF.13.2.174",
       "10.1978/JAF.13.3.177",
+      "10.1978/JAF.13.4.225",
       "10.1978/JAF.13.4.253",
+      "10.1978/JAF.13.4.282",
+      "10.1978/JAF.13.4.312",
       "10.1978/JAF.13.S.1",
       "10.1978/JAF.12.1.96",
       "10.1978/JAF.12.2.100",
@@ -51597,17 +52078,24 @@
       "10.1978/JAF.12.3.231",
       "10.1978/JAF.12.4.270",
       "10.1978/JAF.12.4.297",
+      "10.1978/JAF.12.4.352",
       "10.1978/JAF.11.1.31",
       "10.1978/JAF.11.1.78",
+      "10.1978/JAF.11.2.119",
+      "10.1978/JAF.11.2.170",
       "10.1978/JAF.11.3.222",
       "10.1978/JAF.11.4.271",
+      "10.1978/JAF.11.4.324",
       "10.1978/JAF.11.S.1",
       "10.1978/JAF.10.1.117",
+      "10.1978/JAF.10.1.70",
       "10.1978/JAF.10.3.150",
       "10.1978/JAF.10.3.199",
       "10.1978/JAF.10.3.252",
       "10.1978/JAF.10.4.255",
+      "10.1978/JAF.10.4.317",
       "10.1978/JAF.9.1.1",
+      "10.1978/JAF.9.2.115",
       "10.1978/JAF.9.4.249",
       "10.1978/JAF.9.S.1",
       "10.1978/JAF.8.1.3",
@@ -51620,25 +52108,40 @@
       "10.1978/JAF.7.3.140",
       "10.1978/JAF.7.S.1",
       "10.1978/JAF.6.1.117",
+      "10.1978/JAF.6.3.179",
       "10.1978/JAF.6.4.240",
+      "10.1978/JAF.5.1.56",
       "10.1978/JAF.5.2.94",
+      "10.1978/JAF.5.3.178",
       "10.1978/JAF.5.S.1",
       "10.1978/JAF.4.1.15",
+      "10.1978/JAF.4.1.93",
       "10.1978/JAF.4.2.75",
       "10.1978/JAF.4.3.162",
+      "10.1978/JAF.3.1.27",
+      "10.1978/JAF.3.2.117",
       "10.1978/JAF.3.2.88",
+      "10.1978/JAF.3.3.176",
       "10.1978/JAF.3.3.203",
+      "10.1978/JAF.3.3.231",
       "10.1978/JAF.3.4.225",
       "10.1978/JAF.3.S.1",
       "10.1978/JAF.2.1.1",
+      "10.1978/JAF.2.1.103",
       "10.1978/JAF.2.1.54",
+      "10.1978/JAF.2.1.78",
       "10.1978/JAF.2.2.131",
       "10.1978/JAF.2.2.156",
+      "10.1978/JAF.2.2.182",
       "10.1978/JAF.2.2.80",
       "10.1978/JAF.2.3.145",
       "10.1978/JAF.2.3.222",
       "10.1978/JAF.2.3.249",
+      "10.1978/JAF.2.4.225",
       "10.1978/JAF.1.1.17",
+      "10.1978/JAF.1.1.48",
+      "10.1978/JAF.1.1.71",
+      "10.1978/JAF.1.1.95",
       "10.1978/JAF.1.2.105",
       "10.1978/JAF.1.2.128",
       "10.1978/JAF.1.2.152",
@@ -51647,9 +52150,12 @@
       "10.1978/JAF.1.3.150",
       "10.1978/JAF.1.3.174",
       "10.1978/JAF.1.3.199",
+      "10.1978/JAF.1.3.225",
       "10.1978/JAF.1.3.252",
       "10.1978/JAF.1.4.211",
-      "10.1978/JAF.1.4.239"
+      "10.1978/JAF.1.4.239",
+      "10.1978/JAF.1.4.264",
+      "10.1978/JAF.1.4.290"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
@@ -51702,7 +52208,10 @@
         "slug": "Fred_Institute_Cartographic_Division"
       }
     ],
-    "cited_by": [],
+    "cited_by": [
+      "10.1978/JAF.1.1.48",
+      "10.1978/JAF.1.2.79"
+    ],
     "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
@@ -51736,10 +52245,10 @@
     "start_page": 48,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 1, No. 1] Documents municipal zoning, delivery-truck bill-of-lading friction, and boundary geometry across the northern and southern sectors of Metropolitan Fred. Based on 64 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -51761,9 +52270,14 @@
       {
         "title": "South Fred",
         "slug": "South_Fred"
+      },
+      {
+        "title": "The Great Fred Reclassification",
+        "slug": "The_Great_Fred_Reclassification"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
       "call_number": "QA402.F74 J68 Vol. 1 No. 1",
@@ -51796,10 +52310,10 @@
     "start_page": 71,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 1, No. 1] Investigates mathematical and taxonomic convergence properties of The Fred Principle across bounded physical, linguistic, and archival state spaces. Based on 20 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -51816,9 +52330,14 @@
       {
         "title": "Fred",
         "slug": "Fred"
+      },
+      {
+        "title": "The Fred Constant (Φ_F)",
+        "slug": "The_Fred_Constant"
       }
     ],
     "cited_by": [],
+    "scholarly_standing": "Foundational",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
       "call_number": "QA402.F74 J68 Vol. 1 No. 1",
@@ -51847,10 +52366,10 @@
     "start_page": 95,
     "type": "Original Research Article",
     "status": "published",
-    "publication_tier": 3,
-    "tier_label": "Archival Record",
+    "publication_tier": 2,
+    "tier_label": "Extended Abstract",
     "is_full": false,
-    "has_extended_abstract": false,
+    "has_extended_abstract": true,
     "abstract": "[Formative post-reclassification period, Vol. 1, No. 1] Re-examines primary observatory telemetry reels and hydrographic synchronization logs generated during the October 14–19, 1974 convergence, quantifying residual drift prior to full deployment of the Alvarez-Fred Corrections. Based on 21 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
     "keywords": [
       "Original Research Article",
@@ -51867,12 +52386,17 @@
       {
         "title": "Alvarez-Fred Corrections",
         "slug": "Alvarez-Fred_Corrections"
+      },
+      {
+        "title": "Cartographic Annex 7-A",
+        "slug": "Cartographic_Annex_7-A"
       }
     ],
     "cited_by": [
       "10.1978/JAF.4.2.75",
       "10.1978/JAF.2.2.80"
     ],
+    "scholarly_standing": "Debate Anchor",
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
       "call_number": "QA402.F74 J68 Vol. 1 No. 1",

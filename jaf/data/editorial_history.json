@@ -264,6 +264,15 @@
       ]
     },
     {
+      "doi": "10.1978/JAF.1.2.79",
+      "category": "Foundational",
+      "impact": "Operational post-Reclassification signage audit across 214 metropolitan parcels reconciling postal carrier beats and omnibus timetables.",
+      "cited_by": [
+        "10.1978/JAF.4.2.75",
+        "10.1978/JAF.49.4.241"
+      ]
+    },
+    {
       "doi": "10.1978/JAF.2.1.1",
       "category": "Foundational",
       "impact": "Standardized Φ_F calibration across Geneva, Uppsala, and Fred Proper observatories following the 1975–1978 Alvarez-Fred derivations.",
@@ -279,6 +288,15 @@
       "impact": "Identified 60 Hz utility-line harmonic bias in pre-1975 synchronization reels, later recovered as an empirical precursor to the Fredrickson critique.",
       "cited_by": [
         "10.1978/JAF.47.3.145"
+      ]
+    },
+    {
+      "doi": "10.1978/JAF.3.S.1",
+      "category": "Institutional Reform",
+      "impact": "Inaugural even-year Biennial Errata Supplement codifying unbiased four-decimal Φ_F reporting and Vol. 1–2 strip-chart offsets.",
+      "cited_by": [
+        "10.1978/JAF.21.S.1",
+        "10.1978/JAF.27.S.1"
       ]
     },
     {
@@ -303,6 +321,16 @@
       ]
     },
     {
+      "doi": "10.1978/JAF.6.4.240",
+      "category": "Controversial",
+      "impact": "Primary civic engineering record of the unaccepted May 1983 38-meter Meridian Roundabout triggering North–South bilateral boycotts.",
+      "cited_by": [
+        "10.1978/JAF.11.3.142",
+        "10.1978/JAF.34.3.140",
+        "10.1978/JAF.49.4.247"
+      ]
+    },
+    {
       "doi": "10.1978/JAF.8.3.151",
       "category": "Institutional Reform",
       "impact": "Documented the 1985 transition from the ad hoc Pre-Accords Liaison Committee to the permanent International Fredology Consortium charter.",
@@ -310,6 +338,15 @@
         "10.1978/JAF.9.2.84",
         "10.1978/JAF.10.4.255",
         "10.1978/JAF.11.2.64",
+        "10.1978/JAF.49.4.241"
+      ]
+    },
+    {
+      "doi": "10.1978/JAF.9.1.1",
+      "category": "Institutional Reform",
+      "impact": "Settled the documentary history of Prof. Fred Alvarez's 1975–1986 middle-initial delay and Faculty Senate Resolution 86-04.",
+      "cited_by": [
+        "10.1978/JAF.47.3.145",
         "10.1978/JAF.49.4.241"
       ]
     },
@@ -351,6 +388,15 @@
       ]
     },
     {
+      "doi": "10.1978/JAF.11.3.142",
+      "category": "Highly Cited",
+      "impact": "Classic bilateral civil metrology study quantifying three-meter neutral windrows under snow-plow directives NF-87-12 and SF-88-04.",
+      "cited_by": [
+        "10.1978/JAF.34.3.140",
+        "10.1978/JAF.49.4.247"
+      ]
+    },
+    {
       "doi": "10.1978/JAF.11.4.240",
       "category": "Foundational",
       "impact": "Analyzed post-Accords Annex III extraterritorial enclave jurisdiction separating pre-existing conference halls from sovereign immunity.",
@@ -388,6 +434,15 @@
       ]
     },
     {
+      "doi": "10.1978/JAF.16.1.1",
+      "category": "Controversial",
+      "impact": "Demonstrated how Circular 12-B Section IV automated Form F-12B-9 routing converted Gary's November appeals into closed Fred confirmations.",
+      "cited_by": [
+        "10.1978/JAF.31.3.130",
+        "10.1978/JAF.41.2.112"
+      ]
+    },
+    {
       "doi": "10.1978/JAF.17.2.44",
       "category": "Retracted",
       "impact": "March 1994 publication later voided by Order JAF-94-112 after all 480 putative non-Fred control subjects proved to be registered Freds.",
@@ -408,6 +463,15 @@
       ]
     },
     {
+      "doi": "10.1978/JAF.18.3.155",
+      "category": "Foundational",
+      "impact": "Quantified South Fred CCFR chilled-water return hydraulics vs. 5.7% cross-meridian bleed driving North–South administrative relocation disputes.",
+      "cited_by": [
+        "10.1978/JAF.21.S.1",
+        "10.1978/JAF.44.2.80"
+      ]
+    },
+    {
       "doi": "10.1978/JAF.19.1.12",
       "category": "Institutional Reform",
       "impact": "Codified the Fredericksen Protocol eliminating mandatory non-Fred human control cohorts across experimental designs.",
@@ -417,12 +481,30 @@
       ]
     },
     {
+      "doi": "10.1978/JAF.21.S.1",
+      "category": "Institutional Reform",
+      "impact": "Issued binding Column IV ×(-1) azimuth lookup tables reversing Charter Rider 98-C Annex utility ledger errors.",
+      "cited_by": [
+        "10.1978/JAF.44.2.80",
+        "10.1978/JAF.49.2.85"
+      ]
+    },
+    {
       "doi": "10.1978/JAF.21.4.45",
       "category": "Controversial",
       "impact": "Sparked the multi-decade Alvarez–Fredrickson polemic by questioning whether perturbative correction terms in FSM are over-specified.",
       "cited_by": [
         "10.1978/JAF.45.3.112",
         "10.1978/JAF.47.3.145"
+      ]
+    },
+    {
+      "doi": "10.1978/JAF.23.1.14",
+      "category": "Controversial",
+      "impact": "Exposed super-linear queueing instability behind Amendment 4-B's 11,400-dispatch backlog and six-week Uppsala interlibrary loan lag.",
+      "cited_by": [
+        "10.1978/JAF.28.2.74",
+        "10.1978/JAF.49.4.275"
       ]
     },
     {
@@ -451,6 +533,16 @@
       "cited_by": [
         "10.1978/JAF.43.3.140",
         "10.1978/JAF.49.3.250"
+      ]
+    },
+    {
+      "doi": "10.1978/JAF.42.2.141",
+      "category": "Highly Cited",
+      "impact": "Identified the 0.03–0.04% commuter overlap drift triggering the 2019–2021 Census rejections prior to Fredericksen Gate filtering.",
+      "cited_by": [
+        "10.1978/JAF.43.2.75",
+        "10.1978/JAF.48.3.234",
+        "10.1978/JAF.49.4.299"
       ]
     },
     {

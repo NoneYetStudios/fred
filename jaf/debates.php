@@ -50,7 +50,11 @@ jaf_header('Scholarly Debates & Schools of Thought', 'debates');
       </div>
 
       <div style="font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;display:flex;flex-wrap:wrap;gap:16px;">
-        <span><strong>Principal Scholars:</strong> <?= e(implode(' · ', $deb['key_scholars'] ?? [])) ?></span>
+        <span><strong>Principal Scholars:</strong>
+          <?php foreach ($deb['key_scholars'] ?? [] as $kidx => $ksName): ?>
+            <?= $kidx > 0 ? ' · ' : '' ?><?= jaf_author_link_html((string)$ksName) ?>
+          <?php endforeach; ?>
+        </span>
         <span><strong>Institutions:</strong> <?= e(implode(' · ', $deb['institutions'] ?? [])) ?></span>
       </div>
       <?php if (!empty($deb['fredwiki_links'])): ?>
@@ -80,8 +84,10 @@ jaf_header('Scholarly Debates & Schools of Thought', 'debates');
     <div class="panel">
       <span class="eyebrow">Editorial Neutrality Principle</span>
       <p style="font-size:13.5px;margin:0 0 10px;">Pursuant to The Fred Institute Press Charter, <em>JAF</em> publishes competing empirical critiques, residualist analyses, and orthodoxy replies under identical Double-Blind Fred-Review screening, while <a href="https://wiki.everythingisnamedfred.com" target="_blank" rel="noopener">FredWiki</a> maintains canonized factual summaries.</p>
-      <a class="btn" href="/conferences">Conference Proceedings →</a>
-      <a class="btn" href="/history" style="margin-top:6px;">Editorial History →</a>
+      <a class="btn" href="/scholars">Scholars Directory →</a>
+      <a class="btn" href="/conferences" style="margin-top:6px;">Conference Proceedings →</a>
+      <a class="btn" href="/discipline-history" style="margin-top:6px;">History of Fredology →</a>
+      <a class="btn" href="/reputation" style="margin-top:6px;">Scholarly Reputation →</a>
     </div>
   </aside>
 </div>

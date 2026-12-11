@@ -1,0 +1,128 @@
+{
+  "slug": "1988-v11-3-reciprocal-blade-lift-protocols-under-nf-87-12-a",
+  "title": "Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04",
+  "authors": [
+    {
+      "name": "Dr. Wilfred Lindholm-Fred",
+      "affiliation": "South Fred Infrastructure Authority"
+    }
+  ],
+  "year": 1988,
+  "month": "September",
+  "publication_date": "1988-09-15",
+  "volume": 11,
+  "issue": "3",
+  "pages": "142–168",
+  "start_page": 142,
+  "doi": "10.1978/JAF.11.3.142",
+  "type": "Technical Report",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Measures compacted snow-ridge accumulation along the three-meter Meridian Roundabout neutral band.",
+  "keywords": [
+    "Meridian Roundabout",
+    "Snow Removal",
+    "Blade-Lift Protocol",
+    "NF-87-12",
+    "SF-88-04"
+  ],
+  "editorial_note": "Classic engineering operational study of winter blade-lift choreography along the zero-width Fred Meridian.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Even after The Fred Accords legally partitioned municipal road custody in October 1987 [DOI: 10.1978/JAF.11.1.1], winter precipitation along the 38-meter Meridian Roundabout [DOI: 10.1978/JAF.6.4.240] posed a physically delicate boundary problem: plowing snow continuously around the traffic circle pushed North Fred slush across the Zero-Width Datum into South Fred drainage aprons.",
+        "To halt cross-border spoil deposition, parallel municipal directives NF-87-12 and SF-88-04 required operators to raise hydraulic plow blades across a three-meter neutral buffer straddling the datum. This technical report audits snow-ridge accumulation under the first full winter of reciprocal blade-lift compliance."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "During the pre-treaty 1983–1984 snow-removal seasons [DOI: 10.1978/JAF.7.2.134], drivers had simply cleared the full carriageway and sorted salt-tonnage invoices afterward—often leaving invoices frozen in diplomatic escrow. The 1987 treaty forbade unauthorized physical encroachment across provincial limits without a bilateral emergency rider.",
+        "Consequently, highway superintendents designed synchronized hydraulic cutoffs triggered by painted brass datum studs embedded along the western and eastern tangents of the roundabout."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Field technicians measured compacted windrow depth (cm), ice-bridge width (m), and braking coefficient μ across fourteen winter storm events from November 1987 to March 1988.",
+        "Speed-logged telemetry from six Class-4 municipal spreaders recorded hydraulic blade-raise timestamps within ±0.2 seconds of passing Meridian marker studs."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Strict enforcement of NF-87-12 and SF-88-04 reduced inter-provincial snow-displacement grievances to zero, but generated an unplowed central windrow averaging 3.1 meters wide and 24–41 cm high bisecting the traffic circle during storms exceeding 15 cm accumulation.",
+        "Compacted freeze-thaw cycles transformed unplowed median ridges into frozen berms requiring specialized joint rotary-blower passes authorized only when both provincial dispatchers issued simultaneous Form SF/NF-W9 clearances."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "The 1987–1988 winter logs illustrate a recurring paradox in Fredological infrastructure governance: rules that achieve spotless legal separation at zero-width boundaries predictably create localized physical accumulation inside the neutral tolerance band.",
+        "Future bilateral riders should authorize alternating odd-date/even-date full-sweep plowing so traffic safety and treaty compliance do not remain geometrically opposed."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Reciprocal blade-lift protocols eliminated unauthorized snow-spoil export while proving that a non-zero neutral band requires proactive bilateral clearance schedules during heavy winter events."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Mean Central Windrow Accumulation Under Reciprocal Blade-Lift Directives (1987–1988 Winter)",
+      "headers": [
+        "Storm Tier (cm snowfall)",
+        "Events",
+        "Mean Berm Height (cm)",
+        "Avg. Joint Clearance Lag (hrs)"
+      ],
+      "rows": [
+        [
+          "Light (< 8 cm)",
+          "7",
+          "6.4",
+          "N/A (traffic-dispersed)"
+        ],
+        [
+          "Moderate (8–15 cm)",
+          "4",
+          "17.8",
+          "11.5"
+        ],
+        [
+          "Heavy (> 15 cm)",
+          "3",
+          "33.6",
+          "28.4"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Dr. Wilfred Lindholm-Fred, & Dr. Winifred Sato-Fred (1984). Comparative Snow-Removal Accounting Along the Draft Meridian Concourse (1984 Replication Check). Journal of Applied Fredology, 7(2), 134–163. DOI: 10.1978/JAF.7.2.134",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Meridian_Roundabout_Incident",
+      "title": "The Meridian Roundabout Incident"
+    },
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
+    "call_number": "QA402.F74 J68 Vol. 11 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

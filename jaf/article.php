@@ -50,10 +50,12 @@ jaf_header((string)$article['title'], 'archive');
     <h1><?= e($article['title']) ?></h1>
 
     <div style="margin:12px 0 18px;font-size:15px;">
-      <?php foreach ($article['authors'] ?? [] as $idx => $au): ?>
-        <?php $fwBio = jaf_author_fredwiki_slug((string)($au['name'] ?? '')); ?>
+      <?php foreach ($article['authors'] ?? [] as $idx => $au):
+        $auName = (string)($au['name'] ?? '');
+        $fwBio = jaf_author_fredwiki_slug($auName);
+      ?>
         <div style="margin-bottom:4px;">
-          <strong><a href="/search?q=<?= e(urlencode((string)$au['name'])) ?>"><?= e($au['name']) ?></a></strong><?php if (!empty($au['affiliation'])): ?> — <span style="color:var(--muted);"><?= e($au['affiliation']) ?></span><?php endif; ?>
+          <?= jaf_author_link_html($auName, true) ?><?php if (!empty($au['affiliation'])): ?> — <span style="color:var(--muted);"><?= e($au['affiliation']) ?></span><?php endif; ?>
           <?php if ($fwBio): ?>
             <a href="https://wiki.everythingisnamedfred.com/<?= e($fwBio) ?>" target="_blank" rel="noopener" style="font-size:12px;margin-left:4px;">[FredWiki ↗]</a>
           <?php endif; ?>
