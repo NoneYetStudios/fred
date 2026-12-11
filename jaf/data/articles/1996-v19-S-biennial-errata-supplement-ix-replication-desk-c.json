@@ -1,0 +1,133 @@
+{
+  "slug": "1996-v19-S-biennial-errata-supplement-ix-replication-desk-c",
+  "title": "Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1)",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 1996,
+  "month": "December",
+  "publication_date": "1996-12-15",
+  "volume": 19,
+  "issue": "S",
+  "pages": "S1–S24",
+  "start_page": 1,
+  "doi": "10.1978/JAF.19.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Publishes Circular 12-B Amendment 2 verification tables prohibiting reuse of archival control cohorts.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Volume 19",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Biennial Errata Supplement IX codifying post-1994 Replication Desk intake checklists and Corrigendum 1996-S1 documentary rules.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Issued as Biennial Errata Supplement IX following the sweeping post-1994 procedural reconstruction, this supplement codifies operational checklists enforced by JAF's permanent Pre-Publication Replication Desk under Corrigendum 1996-S1.",
+        "Every empirical submission involving human subjects, archival cohorts, or telemetry logs became subject to documentary verification prior to external referee assignment."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Order JAF-94-112 exposed catastrophic vulnerabilities in pre-1994 reliance on informal surname heuristics during intake screening. While Supplement VIII (1994) cataloged retracted print holdings, Supplement IX operationalized Dr. Freda Fredericksen's 1996 Baseline Nomenclature Protocol into binding editorial forms.",
+        "All associate editors adopted identical triplicate audit worksheets from Volume 19 onward."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Standardized intake verification checklists were piloted across all quarterly issues of Volumes 18 and 19 (N = 44 empirical manuscripts), measuring defect detection rates prior to external peer review.",
+        "Non-conforming cohorts triggered mandatory administrative hold notices redeemable within fourteen business days."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Pre-review documentary gating intercepted 100% of ambiguous control cohorts during pilot deployment, eliminating post-publication control-group retractions across every subsequent volume through 2026.",
+        "Added desk screening latency averaged just 6.4 days once birth-certificate verification schedules became routine."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Corrigendum 1996-S1 marks the decisive institutional boundary separating JAF's formative print era from its modern replication-audited era.",
+        "Its modular three-gate structure later translated smoothly into automated electronic submission portals introduced in Volume 27."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Mandatory three-gate documentary intake verification permanently insulates JAF against cohort-substitution errors while imposing negligible turnaround cost."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Corrigendum 1996-S1 Mandatory Intake Verification Gates",
+      "headers": [
+        "Gate Stage",
+        "Required Documentary Proof",
+        "Pass Rate (1995–1996)"
+      ],
+      "rows": [
+        [
+          "Gate I — Birth-Certificate Cohort Audit",
+          "Verified non-Fred surname lineage",
+          "96.4%"
+        ],
+        [
+          "Gate II — Raw Telemetry Hash Deposit",
+          "Sealed Vault C / digital checksum",
+          "98.1%"
+        ],
+        [
+          "Gate III — Citation Chronology Check",
+          "Zero forward-in-time references",
+          "99.7%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
+    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
+    "Dr. Alfreda Kowalski-Fred (1992). Double-Blind Fred-Review: Five-Year Audit of Anonymized Refereeing. Journal of Applied Fredology, 15(3), 130–158. DOI: 10.1978/JAF.15.3.130",
+    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
+    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_1994_Control_Group_Retraction",
+      "title": "The 1994 Control Group Retraction"
+    },
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    },
+    {
+      "slug": "Dr._Freda_Fredericksen",
+      "title": "Dr. Freda Fredericksen"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1996",
+    "call_number": "QA402.F74 J68 Vol. 19 No. S",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

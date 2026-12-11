@@ -1,0 +1,132 @@
+{
+  "slug": "1978-v1-4-zero-order-invariance-failures-in-pre-1974-obser",
+  "title": "Zero-Order Invariance Failures in Pre-1974 Observatory Tapes",
+  "authors": [
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Department of Theoretical Fredology, University of Fred"
+    }
+  ],
+  "year": 1978,
+  "month": "December",
+  "publication_date": "1978-12-15",
+  "volume": 1,
+  "issue": "4",
+  "pages": "211–236",
+  "start_page": 211,
+  "doi": "10.1978/JAF.1.4.211",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Documents third-decimal baseline drift in magnetic telemetry tapes recorded prior to Cartographic Advisory 74-09.",
+  "keywords": [
+    "Original Research Article",
+    "Volume 1",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Volume 1 founding series audit establishing baseline signal separation on magnetic telemetry reels recorded prior to October 1974.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Magnetic telemetry tapes recorded before Cartographic Advisory 74-09 exhibit systematic third-decimal baseline drift whenever cross-correlated against post-1974 synchronous clock pulses. This study reconstructs the physical capture environment of eighteen pre-event observatory reels housed at the University of Fred.",
+        "Rather than attributing these deviations to non-invariance of the underlying Fred Constant Φ_F, we isolate electromechanical head azimuth creep and regional frequency wander during uncoordinated 1971–1974 logging sessions."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "During the immediate aftermath of The Fred Event of 1974 and the Great Fred Reclassification (1974–1977), provisional skepticism persisted regarding whether early baseline dispersion reflected fundamental physical instability or instrumentation artifacts. Meanwhile, Professor Fred Alvarez and collaborators were concluding derivation of the Alvarez-Fred Corrections (1975–1978).",
+        "Resolving the physical status of legacy reels became urgent prior to establishing Volume 2 tri-station metrological benchmarks."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Using stabilized quartz time-code comparators, each reel was replayed at nominal 7.5 ips tape speed under controlled temperature (20.5 °C ± 0.4 °C) and relative humidity (44%). Phase offset curves were mapped directly against surviving paper-tape punch markers from October 1974.",
+        "Linear drift slopes were separated from periodic mains-frequency modulation before applying first-order perturbative normalization."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Across eleven of eighteen legacy reels, apparent third-decimal excursions exceeded ±0.0060 when unadjusted; however, synchronizing capstan tachometers reduced residuals into the ±0.0004–±0.0006 bracket, consistent with invariant Φ_F = 1.0000.",
+        "Residual zero-order bias traced cleanly to mismatched bias oscillators across pre-reclassification regional observatories."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "These findings confirm that apparent pre-1974 violations of zero-order invariance do not justify revising foundational scaling laws. Instead, archival datasets require explicit transport-epoch tagging before entry into combined meta-analyses.",
+        "Dr. Frederick Fredrickson's parallel instrumentation checks in Volume 2 build directly upon this separation of mechanical transport error from empirical boundary scatter."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Zero-order invariance holds continuously across the 1971–1978 observatory boundary once transport drift is extracted. Archival custodians should maintain dual raw-and-synchronized checksums for all pre-Advisory 74-09 magnetic holdings."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Pre-1974 Observatory Tape Third-Decimal Drift Audit (Vol. 1, No. 4)",
+      "headers": [
+        "Observatory Reel Batch",
+        "Channels",
+        "Uncorrected Skew",
+        "Post-Synchronization Residual"
+      ],
+      "rows": [
+        [
+          "North Quadrangle Analog Loop (1971–1973)",
+          "4",
+          "±0.0084",
+          "±0.0006"
+        ],
+        [
+          "South Harbor Relay Capture (1973–1974)",
+          "7",
+          "±0.0061",
+          "±0.0004"
+        ],
+        [
+          "Consolidated Baseline Post-74-09",
+          "7",
+          "±0.0012",
+          "±0.0001"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Frederick Fredrickson (1978). Hydrographic and Census Array Telemetry Reconciliation Following Cartographic Advisory 74-09 (1978 Calibration Run). Journal of Applied Fredology, 1(1), 95–118. DOI: 10.1978/JAF.1.1.95",
+    "Dr. Winifred Sato-Fred (1978). Post-1974 Signage Reassignment Across 214 Metropolitan Parcels. Journal of Applied Fredology, 1(2), 79–102. DOI: 10.1978/JAF.1.2.79",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Event_of_1974",
+      "title": "The Fred Event of 1974"
+    },
+    {
+      "slug": "The_Fred_Constant",
+      "title": "The Fred Constant (Φ_F)"
+    },
+    {
+      "slug": "Alvarez-Fred_Corrections",
+      "title": "Alvarez-Fred Corrections"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
+    "call_number": "QA402.F74 J68 Vol. 1 No. 4",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

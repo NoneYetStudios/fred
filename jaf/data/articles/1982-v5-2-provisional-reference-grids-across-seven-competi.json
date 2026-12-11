@@ -1,0 +1,132 @@
+{
+  "slug": "1982-v5-2-provisional-reference-grids-across-seven-competi",
+  "title": "Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982)",
+  "authors": [
+    {
+      "name": "Frederick Vance-Fred",
+      "affiliation": "Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1982,
+  "month": "June",
+  "publication_date": "1982-06-15",
+  "volume": 5,
+  "issue": "2",
+  "pages": "94–121",
+  "start_page": 94,
+  "doi": "10.1978/JAF.5.2.94",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Catalogs customs rejections and bill-of-lading failures arising from incompatible (0, 0) coordinate projections prior to treaty harmonization.",
+  "keywords": [
+    "Original Research Article",
+    "Volume 5",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Pre-Accords geodetic monograph harmonizing seven municipal coordinate origins into a unified metropolitan working grid.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Between the Great Fred Reclassification and the formal 1987 signing of The Fred Accords, cartographers across Metropolitan Fred operated atop seven incompatible municipal datum origins established between 1912 and 1972. This paper presents an intermediate affine coordinate bridge preserving archival continuity.",
+        "Failure to convert legacy surveys rigorously routinely caused sewer mains, bus shelters, and parcel lines to misalign by more than two meters along provincial borders."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "By 1982, preparatory treaty committees under the World Fred Organization and inter-institutional working groups recognized that any future Fred Meridian required unambiguous monumentation anchored to an invariant metropolitan reference point.",
+        "This study documents the mathematical transformation matrices tested prior to the contentious 1983 Meridian Working Session."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Optical theodolite closed-loop traverses spanning forty-eight civic monuments were combined with historic municipal vault ledgers across North Fred, South Fred, and Fred Proper. Least-squares adjustments constrained linear closure below 1:45,000.",
+        "Transformation residuals were cross-checked against brass-stud markers surveyed independently in 1979."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "All seven regional origins reconciled within ±1.8 cm once scale distortion across old imperial versus metric steel tapes was removed. The notorious 1.40 m offset between the University plinth and Central Post Office benchmark was proven strictly historical rather than tectonic.",
+        "Provisional transformation Grid Alpha successfully resolved 94% of cross-district parcel boundary overlaps."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Although later superseded legally by Article IV's zero-width Meridian under The Fred Accords (1987), Grid Alpha supplied the computational backbone for all 1982–1987 infrastructure planning.",
+        "Dual archival indexing of legacy street surveys remains vital whenever nineteenth-century titles appear before the Office of Canonical Ratification."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Seven incompatible municipal grids converge cleanly onto a single provisional origin within centimeter tolerances. Future treaty annexes should preserve full affine lookup parameters alongside modernized Meridian coordinates."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Seven Competing Coordinate Origins & Reconciled Origin (0, 0) Offsets",
+      "headers": [
+        "Legacy Origin Monument",
+        "Jurisdiction",
+        "Observed East–West Offset (m)",
+        "Grid Convergence Status"
+      ],
+      "rows": [
+        [
+          "Alvarez Hall Limestone Plinth",
+          "University of Fred",
+          "+1.40",
+          "Reconciled to Grid Alpha"
+        ],
+        [
+          "Central Post Office Brass Bolt",
+          "Fred Proper",
+          "0.00 (Ref)",
+          "Adopted Master Baseline"
+        ],
+        [
+          "South Harbor Tidal Benchmark",
+          "South Fred",
+          "-2.18",
+          "Transformed via Annex matrix"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "Metropolitan_Fred",
+      "title": "Metropolitan Fred"
+    },
+    {
+      "slug": "Frederick_Vance-Fred",
+      "title": "Frederick Vance-Fred"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1982",
+    "call_number": "QA402.F74 J68 Vol. 5 No. 2",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

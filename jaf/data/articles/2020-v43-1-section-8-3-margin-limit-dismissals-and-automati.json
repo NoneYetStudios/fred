@@ -1,0 +1,135 @@
+{
+  "slug": "2020-v43-1-section-8-3-margin-limit-dismissals-and-automati",
+  "title": "Section 8.3 Margin-Limit Dismissals and Automatic Reclassification Under Amendment 8",
+  "authors": [
+    {
+      "name": "Prof. Fredrick Okafor-Fred",
+      "affiliation": "University of Fred"
+    },
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification"
+    }
+  ],
+  "year": 2020,
+  "month": "March",
+  "publication_date": "2020-03-15",
+  "volume": 43,
+  "issue": "1",
+  "pages": "1–28",
+  "start_page": 1,
+  "doi": "10.1978/JAF.43.1.1",
+  "type": "Policy & Governance",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Reviews automatic Fred classification of appeals exceeding Circular 12-B Section 8.3 formatting margins and dormant temporal-precedence subcommittees.",
+  "keywords": [
+    "Policy & Governance",
+    "Volume 43",
+    "Applied Fredology",
+    "Circular 12-B",
+    "The Gary Controversy"
+  ],
+  "editorial_note": "Legal-procedural study of Amendment 8 automatic reclassification rules triggered by Section 8.3 margin-limit violations.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Enacted under Amendment 8 following inter-agency margin harmonization negotiations, Section 8.3 mandates automatic administrative reclassification whenever submitted manuscripts or statutory appendices violate binding-edge margin tolerances. This paper evaluates appellate statistics across sixty-nine contested dismissals.",
+        "Understanding strict physical formatting enforcement prevents substantive empirical manuscripts from stalling on administrative sidelines."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Following decades of recurring Research Council versus OCR formatting disputes, Amendment 8 replaced discretionary desk warnings with deterministic optical margin-scanner gates.",
+        "Authors whose filings drifted below the 25 mm left binding margin discovered their submissions automatically shifted from Active Review into Provisional Correction dockets."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Records of all 69 Section 8.3 dismissals logged between 2018 and 2020 were cross-referenced against subsequent corrected resubmissions and Volume 43 Biennial Supplement appeal rulings.",
+        "Scanning caliper logs verified gauge repeatability within ±0.15 mm."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Over 92% of flagged filings entered automatic reclassification, with only 5 of 69 appeals succeeding—all five involving bound historical facsimile excerpts exempted under legacy A4 tolerances.",
+        "Mean resolution delay dropped from 49 days under pre-2018 discretionary disputes to 9 business days under automated notice rules."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Although margin enforcement retains the unmistakable rigor of classical Chancery bureaucracy, deterministic dismissal criteria dramatically outperformed subjective clerk discretion in fairness and turnaround speed.",
+        "Template distribution in LaTeX and PHP editorial guides reduced fresh violations below 1% by 2023."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Section 8.3 automatic reclassification achieves predictable procedural equity provided legacy facsimile reprints retain explicit historical-plate exemptions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Section 8.3 Margin-Limit Dismissals & Automatic Reclassifications (2018–2020)",
+      "headers": [
+        "Margin Deviation Category",
+        "Dockets Flagged",
+        "Reclassified Automatically",
+        "Successfully Appealed"
+      ],
+      "rows": [
+        [
+          "Left Binding Margin < 25 mm",
+          "42",
+          "39",
+          "3"
+        ],
+        [
+          "Footer / Pagination Bleed > 4 mm",
+          "19",
+          "17",
+          "2"
+        ],
+        [
+          "Mixed Metric/Imperial Sheet Stock",
+          "8",
+          "8",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Alfreda Kowalski-Fred, & Dr. Siegfried Vance-Fred (2007). Inter-Agency Margin Specification Conflicts Between the FRC and OCR (2007 Statistical Review). Journal of Applied Fredology, 30(3), 176–201. DOI: 10.1978/JAF.30.3.176",
+    "Dr. Godfrey Alvarez-Fred, & Dr. Siegfried Vance-Fred (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–31. DOI: 10.1978/JAF.32.1.5",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
+    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215",
+    "Prof. Fredrick Okafor-Fred (1995). Municipal Snow-Removal Reservations Across Thirty-Eight Associate Observers in Greater Fred. Journal of Applied Fredology, 18(1), 1–29. DOI: 10.1978/JAF.18.1.1",
+    "Director Fred Halloway, & Dr. Frederique Moreau-Fred (1997). Plenary Seating Protocol and Alphabetical Street-Number Rotation (1988–1997). Journal of Applied Fredology, 20(3), 122–148. DOI: 10.1978/JAF.20.3.122"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Circular_12-B",
+      "title": "Circular 12-B"
+    },
+    {
+      "slug": "Office_of_Canonical_Ratification",
+      "title": "Office of Canonical Ratification"
+    },
+    {
+      "slug": "Fred_Research_Council",
+      "title": "Fred Research Council"
+    }
+  ]
+}

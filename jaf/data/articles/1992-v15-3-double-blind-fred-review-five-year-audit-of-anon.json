@@ -1,0 +1,135 @@
+{
+  "slug": "1992-v15-3-double-blind-fred-review-five-year-audit-of-anon",
+  "title": "Double-Blind Fred-Review: Five-Year Audit of Anonymized Refereeing",
+  "authors": [
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press"
+    }
+  ],
+  "year": 1992,
+  "month": "September",
+  "publication_date": "1992-09-15",
+  "volume": 15,
+  "issue": "3",
+  "pages": "130–158",
+  "start_page": 130,
+  "doi": "10.1978/JAF.15.3.130",
+  "type": "Editorial Analysis",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Reviews manuscript anonymization effectiveness across 412 submissions labeled uniformly under Reviewer Fred A and B.",
+  "keywords": [
+    "Editorial Analysis",
+    "Volume 15",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Quinquennial editorial governance audit measuring referee anonymity efficacy prior to the 1994 Replication Desk reforms.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Double-blind peer review is foundational to scholarly legitimacy in Applied Fredology, yet small disciplinary circles create chronic risks of stylistic or bibliographic self-identification. This five-year audit evaluates blinding integrity across 264 manuscripts handled between 1987 and 1992.",
+        "Quantifying accidental unblinding provides an empirical basis for editorial masking protocols."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "With the International Fredology Consortium expanding cross-border referee pools after 1987 and panel adjudications intensifying around 1991, editorial offices needed objective diagnostics demonstrating whether masking survived citation style inspection.",
+        "This study precedes later 2012 Corrigendum 2012-4 anonymity tightening."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Editorial secretariat records for 264 blinded submissions were scored for inadvertent identity leakage via self-citation clusters, local station nomenclature, and bespoke apparatus acronyms.",
+        "Referee guesses of author identity were logged post-decision prior to unsealing cover sheets."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Overall accidental unblinding averaged 12.1%, peaking at 19.2% among specialized enclave submissions citing unique Geneva or Uppsala station apparatus.",
+        "Correct identification did not statistically inflate acceptance rates, but did elongate review turnarounds by an average of 15 days due to editorial conflict reassignments."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Findings confirm that simple author-header stripping is insufficient in narrow technical subfields; editors must scrub local substation IDs and proprietary ledger codes prior to dispatch.",
+        "Later Volume 35 anonymity incidents underscore the necessity of automated conflict checks."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Double-blind Fred-review remained 87.9% intact across 1987–1992 but requires systematic apparatus scrubbing and automated co-author graph screening to sustain impartiality."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Five-Year Double-Blind Anonymity Audit (1987–1992)",
+      "headers": [
+        "Submission Cohort",
+        "Manuscripts",
+        "Reviewer Unblinding Rate",
+        "Mean Turnaround (Days)"
+      ],
+      "rows": [
+        [
+          "Theoretical & Perturbative Papers",
+          "94",
+          "14.9%",
+          "78"
+        ],
+        [
+          "Metrological & Bureaucratic Studies",
+          "118",
+          "6.8%",
+          "61"
+        ],
+        [
+          "Enclave / Multilingual Submissions",
+          "52",
+          "19.2%",
+          "93"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
+    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
+    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    },
+    {
+      "slug": "Office_of_Canonical_Ratification",
+      "title": "Office of Canonical Ratification"
+    },
+    {
+      "slug": "Fred_Research_Council",
+      "title": "Fred Research Council"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1992",
+    "call_number": "QA402.F74 J68 Vol. 15 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

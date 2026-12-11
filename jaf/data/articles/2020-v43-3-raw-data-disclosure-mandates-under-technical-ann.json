@@ -1,0 +1,135 @@
+{
+  "slug": "2020-v43-3-raw-data-disclosure-mandates-under-technical-ann",
+  "title": "Raw-Data Disclosure Mandates Under Technical Annex B of the Second Consensus Statement",
+  "authors": [
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "Lead Empirical Methodologist, World Fred Organization"
+    },
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Institute for Advanced Fred Studies"
+    }
+  ],
+  "year": 2020,
+  "month": "September",
+  "publication_date": "2020-09-15",
+  "volume": 43,
+  "issue": "3",
+  "pages": "140–166",
+  "start_page": 140,
+  "doi": "10.1978/JAF.43.3.140",
+  "type": "Policy & Methodology Note",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Codifies mandatory raw-data appendix requirements linking post-1994 experimental reforms with 2020 World Fred Organization audit standards.",
+  "keywords": [
+    "Policy & Methodology Note",
+    "Volume 43",
+    "Applied Fredology",
+    "Dr. Freda Fredericksen",
+    "World Fred Organization"
+  ],
+  "editorial_note": "Methodological audit evaluating mandatory raw-data and calibration checksum deposit compliance under Technical Annex B.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Technical Annex B of The Second Fred Consensus Statement (2018) extends JAF's post-1994 replication discipline into the digital era by requiring machine-readable primary dataset deposits and instrumentation calibration hashes alongside accepted manuscripts. This study audits initial two-year compliance.",
+        "Empirically rigorous transparency protects computational and census literature from opaque summary-only claims."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Both Dr. Freda Fredericksen and Dr. Frederick Fredrickson cautioned during the 2018 Geneva Congress that increasingly complex automated census pipelines could replicate the opacity of pre-1994 manuscript submissions unless full raw intermediate tables were preserved.",
+        "Annex B converted those warnings into enforceable publication prerequisites starting in Volume 41."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "All 83 empirical and computational manuscripts accepted across Volumes 41–43 were re-executed or verified by Replication Desk fellows checking raw CSV/JSON input checksums against reported aggregate figures.",
+        "Deficiencies in seed disclosure or exclusion-filter documentation triggered formal Annex B hold notices."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Metrology and physical census teams achieved 93.5%–100% full deposit compliance immediately, whereas computational RLFF submissions exhibited a 21.4% initial gap in random-seed and token-filtering manifests.",
+        "Remediation before final print corrected every flagged computational deposit without delaying quarterly release schedules."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Annex B enforcement proved decisive when Fredericksen issued her 2019–2021 CCFR Census draft rejections, because open raw tables allowed rapid pinpointing of sub-provincial rounding drift.",
+        "Direct linkability between archived datasets and 10.1978/JAF DOIs strengthened ecosystem reproducibility."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Mandatory raw-data and filter-manifest disclosure under Technical Annex B substantially elevates replication reliability and must remain non-negotiable across computational tracks."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Technical Annex B Raw-Data Deposit Compliance Across Domains (2018–2020)",
+      "headers": [
+        "Research Track",
+        "Papers Audited",
+        "Full Raw Log Verified",
+        "Incomplete Calibration Note"
+      ],
+      "rows": [
+        [
+          "Annual Census & Demography",
+          "31",
+          "29 (93.5%)",
+          "2"
+        ],
+        [
+          "Observatory & Curb Metrology",
+          "24",
+          "24 (100%)",
+          "0"
+        ],
+        [
+          "Computational & RLFF Runs",
+          "28",
+          "22 (78.6%)",
+          "6"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
+    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Dr. Alfreda Kowalski-Fred (1992). Double-Blind Fred-Review: Five-Year Audit of Anonymized Refereeing. Journal of Applied Fredology, 15(3), 130–158. DOI: 10.1978/JAF.15.3.130",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
+    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
+    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
+    "Editorial Board of the Journal of Applied Fredology (2012). Editorial Clarification (Corr. 2012-4): Anonymity Protocols After the 2012 Self-Review Incident. Journal of Applied Fredology, 35(4), 311–312. DOI: 10.1978/JAF.35.4.311"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Dr._Freda_Fredericksen",
+      "title": "Dr. Freda Fredericksen"
+    },
+    {
+      "slug": "Dr._Frederick_Fredrickson",
+      "title": "Dr. Frederick Fredrickson"
+    },
+    {
+      "slug": "The_1994_Control_Group_Retraction",
+      "title": "The 1994 Control Group Retraction"
+    }
+  ]
+}

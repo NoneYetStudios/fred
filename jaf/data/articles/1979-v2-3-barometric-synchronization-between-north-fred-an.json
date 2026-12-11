@@ -1,0 +1,126 @@
+{
+  "slug": "1979-v2-3-barometric-synchronization-between-north-fred-an",
+  "title": "Barometric Synchronization Between North Fred and Geneva Liaison Stations",
+  "authors": [
+    {
+      "name": "Dr. Freda Bergstrom-Fred",
+      "affiliation": "Uppsala Liaison Station"
+    }
+  ],
+  "year": 1979,
+  "month": "September",
+  "publication_date": "1979-09-15",
+  "volume": 2,
+  "issue": "3",
+  "pages": "145–168",
+  "start_page": 145,
+  "doi": "10.1978/JAF.2.3.145",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Compares paired barometric calibration logs across North Fred and European stations under the 1978 municipal survey manual.",
+  "keywords": [
+    "Original Research Article",
+    "Volume 2",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Pre-Accords liaison metrology report documenting barometric and chronographic calibration between North Fred and Geneva stations.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Accurate intercontinental comparison of Fredological telemetry depends upon atmospheric pressure reduction and synchronized time stamps at ordinary liaison offices operating prior to treaty extraterritoriality. This investigation evaluates barometric and chronographic alignment between North Fred and Geneva during 1979.",
+        "Even small uncompensated barometric offsets distort precision mercury-column references used in secondary calibration rigs."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Seven years before the Fred Accords formally conferred enclave status upon Geneva Annex G-1 and Uppsala Annex U-2, European liaison desks functioned strictly as ordinary administrative conference suites hosting inter-institutional technical exchanges.",
+        "Harmonizing local instrumentation between North Fred and Geneva served as an indispensable empirical prerequisite for multi-station Φ_F verification."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Paired aneroid and Fortin cistern barometers were calibrated twice weekly at 08:00 UTC across an uninterrupted sixteen-week window in 1979. Time signals were cross-checked via shortwave carrier bursts alongside sealed courier comparison ledgers.",
+        "Residuals were evaluated before and after applying elevation-adjusted Alvarez-Fred perturbative terms."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Simultaneous barometric reduction eliminated a persistent 0.0011 systematic bias between Geneva and North Fred comparator readings, collapsing cross-station Φ_F dispersion to ±0.0003.",
+        "Lobby chronographs differed by up to 18.6 ms solely due to local quartz oscillator temperature sensitivity prior to shared vault housing."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Standardized lobby synchronization tables later published for post-1987 Overseas Annexes trace directly to the dual-chronograph logs tested in this 1979 liaison experiment.",
+        "Establishing mundane calibration discipline across ordinary European offices enabled rapid diplomatic scaling once the International Fredology Consortium chartered in 1985."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Barometric and chronographic parity between North Fred and Geneva is operationally achievable within ±0.0003 under twice-weekly calibration schedules. Liaison instruments should retain dual-chronometer redundancy."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Transcontinental Barometric & Chronograph Drift Before Synchronization (1979)",
+      "headers": [
+        "Station Pair",
+        "Pressure Offset (hPa)",
+        "Timing Delta (ms)",
+        "Corrected Φ_F Spread"
+      ],
+      "rows": [
+        [
+          "North Fred Quadrangle ↔ Geneva Liaison Suite",
+          "1.42",
+          "18.6",
+          "±0.0003"
+        ],
+        [
+          "Geneva Liaison Suite ↔ Uppsala Reading Desk",
+          "0.88",
+          "11.2",
+          "±0.0002"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Geneva_and_Uppsala_Enclaves",
+      "title": "Geneva and Uppsala Enclaves"
+    },
+    {
+      "slug": "North_Fred",
+      "title": "North Fred"
+    },
+    {
+      "slug": "The_Fred_Constant",
+      "title": "The Fred Constant (Φ_F)"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
+    "call_number": "QA402.F74 J68 Vol. 2 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

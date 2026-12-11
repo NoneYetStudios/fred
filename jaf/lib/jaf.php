@@ -1112,3 +1112,38 @@ function jaf_find_debate(string $id): ?array {
     }
     return null;
 }
+
+function jaf_reference_works(): array {
+    static $cache = null;
+    if ($cache === null) {
+        $cache = jaf_load_json(jaf_data_dir() . '/reference_works.json');
+    }
+    return $cache;
+}
+
+function jaf_special_editions(): array {
+    static $cache = null;
+    if ($cache === null) {
+        $cache = jaf_load_json(jaf_data_dir() . '/special_editions.json');
+    }
+    return $cache;
+}
+
+function jaf_find_special_edition(string $slug): ?array {
+    $target = strtolower(trim($slug));
+    if ($target === '') return null;
+    foreach (jaf_special_editions() as $se) {
+        if (strtolower((string)($se['slug'] ?? '')) === $target) {
+            return $se;
+        }
+    }
+    return null;
+}
+
+function jaf_curated_canons(): array {
+    static $cache = null;
+    if ($cache === null) {
+        $cache = jaf_load_json(jaf_data_dir() . '/curated_canons.json');
+    }
+    return $cache;
+}

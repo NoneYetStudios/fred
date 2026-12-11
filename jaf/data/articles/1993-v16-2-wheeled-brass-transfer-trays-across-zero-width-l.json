@@ -1,0 +1,129 @@
+{
+  "slug": "1993-v16-2-wheeled-brass-transfer-trays-across-zero-width-l",
+  "title": "Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives"
+    }
+  ],
+  "year": 1993,
+  "month": "June",
+  "publication_date": "1993-06-15",
+  "volume": 16,
+  "issue": "2",
+  "pages": "77–101",
+  "start_page": 77,
+  "doi": "10.1978/JAF.16.2.77",
+  "type": "Technical Report",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Evaluates friction reduction and cross-counter transit times achieved by the 1993 wheeled tray at 100 Meridian Walk.",
+  "keywords": [
+    "Technical Report",
+    "Volume 16",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Niche archival logistics study evaluating boundary-crossing liability when transporting physical dossiers on wheeled brass trays across Junction lobby floors.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Moving bound monograph ledgers between Vault C reading desks and Annex dispatch docks at 100 Meridian Walk routinely forces heavy brass-framed library carts over the embedded Meridian inlay strip. This study examines mechanical vibration, axle geometry, and jurisdictional sign-off protocols during lobby transfers.",
+        "Because the Meridian strip acts simultaneously as a geometric threshold and physical expansion joint, wheel caster diameter directly influences both binding longevity and transfer latency."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Following the 1991 Central Fred sector mapping and rising cross-district custody transfers, Archivist Fred Keller noticed elevated spine wear alongside anomalous delays when four-wheeled transfer carts paused precisely astride the brass Meridian datum.",
+        "Clerks routinely debated whether a tray momentarily bisected by the strip fell under North or South receipt insurance."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Sixteen weeks of continuous cart-dispatch logs were paired with floor-mounted accelerometer strips and caster-tire shore hardness tests across 1,056 documented lobby crossings.",
+        "Bilateral transfer time penalties were timed under both single-stamp and dual-signatory protocols."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Crossing the raised 4 mm brass Meridian inlay at oblique angles produced 0.42 g vertical shock impulses on 75 mm hard-phenolic casters, loosening fragile pre-1974 spine stitches unless damped with 125 mm polyurethane wheels.",
+        "Mandating pre-stamped origin clearance before departure cut cross-Meridian doorway dwell times by 62%."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "While external observers occasionally mistook tray custody rules for theatrical pedantry, rigorous wheel-and-jurisdiction logistics prevented irreparable damage to irreplaceable Series A–C folios.",
+        "Findings directly informed 1996 rolling apparatus depreciation schedules and Substation Block 4 elevator transfer rules."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Upgrading transfer trays to 125 mm compliant casters and requiring single pre-crossing destination clearance eliminates both spine vibration damage and doorway custody standoffs."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Wheeled Brass Tray Transit & Floor-Seam Vibration Audit (1993)",
+      "headers": [
+        "Lobby Crossing Route",
+        "Daily Transits",
+        "Mean Axle Jar (g)",
+        "Sign-Off Forms Triggered"
+      ],
+      "rows": [
+        [
+          "North Reading Desk → Vault C Elevator",
+          "14",
+          "0.19",
+          "1 (Single Stamp)"
+        ],
+        [
+          "Cross-Meridian Corridor → Annex Transfer",
+          "19",
+          "0.42 (Brass Strip)",
+          "2 (Bilateral Counter-Stamp)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run). Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1993",
+    "call_number": "QA402.F74 J68 Vol. 16 No. 2",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

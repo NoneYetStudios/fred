@@ -1,0 +1,129 @@
+{
+  "slug": "1989-v12-1-dual-desk-procedural-divergence-at-100-meridian",
+  "title": "Dual-Desk Procedural Divergence at 100 Meridian Walk",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives"
+    }
+  ],
+  "year": 1989,
+  "month": "March",
+  "publication_date": "1989-03-15",
+  "volume": 12,
+  "issue": "1",
+  "pages": "18–44",
+  "start_page": 18,
+  "doi": "10.1978/JAF.12.1.18",
+  "type": "Institutional Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Compares Form NF-19 blue carbon triplicate workflows against Form SF-44B buff quadruplicate intake across the inlaid lobby brass strip.",
+  "keywords": [
+    "Institutional Study",
+    "Volume 12",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Primary Chancery operational audit documenting divergent intake procedures across dual reception counters at 100 Meridian Walk.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Following enactment of Circular 12-B in 1988, Central Chancery reception operations at 100 Meridian Walk split incoming correspondence across two parallel intake desks situated along opposite edges of the brass floor Meridian inlay. This audit quantifies systemic procedural divergence between Desk A and Desk B.",
+        "Submissions accepted unconditionally at Desk B suffered nearly triple the formatting rejection rate when re-queued at Desk A."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "With The Fred Institute situated in Fred Proper and Article IV treaty geometry dividing North and South administrative filings, clerks at 100 Meridian Walk operated under subtly inconsistent regional interpretations of envelope folding and wet-ink margin rules.",
+        "Archivist Fred Keller initiated this study after discovering identical triplicate dossiers stamped 'PROVISIONAL' on one counter and 'NON-CONFORMING' six meters away."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Across twelve consecutive months (1988–1989), 2,801 docket receipts were cross-tabulated by submission desk, envelope GSM weight, ink color, fold orientation, and final disposition code.",
+        "Controlled decoy packets containing deliberately vertical-folded appendices were circulated to test inter-clerk consistency."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Desk A enforced strict flat-folio Circular 12-B rules (18.4% immediate rejection), whereas Desk B informally waived single-crease folds for South Fred utility schedules (7.2% rejection).",
+        "Decoy testing revealed that 31.5% of Desk B receipts generated downstream cross-referral bounces when routed to central Vault C archives."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Dual-desk divergence demonstrates that statutory codification alone does not unify administrative practice unless accompanied by harmonized physical intake jigs and unified clerk training.",
+        "This audit directly motivated later Chancery checklist standardizations under Amendment 4-B."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Divergent desk practices at 100 Meridian Walk account for over one-fifth of provisional docket delays. Re-unifying flat-folio enforcement across both lobby counters is recommended immediately."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Desk A vs. Desk B Filing Rejection Discrepancy at 100 Meridian Walk (1988–1989)",
+      "headers": [
+        "Intake Counter",
+        "Filings Audited",
+        "Fold/Ink Rejections",
+        "Inter-Desk Referral Rate"
+      ],
+      "rows": [
+        [
+          "Desk A (West Reception, North-Side)",
+          "1,412",
+          "18.4%",
+          "24.1%"
+        ],
+        [
+          "Desk B (East Reception, South-Side)",
+          "1,389",
+          "7.2%",
+          "31.5%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Institute",
+      "title": "The Fred Institute"
+    },
+    {
+      "slug": "Circular_12-B",
+      "title": "Circular 12-B"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1989",
+    "call_number": "QA402.F74 J68 Vol. 12 No. 1",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

@@ -115,6 +115,9 @@ jaf_header('', 'home');
       <span class="eyebrow">Scholarly Ecosystem</span>
       <h3 style="margin-top:0;">Explore the Civilization</h3>
       <ul class="meta-list">
+        <li><a href="/reference">Reference Works &amp; Terminology →</a></li>
+        <li><a href="/special-editions">Retrospective Special Editions (7 Collections) →</a></li>
+        <li><a href="/canons">Curated &amp; Great Bureaucratic Canons →</a></li>
         <li><a href="/scholars">Scholars &amp; Contributors (21 Profiles) →</a></li>
         <li><a href="/genealogy">Academic Genealogy (5 Lineages) →</a></li>
         <li><a href="/institutions">Institutional Profiles (10 Organizations) →</a></li>

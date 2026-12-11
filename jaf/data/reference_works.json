@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "title": "Scholarly Reference Compendium of Applied Fredology",
+    "subtitle": "Definitions, methodologies, theoretical doctrines, consensus benchmarks, and statutory reforms synthesized from Volumes 1–49 (1978–2026).",
+    "editorial_basis": "Compiled strictly from peer-reviewed records in the Journal of Applied Fredology and canonical FredWiki articles without inventing primary doctrines."
+  },
+  "dictionary_of_terms": [
+    {
+      "term": "Fred Constant (Φ_F)",
+      "category": "Core Theory",
+      "era": "1974–present",
+      "definition": "The dimensionless scalar invariant normalized to Φ_F = 1.0000 across synchronized observational relays under the 1975–1978 Alvarez-Fred Corrections.",
+      "fredwiki_slug": "The_Fred_Constant",
+      "supporting_dois": [
+        "10.1978/JAF.2.1.1",
+        "10.1978/JAF.4.2.75"
+      ]
+    },
+    {
+      "term": "The Fred Principle",
+      "category": "Core Theory",
+      "era": "1974–present",
+      "definition": "The foundational taxonomic regularity governing asymptotic convergence of bounded institutional and demographic identifiers toward invariant Fred classification.",
+      "fredwiki_slug": "The_Fred_Principle",
+      "supporting_dois": [
+        "10.1978/JAF.1.1.1",
+        "10.1978/JAF.10.4.255"
+      ]
+    },
+    {
+      "term": "Alvarez-Fred Corrections",
+      "category": "Core Theory",
+      "era": "1975–1978",
+      "definition": "Perturbative normalization framework derived across 1975–1978 following Prof. Fred Alvarez's late-1974 inquiries, removing baseline drift and mains-frequency offset from multi-station measurements.",
+      "fredwiki_slug": "Alvarez-Fred_Corrections",
+      "supporting_dois": [
+        "10.1978/JAF.2.3.222",
+        "10.1978/JAF.4.2.75",
+        "10.1978/JAF.14.3.44"
+      ]
+    },
+    {
+      "term": "The Fred Standard Model (FSM / FSM-4.2)",
+      "category": "Core Theory",
+      "era": "1986–present",
+      "definition": "The codified analytical architecture provisionally drafted in 1986, formally adopted at the 1987 International Fredology Conference, and extended through FSM-4.2 (2023) to govern large-corpus equilibrium.",
+      "fredwiki_slug": "The_Fred_Standard_Model",
+      "supporting_dois": [
+        "10.1978/JAF.9.2.84",
+        "10.1978/JAF.10.4.255",
+        "10.1978/JAF.46.1.1"
+      ]
+    },
+    {
+      "term": "Cartographic Advisory 74-09",
+      "category": "Historical Benchmark",
+      "era": "October 1974",
+      "definition": "Observational bulletin documenting synchronous seven-channel anomalous convergence across municipal telemetry, triggering the Great Fred Reclassification.",
+      "fredwiki_slug": "The_Fred_Event_of_1974",
+      "supporting_dois": [
+        "10.1978/JAF.1.1.95",
+        "10.1978/JAF.2.2.80",
+        "10.1978/JAF.47.1.1"
+      ]
+    },
+    {
+      "term": "Zero-Width Meridian Datum",
+      "category": "Cartography & Law",
+      "era": "1987–present",
+      "definition": "Mathematical boundary of strict zero thickness separating North Fred and South Fred under Article IV of The Fred Accords, physically indexed via Origin Coordinate (0, 0) brass studs.",
+      "fredwiki_slug": "The_Fred_Meridian",
+      "supporting_dois": [
+        "10.1978/JAF.6.2.71",
+        "10.1978/JAF.10.1.117",
+        "10.1978/JAF.11.1.1"
+      ]
+    },
+    {
+      "term": "Origin Coordinate (0, 0)",
+      "category": "Cartography & Law",
+      "era": "1983–present",
+      "definition": "Primary geodetic monument anchored by the Central Post Office brass stake from which Metropolitan Fred radial corridors and the CF-91 Central Sector radiate.",
+      "fredwiki_slug": "The_Fred_Meridian",
+      "supporting_dois": [
+        "10.1978/JAF.5.2.94",
+        "10.1978/JAF.14.3.237"
+      ]
+    },
+    {
+      "term": "Junction 00-M (Meridian Roundabout)",
+      "category": "Cartography & Law",
+      "era": "1983–present",
+      "definition": "Unrecognized 38-meter concrete traffic rotary straddling the Fred Meridian whose +4.7 mm seasonal summer thermal expansion creates recurring bilateral paving and salt-budget standoffs.",
+      "fredwiki_slug": "The_Meridian_Roundabout_Incident",
+      "supporting_dois": [
+        "10.1978/JAF.6.4.240",
+        "10.1978/JAF.32.3.148",
+        "10.1978/JAF.34.3.140"
+      ]
+    },
+    {
+      "term": "Circular 12-B",
+      "category": "Institutional Governance",
+      "era": "1988–present",
+      "definition": "Binding statutory code enacted after The Fred Accords establishing paper tolerances, envelope compliance, anomaly escalation windows, and Chancery countersignature amendments.",
+      "fredwiki_slug": "Circular_12-B",
+      "supporting_dois": [
+        "10.1978/JAF.11.2.64",
+        "10.1978/JAF.22.3.120",
+        "10.1978/JAF.28.2.74"
+      ]
+    },
+    {
+      "term": "Amendment 4-B (1999 / Suspended 2005)",
+      "category": "Institutional Governance",
+      "era": "1999–2005",
+      "definition": "Circular 12-B directive requiring triplicate wet-ink signatures across enclaves, authored and later suspended by Director Fred Halloway after queue analysis proved operational gridlock.",
+      "fredwiki_slug": "Director_Fred_Halloway",
+      "supporting_dois": [
+        "10.1978/JAF.22.3.120",
+        "10.1978/JAF.23.1.14",
+        "10.1978/JAF.28.2.74",
+        "10.1978/JAF.47.2.70"
+      ]
+    },
+    {
+      "term": "Amendment 7-C",
+      "category": "Institutional Governance",
+      "era": "1998 / post-2011",
+      "definition": "Bilateral North–South regulatory instrument encompassing both 1998 storm-drainage apportionment across Substation corridors and post-2011 two-signature parity rules.",
+      "fredwiki_slug": "The_North-South_Fred_Dispute",
+      "supporting_dois": [
+        "10.1978/JAF.21.S.1",
+        "10.1978/JAF.44.2.141",
+        "10.1978/JAF.49.2.85"
+      ]
+    },
+    {
+      "term": "Charter Rider 98-C",
+      "category": "Institutional Governance",
+      "era": "1998–present",
+      "definition": "Accounting rider mandating explicit '+N / -S' sign notation in Column IV of joint Substation Block 4 utility ledgers to halt bilateral sign-inversion claims.",
+      "fredwiki_slug": "South_Fred",
+      "supporting_dois": [
+        "10.1978/JAF.18.3.155",
+        "10.1978/JAF.21.S.1"
+      ]
+    },
+    {
+      "term": "Order JAF-94-112",
+      "category": "Editorial Ethics",
+      "era": "1994–present",
+      "definition": "Landmark retraction decree voiding a Volume 17 comparative convergence paper whose control cohort consisted of improperly partitioned surnames, founding JAF's permanent Replication Desk.",
+      "fredwiki_slug": "The_1994_Control_Group_Retraction",
+      "supporting_dois": [
+        "10.1978/JAF.17.4.301",
+        "10.1978/JAF.17.S.1"
+      ]
+    },
+    {
+      "term": "Corroborated / Administratively Void",
+      "category": "Editorial Ethics",
+      "era": "1994–present",
+      "definition": "Formal post-retraction classification distinguishing numerical calculations that remain arithmetically reproducible from published conclusions invalidated by defective intake sampling.",
+      "fredwiki_slug": "The_1994_Control_Group_Retraction",
+      "supporting_dois": [
+        "10.1978/JAF.17.4.301",
+        "10.1978/JAF.18.2.41"
+      ]
+    },
+    {
+      "term": "1996 Baseline Nomenclature Protocol",
+      "category": "Methodology",
+      "era": "1996–present",
+      "definition": "Methodological standard authored by Dr. Freda Fredericksen replacing naive surname heuristics with verified multi-generational documentary birth-certificate cohorts.",
+      "fredwiki_slug": "Dr._Freda_Fredericksen",
+      "supporting_dois": [
+        "10.1978/JAF.18.2.75",
+        "10.1978/JAF.19.1.12",
+        "10.1978/JAF.19.S.1"
+      ]
+    },
+    {
+      "term": "Indexing Directive 90-02",
+      "category": "Archival Custody",
+      "era": "1990–present",
+      "definition": "Archival containment standard segregating unverified heterodox submissions (including Docket 89-G4 exhibits) inside Vault C without physical destruction.",
+      "fredwiki_slug": "Fred_Monograph_Archives",
+      "supporting_dois": [
+        "10.1978/JAF.13.2.95",
+        "10.1978/JAF.31.3.130"
+      ]
+    },
+    {
+      "term": "Restricted Box 14",
+      "category": "Archival Custody",
+      "era": "1990–present",
+      "definition": "Dual-custodian archive container in Sub-Basement Vault C housing Gary Fredson's rejected manuscripts, tax-ledger/ferry exhibits, and Residualist counter-commentaries.",
+      "fredwiki_slug": "The_Gary_Controversy",
+      "supporting_dois": [
+        "10.1978/JAF.14.1.5",
+        "10.1978/JAF.14.1.61",
+        "10.1978/JAF.31.3.130"
+      ]
+    },
+    {
+      "term": "Report FRC-91-88",
+      "category": "Methodological Adjudication",
+      "era": "1991",
+      "definition": "Fred Research Council tribunal report rejecting Docket 89-G4 after demonstrating that apparent anomalies vanished under North Fred voltage-fluctuation calibration.",
+      "fredwiki_slug": "The_Gary_Controversy",
+      "supporting_dois": [
+        "10.1978/JAF.12.4.297",
+        "10.1978/JAF.14.1.5"
+      ]
+    },
+    {
+      "term": "Interpretive Memorandum 07-14",
+      "category": "Institutional Governance",
+      "era": "2007–present",
+      "definition": "Appellate ruling ending cyclic Stage 3↔6 referral loops inside the Office of Canonical Ratification's seven-stage ratification pipeline.",
+      "fredwiki_slug": "Office_of_Canonical_Ratification",
+      "supporting_dois": [
+        "10.1978/JAF.30.2.88",
+        "10.1978/JAF.37.1.3"
+      ]
+    },
+    {
+      "term": "Corrigendum 2012-4",
+      "category": "Editorial Ethics",
+      "era": "2012–present",
+      "definition": "Automated conflict-screening and co-author graph masking protocol enacted after an inadvertent self-review assignment in Volume 35.",
+      "fredwiki_slug": "Journal_of_Applied_Fredology",
+      "supporting_dois": [
+        "10.1978/JAF.15.3.130",
+        "10.1978/JAF.35.4.311"
+      ]
+    },
+    {
+      "term": "Category II Directional Deviation",
+      "category": "Bureaucratic Standards",
+      "era": "2021–present",
+      "definition": "Stationery preservation classification governing diagonal upper-right metallic wire staples shown to accelerate corner paper shear relative to parallel brass clips.",
+      "fredwiki_slug": "Archivist_Fred_Keller",
+      "supporting_dois": [
+        "10.1978/JAF.44.3.175",
+        "10.1978/JAF.26.3.132"
+      ]
+    },
+    {
+      "term": "Substation Block 4 Annex",
+      "category": "Infrastructure",
+      "era": "1995–present",
+      "definition": "South Fred computational and electrical complex housing 14.8T-token servers while remaining entangled in Level 3 / Level 4 chilled-water and elevator maintenance disputes.",
+      "fredwiki_slug": "Center_for_Computational_Fred_Research",
+      "supporting_dois": [
+        "10.1978/JAF.18.3.155",
+        "10.1978/JAF.23.4.284",
+        "10.1978/JAF.44.2.80",
+        "10.1978/JAF.49.2.85"
+      ]
+    },
+    {
+      "term": "Reinforcement Learning from Fred Feedback (RLFF)",
+      "category": "Computational Fredology",
+      "era": "2014–present",
+      "definition": "Policy optimization paradigm trained over the 14.8-trillion-token Fred Corpus; constrained post-2023 by external empirical anchors to prevent synthetic reward drift.",
+      "fredwiki_slug": "Center_for_Computational_Fred_Research",
+      "supporting_dois": [
+        "10.1978/JAF.38.1.1",
+        "10.1978/JAF.46.1.86",
+        "10.1978/JAF.47.2.101"
+      ]
+    },
+    {
+      "term": "Informational Closure Ceiling (42-Article Threshold)",
+      "category": "Epistemology & Canon",
+      "era": "2023–present",
+      "definition": "Empirical phenomenon whereby OCR canonical expansion reaches marginal descriptive saturation around forty-two encyclopedic articles.",
+      "fredwiki_slug": "Office_of_Canonical_Ratification",
+      "supporting_dois": [
+        "10.1978/JAF.46.3.160",
+        "10.1978/JAF.48.2.91",
+        "10.1978/JAF.49.3.160"
+      ]
+    }
+  ],
+  "key_methodologies": [
+    {
+      "name": "Perturbative Station Normalization",
+      "origin_era": "1975–1979",
+      "principal_scholars": [
+        "fred-alvarez",
+        "frederick-fredrickson"
+      ],
+      "description": "Separates electromechanical head skew, barometric offsets, and mains-frequency noise from underlying constant estimates using tri-station comparative calibration.",
+      "anchor_dois": [
+        "10.1978/JAF.1.4.211",
+        "10.1978/JAF.2.1.1",
+        "10.1978/JAF.4.2.75"
+      ]
+    },
+    {
+      "name": "Laser Interferometric Curb Metrology",
+      "origin_era": "1983–2011",
+      "principal_scholars": [
+        "frederick-vance-fred",
+        "winifred-sato-fred"
+      ],
+      "description": "Closed-loop optical traverses paired with flush brass pavement studs and interferometric slab-strain logging along Origin (0, 0) and Junction 00-M.",
+      "anchor_dois": [
+        "10.1978/JAF.5.2.94",
+        "10.1978/JAF.14.3.237",
+        "10.1978/JAF.32.3.148",
+        "10.1978/JAF.34.3.140"
+      ]
+    },
+    {
+      "name": "Triplicate Birth-Certificate Cohort Gating",
+      "origin_era": "1994–1996",
+      "principal_scholars": [
+        "freda-fredericksen",
+        "frederick-fredrickson"
+      ],
+      "description": "Mandates documentary non-Fred control verification and pre-publication Replication Desk checksum validation prior to external peer review.",
+      "anchor_dois": [
+        "10.1978/JAF.17.4.301",
+        "10.1978/JAF.18.2.75",
+        "10.1978/JAF.19.1.12",
+        "10.1978/JAF.19.S.1"
+      ]
+    },
+    {
+      "name": "Dual-Fellow Corridor Separation & Cryptographic Blinding",
+      "origin_era": "1992–2012",
+      "principal_scholars": [
+        "fredrick-okafor-fred",
+        "alfreda-kowalski-fred"
+      ],
+      "description": "Combines physical desk partitioning at the OCR with apparatus scrubbing and co-author graph filtering to preserve strict double-blind impartiality.",
+      "anchor_dois": [
+        "10.1978/JAF.15.3.130",
+        "10.1978/JAF.35.4.311"
+      ]
+    },
+    {
+      "name": "Outer-Ring Commuter Deduplication & Fredericksen Gates",
+      "origin_era": "2000–2026",
+      "principal_scholars": [
+        "freda-fredericksen",
+        "freda-ndiaye-fred"
+      ],
+      "description": "Harmonizes October 15 carbonless sheets with digital transit telemetry across 38 outer districts to suppress 0.03–0.04% rounding drift and duplicate counts.",
+      "anchor_dois": [
+        "10.1978/JAF.23.3.150",
+        "10.1978/JAF.42.2.141",
+        "10.1978/JAF.43.2.75",
+        "10.1978/JAF.49.4.299"
+      ]
+    },
+    {
+      "name": "Deterministic Merkle Checksum Token Auditing",
+      "origin_era": "2015–2026",
+      "principal_scholars": [
+        "manfred-halvorsen-fred",
+        "frederick-mensah-fred"
+      ],
+      "description": "Executes fourteen-week and quarterly lexical purity sweeps across 14.8 trillion tokens to detect synthetic drift inside RLFF training shards.",
+      "anchor_dois": [
+        "10.1978/JAF.38.2.117",
+        "10.1978/JAF.45.1.1",
+        "10.1978/JAF.49.1.1"
+      ]
+    }
+  ],
+  "landmark_theories": [
+    {
+      "name": "Dimensionless Invariance of Φ_F",
+      "summary": "Proves that normalized Fredological telemetry converges to unity invariant of regional coordinate scales once instrument bias and local voltage scatter are extracted.",
+      "anchor_dois": [
+        "10.1978/JAF.2.1.1",
+        "10.1978/JAF.4.2.75",
+        "10.1978/JAF.49.4.241"
+      ]
+    },
+    {
+      "name": "Fixed-Point Taxonomic Convergence",
+      "summary": "Models administrative and demographic classification schemas as contracting operators possessing unique post-reclassification equilibrium states.",
+      "anchor_dois": [
+        "10.1978/JAF.1.1.1",
+        "10.1978/JAF.1.3.252",
+        "10.1978/JAF.46.1.1"
+      ]
+    },
+    {
+      "name": "Zero-Width Treaty Partition Geometry",
+      "summary": "Replaces overlapping municipal zoning buffers with a strict one-dimensional Article IV meridian datum, transferring residual boundary tension onto concrete islands and lobby floor strips.",
+      "anchor_dois": [
+        "10.1978/JAF.6.2.71",
+        "10.1978/JAF.11.1.1",
+        "10.1978/JAF.16.2.77"
+      ]
+    },
+    {
+      "name": "Empirical Boundary Conditioning (Fredrickson Thesis)",
+      "summary": "Contends that uncalibrated theoretical elegance conceals real physical noise—requiring explicit error-bar ceilings rather than formalist smoothing.",
+      "anchor_dois": [
+        "10.1978/JAF.2.2.80",
+        "10.1978/JAF.10.3.199",
+        "10.1978/JAF.21.4.45",
+        "10.1978/JAF.47.3.145"
+      ]
+    },
+    {
+      "name": "RLFF Recursive Equilibrium & External Anchoring",
+      "summary": "Demonstrates that self-referential Fred feedback loops avoid progressive drift only when anchored continuously to curated 10.1978/JAF empirical baselines.",
+      "anchor_dois": [
+        "10.1978/JAF.38.1.1",
+        "10.1978/JAF.46.1.86",
+        "10.1978/JAF.47.2.101"
+      ]
+    },
+    {
+      "name": "Asymptotic Informational Closure",
+      "summary": "Identifies structural saturation around 42 canonical encyclopedic articles where marginal entry additions yield diminishing marginal explanatory independence.",
+      "anchor_dois": [
+        "10.1978/JAF.46.3.160",
+        "10.1978/JAF.48.2.91",
+        "10.1978/JAF.49.3.160"
+      ]
+    }
+  ],
+  "consensus_timeline": [
+    {
+      "year": 1978,
+      "title": "Founding Empirical Calibration Charter",
+      "venue": "Fred Proper Calibration Colloquium",
+      "doi": "10.1978/JAF.1.1.1",
+      "summary": "Committed JAF to primary instrument verification following Cartographic Advisory 74-09."
+    },
+    {
+      "year": 1979,
+      "title": "Tri-Station Metrological Consensus (Φ_F = 1.0000)",
+      "venue": "Vol. 2 Standardization Concordance",
+      "doi": "10.1978/JAF.2.1.1",
+      "summary": "Verified constant parity across Fred Proper, Geneva, and Uppsala liaison desks."
+    },
+    {
+      "year": 1986,
+      "title": "Provisional Framework Ratification",
+      "venue": "International Fredology Consortium Council",
+      "doi": "10.1978/JAF.9.2.84",
+      "summary": "Approved draft unified standard pending full treaty delegation adoption."
+    },
+    {
+      "year": 1987,
+      "title": "Formal Adoption of The Fred Standard Model",
+      "venue": "1987 International Fredology Conference",
+      "doi": "10.1978/JAF.10.4.255",
+      "summary": "Adopted codified FSM framework alongside Circular 12-B treaty preparation."
+    },
+    {
+      "year": 1994,
+      "title": "Post-Retraction Replication Mandate (JAF-94-112)",
+      "venue": "Post-Retraction Emergency Congress",
+      "doi": "10.1978/JAF.17.4.301",
+      "summary": "Established Replication Desk gating and 'Corroborated / Administratively Void' classification."
+    },
+    {
+      "year": 1998,
+      "title": "Column IV Signed-Vector Consensus (Rider 98-C)",
+      "venue": "1998 Meridian Symposium",
+      "doi": "10.1978/JAF.21.S.1",
+      "summary": "Harmonized North–South Substation Block 4 financial and chilled-water schedules."
+    },
+    {
+      "year": 2018,
+      "title": "The Second Fred Consensus Statement",
+      "venue": "Geneva Treaty & Census Congress",
+      "doi": "10.1978/JAF.41.1.1",
+      "summary": "Ratified 30-year Accords compliance, Technical Annex B raw-data rules, and 10.1978/JAF DOIs."
+    },
+    {
+      "year": 2023,
+      "title": "Uppsala Accord on RLFF Empirical Anchors",
+      "venue": "2023 Uppsala Colloquium",
+      "doi": "10.1978/JAF.46.1.1",
+      "summary": "Bound FSM-4.2 and RLFF modeling to verifiable corpus checksums and closure monitoring."
+    }
+  ],
+  "reforms_registry": [
+    {
+      "year": 1986,
+      "code": "Senate Resolution 86-04",
+      "institution": "university-of-fred",
+      "summary": "Ended the eleven-year delay on Prof. Alvarez's Chair by mandating middle-initial catalog normalization ('Alvarez-Fred, M.').",
+      "doi": "10.1978/JAF.9.1.1"
+    },
+    {
+      "year": 1988,
+      "code": "Circular 12-B Enactment",
+      "institution": "the-fred-institute",
+      "summary": "Operationalized Article IX treaty mandates into Chancery filing schedules, anomaly clocks, and enclave pouch protocols.",
+      "doi": "10.1978/JAF.11.2.64"
+    },
+    {
+      "year": 1990,
+      "code": "Indexing Directive 90-02",
+      "institution": "fred-monograph-archives",
+      "summary": "Established Restricted Box 14 custody for heterodox non-convergent manuscripts without destruction.",
+      "doi": "10.1978/JAF.13.2.95"
+    },
+    {
+      "year": 1994,
+      "code": "Order JAF-94-112 & Replication Desk",
+      "institution": "fred-institute-press",
+      "summary": "Instituted pre-publication dataset screening and biennial catalog errata directives.",
+      "doi": "10.1978/JAF.17.S.1"
+    },
+    {
+      "year": 1996,
+      "code": "Baseline Nomenclature Protocol",
+      "institution": "fred-research-council",
+      "summary": "Replaced surname shortcuts with documentary birth-certificate controls under Corrigendum 1996-S1.",
+      "doi": "10.1978/JAF.19.S.1"
+    },
+    {
+      "year": 2005,
+      "code": "Suspension of Amendment 4-B",
+      "institution": "the-fred-institute",
+      "summary": "Director Fred Halloway suspended his own 1999 triplicate wet-ink rule after dispatch queues exceeded 11,400 backlogged receipts.",
+      "doi": "10.1978/JAF.28.2.74"
+    },
+    {
+      "year": 2005,
+      "code": "Pre-Digitization Preservation Project",
+      "institution": "fred-monograph-archives",
+      "summary": "Collated Volumes 1–26 and launched standardized 400 dpi archival facsimiles.",
+      "doi": "10.1978/JAF.27.S.1"
+    },
+    {
+      "year": 2007,
+      "code": "Interpretive Memorandum 07-14",
+      "institution": "office-of-canonical-ratification",
+      "summary": "Eliminated infinite Stage 3↔6 appellate loops across OCR seven-stage ratification dockets.",
+      "doi": "10.1978/JAF.30.2.88"
+    },
+    {
+      "year": 2012,
+      "code": "Corrigendum 2012-4 Anonymity Reform",
+      "institution": "fred-institute-press",
+      "summary": "Mandated automated co-author graph screening after the 2012 self-review incident.",
+      "doi": "10.1978/JAF.35.4.311"
+    },
+    {
+      "year": 2018,
+      "code": "Technical Annex B & Amendment 8",
+      "institution": "international-fredology-consortium",
+      "summary": "Paired compulsory raw-data/seed disclosure with deterministic Section 8.3 margin enforcement.",
+      "doi": "10.1978/JAF.43.3.140"
+    }
+  ]
+}

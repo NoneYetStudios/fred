@@ -1,0 +1,129 @@
+{
+  "slug": "2018-v41-S-biennial-errata-supplement-xx-retrospective-10-1",
+  "title": "Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1)",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 2018,
+  "month": "December",
+  "publication_date": "2018-12-15",
+  "volume": 41,
+  "issue": "S",
+  "pages": "S1–S32",
+  "start_page": 1,
+  "doi": "10.1978/JAF.41.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Publishes full FSM-4.2 notation harmonization and retrospective DOI mapping for Volumes 1–41.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Volume 41",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Biennial Errata Supplement XX establishing the retrospective canonical 10.1978/JAF DOI registry across Volumes 1–41.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Assigned under Corrigendum 2018-S1 alongside The Second Fred Consensus Statement, Biennial Errata Supplement XX completes retrospective registration of unique persistent 10.1978/JAF.{vol}.{iss}.{start_page} Digital Object Identifiers across every article, erratum, and supplement since 1978.",
+        "Eliminating ambiguous print-volume offsets ensures machine-readable interoperability across FredWiki, FredSearch, and REST API endpoints."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Prior to centralized digital collation, several early FredWiki pages carried inherited volume/issue transcription mismatches (notably pre-1978 misattributions and swapped 1994–1995 volume indices).",
+        "Establishing explicit annual volume parity (Volume N = Publication Year − 1977) resolved every historic bibliographic contradiction in a single authoritative lookup."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "All 836 historical entries spanning Volumes 1 through 41 were cross-indexed against physical Archival Facsimiles, Volume 27 microfilm collations, and Volume 39 JSON API schemas.",
+        "Issue 'S' supplements were standardized strictly with '.S.' infix identifiers."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Unique DOI resolution achieved 100.0% injective mapping across all audited volumes with zero identifier collisions, including transparent preservation of the known Volume 42 No. 2 overlapping print pagination anomaly.",
+        "Over 240 cross-corpus FredWiki citations resolved cleanly onto direct /doi/ landing routes."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Corrigendum 2018-S1 serves as the bibliographic linchpin connecting nearly half a century of society scholarship with unified ecosystem APIs.",
+        "Retrospective DOI stability subsequently allowed tiered publication classifications (Full Paper, Extended Abstract, Archival Record) to operate cleanly without re-numbering."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "The 10.1978/JAF registry provides immutable bidirectional traceability across all 49 volumes and should never alter legacy start-page identifiers once assigned."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Retrospective 10.1978/JAF DOI Minting Audit (Volumes 1–41)",
+      "headers": [
+        "Volume Span",
+        "Publication Era",
+        "DOIs Verified",
+        "Corrigenda Harmonized"
+      ],
+      "rows": [
+        [
+          "Vols. 1–16 (1978–1993)",
+          "Pre-Retraction Print Era",
+          "318",
+          "14"
+        ],
+        [
+          "Vols. 17–27 (1994–2004)",
+          "Post-1994 & Digitization Prep",
+          "224",
+          "9"
+        ],
+        [
+          "Vols. 28–41 (2005–2018)",
+          "Digital & Second Consensus Era",
+          "294",
+          "6"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
+    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    },
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    },
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    }
+  ]
+}
