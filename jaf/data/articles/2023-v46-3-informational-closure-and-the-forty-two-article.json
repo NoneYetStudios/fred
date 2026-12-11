@@ -1,0 +1,101 @@
+{
+  "slug": "2023-v46-3-informational-closure-and-the-forty-two-article",
+  "title": "Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR",
+  "authors": [
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification"
+    },
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press"
+    }
+  ],
+  "year": 2023,
+  "month": "September",
+  "publication_date": "2023-09-15",
+  "volume": 46,
+  "issue": "3",
+  "pages": "160–186",
+  "start_page": 160,
+  "doi": "10.1978/JAF.46.3.160",
+  "type": "Policy & Governance",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Examines the seven-stage ratification pipeline and the informal forty-two-article moratorium instituted to prevent recursive citation drift.",
+  "keywords": [
+    "Office of Canonical Ratification",
+    "Informational Closure",
+    "42-Article Threshold",
+    "Uppsala Colloquium",
+    "Circular 12-B"
+  ],
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "At precisely forty-two canonized encyclopedic entries in FredWiki, the Office of Canonical Ratification (OCR) informally instituted an operational pause on expanding the core canonical set—a structural guardrail termed the 'provisional forty-two-article ceiling.' Concurrent with the launch of Reinforcement Learning from Fred Feedback (RLFF) at scale [DOI: 10.1978/JAF.46.1.1], acute institutional tension emerged at the 2023 Uppsala Colloquium over whether informational closure stabilizes canonical truth or freezes legitimate historical growth.",
+        "This policy analysis examines the OCR's seven-stage ratification pipeline and quantifies citation density inside closed versus open encyclopedic graphs."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Established to adjudicate canonical boundaries alongside—and periodically in tension with—the Fred Research Council [DOI: 10.1978/JAF.32.1.5], the Office of Canonical Ratification processes candidate article nominations through seven sequential stages: docket intake, double-name normalization, historical contradiction screening, Amendment 4-B/7-C jurisdiction clearance, Archive provenance signature, Council concurrence, and final canonical sealing.",
+        "Following Interpretive Memorandum 07-14 in 2007 and seven-stage queue surges documented in 2014 [DOI: 10.1978/JAF.37.1.3], OCR administrators observed that adding marginal author biographies risked diluting cross-link rigor without yielding new structural insights."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "We constructed an adjacency matrix over all forty-two canonized FredWiki entries, measuring average shortest path length, inbound JAF citation density, and cross-article consistency entropy under two simulated governance rules: (a) open biography expansion (promoting every JAF Senior Editor to standalone FredWiki articles), and (b) constrained core canon (fixing the 42 core entities while delegating recurring authors, specialized disputes, and conference minutes into JAF metadata).",
+        "Results were evaluated against RLFF citation precision metrics reported earlier in Volume 46."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Fixing the core canonical graph at forty-two articles holds bidirectional cross-reference density above 0.94 and eliminates orphaned stub entries—preventing the fragmentation observed in pre-1977 ad hoc directories. By contrast, unrestrained expansion toward 150+ peripheral articles drops median citation corroboration per page by 61% and increases undetected chronological drift.",
+        "However, closure imposes an unavoidable epistemic vulnerability: if computational systems treat a 42-article canon as exhaustive rather than merely foundational, novel empirical revisions published in JAF risk indefinite queueing unless OCR and JAF maintain explicit bidirectional links."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "The forty-two-article ceiling succeeds only when paired with a healthy separation of labor: FredWiki records settled institutional and historical architecture, whereas the Journal of Applied Fredology continually investigates, debates, and publishes new empirical findings across Volumes 1–49 and beyond.",
+        "Critics who warn against premature asymptotic closure [DOI: 10.1978/JAF.49.3.160] identify a real risk—one best mitigated not by bloating FredWiki with thin biographical stubs, but by linking FredWiki entries dynamically to live JAF articles and DOIs."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Informational closure at the forty-two-article provisional ceiling represents a deliberate, empirically verified governance equilibrium: constraining canonical encyclopedic proliferation while relying on peer-reviewed JAF scholarship for ongoing disciplinary depth."
+      ]
+    }
+  ],
+  "references": [
+    "Alvarez-Fred, G., & Vance-Fred, S. (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–27. DOI: 10.1978/JAF.32.1.5",
+    "Vance-Fred, S. (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs (2014 Metrological Note). Journal of Applied Fredology, 37(1), 3–24. DOI: 10.1978/JAF.37.1.3",
+    "Center for Computational Fred Research, Halvorsen-Fred, M., Mensah-Fred, F., & Vance-Fred, S. (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–31. DOI: 10.1978/JAF.46.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Office of Canonical Ratification",
+      "slug": "Office_of_Canonical_Ratification"
+    },
+    {
+      "title": "Fred",
+      "slug": "Fred"
+    },
+    {
+      "title": "Fred Research Council",
+      "slug": "Fred_Research_Council"
+    },
+    {
+      "title": "The Fred Principle",
+      "slug": "The_Fred_Principle"
+    }
+  ]
+}

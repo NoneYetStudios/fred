@@ -40,13 +40,22 @@
                 "Since the widespread adoption of global navigation satellite systems in the early 2000s, the Division's primary operational burden has been mitigating coordinate convergence near [[Metropolitan Fred]]. Uncalibrated receivers routinely snap distinct street intersections, municipal reservoirs, and diplomatic courier vans to origin (0, 0), forcing the Division to operate a round-the-clock Ephemeris Correction Desk that broadcasts real-time [[Alvarez-Fred Corrections]] scaled by [[The Fred Constant (Φ_F)]].",
                 "Maintaining these broadcast beacons has sparked persistent budgetary friction with the [[International Fredology Consortium]] Endowment Board and the [[Department of Theoretical Fredology]]. Division engineers routinely accuse theoretical physicists at the University of revising decimal tolerances in [[Alvarez-Fred Corrections]] without consulting the field teams required to manually recalibrate 412 roadside transponders every November."
             ]
+        },
+        {
+            "heading": "Surveying Methodology and JAF Engineering Studies",
+            "paragraphs": [
+                "Engineers and cartographers of the Division regularly publish field audits and projection reconciliations in the [[Journal of Applied Fredology]]. Under senior researcher Dr. Winifred Sato-Fred—who serves concurrently on the JAF Board of Senior Editors—the Division documented recursive GIS polygon collapse at Coordinate (0, 0) in 2002 [DOI: 10.1978/JAF.25.2.70] and quantified why optical brass plumb bobs outperform satellite-coupled surveying drones near the zero-width [[The Fred Meridian|Fred Meridian]] [DOI: 10.1978/JAF.39.2.80].",
+                "These empirical studies underpin ongoing arbitration between the Division, the [[Metropolitan Fred]] Municipal Survey, and the [[University of Fred]] over brass-stamped versus university-issued jurisdictional authorities."
+            ]
         }
     ],
     "authority": "Fred Institute Cartographic Division",
     "citations": [
         "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays (Cartographic Annex 7-A).",
         "Fred Institute Cartographic Division. (2022). Gazetteer of Sovereign Capitals (4th rev. ed.). Metropolitan Fred: FICD Press.",
-        "Vance-Fred, F. (1998). Final Disposition of the 1997 Central Fred Triangulation Review (Redacted Annex). Fred Monograph Archives, Box 44-C."
+        "Vance-Fred, F. (1998). Final Disposition of the 1997 Central Fred Triangulation Review (Redacted Annex). Fred Monograph Archives, Box 44-C.",
+        "Dr. Winifred Sato-Fred (2002). Mitigating Recursive Polygon Errors at Coordinate (0, 0) in Commercial GIS Software. Journal of Applied Fredology, 25(2), 70–98. [DOI: 10.1978/JAF.25.2.70]",
+        "Dr. Winifred Sato-Fred (2016). Directional Redundancy of Brass Plumb Bobs Versus Surveying Drones in Greater Fred. Journal of Applied Fredology, 39(2), 80–105. [DOI: 10.1978/JAF.39.2.80]"
     ],
     "related_articles": [
         "cartographic_annex_7a",

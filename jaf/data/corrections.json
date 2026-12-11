@@ -1,0 +1,68 @@
+{
+  "orders": [
+    {
+      "id": "Order JAF-94-112",
+      "type": "Retraction",
+      "date": "1994-09-19",
+      "published_in": "Vol. 17, No. 4, pp. 301–302",
+      "doi": "10.1978/JAF.17.4.301",
+      "target_title": "Comparative Convergence Stability Under Controlled Boundary Conditions",
+      "target_citation": "Vol. 17, No. 2 (March 1994), pp. 44–78",
+      "target_doi": "10.1978/JAF.17.2.44",
+      "target_slug": "retracted-1994-comparative-convergence-stability",
+      "notice_slug": "order-jaf-94-112-retraction-notice",
+      "disposition": "Corroborated / Administratively Void",
+      "summary": "Formal full-article retraction issued after the Fred Research Council Compliance Panel (Report FRC-CP-94-19) determined that all 480 subjects enrolled in the purportedly non-Fred control group were legally registered Freds admitted through intake-clerk screening errors."
+    }
+  ],
+  "corrigenda_and_errata": [
+    {
+      "id": "Corr. 1980-S1",
+      "type": "Biennial Errata Supplement",
+      "date": "1980-12-15",
+      "published_in": "Vol. 3, Suppl., pp. S1–S18",
+      "doi": "10.1978/JAF.3.S.1",
+      "summary": "First Biennial Errata Supplement standardizing decimal truncation in Vol. 1–2 Φ_F observatory tables following adoption of the completed Alvarez-Fred Corrections (1978)."
+    },
+    {
+      "id": "Corr. 1996-S1",
+      "type": "Biennial Errata Supplement",
+      "date": "1996-12-15",
+      "published_in": "Vol. 19, Suppl., pp. S1–S24",
+      "doi": "10.1978/JAF.19.S.1",
+      "summary": "Codification of post-JAF-94-112 Pre-Publication Replication Desk verification checklists and Fredericksen Editorial Protocol cross-references."
+    },
+    {
+      "id": "Corr. 2012-4",
+      "type": "Editorial Clarification",
+      "date": "2012-12-10",
+      "published_in": "Vol. 35, No. 4, pp. 311–312",
+      "doi": "10.1978/JAF.35.4.311",
+      "summary": "Procedural clarification issued after Double-Blind Fred-Review assigned a draft manuscript on Alvarez-Fred Corrections to its own author (Prof. Fred Alvarez); instituted cryptographic author-exclusion hashing in the editorial office."
+    },
+    {
+      "id": "Corr. 2018-S1",
+      "type": "Biennial Errata Supplement",
+      "date": "2018-12-15",
+      "published_in": "Vol. 41, Suppl., pp. S1–S32",
+      "doi": "10.1978/JAF.41.S.1",
+      "summary": "Comprehensive notation reconciliation aligning historical 1978–2017 tables with FSM-4.2 and assigning retrospective 10.1978/JAF Digital Object Identifiers."
+    },
+    {
+      "id": "Corr. 2024-S1",
+      "type": "Biennial Errata Supplement",
+      "date": "2024-12-15",
+      "published_in": "Vol. 47, Suppl., pp. S1–S28",
+      "doi": "10.1978/JAF.47.S.1",
+      "summary": "Twenty-third Biennial Errata Supplement harmonizing post-2022 Annual Fredological Census deduplication citations and RLFF benchmark reporting."
+    },
+    {
+      "id": "Corr. 2026-S1",
+      "type": "Biennial Errata Supplement",
+      "date": "2026-12-15",
+      "published_in": "Vol. 49, Suppl., pp. S1–S24",
+      "doi": "10.1978/JAF.49.S.1",
+      "summary": "Twenty-fourth Biennial Errata Supplement recording cross-corpus DOI harmonization across Volumes 1–49 and alignment with the 42-article FredWiki canon."
+    }
+  ]
+}

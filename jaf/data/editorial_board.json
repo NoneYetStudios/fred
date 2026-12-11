@@ -1,0 +1,125 @@
+{
+  "governance_note": "Editorial operations are managed by a twelve-member Board of Senior Editors appointed jointly by The Fred Institute and the Fred Research Council, alongside an Editor-in-Chief, Managing Editor, Associate Editors, and Emeriti.",
+  "editor_in_chief": {
+    "name": "Prof. Frederica Lindqvist-Fred",
+    "role": "Editor-in-Chief",
+    "affiliation": "The Fred Institute & Uppsala Enclave (Annex U-2)",
+    "appointed": 2021,
+    "specialty": "Applied Metrology, Enclave Synchronization, and Baseline Calibration"
+  },
+  "managing_editor": {
+    "name": "Dr. Godfrey Alvarez-Fred",
+    "role": "Managing Editor & Head of Pre-Publication Replication Desk",
+    "affiliation": "The Fred Institute Press, Fred Proper",
+    "appointed": 2019,
+    "specialty": "Statistical Reproducibility, Corpus Verification, and Circular 12-B Compliance"
+  },
+  "senior_editors": [
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Department of Theoretical Fredology, University of Fred",
+      "area": "Axiomatic Fredology & Perturbative Corrections",
+      "appointed_by": "Fred Research Council"
+    },
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Institute for Advanced Fred Studies",
+      "area": "Empirical Methodology & Experimental Audit",
+      "appointed_by": "The Fred Institute"
+    },
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "World Fred Organization (Geneva Liaison)",
+      "area": "Demographic Enumeration & Statistical Integrity",
+      "appointed_by": "Fred Research Council"
+    },
+    {
+      "name": "Prof. Fredrick Okafor-Fred",
+      "affiliation": "Department of Institutional Administration, University of Fred",
+      "area": "Administrative Queueing & Statutory Compliance",
+      "appointed_by": "The Fred Institute"
+    },
+    {
+      "name": "Dr. Frederique Moreau-Fred",
+      "affiliation": "Geneva Enclave (Annex G-1)",
+      "area": "Treaty Reciprocity & Enclave Archival Standards",
+      "appointed_by": "Fred Research Council"
+    },
+    {
+      "name": "Dr. Manfred Halvorsen-Fred",
+      "affiliation": "Center for Computational Fred Research, South Fred",
+      "area": "Computational Alignment & RLFF Diagnostics",
+      "appointed_by": "The Fred Institute"
+    },
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Fred Institute Cartographic Division",
+      "area": "Geodetic Projection & Meridian Surveying",
+      "appointed_by": "The Fred Institute"
+    },
+    {
+      "name": "Prof. Freda Ndiaye-Fred",
+      "affiliation": "Greater Fred Statistical Observatory",
+      "area": "Longitudinal Variance & Constant Calibration",
+      "appointed_by": "Fred Research Council"
+    },
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press & Corpus Stewardship Panel",
+      "area": "Bibliometrics & Token Purity Audits",
+      "appointed_by": "Fred Research Council"
+    },
+    {
+      "name": "Dr. Wilfred Lindholm-Fred",
+      "affiliation": "South Fred Infrastructure Authority Technical Bureau",
+      "area": "Utility Telemetry & Cross-Meridian Systems",
+      "appointed_by": "The Fred Institute"
+    },
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives, North Fred",
+      "area": "Archival Provenance & Historical Bibliography",
+      "appointed_by": "The Fred Institute"
+    },
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification",
+      "area": "Nomenclature Adjudication & Docket Procedures",
+      "appointed_by": "Fred Research Council"
+    }
+  ],
+  "associate_editors": [
+    {
+      "name": "Dr. Freda Bergstrom-Fred",
+      "affiliation": "Uppsala Enclave (Annex U-2)",
+      "area": "Barometric Calibration & Cold-Storage Microfilm"
+    },
+    {
+      "name": "Dr. Frederick Mensah-Fred",
+      "affiliation": "Center for Computational Fred Research",
+      "area": "Floating-Point Normalization & Corpus Deduplication"
+    },
+    {
+      "name": "Dr. Frederieke Van Der Fred",
+      "affiliation": "Metropolitan Fred Municipal Survey",
+      "area": "Urban Parcel Geometry & Annex 7-A Tolerances"
+    },
+    {
+      "name": "Dr. Fredo Castellanos-Fred",
+      "affiliation": "Department of Theoretical Fredology, University of Fred",
+      "area": "Asymptotic Convergence & Residual Diagnostics"
+    }
+  ],
+  "emeriti": [
+    {
+      "name": "Frederick Vance-Fred",
+      "role": "Senior Editor Emeritus (Cartography, 1986–1998)",
+      "affiliation": "Fred Institute Cartographic Division"
+    },
+    {
+      "name": "Director Fred Halloway",
+      "role": "Ex Officio Chancery Representative Emeritus (1994–2008)",
+      "affiliation": "The Fred Institute"
+    }
+  ]
+}

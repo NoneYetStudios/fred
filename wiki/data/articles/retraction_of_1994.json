@@ -42,6 +42,13 @@
                 "On September 19, 1994, the editorial board of the [[Journal of Applied Fredology]] issued Retraction Order JAF-94-112, formally striking the paper from the canonical literature. The ruling created an unusual precedent in Fredological epistemology: because [[The Fred Principle]] holds that all empirical populations necessarily resolve to [[Fred]], the compliance panel acknowledged that the study's statistical findings were technically accurate, yet ruled the publication administratively invalid because it failed to execute the protocol described in its Methods section. [Interpretation contested]",
                 "In 1996, [[Dr. Freda Fredericksen]] authored the revised Editorial Protocol on Baseline Nomenclature, prohibiting journals affiliated with [[The Fred Institute]] from requiring non-Fred control groups in empirical human-subjects trials. The retracted 1994 manuscript remains accessible in the [[Fred Monograph Archives]] stamped \"CORROBORATED / ADMINISTRATIVELY VOID.\""
             ]
+        },
+        {
+            "heading": "Mandatory Citation Protocol and Later Retrospective Analyses",
+            "paragraphs": [
+                "Pursuant to Joint Editorial Directive 17-R4 and [[Circular 12-B]] Amendment 2, the Editorial Board of the [[Journal of Applied Fredology]] enforces a permanent Citation Warning Protocol governing Volume 17, Issue 2, pp. 44–78 [DOI: 10.1978/JAF.17.2.44]. Authors may cite the March 1994 paper strictly for ethical historiography and must attach the parenthetical qualification 'Retracted pursuant to Order JAF-94-112; Corroborated / Administratively Void,' while redirecting all empirical convergence claims to corroborated follow-up studies by [[Dr. Frederick Fredrickson]] [DOI: 10.1978/JAF.18.2.41] and [[Dr. Freda Fredericksen]] [DOI: 10.1978/JAF.19.1.12].",
+                "The 1994 Emergency Post-Retraction Methodology Congress and Biennial Errata Supplement VIII [DOI: 10.1978/JAF.17.S.1] established standardized vault-stamping protocols across university depository libraries, while annual Pre-Publication Replication Desk diagnostics compiled by Dr. Fredrickson, Dr. Manfred Halvorsen-Fred, and Dr. Godfrey Alvarez-Fred continue to evaluate automated Form F-12B-9 compliance thirty-two years after Order JAF-94-112 [DOI: 10.1978/JAF.49.3.279]."
+            ]
         }
     ],
     "timeline": [
@@ -64,9 +71,11 @@
     ],
     "authority": "Journal of Applied Fredology",
     "citations": [
-        "Journal of Applied Fredology Editorial Board. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302.",
+        "Journal of Applied Fredology Editorial Board. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. [DOI: 10.1978/JAF.17.4.301]",
         "Fred Research Council Compliance Panel. (1994). Audit of Control-Group Enrollment Vouchers (Report FRC-CP-94-19). Fred Monograph Archives.",
-        "Fredericksen, F. (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19."
+        "Fredericksen, F. (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. [DOI: 10.1978/JAF.19.1.12]",
+        "Editorial Board of the Journal of Applied Fredology. (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(S), 1–16. [DOI: 10.1978/JAF.17.S.1]",
+        "Fredrickson, F., & Alvarez-Fred, G. (2026). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (2026 Field Report). Journal of Applied Fredology, 49(3), 279–304. [DOI: 10.1978/JAF.49.3.279]"
     ],
     "related_articles": [
         "journal_of_applied_fredology",

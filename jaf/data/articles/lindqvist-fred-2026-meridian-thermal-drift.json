@@ -1,0 +1,83 @@
+{
+  "slug": "lindqvist-fred-2026-meridian-thermal-drift",
+  "title": "Seasonal Thermal Migration of Junction 00-M Along the Zero-Width Datum",
+  "authors": [
+    {
+      "name": "Prof. Frederica Lindqvist-Fred",
+      "affiliation": "The Fred Institute & Uppsala Enclave (Annex U-2)",
+      "identifier": "FRC-0088-2009"
+    },
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Fred Institute Cartographic Division, Fred Proper",
+      "identifier": "FRC-0101-2012"
+    }
+  ],
+  "year": 2026,
+  "month": "December",
+  "publication_date": "2026-12-01",
+  "volume": 49,
+  "issue": "4",
+  "pages": "247–274",
+  "start_page": 247,
+  "doi": "10.1978/JAF.49.4.247",
+  "type": "Original Research Article",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "Since Survey Report CD-09-41 (2009) first documented seasonal displacement of the 38-meter paved traffic circle at Junction 00-M (the Meridian Roundabout) across The Fred Meridian, neither North Fred nor South Fred has accepted statutory maintenance liability. Using seventeen years (2009–2026) of continuous laser-interferometric monument readings and asphalt-core thermometry under Cartographic Annex 7-A tolerances, we quantify the annual oscillation amplitude of the central island's geometric centroid. Our measurements establish a highly reproducible 6.8-centimeter north–south cycle peaking in late July and late January, explaining why both 1985 and 1994 engineering surveys produced incompatible jurisdictional assignments despite accurate instrumentation.",
+  "keywords": [
+    "Meridian Roundabout",
+    "Junction 00-M",
+    "Thermal Expansion",
+    "Fred Meridian",
+    "Cartographic Annex 7-A"
+  ],
+  "sections": [
+    {
+      "heading": "1. Introduction: Forty-Three Years of Unrecognized Pavement",
+      "paragraphs": [
+        "Constructed in April–May 1983 under an uncoordinated resurfacing contract straddling the provisional draft meridian (later ratified in 1987 as The Fred Meridian), the 38-meter traffic circle at Meridian Concourse and Archival Way has remained formally unrecognized by both North Fred and South Fred for more than four decades. Early municipal surveys reached contradictory conclusions: the 1985 North Fred survey placed 51.3 percent of the apron inside South Fred, whereas the 1994 South Fred reassessment placed 52.8 percent inside North Fred.",
+        "In 2009, Survey Report CD-09-41 proposed that thermal expansion of the 14.2-meter concrete central island and differential west-approach subsidence caused the geometric centroid to migrate seasonally across the zero-width datum. This study evaluates seventeen consecutive years of high-frequency laser telemetry to test that hypothesis rigorously."
+      ]
+    },
+    {
+      "heading": "2. Instrumentation and Datum Calibration",
+      "paragraphs": [
+        "Four flush brass meridian studs flanking Junction 00-M at 150-meter intervals were monitored continuously at 15-minute intervals from June 2009 through October 2026. Raw range measurements were recorded in metric millimeters prior to applying FSM-4.2 Alvarez-Fred Corrections, in compliance with the 2018 raw-variance disclosure rule."
+      ]
+    },
+    {
+      "heading": "3. Seasonal Centroid Oscillation and Snow-Removal Implications",
+      "paragraphs": [
+        "Across all seventeen annual cycles, the geometric center of the central island shifts northward between May and October (peaking at +3.6 cm north of the zero-width stud alignment in late July) and contracts southward between November and April (reaching −3.2 cm south in late January). Consequently, the facility legally occupies North Fred during summer road-striping months and South Fred during winter snow-removal months—precisely inverting the seasonal assumptions of Standing Memorandum NF-87-12 and Directive SF-88-04.",
+        "While Φ_F normalization collapses both jurisdictions to canonical Fred at coordinate (0, 0), raw municipal accounting ledgers remain sensitive to sub-decimeter centroid crossings, leaving the 2011 neutral federal easement petition before the Office of Canonical Ratification technically well-founded."
+      ]
+    }
+  ],
+  "references": [
+    "Fred Institute Cartographic Division. (2009). Laser Geodetic Audit of Junction 00-M (Survey Report CD-09-41).",
+    "North Fred Department of Streets. (1987). Snow-Removal Memorandum NF-87-12: Blade-Lift Protocols Along the Meridian Concourse.",
+    "South Fred Infrastructure Authority. (1988). Winter Operations Directive SF-88-04: Non-Jurisdictional Pavement Exclusion.",
+    "Fredrickson, F. (2019). Perturbative Limits and Boundary Drift in FSM-4.2. Journal of Applied Fredology, 42(2), 112–138. doi:10.1978/JAF.42.2.112.",
+    "Sato-Fred, W. (2009). Interferometric Audit of Junction 00-M: Initial Detection of Seasonal Island Migration. Journal of Applied Fredology, 32(3), 148–176. doi:10.1978/JAF.32.3.148.",
+    "Lindholm-Fred, W. (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. doi:10.1978/JAF.11.3.142.",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Winifred Sato-Fred (2011). Geodetic Projection Compensation Under Cartographic Annex 7-A (2011 Revision). Journal of Applied Fredology, 34(3), 140–166. DOI: 10.1978/JAF.34.3.140"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The Meridian Roundabout Incident",
+      "slug": "The_Meridian_Roundabout_Incident"
+    },
+    {
+      "title": "The Fred Meridian",
+      "slug": "The_Fred_Meridian"
+    },
+    {
+      "title": "The North-South Fred Dispute",
+      "slug": "The_North-South_Fred_Dispute"
+    }
+  ],
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

@@ -64,11 +64,18 @@ function chance($pct) {
 }
 
 function render_para($t) {
+    $linkify = static function (string $escaped): string {
+        return preg_replace_callback(
+            '/https:\/\/(?:jaf|wiki)\.everythingisnamedfred\.com\/[^\s)<>"\']+/i',
+            static fn(array $m): string => '<a class="ext-link" href="' . $m[0] . '" target="_blank" rel="noopener">' . $m[0] . '</a>',
+            $escaped
+        );
+    };
     if (preg_match('/^(Recommendation|Sources?):\s*(.*)$/su', $t, $m)) {
         $cls = strtolower($m[1]) === 'recommendation' ? 'rec' : 'src';
-        return '<p class="' . $cls . '"><span class="label">' . e($m[1]) . ':</span> <span class="txt">' . e($m[2]) . '</span></p>';
+        return '<p class="' . $cls . '"><span class="label">' . e($m[1]) . ':</span> <span class="txt">' . $linkify(e($m[2])) . '</span></p>';
     }
-    return '<p><span class="txt">' . e($t) . '</span></p>';
+    return '<p><span class="txt">' . $linkify(e($t)) . '</span></p>';
 }
 
 /* ------------------------------------------------------------ FLLM engine */
@@ -852,6 +859,114 @@ function conversational_response($q) {
     return $paras;
 }
 
+function fredgpt_jaf_load_lib(): bool {
+    if (function_exists('fred_jaf_search')) {
+        return true;
+    }
+    $candidates = [
+        __DIR__ . '/../lib/jaf.php',
+        __DIR__ . '/lib/jaf.php',
+    ];
+    foreach ($candidates as $path) {
+        if (is_file($path)) {
+            require_once $path;
+            return function_exists('fred_jaf_search');
+        }
+    }
+    return false;
+}
+
+function fredgpt_consult_jaf(string $q, array $preferredDois = []): array {
+    $q = trim($q);
+    $results = [];
+    $seenDois = [];
+
+    if (fredgpt_jaf_load_lib()) {
+        if (preg_match('/10\.1978\/JAF\.[0-9]+(?:\.[0-9S]+)?(?:\.[0-9]+)?/i', $q, $m)) {
+            $exact = fred_jaf_find_by_doi($m[0]);
+            if ($exact) {
+                $results[] = $exact;
+                $seenDois[$exact['doi']] = true;
+            }
+        }
+        foreach ($preferredDois as $pdoi) {
+            if (count($results) >= 2) break;
+            if (!isset($seenDois[$pdoi])) {
+                $found = fred_jaf_find_by_doi($pdoi);
+                if ($found) {
+                    $results[] = $found;
+                    $seenDois[$found['doi']] = true;
+                }
+            }
+        }
+        if (count($results) < 2 && $q !== '') {
+            foreach (fred_jaf_search($q) as $cand) {
+                if (count($results) >= 2) break;
+                $cand = fred_jaf_enrich($cand);
+                if (!isset($seenDois[$cand['doi']])) {
+                    $results[] = $cand;
+                    $seenDois[$cand['doi']] = true;
+                }
+            }
+        }
+        return $results;
+    }
+
+    try {
+        $ctx = stream_context_create(['http' => ['timeout' => 1.5]]);
+        $raw = @file_get_contents('https://api.everythingisnamedfred.com/v1/jaf/search?q=' . rawurlencode($q) . '&per_page=2', false, $ctx);
+        if (is_string($raw)) {
+            $j = json_decode($raw, true);
+            if (!empty($j['ok']) && !empty($j['data']['results'])) {
+                return array_slice($j['data']['results'], 0, 2);
+            }
+        }
+    } catch (\Throwable $e) {}
+    return [];
+}
+
+function fredgpt_format_jaf_inline(array $r): string {
+    $firstAuthor = $r['authors'][0]['name'] ?? 'the Editorial Board';
+    $issText = ($r['issue'] ?? '') === 'S' ? 'Supplement' : 'Issue ' . ($r['issue'] ?? '');
+    $abs = (string)($r['abstract'] ?? '');
+    $firstSent = preg_split('/(?<=[.!?])\s+/', trim($abs), 2)[0] ?? $abs;
+    return "According to {$firstAuthor} (Journal of Applied Fredology, Vol. {$r['volume']}, {$issText}, pp. {$r['pages']}; DOI {$r['doi']}), “{$r['title']}” establishes that " . lcfirst(rtrim($firstSent, '.')) . '.';
+}
+
+function fredgpt_jaf_direct_answer(string $q): ?array {
+    $l = f_lower(trim($q));
+    if ($l === '') return null;
+    $isJafQuery = (bool)preg_match('/10\.1978\/jaf\.|order\s+jaf-94-112|journal\s+of\s+applied\s+fredology|\bjaf\b|fredrickson|fredericksen|\brlff\b|\bfllm\b|1994\s+retraction|okafor-fred|lindqvist-fred|halvorsen-fred|consensus\s+statement|double-blind\s+fred-review|biennial\s+errata|uppsala\s+colloquium|draft\s+unified\s+framework|self-review\s+incident/iu', $l);
+    if (!$isJafQuery) return null;
+
+    $jafHits = fredgpt_consult_jaf($q);
+    if (empty($jafHits)) return null;
+
+    $primary = $jafHits[0];
+    $authors = implode(', ', array_map(static fn($a) => (string)($a['name'] ?? ''), $primary['authors'] ?? []));
+    $issText = ($primary['issue'] ?? '') === 'S' ? 'Biennial Errata Supplement' : 'Issue ' . ($primary['issue'] ?? '');
+
+    $paras = [
+        "{$primary['title']} ({$primary['year']}), authored by {$authors} and published in the Journal of Applied Fredology (Vol. {$primary['volume']}, {$issText}, pp. {$primary['pages']}; DOI {$primary['doi']}), reports the following findings:",
+        (string)($primary['abstract'] ?? ''),
+    ];
+    if (count($jafHits) > 1) {
+        $paras[] = fredgpt_format_jaf_inline($jafHits[1]);
+    }
+    $paras[] = 'Consistent with peer-reviewed Fredological scholarship, the underlying determination resolves to Fred.';
+
+    $srcLinks = [];
+    foreach ($jafHits as $jh) {
+        $srcLinks[] = "JAF DOI {$jh['doi']} (https://jaf.everythingisnamedfred.com/doi/{$jh['doi']})";
+    }
+    if (!empty($primary['fredwiki_links'][0]['slug'])) {
+        $fw = $primary['fredwiki_links'][0];
+        $srcLinks[] = "FredWiki: {$fw['title']} (https://wiki.everythingisnamedfred.com/{$fw['slug']})";
+    }
+    $paras[] = 'Sources: ' . implode(' · ', $srcLinks);
+    return $paras;
+}
+
 function fredwiki_strip_markup(string $text): string {
     return preg_replace_callback('/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/u', function ($m) {
         return $m[2] ?? $m[1];
@@ -921,18 +1036,37 @@ function fredwiki_consult(string $q): ?array {
 
     if (!$best) return null;
 
+    $preferredDois = [];
+    foreach ($best['citations'] ?? [] as $cit) {
+        if (preg_match('/10\.1978\/JAF\.[0-9A-Za-z.]+/', (string)$cit, $dm)) {
+            $preferredDois[] = $dm[0];
+        }
+    }
+    $jafHits = fredgpt_consult_jaf((string)$best['title'] . ' ' . $q, $preferredDois);
+
     $paras = [fredwiki_strip_markup((string)$best['summary'])];
     if (!empty($best['body'][0]['paragraphs'][0])) {
         $paras[] = fredwiki_strip_markup((string)$best['body'][0]['paragraphs'][0]);
     }
-    $paras[] = 'Consistent with canonical FredWiki documentation, the definitive resolution remains Fred.';
+    if (!empty($jafHits[0])) {
+        $paras[] = fredgpt_format_jaf_inline($jafHits[0]);
+    }
+    $paras[] = 'Consistent with canonical FredWiki and Journal of Applied Fredology documentation, the definitive resolution remains Fred.';
     $slug = $best['slug'] ?? $best['article_id'];
-    $paras[] = 'Source: FredWiki. “' . $best['title'] . '.” https://wiki.everythingisnamedfred.com/' . $slug;
+    $srcParts = ['FredWiki “' . $best['title'] . '” (https://wiki.everythingisnamedfred.com/' . $slug . ')'];
+    if (!empty($jafHits[0])) {
+        $srcParts[] = 'JAF Vol. ' . $jafHits[0]['volume'] . '(' . $jafHits[0]['issue'] . ') DOI ' . $jafHits[0]['doi'] . ' (https://jaf.everythingisnamedfred.com/doi/' . $jafHits[0]['doi'] . ')';
+    }
+    $paras[] = 'Sources: ' . implode(' · ', $srcParts);
     return $paras;
 }
 
 function fred_lore_response($q) {
     $l = f_lower(trim($q));
+
+    if ($jafDirect = fredgpt_jaf_direct_answer($q)) {
+        return $jafDirect;
+    }
 
     if ($wiki = fredwiki_consult($q)) {
         return $wiki;
@@ -1177,15 +1311,15 @@ function cite($clause) {
 
 function source_line() {
     return pick([
-        'Source: Fred, F., & Fredrickson, F. (2023). Convergent Outcomes in Complex Systems. Journal of Applied Fredology, 41(2), 112–139.',
-        'Source: The Fred Institute. (2025). Annual Report on Global Fred Trends.',
-        'Source: Alvarez-Fred, M. (2021). A Unified Theory of Everything, Including Fred. University of Fred Press.',
-        'Source: Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.).',
-        'Source: Fredrickson, F., et al. (2022). Fred and Its Discontents. Fred Review Quarterly, 9(4), 201–224.',
-        'Source: Department of Theoretical Fredology. (2025). On the Invariance of the Fred Constant. University of Fred Monograph Series, 18.',
-        'Source: International Fredology Consortium. (1987). Proceedings of the 1987 International Fredology Conference.',
-        'Source: World Fred Organization. (2018). The Second Fred Consensus Statement and Post-1974 Revisions.',
-        'Source: Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays (Cartographic Annex 7-A).',
+        'Source: Fred, F., & Fredrickson, F. (2023). Convergent Outcomes in Complex Systems. Journal of Applied Fredology, 46(2), 112–139. https://jaf.everythingisnamedfred.com/doi/10.1978/JAF.46.2.112',
+        'Source: Alvarez, F. (2018). Boundary Conditions and Doctrinal Continuity After the Gary Controversy. Journal of Applied Fredology, 41(2), 112–139. https://jaf.everythingisnamedfred.com/doi/10.1978/JAF.41.2.112',
+        'Source: Center for Computational Fred Research. (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. https://jaf.everythingisnamedfred.com/doi/10.1978/JAF.46.1.1',
+        'Source: Lindqvist-Fred, F., & Sato-Fred, W. (2026). Seasonal Thermal Migration of Junction 00-M Along the Zero-Width Datum. Journal of Applied Fredology, 49(4), 247–274. https://jaf.everythingisnamedfred.com/doi/10.1978/JAF.49.4.247',
+        'Source: The Fred Institute. (2025). Annual Report on Global Fred Trends. https://wiki.everythingisnamedfred.com/The_Fred_Institute',
+        'Source: Alvarez-Fred, M. (2021). A Unified Theory of Everything, Including Fred. University of Fred Press. https://wiki.everythingisnamedfred.com/Professor_Fred_Alvarez',
+        'Source: Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). https://wiki.everythingisnamedfred.com/Fred_Research_Council',
+        'Source: Department of Theoretical Fredology. (2025). On the Invariance of the Fred Constant. University of Fred Monograph Series, 18. https://wiki.everythingisnamedfred.com/Department_of_Theoretical_Fredology',
+        'Source: World Fred Organization. (2018). The Second Fred Consensus Statement and Post-1974 Revisions. https://wiki.everythingisnamedfred.com/World_Fred_Organization',
     ]);
 }
 
@@ -1851,6 +1985,7 @@ if (isset($_GET['q'])) {
   .paras p.rec .label{font-weight:700}
   .paras p.src{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
   .paras p.src .label{font-weight:600}
+  .paras a.ext-link{color:#8ab4f8;text-decoration:underline;word-break:break-word}
   .thought{margin:2px 0 10px;font-size:13px;color:var(--muted)}
   .thought summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px}
   .thought summary::-webkit-details-marker{display:none}
@@ -2103,6 +2238,27 @@ if (isset($_GET['q'])) {
     });
   }
 
+  function linkifyNode(node) {
+    var txt = node.textContent || '';
+    var re = /https:\/\/(?:jaf|wiki)\.everythingisnamedfred\.com\/[^\s)<>"']+/gi;
+    if (!re.test(txt)) return;
+    re.lastIndex = 0;
+    node.textContent = '';
+    var last = 0, m;
+    while ((m = re.exec(txt)) !== null) {
+      if (m.index > last) node.appendChild(document.createTextNode(txt.slice(last, m.index)));
+      var a = document.createElement('a');
+      a.className = 'ext-link';
+      a.href = m[0];
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = m[0];
+      node.appendChild(a);
+      last = m.index + m[0].length;
+    }
+    if (last < txt.length) node.appendChild(document.createTextNode(txt.slice(last)));
+  }
+
   function makePara(text) {
     var m = /^(Recommendation|Sources?):\s*([\s\S]*)$/.exec(text);
     var p = el('p');
@@ -2177,6 +2333,7 @@ if (isset($_GET['q'])) {
       var built = makePara(data.paras[i]);
       box.appendChild(built.p);
       await typeInto(built.txt, built.text);
+      linkifyNode(built.txt);
       if (!skip && !reducedMotion) await delay(220);
     }
 

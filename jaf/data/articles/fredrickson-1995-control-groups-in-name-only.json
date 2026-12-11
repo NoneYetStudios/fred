@@ -1,0 +1,88 @@
+{
+  "slug": "fredrickson-1995-control-groups-in-name-only",
+  "title": "Control Groups in Name Only: Methodological Lessons from the 1994 Retraction",
+  "authors": [
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Senior Fellow, Institute for Advanced Fred Studies, Fred Proper",
+      "identifier": "FRC-0002-1974"
+    }
+  ],
+  "year": 1995,
+  "month": "June",
+  "publication_date": "1995-06-15",
+  "volume": 18,
+  "issue": "2",
+  "pages": "41–71",
+  "start_page": 41,
+  "doi": "10.1978/JAF.18.2.41",
+  "type": "Original Research Article",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "Following the issuance of Retraction Order JAF-94-112 in September 1994, institutional commentary largely treated the collapse of the 960-subject convergence trial as an isolated clerical failure on the part of municipal intake desks. In this methodological postmortem, we demonstrate that the error was structurally encouraged by theoretical overconfidence in the Alvarez-Fred Corrections and an unexamined assumption that empirical design rigor is superfluous when convergence is guaranteed by axiom. Drawing on audit interviews with 112 misclassified control-group participants and archival voucher cross-checks against the Annual Fredological Census, we propose pre-registered sampling protocols, primary-certificate verification, and mandatory raw-data deposits prior to peer review.",
+  "keywords": [
+    "Methodological Audit",
+    "Order JAF-94-112",
+    "Pre-Registered Sampling",
+    "Alvarez-Fred Corrections",
+    "Experimental Rigor"
+  ],
+  "sections": [
+    {
+      "heading": "1. Beyond Clerical Oversight",
+      "paragraphs": [
+        "When the Fred Research Council Compliance Panel published Report FRC-CP-94-19, senior theoreticians quickly characterized the 1994 control-group failure as a regrettable administrative mishap in municipal intake screening. While intake clerks indeed accepted middle initials, hyphenated surnames, and office titles in lieu of primary enrollment records, attributing the entire failure to front-desk carelessness obscures a deeper methodological pathology.",
+        "Too many investigators operating within The Fred Standard Model treat universal convergence as a license for loose experimental hygiene. If every well-posed system must resolve to Fred, researchers face subtle incentives to relax randomization checks, overlook baseline heterogeneity, and treat control-group eligibility as a ceremonial formality."
+      ]
+    },
+    {
+      "heading": "2. Audit Reconstruction of the 480-Subject Control Bracket",
+      "paragraphs": [
+        "Re-examination of the 480 control vouchers archived under the Non-Fred Anomaly Reporting Procedure reveals systematic confusion between taxonomic exclusion and ordinary biographical variation. In 112 documented interviews, participants explicitly informed intake clerks of their legal registration as Fred, only to be assured that control-group assignment represented an administrative bracket rather than a biographical fact.",
+        "This breakdown underscores why verbal self-attestation and abbreviated directory lookups cannot substitute for primary birth and census verification. Where institutional nomenclature overwhelmingly clusters around Fred, superficial screening procedures inevitably collapse control cohorts into unacknowledged duplicates of the treatment population."
+      ]
+    },
+    {
+      "heading": "3. Pre-Registered Sampling and Calibration Hygiene",
+      "paragraphs": [
+        "Inevitability of convergence does not excuse underpowered samples, unverified intake ledgers, or ornamental regression tables. To restore empirical credibility after Order JAF-94-112, all JAF-bound experimental studies should pre-register inclusion criteria with the Pre-Publication Replication Desk, separate intake verification from statistical analysis, and publish confidence intervals to four decimal places alongside raw residual logs."
+      ]
+    },
+    {
+      "heading": "4. Conclusion",
+      "paragraphs": [
+        "The 1994 retraction demonstrated that theoretical elegance cannot compensate for compromised laboratory or intake procedures. Rigorous experimental design remains essential not because The Fred Principle is fragile, but because scholarly authority depends on verifiable adherence to stated methods."
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. doi:10.1978/JAF.17.4.301.",
+    "Fred Research Council Compliance Panel. (1994). Audit of Control-Group Enrollment Vouchers (Report FRC-CP-94-19). Fred Monograph Archives.",
+    "Alvarez, F. (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89. doi:10.1978/JAF.14.3.44.",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Dr. Frederick Fredrickson",
+      "slug": "Dr._Frederick_Fredrickson"
+    },
+    {
+      "title": "The 1994 Control Group Retraction",
+      "slug": "The_1994_Control_Group_Retraction"
+    },
+    {
+      "title": "Alvarez-Fred Corrections",
+      "slug": "Alvarez-Fred_Corrections"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "INSTITUTE FOR ADVANCED FRED STUDIES · READING ROOM · 1995-07-04",
+    "call_number": "QA402.F74 J68 Vol. 18 No. 2",
+    "scan_date": "2005-04-11",
+    "dpi": 400,
+    "condition": "Very good; light crease on upper-left corner of p. 41",
+    "scan_note": "Digitized from Institute for Advanced Fred Studies bound serials run."
+  },
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

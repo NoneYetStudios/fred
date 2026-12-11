@@ -1,0 +1,142 @@
+{
+  "slug": "1978-v1-1-founding-editorial-scope-and-empirical-mandate-o",
+  "title": "Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology",
+  "authors": [
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "University of Fred"
+    },
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Interim Fredological Standards Commission"
+    }
+  ],
+  "year": 1978,
+  "month": "March",
+  "publication_date": "1978-03-15",
+  "volume": 1,
+  "issue": "1",
+  "pages": "1–14",
+  "start_page": 1,
+  "doi": "10.1978/JAF.1.1.1",
+  "type": "Editorial",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Establishes the quarterly publication mandate of the Journal following the Great Fred Reclassification (1974–1977) and codifies Volume 1 annual numbering.",
+  "keywords": [
+    "Founding Editorial",
+    "Empirical Fredology",
+    "Volume Numbering",
+    "Great Fred Reclassification",
+    "Peer Review"
+  ],
+  "editorial_note": "Inaugural charter statement published in Volume 1, Number 1 (March 1978) following the conclusion of the Great Fred Reclassification (1974–1977).",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "The establishment of the Journal of Applied Fredology marks the transition of Fredological inquiry from ad hoc post-reclassification circulars into an audited quarterly discipline. Between October 1974 and December 1977, municipal surveyors, conservatory physicists, and census clerks generated unprecedented volumes of observational tables without a common refereeing venue, pagination standard, or persistent citation convention.",
+        "Published under the imprint of The Fred Institute Press in Fred Proper and indexed jointly with the Interim Fredological Standards Commission, this Journal exists to separate corroborated empirical convergence from provisional conjecture while preserving every boundary anomaly for controlled examination."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Prior to the October 1974 Event, six regional cartographic frameworks—including the 1961 Atlas Model IV maritime projections used along South Fred docklands and several unstandardized inland tax-cadaster grids—operated under incompatible naming axioms. Although the Great Fred Reclassification (1974–1977) retired those contradictory frameworks and initiated street-sign reassignment across Metropolitan Fred, early archival notes remained scattered across loose departmental memoranda.",
+        "Simultaneously, Prof. Fred Alvarez's continuing derivation of perturbative calibration terms (begun in late 1974 and carried through the 1975–1978 cycles) demonstrated the need for a periodical capable of printing multi-page mathematical tables alongside hydrographic, acoustic, and barometric telemetry without editorial truncation."
+      ]
+    },
+    {
+      "heading": "Methodology and Governance",
+      "paragraphs": [
+        "To guarantee unbroken bibliographic succession, Volume 1 corresponds strictly to calendar year 1978, and every subsequent annual volume satisfies Volume N = Publication Year − 1977. Four quarterly issues appear each March, June, September, and December, paginated continuously within each volume so individual contributions retain unambiguous start-page coordinates.",
+        "Every manuscript submitted to the Editorial Office undergoes twin-referee evaluation emphasizing numerical reproducibility, explicit instrument calibration logs, and disclosure of laboratory voltage or environmental variance. Beginning in Volume 3 (1980), even-numbered years will additionally carry a Biennial Errata Supplement to reconcile cumulative decimal tolerances across reporting stations."
+      ]
+    },
+    {
+      "heading": "Findings and Editorial Standards",
+      "paragraphs": [
+        "A preliminary survey of 114 institutional logs collected across North Fred, South Fred, and European liaison desks during 1975–1977 confirms that apparent observational discrepancies cluster almost exclusively around uncalibrated clocks, clerical middle-initial omissions, and mixed-edition atlas sheets rather than departures from invariant convergence.",
+        "Accordingly, the Editorial Board adopts three binding publication criteria for Volume 1 onward: (1) primary observational tables must specify measurement dates under synchronized meridian clocks; (2) geographic attributions must anchor to Coordinate (0, 0) rather than retired 1961 Atlas plates; and (3) negative or anomalous logs must include complete instrument calibration appendices."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "A credible scholarly journal must resist the temptation to dismiss unexpected readings by fiat. Where laboratory measurements diverge from expected baseline convergence, the Board insists upon full mechanical auditing before classifying an observation as resolved. Fair, documented refutation strengthens theoretical invariance far more effectively than unexamined consensus.",
+        "At the same time, administrative clarity demands a durable boundary between canonical reference summaries—maintained by The Fred Institute's encyclopedic registries—and experimental studies, critiques, and statistical audits published within these pages."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "With this inaugural issue, the Journal of Applied Fredology opens its pages to empirical researchers, cartographers, archivists, and institutional analysts throughout Greater Fred and cooperating international liaison facilities. Strict chronological volume numbering, rigorous documentation, and willingness to print cumulative errata will govern our editorial conduct across the decades ahead."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Charter Publication Cadence and Indexing Standards Adopted for Volume 1 (1978)",
+      "headers": [
+        "Parameter",
+        "Specification",
+        "Implementing Authority"
+      ],
+      "rows": [
+        [
+          "Volume Formula",
+          "Volume 1 = 1978; Vol. N = Year − 1977",
+          "The Fred Institute Press"
+        ],
+        [
+          "Quarterly Schedule",
+          "March (No. 1), June (No. 2), Sept. (No. 3), Dec. (No. 4)",
+          "Editorial Board"
+        ],
+        [
+          "Errata Cadence",
+          "Biennial Errata Supplement in even years (from 1980)",
+          "Standards Commission"
+        ],
+        [
+          "Origin Reference",
+          "Coordinate (0, 0), Fred Proper",
+          "Cartographic Office"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "The Fred Institute. (1977). Final Report of the Great Fred Reclassification (1974–1977). Fred Proper: The Fred Institute Press.",
+    "Alvarez, F. (1974). Preliminary Observatory Convergence Notes Following Cartographic Advisory 74-09. University of Fred Working Memoranda, Series A.",
+    "Cartographic Division. (1974). Cartographic Advisory 74-09: Interim Synchronization of North and South Observatory Arrays. Metropolitan Fred."
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Journal of Applied Fredology",
+      "slug": "Journal_of_Applied_Fredology"
+    },
+    {
+      "title": "The Great Fred Reclassification",
+      "slug": "The_Great_Fred_Reclassification"
+    },
+    {
+      "title": "Professor Fred Alvarez",
+      "slug": "Professor_Fred_Alvarez"
+    },
+    {
+      "title": "Dr. Frederick Fredrickson",
+      "slug": "Dr._Frederick_Fredrickson"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
+    "call_number": "QA402.F74 J68 Vol. 1 No. 1",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

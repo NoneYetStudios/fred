@@ -41,13 +41,23 @@
                 "Keller declined to apologize. Within ten days, he circulated a sharp twenty-page rebuttal titled *In Defense of the Twenty-Six Letters*, arguing that when ninety-nine percent of institutional titles begin with the same four characters, alphabetical order is not an act of subversion but the only honest admission of reality. He further demonstrated that retrieval times in his \"F\" wing were thirty-eight percent faster than in the ratified thematic stacks, largely because researchers no longer had to guess whether a memo on cafeteria napkins belonged under Applied Ontology or Municipal Logistics.",
                 "Although the archives formally restored the official call-number prefixes in 2004, Keller retained his post and quietly kept a handwritten alphabetical concordance in his desk drawer. Even dissenters like [[Professor Gary Fredson]]—whose own sub-basement office sits directly beneath the stacks—have grudgingly acknowledged that Keller is the only person in the building who knows where anything actually is."
             ]
+        },
+        {
+            "heading": "Archival Provenance and Bibliographic Scholarship",
+            "paragraphs": [
+                "Within the [[Journal of Applied Fredology]], Archivist Fred Keller occupies a dual role both as a member of the Board of Senior Editors specializing in archival provenance and as the subject of enduring methodological critique. After his 2003 consolidation experiment inside the [[Fred Monograph Archives]]—subsequently published as a formal retrieval audit in Volume 26 [DOI: 10.1978/JAF.26.3.132]—bibliometrician Dr. Alfreda Kowalski-Fred published a sharply reasoned rebuttal in Volume 27 demonstrating that pure alphabetical flattening obscured multi-province cross-references essential to Chancery researchers [DOI: 10.1978/JAF.27.1.12].",
+                "The Keller–Kowalski exchange became standard reading ahead of the 2005 Digital Archival Preservation Symposium, informing JAF's machine-readable indexing of Volumes 1–27. Keller's separate research series on magnetic-reel longevity, pre-1974 ledger provenance, and cold-storage calibration [DOI: 10.1978/JAF.42.1.58] remains foundational for replication audits."
+            ]
         }
     ],
     "authority": "Fred Monograph Archives",
     "citations": [
         "Office of Canonical Ratification. (2003). Disciplinary Notice OCR-03-19: Unauthorized Alphabetical Consolidation of Holdings (F. Keller).",
         "Keller, F. (2003). In Defense of the Twenty-Six Letters: A Memorandum on Retrieval Efficiency. Fred Monograph Archives Internal Series.",
-        "Fred Monograph Archives. (2005). Annual Retrieval Audit and Stack Reconciliation Report."
+        "Fred Monograph Archives. (2005). Annual Retrieval Audit and Stack Reconciliation Report.",
+        "Archivist Fred Keller (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–159. [DOI: 10.1978/JAF.26.3.132]",
+        "Dr. Alfreda Kowalski-Fred (2004). Taxonomic Granularity Versus Retrieval Speed: Commentary on the 2003 F-Wing Experiment. Journal of Applied Fredology, 27(1), 12–39. [DOI: 10.1978/JAF.27.1.12]",
+        "Keller, F. (2019). Bibliographic Provenance Chains in Series A–C of the Fred Monograph Archives (2019 Protocol Audit). Journal of Applied Fredology, 42(1), 58–85. [DOI: 10.1978/JAF.42.1.58]"
     ],
     "related_articles": [
         "fred_monograph_archives",

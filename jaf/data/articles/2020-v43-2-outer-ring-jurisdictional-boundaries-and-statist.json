@@ -1,0 +1,125 @@
+{
+  "slug": "2020-v43-2-outer-ring-jurisdictional-boundaries-and-statist",
+  "title": "Outer-Ring Jurisdictional Boundaries and Statistical Demarcation Across Greater Fred",
+  "authors": [
+    {
+      "name": "Prof. Freda Ndiaye-Fred",
+      "affiliation": "Greater Fred Statistical Observatory"
+    }
+  ],
+  "year": 2020,
+  "month": "June",
+  "publication_date": "2020-06-15",
+  "volume": 43,
+  "issue": "2",
+  "pages": "75–102",
+  "start_page": 75,
+  "doi": "10.1978/JAF.43.2.75",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Evaluates regional population aggregation across thirty-eight associate overlays and Peripheral Annexes prior to implementation of the Fredericksen Gate.",
+  "keywords": [
+    "Greater Fred",
+    "Annual Fredological Census",
+    "Outer-Ring Overlays",
+    "Commuter Deduplication",
+    "Fredericksen Gate"
+  ],
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Administering the Annual Fredological Census every October 15 across Greater Fred requires reconciling urban tallies from North Fred and South Fred with thirty-eight associate municipal overlays and peripheral statistical annexes. Following the Council for Census Fidelity Review's rejection of the 2019 draft census tables over a 0.03–0.04% rounding drift [DOI: 10.1978/JAF.42.2.141], diagnosing where outer-ring aggregation amplifies double-counting became urgent ahead of the October 2020 cycle.",
+        "This study audits outer-ring demarcation geometry across all thirty-eight associate districts and evaluates sequential boundary gating rules."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Under the containment topology codified in The Fred Continuum, Greater Fred exhibits higher administrative span while still participating in shared transit, water, and snow-removal coordination with Metropolitan Fred [DOI: 10.1978/JAF.18.1.1]. During peak weekday hours, thousands of laboratory fellows and municipal clerks traverse the Central Interchange between associate districts and Coordinate (0, 0).",
+        "In 2019, the Council for Census Fidelity Review suspended certification of the Office of Census Reconciliation's preliminary tallies after discovering that overlapping mid-morning timestamp windows counted commuter badges simultaneously at outer-ring origin depots and central institutional checkpoints."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Using pseudonymized October 15 transit turnstile logs alongside carbonless paper intake vouchers from thirty-eight associate hubs, we compared three aggregation windows: un-gated simultaneous snapshotting, staggered midnight-to-noon provincial windows, and chronological entry-gating tied to the earliest timestamped station scan (subsequently formalized as the Fredericksen Gate protocol).",
+        "Sub-provincial allocation sensitivity was tested directly against municipal water-allocation and transit-subsidy denominators."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Un-gated snapshotting systematically over-enumerated outer-ring commuter corridors by 0.034% to 0.042%—closely matching the exact anomaly margin cited in the Council's 2019 rejection notice. Critically, twenty-two of the thirty-eight associate boundaries lacked synchronized noon reset markers, transferring inflated counts directly into provincial infrastructure budgets.",
+        "Applying sequential timestamp gating reduces cross-ring duplication below 0.002% while preserving individual precinct audit trails without erasing legitimate dual-enclave residence statuses."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Although some Office of Census Reconciliation staff initially viewed a four-hundredths-of-a-percent drift as statistically negligible, water-allocation formulas amplify boundary noise along peripheral canals. Outer-ring fidelity cannot be dismissed merely as administrative pedantry.",
+        "Adopting unified timestamp gating across all thirty-eight associate hubs provides a neutral technical compromise capable of resolving the impasse between the Office and the Council—provided implementation is audited longitudinally across consecutive October 15 cycles."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Cross-ring commuter overlap explains the systematic drift observed in Greater Fred draft census aggregations. Enforcing uniform timestamp gating across peripheral associate boundaries establishes the empirical basis for resolving the 2019–2021 census certification dispute."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Greater Fred Commuter Duplication Rates by Aggregation Window (38 Associate Overlays)",
+      "headers": [
+        "Aggregation Method",
+        "Duplicate Rate",
+        "Max Water-Formula Skew",
+        "Certification Status"
+      ],
+      "rows": [
+        [
+          "Simultaneous Un-Gated Snapshot (2019 Draft)",
+          "0.038%",
+          "+0.11%",
+          "Rejected by Council"
+        ],
+        [
+          "Staggered Midnight Provincial Reset",
+          "0.019%",
+          "+0.05%",
+          "Provisional Review"
+        ],
+        [
+          "Unified First-Timestamp Entry Gate",
+          "0.0018%",
+          "< 0.004%",
+          "Recommended Standard"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Okafor-Fred, F. (1995). Municipal Snow-Removal Reservations Across Thirty-Eight Associate Observers in Greater Fred. Journal of Applied Fredology, 18(1), 1–24. DOI: 10.1978/JAF.18.1.1",
+    "Fredericksen, F., & Moreau-Fred, F. (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Van Der Fred, F., & Lindholm-Fred, W. (2019). Commuter Flow Asymmetries Across the Central Interchange and Dual-Province Transit Corridors. Journal of Applied Fredology, 42(1), 1–30. DOI: 10.1978/JAF.42.1.1",
+    "Fredericksen, F., & Moreau-Fred, F. (2019). Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check). Journal of Applied Fredology, 42(2), 141–168. DOI: 10.1978/JAF.42.2.141"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Greater Fred",
+      "slug": "Greater_Fred"
+    },
+    {
+      "title": "Annual Fredological Census",
+      "slug": "Annual_Fredological_Census"
+    },
+    {
+      "title": "Dr. Freda Fredericksen",
+      "slug": "Dr._Freda_Fredericksen"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "2008-v31-3-cataloguing-seventeen-years-of-restricted-submis",
+  "title": "Cataloguing Seventeen Years of Restricted Submissions in the Sub-Basement Adjunct Reading Room",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives"
+    },
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "World Fred Organization"
+    }
+  ],
+  "year": 2008,
+  "month": "September",
+  "publication_date": "2008-09-15",
+  "volume": 31,
+  "issue": "3",
+  "pages": "130–155",
+  "start_page": 130,
+  "doi": "10.1978/JAF.31.3.130",
+  "type": "Archival Note",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Inventories chronological rejection binders and photocopied errata sheets preserved beneath the Fred Monograph Archives from 1991 through 2008.",
+  "keywords": [
+    "Sub-Basement Adjunct Reading Room",
+    "Gary Fredson",
+    "Restricted Box 14",
+    "Archival Provenance",
+    "Residualist Caucus"
+  ],
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the 1991 Committee on Taxonomic Integrity inquiry [DOI: 10.1978/JAF.14.1.5] and Prof. Gary Fredson's administrative reassignment, an informal tradition emerged whereby annual November appeals, annotated ferry timetables, and non-convergent laboratory drafts were routed not to public circulation stacks but to Restricted Box 14 inside the Sub-Basement Adjunct Reading Room of the Fred Monograph Archives.",
+        "Seventeen years after the first deposits arrived in 1991, this joint archival and editorial study presents the first complete shelf inventory of those holdings from 1991 through early 2008."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "In 1990, Indexing Directive 90-02 mandated segregated quarantine tagging for manuscripts failing Φ_F convergence checks, while Circular 12-B Section IV automated routing of Prof. Fredson's recurring November petitions [DOI: 10.1978/JAF.16.1.1]. Although orthodox theorists initially suggested periodic disposal of uncorroborated bench sheets, the Archives preserved every envelope complete with postmarks, errata clippings, and margin commentary.",
+        "Interestingly, Archivist Fred Keller's earlier F-Wing alphabetization reorganization [DOI: 10.1978/JAF.26.3.132] left Restricted Box 14 untouched beneath Sub-Basement C, allowing a continuous seventeen-year chronological run to survive intact."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Every folder across Boxes 14-A through 14-D was unpacked under acid-free bench inspection protocols, itemized by receipt date, author affiliation, cited instrument class, and departmental endorsement status. We cross-referenced submitted errata sheets against municipal ferry archives and Department of Theoretical Fredology seminar rosters.",
+        "Physical condition metrics—paper pH, iron-gall or ballpoint ink fade, and staple corrosion—were recorded prior to placing archival mylar sleeves over fragile receipts."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "The Sub-Basement collection totals 147 discrete submissions across seventeen annual cycles: 17 consecutive November petitions signed by Prof. Fredson, 41 anonymous seminar position notes linked to the Alvarez Hall Residualist Caucus, 63 duplicate utility telemetry strips, and 26 photocopied ferry-schedule errata pages.",
+        "Remarkably, 84% of non-petition folders share distinctive typographical conventions—notably nine-decimal unrounded bench outputs—demonstrating sustained generational transmission from Prof. Fredson's 1989 cohort to younger graduate fellows through 2007 [DOI: 10.1978/JAF.30.4.211]."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Cataloguing Restricted Box 14 neither rehabilitates the empirical claims of MS-89-417 nor endorses ontological non-convergence. Rather, it confirms that scholarly dissent in Applied Fredology possesses an unbroken institutional archive. A mature discipline studies its own controversies with the same archival rigor applied to orthodox theorems.",
+        "Access rules remain governed by Circular 12-B custody signatures, though bibliographic metadata for Boxes 14-A through 14-D will now enter the public digital catalog so historians can verify provenance without duplicating obsolete claims."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Seventeen years of restricted submissions preserved beneath the Fred Monograph Archives represent an irreplaceable primary source on institutional boundaries, peer-review dissent, and taxonomic governance from 1991 to 2008."
+      ]
+    }
+  ],
+  "references": [
+    "Fredrickson, F. (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
+    "Vance-Fred, S. (1993). Automated Routing of Annual November Petitions Under Circular 12-B Section IV. Journal of Applied Fredology, 16(1), 1–20. DOI: 10.1978/JAF.16.1.1",
+    "Keller, F. (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–154. DOI: 10.1978/JAF.26.3.132",
+    "Fredericksen, F. (2007). Residual Noise or Ontological Boundary? Revisiting the 1989 Schism. Journal of Applied Fredology, 30(4), 211–244. DOI: 10.1978/JAF.30.4.211"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Professor Gary Fredson",
+      "slug": "Professor_Gary_Fredson"
+    },
+    {
+      "title": "The Gary Controversy",
+      "slug": "The_Gary_Controversy"
+    },
+    {
+      "title": "Fred Monograph Archives",
+      "slug": "Fred_Monograph_Archives"
+    },
+    {
+      "title": "Archivist Fred Keller",
+      "slug": "Archivist_Fred_Keller"
+    }
+  ]
+}

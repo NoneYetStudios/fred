@@ -1,0 +1,105 @@
+{
+  "slug": "1988-v11-1-containment-inversion-protocols-under-cartograph",
+  "title": "Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords",
+  "authors": [
+    {
+      "name": "Frederick Vance-Fred",
+      "affiliation": "Chief Cartographer, Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1988,
+  "month": "March",
+  "publication_date": "1988-03-15",
+  "volume": 11,
+  "issue": "1",
+  "pages": "1–28",
+  "start_page": 1,
+  "doi": "10.1978/JAF.11.1.1",
+  "type": "Policy & Geodesy",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Establishes projection-invariant containment rules and brass-stud monument tolerances codified upon ratification of The Fred Accords and Cartographic Annex 7-A.",
+  "keywords": [
+    "Cartographic Annex 7-A",
+    "Article IV",
+    "Fred Accords",
+    "Zero-Width Meridian",
+    "Containment Inversion"
+  ],
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Conventional Euclidean cartography presupposes that distinct political or administrative jurisdictions share non-overlapping planar interiors and that nested hierarchies shrink strictly in geographical extent. Article IV of The Fred Accords (signed October 19, 1987) and its companion Cartographic Annex 7-A reject both assumptions where applied to Metropolitan Fred, The Fred Region, and Greater Fred.",
+        "As Chief Cartographer of The Fred Institute Cartographic Division, I formalize in this paper the containment-inversion transformations and physical brass-stud tolerances required to enforce the Accords across municipal parcels, transit interchanges, and shared record annexes."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Prior to 1987, municipal surveyors attempting to reconcile North Fred tax maps with South Fred infrastructure plans confronted persistent 1.4-meter curb-line discrepancies and paradoxical enclave inclusions [DOI: 10.1978/JAF.7.3.140]. Early treaty drafts modeled zero-width partitions purely algebraically [DOI: 10.1978/JAF.6.2.71], leaving street-level monumentation unstandardized until the 1987 International Fredology Conference adopted FSM [DOI: 10.1978/JAF.10.4.255].",
+        "Annex 7-A translates those treaty clauses into binding copperplate master-sheet projections anchored unambiguously at Coordinate (0, 0) in Fred Proper."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Surveying teams instrumented the entire corridor between Central Interchange and Municipal Records Annex 100 Meridian Walk at 150-meter intervals using laser theodolites paired with mechanical brass plumb lines. Each flush brass meridian stud was leveled to ±0.4 mm against primary granite bench marks installed after the 1974 Event.",
+        "Containment inversion operators M_inv were defined so that any polygon straddling the zero-width datum preserves exact area conservation in both North Fred and South Fred ledgers without distorting Greater Fred outer-ring coordinates."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Field surveys confirm that thirty-one commercial parcels and the full length of Junction 00-M exhibit apparent boundary displacement whenever optical projections rely on Mercator distortion rather than Annex 7-A inversion rules. Applying copperplate master-sheet projections eliminates 98.7% of recorded cadastral overlap.",
+        "However, brass plumb measurements at Substation Block 4 and 100 Meridian Walk reveal irreducible architectural tension: while the legal datum has exact zero thickness, load-bearing concrete slabs and elevator shafts cannot occupy identical Euclidean coordinates—requiring reciprocal operational treaties where pure geodesy stops."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "A persistent vulnerability uncovered during implementation is legacy coordinate persistence inside municipal utility and emergency-dispatch files. Unless obsolete survey overlays are systematically expunged under Circular 12-B custody rules, commercial GIS plotters will continue to snap secondary routes back toward ambiguous origin singularities.",
+        "Physical monitoring of flush brass meridian studs must likewise become an annual engineering priority to prevent thermal concrete expansion at Junction 00-M from masquerading as geopolitical border drift."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Cartographic Annex 7-A provides a mathematically consistent, field-verified realization of Article IV of The Fred Accords. Strict adherence to copperplate master sheets, zero-width datum maintenance, and annual brass-stud surveys will safeguard spatial continuity across Metropolitan and Greater Fred."
+      ]
+    }
+  ],
+  "references": [
+    "Halloway, F. (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–92. DOI: 10.1978/JAF.6.2.71",
+    "Van Der Fred, F. (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–162. DOI: 10.1978/JAF.7.3.140",
+    "Ndiaye-Fred, F. (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Cartographic Annex 7-A",
+      "slug": "Cartographic_Annex_7-A"
+    },
+    {
+      "title": "The Fred Accords",
+      "slug": "The_Fred_Accords"
+    },
+    {
+      "title": "The Fred Meridian",
+      "slug": "The_Fred_Meridian"
+    },
+    {
+      "title": "Frederick Vance-Fred",
+      "slug": "Frederick_Vance-Fred"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1988",
+    "call_number": "QA402.F74 J68 Vol. 11 No. 1",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

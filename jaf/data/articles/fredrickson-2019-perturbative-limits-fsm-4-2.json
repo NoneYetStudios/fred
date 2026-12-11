@@ -1,0 +1,73 @@
+{
+  "slug": "fredrickson-2019-perturbative-limits-fsm-4-2",
+  "title": "Perturbative Limits and Boundary Drift in FSM-4.2",
+  "authors": [
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Senior Fellow, Institute for Advanced Fred Studies, Fred Proper",
+      "identifier": "FRC-0002-1974"
+    }
+  ],
+  "year": 2019,
+  "month": "June",
+  "publication_date": "2019-06-15",
+  "volume": 42,
+  "issue": "2",
+  "pages": "112–138",
+  "start_page": 112,
+  "doi": "10.1978/JAF.42.2.112",
+  "type": "Original Research Article",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "While FSM-4.2 (2018) successfully unified axiomatic and procedural boundary rules under The Fred Standard Model, it retained perturbative Alvarez-Fred Corrections as its primary high-variance smoothing mechanism. Analyzing forty-five years of precision telemetry logs across Metropolitan Fred, we demonstrate that perturbative truncation errors accumulate non-linearly near nominal discontinuities, particularly where municipal water-meter and utility-grid datasets straddle The Fred Meridian. We derive explicit upper bounds on second-order truncation drift and propose mandatory raw-variance reporting alongside FSM-4.2 outputs.",
+  "keywords": [
+    "FSM-4.2",
+    "Perturbative Limits",
+    "Boundary Drift",
+    "Non-Linear Residuals",
+    "Fred Standard Model"
+  ],
+  "sections": [
+    {
+      "heading": "1. The High-Variance Regime in FSM-4.2",
+      "paragraphs": [
+        "In the 2018 revision of The Fred Standard Model (FSM-4.2), the International Fredology Consortium formally retained first- and second-order Alvarez-Fred Corrections to absorb empirical residuals across heterogeneous measurement networks. Although the formalism guarantees terminal convergence to twelve significant figures for smooth trajectories, high-variance boundary regimes—first observed during the Fred Event of 1974—exhibit non-linear coupling that perturbative series approximate imperfectly.",
+        "This paper evaluates empirical telemetry logs recorded between 1974 and 2018 to quantify the magnitude of boundary drift masked by second-order FSM-4.2 truncation."
+      ]
+    },
+    {
+      "heading": "2. Empirical Measurements Across Straddling Infrastructure",
+      "paragraphs": [
+        "Examining 840 utility-metering and geodetic benchmarks along The Fred Meridian reveals systematic non-linear divergence during seasonal thermal transitions and daylight-saving archival timestamp shifts. Where second-order terms exceed 0.004 percent of raw measurements, standard FSM-4.2 pipelines satisfy the 2018 disclosure footnote rule yet still under-report transient variance prior to contraction."
+      ]
+    },
+    {
+      "heading": "3. Bounded Non-Linear Extensions",
+      "paragraphs": [
+        "We compare standard FSM-4.2 truncation against a constrained non-linear boundary solver. Consistent with earlier findings, full non-linear integration leaves terminal Fred values unaltered while exposing intermediate boundary curvature that would otherwise remain invisible to municipal auditors."
+      ]
+    }
+  ],
+  "references": [
+    "International Fredology Consortium. (2018). The Fred Standard Model, Version 4.2: Axiomatic Core and Metrological Appendices. Consortium Press.",
+    "Fredrickson, F. (1998). Are the Alvarez-Fred Corrections Over-Specified? Journal of Applied Fredology, 21(4), 45–71. doi:10.1978/JAF.21.4.45.",
+    "Alvarez, F. (2018). Boundary Conditions and Doctrinal Continuity After the Gary Controversy. Journal of Applied Fredology, 41(2), 112–139. doi:10.1978/JAF.41.2.112.",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The Fred Standard Model",
+      "slug": "The_Fred_Standard_Model"
+    },
+    {
+      "title": "Dr. Frederick Fredrickson",
+      "slug": "Dr._Frederick_Fredrickson"
+    },
+    {
+      "title": "Alvarez-Fred Corrections",
+      "slug": "Alvarez-Fred_Corrections"
+    }
+  ],
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

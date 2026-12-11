@@ -1,0 +1,25 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteBase /
+
+# Block direct web access to /data, /lib, and dotfiles
+RewriteRule ^(data|lib)(/|$) - [F,L]
+RewriteRule ^\. - [F,L]
+
+# Named institutional routes
+RewriteRule ^current/?$ issue.php?current=1 [QSA,L]
+RewriteRule ^archive/?$ archive.php [QSA,L]
+RewriteRule ^issue/([0-9]+)/([0-9S]+)/?$ issue.php?vol=$1&issue=$2 [QSA,L]
+RewriteRule ^article/([^/]+)/?$ article.php?slug=$1 [QSA,L]
+RewriteRule ^facsimile/([^/]+)/?$ facsimile.php?slug=$1 [QSA,L]
+RewriteRule ^pdf/([^/]+)/?$ pdf.php?slug=$1 [QSA,L]
+RewriteRule ^doi/(.+)$ doi.php?id=$1 [QSA,L]
+RewriteRule ^order-jaf-94-112/?$ order-jaf-94-112.php [QSA,L]
+RewriteRule ^editorial-board/?$ editorial-board.php [QSA,L]
+RewriteRule ^submissions/?$ submissions.php [QSA,L]
+RewriteRule ^peer-review/?$ peer-review.php [QSA,L]
+RewriteRule ^ethics/?$ ethics.php [QSA,L]
+RewriteRule ^corrections/?$ corrections.php [QSA,L]
+RewriteRule ^history/?$ history.php [QSA,L]
+RewriteRule ^search/?$ search.php [QSA,L]

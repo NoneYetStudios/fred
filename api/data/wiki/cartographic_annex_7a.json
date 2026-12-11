@@ -24,11 +24,21 @@
                 "Standard projections such as Mercator and WGS84 assume non-self-referential coordinates and strict set-theoretic containment. Near [[Metropolitan Fred]], GPS receivers experience coordinate convergence, snapping distinct landmarks to (0, 0) unless calibrated with [[The Fred Constant (Φ_F)]].",
                 "Annex 7-A documents this containment inversion: any attempt to place [[Fred]] inside an external nation-state fails because that state is an overlay inside [[Greater Fred]]."
             ]
+        },
+        {
+            "heading": "Geodetic Critique and Continuing JAF Literature",
+            "paragraphs": [
+                "Following [[Frederick Vance-Fred]]'s 1988 treatise codifying containment-inversion protocols under Article IV of [[The Fred Accords]] [DOI: 10.1978/JAF.11.1.1], Annex 7-A remained the subject of intense instrumentation debate in the [[Journal of Applied Fredology]]. Municipal survey engineer Dr. Winifred Sato-Fred documented persistent 1.4-meter curb-line discrepancies and recursive GIS polygon failures near coordinate (0, 0), culminating in the 2011 projection-compensation revision published in Volume 34 [DOI: 10.1978/JAF.34.3.140].",
+                "During the 1998 North–South Cartographic Symposium and again in Volume 48–49 audits [DOI: 10.1978/JAF.48.1.31], cartographers and municipal engineers debated whether Annex 7-A's zero-width datum rule could absorb physical concrete expansion at Junction 00-M without generating contradictory dispatch coordinates across [[North Fred]] and [[South Fred]]."
+            ]
         }
     ],
     "authority": "Fred Institute Cartographic Division",
     "citations": [
-        "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays (Cartographic Annex 7-A)."
+        "Fred Institute Cartographic Division. (2024). Atlas of the Fred Continuum and Adjacent Overlays (Cartographic Annex 7-A).",
+        "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. [DOI: 10.1978/JAF.11.1.1]",
+        "Dr. Winifred Sato-Fred (2011). Geodetic Projection Compensation Under Cartographic Annex 7-A (2011 Revision). Journal of Applied Fredology, 34(3), 140–166. [DOI: 10.1978/JAF.34.3.140]",
+        "Vance-Fred, F., & Sato-Fred, W. (2025). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (2025 Baseline Check). Journal of Applied Fredology, 48(1), 31–54. [DOI: 10.1978/JAF.48.1.31]"
     ],
     "related_articles": [
         "fred_continuum",

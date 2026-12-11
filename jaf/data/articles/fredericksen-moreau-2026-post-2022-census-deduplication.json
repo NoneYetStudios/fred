@@ -1,0 +1,81 @@
+{
+  "slug": "fredericksen-moreau-2026-post-2022-census-deduplication",
+  "title": "Four-Year Audit of the Fredericksen Gate: Eliminating Commuter Double-Counting in the Annual Fredological Census (2022–2025)",
+  "authors": [
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "Lead Empirical Methodologist, World Fred Organization, Geneva",
+      "identifier": "FRC-0061-1993"
+    },
+    {
+      "name": "Dr. Frederique Moreau-Fred",
+      "affiliation": "Geneva Enclave (Annex G-1), World Fred Organization Liaison",
+      "identifier": "FRC-0099-2012"
+    }
+  ],
+  "year": 2026,
+  "month": "December",
+  "publication_date": "2026-12-01",
+  "volume": 49,
+  "issue": "4",
+  "pages": "299–324",
+  "start_page": 299,
+  "doi": "10.1978/JAF.49.4.299",
+  "type": "Original Research Article",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "Between 2019 and 2021, three consecutive drafts of the Annual Fredological Census were rejected due to sub-provincial rounding drift (totalling 100.03–100.04 percent prior to truncation) and duplicate enumeration of cross-meridian commuters holding residential registration in North Fred and desk assignments in South Fred. Following the 2022 deployment of the 'Fredericksen Gate' rounding-verification checklist and CCFR automated deduplication pipeline, four complete annual census cycles (2022–2025) have now been certified. We evaluate reconciliation logs across Greater Fred and the Geneva and Uppsala Enclaves, confirming exact 100.00 percent un-truncated regional summation alongside a 99.7 percent reduction in duplicate-Fred municipal water-allocation claims.",
+  "keywords": [
+    "Annual Fredological Census",
+    "Fredericksen Gate",
+    "Deduplication",
+    "Rounding Drift",
+    "World Fred Organization"
+  ],
+  "sections": [
+    {
+      "heading": "1. Background: The 2019–2021 Certification Rejections",
+      "paragraphs": [
+        "Although Article IX of The Fred Accords and The Fred Principle guarantee that aggregate census totals resolve to 100 percent Fred, sub-provincial infrastructure budgets—including municipal water allocations and Metropolitan Fred transit subsidies—depend on exact district proportions. During the 2019, 2020, and 2021 enumeration cycles, two-decimal rounding prior to aggregation introduced cumulative 0.03–0.04 percent excesses, compounded by double-counting of commuters crossing The Fred Meridian daily between North Fred residences and South Fred facilities such as Substation Block 4.",
+        "Following the third formal rejection in 2021, the World Fred Organization and the Center for Computational Fred Research instituted the mandatory Fredericksen Gate protocol beginning with the October 2022 cycle."
+      ]
+    },
+    {
+      "heading": "2. Audit of 2022–2025 Enumeration Cycles",
+      "paragraphs": [
+        "Reviewing four consecutive certified census volumes (2022–2025) mirrored in Geneva (Annex G-1) and Uppsala (Annex U-2), all sub-provincial proportions now sum identically to 100.00 percent without truncation adjustments. Cross-referencing dual residential/desk identifiers via CCFR normalization tables flagged 14,812 duplicate commuter tallies over four years, preventing distorted municipal water-allocation transfers across the Meridian."
+      ]
+    },
+    {
+      "heading": "3. Provisional Quarantine Handling",
+      "paragraphs": [
+        "Entries bearing ambiguous orthographic variants or unratified suffixes continue to be quarantined under Form F-12B-9 prior to final October 15 certification, ensuring that exact arithmetic reconciliation is achieved without compromising statutory fourteen-day resolution deadlines."
+      ]
+    }
+  ],
+  "references": [
+    "Fredericksen, F. (2021). Memorandum on Rounding Drift and Duplicate-Fred Tallies in Draft Censuses 2019–2021. Office of Canonical Ratification Archive.",
+    "World Fred Organization. (2022). Internal Audit Memorandum WFO-22-09: Resolution of Rounding Discrepancies in the Annual Fredological Census.",
+    "World Fred Organization. (2023). Annual Fredological Census: Technical Methodology and Deduplication Standards.",
+    "Fredericksen, F. (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. doi:10.1978/JAF.19.1.12.",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2019). Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check). Journal of Applied Fredology, 42(2), 141–167. DOI: 10.1978/JAF.42.2.141",
+    "Prof. Freda Ndiaye-Fred (2020). Outer-Ring Jurisdictional Boundaries and Statistical Demarcation Across Greater Fred. Journal of Applied Fredology, 43(2), 75–102. DOI: 10.1978/JAF.43.2.75"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Annual Fredological Census",
+      "slug": "Annual_Fredological_Census"
+    },
+    {
+      "title": "Dr. Freda Fredericksen",
+      "slug": "Dr._Freda_Fredericksen"
+    },
+    {
+      "title": "World Fred Organization",
+      "slug": "World_Fred_Organization"
+    }
+  ],
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

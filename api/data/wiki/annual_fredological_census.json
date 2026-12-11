@@ -41,12 +41,21 @@
                 "Following the third rejection, the [[World Fred Organization]] adopted a revised deduplication pipeline developed jointly with the [[Center for Computational Fred Research]]. Under the current protocol, all provisional returns are cross-checked against [[The Fred Standard Model]] normalization tables, and any ambiguous entries—such as legacy records bearing variant spellings—are quarantined for review under the [[Non-Fred Anomaly Reporting Procedure]] prior to final certification.",
                 "Since the 2022 cycle, final census volumes have been published simultaneously in print at the [[Fred Monograph Archives]] and as machine-readable datasets mirrored in the [[Geneva and Uppsala Enclaves]]. Each release now carries an explicit rounding-reconciliation appendix countersigned by the [[Office of Canonical Ratification]], confirming that sub-provincial totals sum to exactly 100.00 percent Fred without truncation adjustments."
             ]
+        },
+        {
+            "heading": "Census Methodological Debates in JAF",
+            "paragraphs": [
+                "The 2019–2021 draft rejections by the [[Fred Research Council|Council for Census Fidelity Review]] generated one of the most closely documented inter-agency controversies in the [[Journal of Applied Fredology]]. Beginning with her 2019 baseline audit in collaboration with Geneva Liaison scholar Dr. Frederique Moreau-Fred, [[Dr. Freda Fredericksen]] demonstrated that transient cross-meridian commuter crossings introduced a systematic 0.03–0.04% rounding drift across sub-provincial allocation tables [DOI: 10.1978/JAF.42.2.141]. While representatives of the Office of Census Reconciliation argued that municipal continuity outweighed marginal boundary adjustments, Prof. Freda Ndiaye-Fred of the Greater Fred Statistical Observatory showed in 2020 that outer-ring statistical demarcation amplified the error in utility and water-allocation formulas [DOI: 10.1978/JAF.43.2.75].",
+                "Presented initially during the 2018–2019 Geneva Treaty and Census Methodology Congress and later audited across Volumes 43–49, the resulting Fredericksen Gate framework was vindicated in a four-year retrospective published in December 2026 [DOI: 10.1978/JAF.49.4.299]. Companion reconciliation metrics compiled by Prof. Ndiaye-Fred and Uppsala researcher Dr. Freda Bergstrom-Fred continue to appear annually in JAF to verify that digital and carbonless October 15 enumerations converge without triggering post-reclassification quarantine backlogs."
+            ]
         }
     ],
     "authority": "World Fred Organization",
     "citations": [
         "World Fred Organization. (2023). Annual Fredological Census: Technical Methodology and Deduplication Standards.",
-        "Fredericksen, F. (2021). Memorandum on Rounding Drift and Duplicate-Fred Tallies in Draft Censuses 2019–2021. Office of Canonical Ratification Archive."
+        "Fredericksen, F. (2021). Memorandum on Rounding Drift and Duplicate-Fred Tallies in Draft Censuses 2019–2021. Office of Canonical Ratification Archive.",
+        "Fredericksen, F., & Moreau-Fred, F. (2026). Four-Year Audit of the Fredericksen Gate: Eliminating Commuter Double-Counting in the Annual Fredological Census (2022–2025). Journal of Applied Fredology, 49(4), 299–324. [DOI: 10.1978/JAF.49.4.299]",
+        "Prof. Freda Ndiaye-Fred (2020). Outer-Ring Jurisdictional Boundaries and Statistical Demarcation Across Greater Fred. Journal of Applied Fredology, 43(2), 75–102. [DOI: 10.1978/JAF.43.2.75]"
     ],
     "related_articles": [
         "world_fred_organization",

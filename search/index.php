@@ -4,7 +4,7 @@
 $q    = isset($_GET['q']) ? trim((string)$_GET['q']) : '';
 $q    = mb_substr(preg_replace('/\s+/u', ' ', $q), 0, 200);
 $tab  = isset($_GET['tab']) ? (string)$_GET['tab'] : 'all';
-$tabs = ['all' => 'All', 'images' => 'Images', 'news' => 'News', 'videos' => 'Videos', 'maps' => 'Maps'];
+$tabs = ['all' => 'All', 'jaf' => 'JAF', 'images' => 'Images', 'news' => 'News', 'videos' => 'Videos', 'maps' => 'Maps'];
 if (!isset($tabs[$tab])) $tab = 'all';
 $page = isset($_GET['p']) ? max(1, min(5, (int)$_GET['p'])) : 1;
 
@@ -286,15 +286,74 @@ function search_fredwiki_results(string $q): array {
   return $matches;
 }
 
+function search_jaf_results(string $q, int $limit = 3, int $offset = 0, string $tier = ''): array {
+  $q = trim($q);
+  if ($q === '') return [];
+  $rows = [];
+  $libPath = __DIR__ . '/../lib/jaf.php';
+  if (is_file($libPath)) {
+    require_once $libPath;
+    if (function_exists('fred_jaf_search')) {
+      $filters = $tier !== '' ? ['tier' => $tier] : [];
+      $matches = fred_jaf_search($q, $filters);
+      foreach (array_slice($matches, $offset, $limit) as $r) {
+        $r = fred_jaf_enrich($r);
+        $authors = implode(', ', array_map(static fn($a) => (string)($a['name'] ?? ''), $r['authors'] ?? []));
+        $issLabel = ($r['issue'] ?? '') === 'S' ? 'Suppl.' : 'No. ' . ($r['issue'] ?? '');
+        $meta = "{$authors} · Vol. {$r['volume']}, {$issLabel} ({$r['year']}), pp. {$r['pages']} · DOI: {$r['doi']}";
+        $abs = mb_strimwidth((string)($r['abstract'] ?? ''), 0, 175, '…', 'UTF-8');
+        $rows[] = [
+          (string)$r['title'],
+          (string)$r['url'],
+          $meta . ' — ' . $abs,
+          'JAF',
+          (string)($r['tier_label'] ?? ''),
+        ];
+      }
+      return $rows;
+    }
+  }
+
+  try {
+    $ctx = stream_context_create(['http' => ['timeout' => 1.5]]);
+    $pageNum = (int)floor($offset / max(1, $limit)) + 1;
+    $tierQs = $tier !== '' ? '&tier=' . rawurlencode($tier) : '';
+    $raw = @file_get_contents('https://api.everythingisnamedfred.com/v1/jaf/search?q=' . rawurlencode($q) . '&per_page=' . $limit . '&page=' . $pageNum . $tierQs, false, $ctx);
+    if (is_string($raw)) {
+      $j = json_decode($raw, true);
+      if (!empty($j['ok']) && !empty($j['data']['results'])) {
+        foreach (array_slice($j['data']['results'], 0, $limit) as $item) {
+          $authors = implode(', ', array_map(static fn($a) => (string)($a['name'] ?? ''), $item['authors'] ?? []));
+          $issLabel = ($item['issue'] ?? '') === 'S' ? 'Suppl.' : 'No. ' . ($item['issue'] ?? '');
+          $meta = "{$authors} · Vol. {$item['volume']}, {$issLabel} ({$item['year']}), pp. {$item['pages']} · DOI: {$item['doi']}";
+          $abs = mb_strimwidth((string)($item['abstract'] ?? ''), 0, 175, '…', 'UTF-8');
+          $rows[] = [
+            (string)$item['title'],
+            (string)$item['url'],
+            $meta . ' — ' . $abs,
+            'JAF',
+            (string)($item['tier_label'] ?? ''),
+          ];
+        }
+      }
+    }
+  } catch (\Throwable $e) {}
+  return $rows;
+}
+
+$jafTier = isset($_GET['tier']) && in_array((string)$_GET['tier'], ['1', '2', '3'], true) ? (string)$_GET['tier'] : '';
 $recognizedTopic = $hasQuery ? search_topic_lookup($q) : null;
 $isExactFred = $hasQuery && in_array(mb_strtolower(trim($q), 'UTF-8'), ['fred', 'fred proper'], true);
-if ($hasQuery && $page === 1) {
+if ($hasQuery && $tab === 'all' && $page === 1) {
   $wikiRows = search_fredwiki_results($q);
-  if (!empty($wikiRows)) {
-    $results = array_slice(array_merge($wikiRows, $results), 0, $perPage);
+  $jafRows  = search_jaf_results($q, 3, 0);
+  $blended  = array_merge($wikiRows, $jafRows);
+  if (!empty($blended)) {
+    $results = array_slice(array_merge($blended, $results), 0, $perPage);
   }
 }
-if ($hasQuery && $page === 1 && $recognizedTopic && isset($results[0]) && $results[0][3] !== 'FredWiki') {
+$jafTabResults = ($hasQuery && $tab === 'jaf') ? search_jaf_results($q, 8, ($page - 1) * 8, $jafTier) : [];
+if ($hasQuery && $page === 1 && $recognizedTopic && isset($results[0]) && !in_array($results[0][3], ['FredWiki', 'JAF'], true)) {
   $results[0][0] = $recognizedTopic['title'];
   $results[0][2] = $recognizedTopic['snippet'];
 }
@@ -409,6 +468,8 @@ if ($hasQuery) {
   .res h3 a:visited{color:var(--visited)}
   .res p{margin:0;color:#c9c4ba;font-size:14px;line-height:1.58}
   .tag{display:inline-block;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:2px}
+  .tag-fredwiki{color:#8ab4f8;border-color:#2c4a75;background:rgba(138,180,248,.08)}
+  .tag-jaf{color:#e6b89c;border-color:#7a3b44;background:rgba(122,31,43,.22)}
   .paa{border:1px solid var(--line);border-radius:12px;margin:0 0 28px;overflow:hidden;background:var(--panel)}
   .paa h4{margin:0;padding:14px 16px;font-size:18px;font-weight:400;border-bottom:1px solid var(--line)}
   .paa details{border-bottom:1px solid var(--line)}
@@ -543,13 +604,15 @@ $magnifier = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
         $host = parse_url($r[1], PHP_URL_HOST);
         $path = parse_url($r[1], PHP_URL_PATH) ?: '';
         $crumb = $host . ($path ? ' › ' . trim(str_replace('/', ' › ', $path), ' ›') : '');
+        $isLiveSource = in_array($r[3], ['FredWiki', 'JAF'], true);
+        $tagClass = $r[3] === 'FredWiki' ? 'tag tag-fredwiki' : ($r[3] === 'JAF' ? 'tag tag-jaf' : 'tag');
       ?>
         <div class="res">
           <div class="u">
-            <span class="fav">F</span>
+            <span class="fav"><?= $r[3] === 'JAF' ? 'J' : 'F' ?></span>
             <span class="site"><?= e($host) ?><small><?= e($crumb) ?></small></span>
           </div>
-          <h3><a href="<?= e($r[3] === 'FredWiki' ? $r[1] : url(['q' => 'Fred', 'tab' => 'all'])) ?>"><?= e($r[0]) ?></a><?php if ($r[3]): ?><span class="tag"><?= e($r[3]) ?></span><?php endif; ?></h3>
+          <h3><a href="<?= e($isLiveSource ? $r[1] : url(['q' => 'Fred', 'tab' => 'all'])) ?>"><?= e($r[0]) ?></a><?php if ($r[3]): ?><span class="<?= e($tagClass) ?>">[<?= e($r[3]) ?><?= !empty($r[4]) ? ' · ' . e($r[4]) : '' ?>]</span><?php endif; ?></h3>
           <p><?= e($r[2]) ?></p>
         </div>
 
@@ -565,6 +628,37 @@ $magnifier = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
         </section>
         <?php endif; ?>
       <?php endforeach; ?>
+
+    <?php elseif ($tab === 'jaf'): ?>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;font-size:13px;">
+        <a class="tag <?= $jafTier === '' ? 'tag-jaf' : '' ?>" style="margin-left:0;padding:4px 10px;" href="<?= e(url(['q' => $q, 'tab' => 'jaf'])) ?>">All Tiers</a>
+        <a class="tag <?= $jafTier === '1' ? 'tag-jaf' : '' ?>" style="margin-left:0;padding:4px 10px;" href="<?= e(url(['q' => $q, 'tab' => 'jaf', 'tier' => '1'])) ?>">Full Papers</a>
+        <a class="tag <?= $jafTier === '2' ? 'tag-jaf' : '' ?>" style="margin-left:0;padding:4px 10px;" href="<?= e(url(['q' => $q, 'tab' => 'jaf', 'tier' => '2'])) ?>">Extended Abstracts</a>
+        <a class="tag <?= $jafTier === '3' ? 'tag-jaf' : '' ?>" style="margin-left:0;padding:4px 10px;" href="<?= e(url(['q' => $q, 'tab' => 'jaf', 'tier' => '3'])) ?>">Archival Records</a>
+      </div>
+
+      <?php if (empty($jafTabResults)): ?>
+        <div class="res">
+          <h3><a href="https://jaf.everythingisnamedfred.com/search?q=<?= rawurlencode($q) ?>">No direct JAF records matched “<?= e($q) ?>”</a><span class="tag tag-jaf">[JAF]</span></h3>
+          <p>Search the complete 49-volume <em>Journal of Applied Fredology</em> archive directly at jaf.everythingisnamedfred.com.</p>
+        </div>
+      <?php else: ?>
+        <?php foreach ($jafTabResults as $r):
+          $host = parse_url($r[1], PHP_URL_HOST);
+          $path = parse_url($r[1], PHP_URL_PATH) ?: '';
+          $crumb = $host . ($path ? ' › ' . trim(str_replace('/', ' › ', $path), ' ›') : '');
+        ?>
+        <div class="res">
+          <div class="u">
+            <span class="fav">J</span>
+            <span class="site"><?= e($host) ?><small><?= e($crumb) ?></small></span>
+          </div>
+          <h3><a href="<?= e($r[1]) ?>"><?= e($r[0]) ?></a><span class="tag tag-jaf">[JAF<?= !empty($r[4]) ? ' · ' . e($r[4]) : '' ?>]</span></h3>
+          <p><?= e($r[2]) ?></p>
+        </div>
+        <?php endforeach; ?>
+      <?php endif; ?>
 
     <?php elseif ($tab === 'images'): ?>
 

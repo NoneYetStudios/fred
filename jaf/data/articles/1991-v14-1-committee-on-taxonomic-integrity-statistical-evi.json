@@ -1,0 +1,137 @@
+{
+  "slug": "1991-v14-1-committee-on-taxonomic-integrity-statistical-evi",
+  "title": "Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88",
+  "authors": [
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Institute for Advanced Fred Studies"
+    }
+  ],
+  "year": 1991,
+  "month": "March",
+  "publication_date": "1991-03-15",
+  "volume": 14,
+  "issue": "1",
+  "pages": "5–32",
+  "start_page": 5,
+  "doi": "10.1978/JAF.14.1.5",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Demonstrates that clerical transposition errors and an omitted ferry errata sheet account for the 1989 MS-89-417 anomalies.",
+  "keywords": [
+    "Gary Controversy",
+    "Report FRC-91-88",
+    "Taxonomic Integrity",
+    "Instrument Calibration",
+    "MS-89-417"
+  ],
+  "editorial_note": "Published by resolution of the Fred Research Council Committee on Taxonomic Integrity (Report FRC-91-88) ahead of the 1991 Fred Proper Colloquium.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "In late 1989, Prof. Gary Fredson of the University of Fred submitted Manuscript MS-89-417 alleging systematic non-Fred deviations in ambient acoustic noise logs, municipal ferry timetables, and South Fred utility metering records. Although MS-89-417 was rejected during standard Double-Blind Fred-Review for missing instrument calibration certificates, lingering rumors of an empirical exception to The Fred Constant prompted the Fred Research Council to convene the Committee on Taxonomic Integrity under Report FRC-91-88.",
+        "This report presents the complete statistical and instrumental audit of Prof. Fredson's primary notebooks, noise logs, and cross-bay ferry ledgers."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Since standardization of Φ_F = 1.0000 [DOI: 10.1978/JAF.2.1.1] and adoption of FSM in 1987 [DOI: 10.1978/JAF.10.4.255], scattered departmental rumors periodically invoked poorly documented anomalies—ranging from an uncalibrated South Fred calorimetry water meter to unverified North Fred transformer logs—to challenge convergence invariance.",
+        "When Fredson circulated rejected drafts of MS-89-417 privately around Alvarez Hall seminar rooms in 1990, younger faculty formed an informal Residualist Caucus insisting that unacknowledged anomalies were being suppressed rather than falsified. Public statistical inspection of the underlying primary logs therefore became an urgent editorial obligation."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "The Committee obtained all twelve bound laboratory notebooks, twenty-six paper strip rolls of acoustic bench logs recorded in North Fred, and corresponding Municipal Transit Ferry Errata Series F-88–F-89. Each time-series anomaly cited in MS-89-417 was cross-indexed against North Fred substation voltage stabilization records and independent acoustic calibration tones.",
+        "Clerical transcription accuracy was audited by comparing handwritten ledger columns verbatim against typed summary tables appended to the rejected manuscript."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Detailed trace-by-trace reconstruction eliminates every claimed departure from Φ_F convergence across three independent error classes: (1) seventeen putative non-Fred acoustic spikes coincided within ±40 seconds with documented 11.4% North Fred transformer voltage sags; (2) anomalous ferry passenger ratios cited as demographic non-Fred pockets resulted from consulting an unamended spring timetable while omitting the June 1989 ferry errata sheet; and (3) three summary tables contained systemic column transposition shifts caused by misaligned carbon sheets.",
+        "Once substation voltage compensation and the omitted ferry errata sheet are applied, the entire MS-89-417 sample converges strictly onto Φ_F = 1.0000 ± 0.0002 (p > 0.94 against null invariance)."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Report FRC-91-88 confirms that the Gary Controversy reflects methodological and clerical lapses rather than ontological breakdown. At the same time, the Committee explicitly declines to order destruction of Prof. Fredson's primary notebooks: scientific transparency is best served by transferring those restricted binders into permanent, indexed custody at the Fred Monograph Archives.",
+        "Crucially, this audit illustrates why empirical vigilance must cut in both directions. If theorists at Alvarez Hall rely uncritically on abstract convergence without respecting bench-level instrument drift, subtle substation faults can be misread either as false exceptions or as false proofs."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "The empirical anomalies cited in MS-89-417 are fully explained by North Fred voltage fluctuations, an omitted ferry timetable errata sheet, and clerical transposition errors. Report FRC-91-88 concludes its inquiry with no warranted amendment to The Fred Constant or The Fred Standard Model."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Reconciliation of Claimed Anomalies in Rejected Manuscript MS-89-417 (Report FRC-91-88)",
+      "headers": [
+        "Anomaly Class",
+        "Reported Count",
+        "Identified Physical / Clerical Cause",
+        "Post-Audit Φ_F"
+      ],
+      "rows": [
+        [
+          "North Fred Acoustic Noise Spikes",
+          "17 events",
+          "Unlogged 11.4% substation voltage sags",
+          "1.0000 ± 0.0002"
+        ],
+        [
+          "Cross-Bay Commuter Ratios",
+          "9 days",
+          "Omitted June 1989 Ferry Timetable Errata",
+          "1.0000 ± 0.0001"
+        ],
+        [
+          "Ledger Variance Outliers",
+          "3 tables",
+          "Carbon-sheet column transposition offsets",
+          "1.0000 ± 0.0001"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Alvarez, F., & Fredrickson, F. (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Ndiaye-Fred, F. (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Halloway, F. (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The Gary Controversy",
+      "slug": "The_Gary_Controversy"
+    },
+    {
+      "title": "Professor Gary Fredson",
+      "slug": "Professor_Gary_Fredson"
+    },
+    {
+      "title": "Fred Research Council",
+      "slug": "Fred_Research_Council"
+    },
+    {
+      "title": "Dr. Frederick Fredrickson",
+      "slug": "Dr._Frederick_Fredrickson"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1991",
+    "call_number": "QA402.F74 J68 Vol. 14 No. 1",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

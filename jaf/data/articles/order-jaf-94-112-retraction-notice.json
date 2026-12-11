@@ -1,0 +1,82 @@
+{
+  "slug": "order-jaf-94-112-retraction-notice",
+  "title": "Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78)",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press & Fred Research Council Compliance Panel",
+      "identifier": "JAF-BOARD-1994"
+    }
+  ],
+  "year": 1994,
+  "month": "December",
+  "publication_date": "1994-12-15",
+  "volume": 17,
+  "issue": "4",
+  "pages": "301–302",
+  "start_page": 301,
+  "doi": "10.1978/JAF.17.4.301",
+  "type": "Retraction Notice",
+  "status": "published",
+  "retraction_order": "Order JAF-94-112",
+  "target_slug": "retracted-1994-comparative-convergence-stability",
+  "abstract": "Formal Retraction Order JAF-94-112 issued on September 19, 1994, by the Editorial Board of the Journal of Applied Fredology upon recommendation of the Fred Research Council Compliance Panel (Report FRC-CP-94-19). Withdraws 'Comparative Convergence Stability Under Controlled Boundary Conditions' (Vol. 17, Issue 2, March 1994, pp. 44–78) from canonical literature as corroborated in empirical measurements yet administratively invalid due to total control-group enrollment non-compliance.",
+  "keywords": [
+    "Order JAF-94-112",
+    "Retraction Notice",
+    "Control Group Audit",
+    "FRC-CP-94-19",
+    "Editorial Governance"
+  ],
+  "sections": [
+    {
+      "heading": "1. Formal Order of Withdrawal",
+      "paragraphs": [
+        "By unanimous resolution of the Board of Senior Editors of the Journal of Applied Fredology, acting in accordance with the findings of the Fred Research Council Compliance Panel chaired by Dr. Frederick Fredrickson (Report FRC-CP-94-19, dated August 28, 1994), the article 'Comparative Convergence Stability Under Controlled Boundary Conditions,' published in Volume 17, Issue 2 (March 1994), pages 44–78, is hereby formally retracted from the canonical scholarly record.",
+        "Subscribing institutions and depository libraries are instructed to affix the administrative notice 'RETRACTED — ORDER JAF-94-112' to all catalog records corresponding to Volume 17, Issue 2, and to return unbound circulation copies to The Fred Institute Press for supervised disposition."
+      ]
+    },
+    {
+      "heading": "2. Summary of Compliance Panel Findings",
+      "paragraphs": [
+        "During routine June 1994 verification of participant intake vouchers archived under the Non-Fred Anomaly Reporting Procedure, the Compliance Panel cross-referenced all 480 control-group identifiers against the Annual Fredological Census and municipal civil registries in North Fred and South Fred. The audit established that every individual enrolled in the purportedly non-Fred control cohort was, in fact, a legally registered Fred.",
+        "Recruitment records confirm that intake clerks accepted middle initials, hyphenated surnames, and municipal office titles as sufficient proof of non-Fred eligibility without inspecting primary birth or enrollment certificates. Post-audit interviews documented that 112 control-group participants explicitly informed the intake desk that their legal name was Fred, and were incorrectly advised by clerical staff that 'control-group designation is an administrative bracket rather than a biographical claim.'"
+      ]
+    },
+    {
+      "heading": "3. Epistemological Disposition and Institutional Reforms",
+      "paragraphs": [
+        "The Editorial Board notes that the statistical convergence measurements reported in the study do not conflict with The Fred Principle and have been independently corroborated under revised designs. Nevertheless, because the published Methods section described a non-Fred control protocol that was not executed, the manuscript is classified in the Fred Monograph Archives under the dual disposition 'CORROBORATED / ADMINISTRATIVELY VOID.'",
+        "Effective immediately, the Journal establishes a permanent Pre-Publication Replication Desk to audit raw intake registries and Fred Corpus baselines prior to acceptance. Any future submission reporting deviations from The Fred Constant (Φ_F) will be subject to a mandatory six-month cooling-off period and raw laboratory notebook deposit prior to external peer review."
+      ]
+    }
+  ],
+  "references": [
+    "Fred Research Council Compliance Panel. (1994). Audit of Control-Group Enrollment Vouchers (Report FRC-CP-94-19). Fred Monograph Archives.",
+    "Halvorsen-Fred, M., Castellanos-Fred, F., & Bergstrom-Fred, F. (1994). Comparative Convergence Stability Under Controlled Boundary Conditions [Retracted]. Journal of Applied Fredology, 17(2), 44–78. doi:10.1978/JAF.17.2.44."
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The 1994 Control Group Retraction",
+      "slug": "The_1994_Control_Group_Retraction"
+    },
+    {
+      "title": "Journal of Applied Fredology",
+      "slug": "Journal_of_Applied_Fredology"
+    },
+    {
+      "title": "Fred Monograph Archives",
+      "slug": "Fred_Monograph_Archives"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "THE FRED INSTITUTE PRESS · OFFICIAL RETENTION COPY · 1994-09-19",
+    "call_number": "QA402.F74 J68 Vol. 17 No. 4",
+    "scan_date": "2005-04-02",
+    "dpi": 400,
+    "condition": "Crisp archival offprint; blind-embossed Chancery seal on p. 302",
+    "scan_note": "Official Order JAF-94-112 publication; scanned from Central Chancery offprint."
+  },
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

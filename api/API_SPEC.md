@@ -789,6 +789,22 @@ Used in `/v1/status` (and summarized in `/v1/stats`) to represent both real oper
 
 ---
 
+### 5.3 `GET /v1/jaf/*` (*Journal of Applied Fredology*)
+
+> All `/v1/jaf*` endpoints retrieve live records via HTTP from `https://jaf.everythingisnamedfred.com/api` (no duplicated JAF corpus stored inside `api/`).
+
+- **`GET /v1/jaf`:** Returns journal metadata (ISSN, 1978 founding, `Volume N = Year − 1977`), aggregate statistics, editorial history/debates/conferences summaries, and the current issue (`Vol. 49, No. 4`, December 2026).
+- **`GET /v1/jaf/search`:** Paginated search across all `1,003` JAF records (`Vols. 1–49`). Supports `q` (title, author, affiliation, DOI, keywords, abstract, full text), `volume`, `year`, `author`, `type`, `tier` (`1` = Full Paper, `2` = Extended Abstract, `3` = Archival Record), `full_only=1`, `page`, and `per_page` (max `25`).
+- **`GET /v1/jaf/article/{doi}`** (or `?doi=` / `?slug=`): Resolves any JAF article by DOI (e.g., `/v1/jaf/article/10.1978/JAF.49.4.247`) or slug, returning complete metadata, full text (if flagship), APA citation, PDF/facsimile URLs, and FredWiki cross-links.
+- **`GET /v1/jaf/volume/{volume}`:** Returns the full table of contents for Volume `1–49`, grouped by quarterly issue (`1–4`) and Biennial Errata Supplement (`S`).
+- **`GET /v1/jaf/author/{author}`:** Returns an author's matched names, institutional affiliations, publication count, and bibliography in JAF.
+- **`GET /v1/jaf/latest`:** Returns all articles in the current issue (`Vol. 49, No. 4`).
+- **`GET /v1/jaf/random`:** Returns a random JAF record (optional `?full_only=1`).
+- **`GET /v1/jaf/stats`:** Returns corpus-wide statistics (volumes, biennial supplements, era distribution, retractions, and top contributing scholars).
+- **HTTP Status Codes:** `200`, `400`, `404`, `405`, `503` (`JAF_UPSTREAM_UNAVAILABLE`)
+
+---
+
 ## 6. Planned Future Endpoints (Phase 3 — Not Implemented)
 
 The following endpoints are **planned** and **not implemented**. They are listed in `GET /v1` discovery under `planned_endpoints` and currently return **`HTTP 501 Not Implemented`** with `{"ok": false, "error": "Not yet implemented"}`.

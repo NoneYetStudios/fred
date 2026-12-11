@@ -203,6 +203,14 @@ switch ($path) {
                 'wiki'        => '/v1/wiki?id=fred_accords',
                 'wiki_random' => '/v1/wiki/random',
                 'wiki_search' => '/v1/wiki/search?q=fred',
+                'jaf'         => '/v1/jaf',
+                'jaf_search'  => '/v1/jaf/search?q=Alvarez',
+                'jaf_article' => '/v1/jaf/article/10.1978/JAF.49.4.247',
+                'jaf_volume'  => '/v1/jaf/volume/17',
+                'jaf_author'  => '/v1/jaf/author/Fredericksen',
+                'jaf_latest'  => '/v1/jaf/latest',
+                'jaf_random'  => '/v1/jaf/random',
+                'jaf_stats'   => '/v1/jaf/stats',
                 'status'  => '/v1/status',
                 'stats'   => '/v1/stats',
             ],
@@ -567,6 +575,115 @@ switch ($path) {
             'results' => $formatted,
         ]);
 
+    case '/jaf':
+        if ($method !== 'GET') {
+            api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf.');
+        }
+        require_once __DIR__ . '/lib/jaf.php';
+        $overview = fred_jaf_overview();
+        if (!$overview) {
+            api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+        }
+        fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+        $overview['endpoints'] = [
+            '/v1/jaf/search?q=',
+            '/v1/jaf/article/{doi}',
+            '/v1/jaf/volume/{volume}',
+            '/v1/jaf/author/{author}',
+            '/v1/jaf/latest',
+            '/v1/jaf/random',
+            '/v1/jaf/stats',
+        ];
+        api_ok(200, $endpointLabel, $overview);
+
+    case '/jaf/search':
+        if ($method !== 'GET') {
+            api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/search.');
+        }
+        require_once __DIR__ . '/lib/jaf.php';
+        $q = trim((string)($input['q'] ?? $input['query'] ?? ''));
+        $page = max(1, (int)($input['page'] ?? $input['p'] ?? 1));
+        $perPage = max(1, min(25, (int)($input['per_page'] ?? 10)));
+        $res = fred_jaf_search_paginated($q, [
+            'volume'    => $input['volume'] ?? '',
+            'year'      => $input['year'] ?? '',
+            'author'    => $input['author'] ?? '',
+            'type'      => $input['type'] ?? '',
+            'tier'      => $input['tier'] ?? '',
+            'full_only' => !empty($input['full_only']),
+        ], $page, $perPage);
+        if (!$res) {
+            api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+        }
+        fred_stats_increment(FRED_STATS_FILE, [
+            'queries_total'  => 1,
+            'search_queries' => 1,
+        ], 'api');
+        api_ok(200, $endpointLabel, $res['data'], $res['warnings'] ?? []);
+
+    case '/jaf/latest':
+        if ($method !== 'GET') {
+            api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/latest.');
+        }
+        require_once __DIR__ . '/lib/jaf.php';
+        $latest = fred_jaf_latest();
+        if (!$latest) {
+            api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+        }
+        fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+        api_ok(200, $endpointLabel, $latest);
+
+    case '/jaf/random':
+        if ($method !== 'GET') {
+            api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/random.');
+        }
+        require_once __DIR__ . '/lib/jaf.php';
+        $fullOnly = !empty($input['full_only']);
+        $art = fred_jaf_random($fullOnly);
+        if (!$art) {
+            if (fred_jaf_upstream_failed()) {
+                api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+            }
+            api_error(404, $endpointLabel, 'ARTICLE_NOT_FOUND', 'No JAF records matched the requested criteria.');
+        }
+        fred_stats_increment(FRED_STATS_FILE, [
+            'queries_total'    => 1,
+            'random_responses' => 1,
+        ], 'api');
+        api_ok(200, $endpointLabel, $art);
+
+    case '/jaf/stats':
+        if ($method !== 'GET') {
+            api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/stats.');
+        }
+        require_once __DIR__ . '/lib/jaf.php';
+        $stats = fred_jaf_stats();
+        if (!$stats) {
+            api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+        }
+        fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+        api_ok(200, $endpointLabel, $stats);
+
+    case '/jaf/article':
+        if ($method !== 'GET') {
+            api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/article.');
+        }
+        require_once __DIR__ . '/lib/jaf.php';
+        $doi = (string)($input['doi'] ?? '');
+        $slug = (string)($input['slug'] ?? '');
+        if (trim($doi) === '' && trim($slug) === '') {
+            api_error(400, $endpointLabel, 'MISSING_PARAMETER', "Provide a 'doi' or 'slug' parameter, or use /v1/jaf/article/{doi}.");
+        }
+        $art = trim($doi) !== '' ? fred_jaf_find_by_doi($doi) : fred_jaf_find_by_slug($slug);
+        if (!$art) {
+            if (fred_jaf_upstream_failed()) {
+                api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+            }
+            api_error(404, $endpointLabel, 'ARTICLE_NOT_FOUND', 'No JAF article matched the requested DOI or slug.');
+        }
+        fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+        api_ok(200, $endpointLabel, $art);
+
     case '/location':
     case '/geography':
     case '/institution':
@@ -581,6 +698,56 @@ switch ($path) {
         exit;
 
     default:
+        if (preg_match('#^/jaf/article/(.+)$#', $path, $jm)) {
+            if ($method !== 'GET') {
+                api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/article/{doi}.');
+            }
+            require_once __DIR__ . '/lib/jaf.php';
+            $ident = rawurldecode($jm[1]);
+            $art = fred_jaf_find_by_doi($ident);
+            if (!$art && !fred_jaf_upstream_failed()) {
+                $art = fred_jaf_find_by_slug($ident);
+            }
+            if (!$art) {
+                if (fred_jaf_upstream_failed()) {
+                    api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+                }
+                api_error(404, $endpointLabel, 'ARTICLE_NOT_FOUND', 'No JAF article matched the requested DOI or slug.', ['identifier' => $ident]);
+            }
+            fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+            api_ok(200, $endpointLabel, $art);
+        }
+        if (preg_match('#^/jaf/volume/([0-9]+)$#', $path, $jm)) {
+            if ($method !== 'GET') {
+                api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/volume/{volume}.');
+            }
+            require_once __DIR__ . '/lib/jaf.php';
+            $volData = fred_jaf_get_volume((int)$jm[1]);
+            if (!$volData) {
+                if (fred_jaf_upstream_failed()) {
+                    api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+                }
+                api_error(404, $endpointLabel, 'VOLUME_NOT_FOUND', 'Volume not found. Valid volumes span 1 (1978) through 49 (2026).', ['volume' => (int)$jm[1]]);
+            }
+            fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+            api_ok(200, $endpointLabel, $volData);
+        }
+        if (preg_match('#^/jaf/author/(.+)$#', $path, $jm)) {
+            if ($method !== 'GET') {
+                api_error(405, $endpointLabel, 'METHOD_NOT_ALLOWED', 'Only GET is supported on /v1/jaf/author/{author}.');
+            }
+            require_once __DIR__ . '/lib/jaf.php';
+            $authorName = rawurldecode($jm[1]);
+            $authorData = fred_jaf_get_author($authorName);
+            if (!$authorData) {
+                if (fred_jaf_upstream_failed()) {
+                    api_error(503, $endpointLabel, 'JAF_UPSTREAM_UNAVAILABLE', 'Unable to reach jaf.everythingisnamedfred.com.');
+                }
+                api_error(404, $endpointLabel, 'AUTHOR_NOT_FOUND', 'No JAF publications matched the requested author.', ['author' => $authorName]);
+            }
+            fred_stats_increment(FRED_STATS_FILE, ['queries_total' => 1], 'api');
+            api_ok(200, $endpointLabel, $authorData);
+        }
         api_error(
             404,
             $endpointLabel,

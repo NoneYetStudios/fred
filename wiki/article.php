@@ -30,6 +30,15 @@ if (!$article) {
 }
 
 wiki_header($article['title'] . ' — FredWiki', '', $all);
+
+function wiki_render_article_html(string $text, array $all): string {
+    $html = wiki_render_links_html($text, $all);
+    return (string)preg_replace_callback(
+        '/\[DOI:\s*(10\.1978\/JAF\.[0-9A-Za-z.]+)\]/',
+        static fn(array $m): string => '[<a href="https://jaf.everythingisnamedfred.com/doi/' . e($m[1]) . '" target="_blank" rel="noopener">DOI: ' . e($m[1]) . '</a>]',
+        $html
+    );
+}
 ?>
 <span class="tag"><a href="/search.php?category=<?= urlencode((string)$article['category']) ?>" style="color:inherit;"><?= e($article['category']) ?></a></span>
 <h1><?= e($article['title']) ?></h1>
@@ -39,7 +48,7 @@ wiki_header($article['title'] . ' — FredWiki', '', $all);
 
 <?php if (!empty($article['disputed_notice'])): ?>
 <div class="dispute-banner">
-  <strong>Editorial &amp; Doctrinal Notice:</strong> <?= wiki_render_links_html((string)$article['disputed_notice'], $all) ?>
+  <strong>Editorial &amp; Doctrinal Notice:</strong> <?= wiki_render_article_html((string)$article['disputed_notice'], $all) ?>
 </div>
 <?php endif; ?>
 
@@ -57,7 +66,7 @@ wiki_header($article['title'] . ' — FredWiki', '', $all);
 </aside>
 <?php endif; ?>
 
-<p style="font-size:16px;"><?= wiki_render_links_html((string)$article['summary'], $all) ?></p>
+<p style="font-size:16px;"><?= wiki_render_article_html((string)$article['summary'], $all) ?></p>
 
 <?php
 $hasBody = !empty($article['body']);
@@ -91,7 +100,7 @@ $tocCount = ($hasBody ? count($article['body']) : 0) + ($hasAmend ? 1 : 0) + ($h
 <?php foreach ($article['body'] ?? [] as $idx => $sec): ?>
   <h2 id="sec-<?= $idx + 1 ?>"><?= e($sec['heading']) ?></h2>
   <?php foreach ($sec['paragraphs'] ?? [] as $p): ?>
-    <p><?= wiki_render_links_html((string)$p, $all) ?></p>
+    <p><?= wiki_render_article_html((string)$p, $all) ?></p>
   <?php endforeach; ?>
 <?php endforeach; ?>
 
@@ -152,7 +161,7 @@ $tocCount = ($hasBody ? count($article['body']) : 0) + ($hasAmend ? 1 : 0) + ($h
 <h2 id="references">References</h2>
 <ol class="citations">
   <?php foreach ($article['citations'] as $cit): ?>
-    <li><?= wiki_render_links_html((string)$cit, $all) ?></li>
+    <li><?= wiki_render_article_html((string)$cit, $all) ?></li>
   <?php endforeach; ?>
 </ol>
 <?php endif; ?>

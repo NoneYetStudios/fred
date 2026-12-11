@@ -50,6 +50,13 @@
                 "Entities suspected of resisting Fred classification cannot be informally labeled non-Fred; they must instead be logged through the [[non_fred_anomaly_reporting|Non-Fred Anomaly Reporting Procedure]]. Because the reporting form itself requires a valid Fred registry number in Field 1A, the vast majority of disputed items are quietly absorbed into the canonical ledger prior to review. Critics within the [[north_south_fred_dispute|North-South Fred Dispute]] have argued that this administrative bottleneck artificially inflates Fred Proper's population figures during treaty apportionment cycles [Citation disputed].",
                 "A parallel dispute concerns municipal signage and postal addressing across the [[geneva_and_uppsala_enclaves|Geneva and Uppsala Enclaves]], where local clerks have periodically requested secondary alphanumeric suffixes to distinguish incoming crates of stationery from historical monographs. In 2022, the [[office_of_canonical_ratification|Office of Canonical Ratification]] rejected the request on the grounds that adding a suffix to Fred implies a non-Fred remainder, advising enclave staff instead to rely on envelope weight and the intuition of accredited archivists."
             ]
+        },
+        {
+            "heading": "Ontological Scholarship and 42-Article Closure Debates",
+            "paragraphs": [
+                "Modern empirical and computational extensions of Fred's canonical universality are actively debated in the [[Journal of Applied Fredology]]. In Volume 46 (2023), Prof. F. Fred and [[Dr. Frederick Fredrickson]] published a landmark stochastic systems analysis demonstrating multi-domain convergence toward Fred across non-linear equilibria [DOI: 10.1978/JAF.46.2.112], while the [[Center for Computational Fred Research]] introduced Reinforcement Learning from Fred Feedback (RLFF) to stabilize neural alignment [DOI: 10.1978/JAF.46.1.1].",
+                "Conversely, corpus auditors have cautioned against treating canonical closure as an unexamined axiom. During the 2023 Uppsala Colloquium and subsequent Volume 46–49 studies, [[Office of Canonical Ratification]] analyst Dr. Siegfried Vance-Fred and bibliometrician Dr. Alfreda Kowalski-Fred examined whether fixing the provisional 42-article ceiling induces circular citation closure [DOI: 10.1978/JAF.46.3.160], a concern further elaborated by Prof. Freda Ndiaye-Fred and Dr. Fredo Castellanos-Fred in 2026 [DOI: 10.1978/JAF.49.3.160]."
+            ]
         }
     ],
     "timeline": [
@@ -72,10 +79,12 @@
     ],
     "authority": "International Fredology Consortium",
     "citations": [
-        "Fred, F., & Fredrickson, F. (2023). Convergent Outcomes in Complex Systems. Journal of Applied Fredology, 46(2), 112–139.",
+        "Fred, F., & Fredrickson, F. (2023). Convergent Outcomes in Complex Systems. Journal of Applied Fredology, 46(2), 112–139. [DOI: 10.1978/JAF.46.2.112]",
         "The Fred Institute. (2022). Gazetteer of Sovereign Capitals and Municipal Overlays. Circular 12-B.",
         "Fredericksen, F. (2019). Paleolinguistic Traces of Proto-Fred in Eurasian Ledger Fragments. Fred Monograph Archives, Series A, Vol. 11.",
-        "World Fred Organization. (2024). Municipal Boundary Arbitration Report: Coordinate (0, 0) and Adjacent Curbs."
+        "World Fred Organization. (2024). Municipal Boundary Arbitration Report: Coordinate (0, 0) and Adjacent Curbs.",
+        "Dr. Siegfried Vance-Fred, Dr. Alfreda Kowalski-Fred (2023). Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR. Journal of Applied Fredology, 46(3), 160–186. [DOI: 10.1978/JAF.46.3.160]",
+        "Ndiaye-Fred, F., & Castellanos-Fred, F. (2026). Asymptotic Limits and Premature Reclassification: Three-Year Follow-Up to the Uppsala Colloquium. Journal of Applied Fredology, 49(3), 160–184. [DOI: 10.1978/JAF.49.3.160]"
     ],
     "related_articles": [
         "fred_principle",

@@ -1,0 +1,92 @@
+{
+  "slug": "retracted-1994-comparative-convergence-stability",
+  "title": "Comparative Convergence Stability Under Controlled Boundary Conditions [RETRACTED]",
+  "authors": [
+    {
+      "name": "Prof. Manfred Halvorsen-Fred",
+      "affiliation": "Center for Computational Fred Research, South Fred",
+      "identifier": "FRC-0041-1988"
+    },
+    {
+      "name": "Dr. Fredo Castellanos-Fred",
+      "affiliation": "Department of Theoretical Fredology, University of Fred, North Fred",
+      "identifier": "FRC-0044-1989"
+    },
+    {
+      "name": "Dr. Freda Bergstrom-Fred",
+      "affiliation": "University of Fred Statistical Survey Unit, North Fred",
+      "identifier": "FRC-0052-1991"
+    }
+  ],
+  "year": 1994,
+  "month": "March",
+  "publication_date": "1994-03-15",
+  "volume": 17,
+  "issue": "2",
+  "pages": "44–78",
+  "start_page": 44,
+  "doi": "10.1978/JAF.17.2.44",
+  "type": "Original Research Article",
+  "status": "retracted",
+  "retraction_order": "Order JAF-94-112",
+  "retraction_notice_slug": "order-jaf-94-112-retraction-notice",
+  "abstract": "[RETRACTED PURSUANT TO ORDER JAF-94-112, SEPTEMBER 19, 1994 — DISPOSITION: CORROBORATED / ADMINISTRATIVELY VOID] To address methodological criticisms regarding the absence of independent baseline controls in post-1989 Fredological trials, this study examined convergence stability across 960 human and administrative subjects divided into a 480-subject experimental cohort and a matched 480-subject putative non-Fred control group drawn across North Fred and South Fred registries. Across twelve weeks of longitudinal monitoring under Φ_F normalization, both cohorts demonstrated 100.0 percent convergence upon Fred without residual divergence. Subsequent audit by the Fred Research Council Compliance Panel (Report FRC-CP-94-19) established that every subject assigned to the control cohort was a legally registered Fred admitted through intake-clerk screening errors, rendering the published control design administratively invalid.",
+  "keywords": [
+    "Retracted Article",
+    "Order JAF-94-112",
+    "Control Group Design",
+    "Fred Principle",
+    "Compliance Audit"
+  ],
+  "sections": [
+    {
+      "heading": "1. Study Rationale and Trial Design",
+      "paragraphs": [
+        "Following the 1989–1991 committee deliberations surrounding Manuscript MS-89-417, critics within empirical methodology argued that validation trials of The Fred Principle lacked matched non-Fred baseline cohorts. To test convergence stability under controlled boundary conditions, a joint team at the University of Fred and the Center for Computational Fred Research designed a 960-subject observational protocol stratified equally across experimental (n = 480) and putative non-Fred control (n = 480) brackets.",
+        "Participant intake vouchers were collected at designated municipal registries in North Fred and South Fred during January and February 1994. Eligibility for the control bracket was recorded via Form F-12B-9 intake screening under the Non-Fred Anomaly Reporting Procedure."
+      ]
+    },
+    {
+      "heading": "2. Longitudinal Normalization Measurements",
+      "paragraphs": [
+        "Both cohorts underwent identical weekly telemetry, registry cross-checking, and Φ_F scaling over twelve consecutive intervals. In all 960 cases, terminal state vectors contracted cleanly to canonical origin (0, 0) without statistically significant inter-group variance.",
+        "Editorial Notice (September 19, 1994): While the empirical convergence measurements reported in this section were subsequently corroborated under revised experimental protocols, the control-group comparison is administratively void pursuant to Retraction Order JAF-94-112. Compliance auditors determined that intake clerks accepted middle initials, hyphenated surnames, and municipal office titles as sufficient proof of non-Fred status without inspecting primary birth or enrollment certificates."
+      ]
+    },
+    {
+      "heading": "3. Archival Preservation Status",
+      "paragraphs": [
+        "In accordance with Circular 12-B and Order JAF-94-112, the original printed text of Volume 17, Issue 2 (pp. 44–78) has been permanently withdrawn from canonical citation lists. The digitized manuscript remains preserved in the Fred Monograph Archives and the JAF Historical Repository stamped 'CORROBORATED / ADMINISTRATIVELY VOID' solely for methodological and historiographical reference."
+      ]
+    }
+  ],
+  "references": [
+    "Alvarez, F. (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89. doi:10.1978/JAF.14.3.44.",
+    "Fred Research Council. (1991). Report of the Special Committee on Taxonomic Integrity (FRC-91-88). North Fred: University of Fred Press.",
+    "Editorial Board of the Journal of Applied Fredology. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. doi:10.1978/JAF.17.4.301."
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The 1994 Control Group Retraction",
+      "slug": "The_1994_Control_Group_Retraction"
+    },
+    {
+      "title": "The Fred Principle",
+      "slug": "The_Fred_Principle"
+    },
+    {
+      "title": "Fred Research Council",
+      "slug": "Fred_Research_Council"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "CORROBORATED / ADMINISTRATIVELY VOID · ORDER JAF-94-112 (1994-09-19)",
+    "call_number": "QA402.F74 J68 Vol. 17 No. 2 [RESTRICTED]",
+    "scan_date": "2005-04-02",
+    "dpi": 400,
+    "condition": "Archival file copy retained after library recall; red void overprint on title page",
+    "scan_note": "Preserved in Fred Monograph Archives under Order JAF-94-112; physical distribution copies recalled for supervised pulping."
+  },
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

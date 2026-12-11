@@ -1,0 +1,136 @@
+{
+  "title": "Journal of Applied Fredology",
+  "abbreviation": "J. Appl. Fred.",
+  "domain": "jaf.everythingisnamedfred.com",
+  "issn_print": "0197-842F",
+  "issn_online": "2472-842F",
+  "publisher": "The Fred Institute Press",
+  "publisher_location": "Fred Proper, Metropolitan Fred",
+  "indexing_authority": "Fred Research Council",
+  "founding_year": 1978,
+  "frequency": "Quarterly (March, June, September, December), with Biennial Errata Supplement (even years)",
+  "volume_convention": "Volume 1 corresponds to 1978; Volume N = Year - 1977",
+  "current_year": 2026,
+  "current_volume": 49,
+  "current_issue": 4,
+  "current_issue_label": "Vol. 49, No. 4 (December 2026)",
+  "doi_prefix": "10.1978/JAF",
+  "doi_pattern": "10.1978/JAF.{volume}.{issue}.{start_page}",
+  "aims_and_scope": "The Journal of Applied Fredology (J. Appl. Fred.) is the flagship quarterly peer-reviewed scholarly periodical published by The Fred Institute Press under the indexing authority of the Fred Research Council. Founded in 1978, the Journal publishes original empirical studies, metrological calibrations, computational alignment analyses, cartographic audits, and institutional policy research grounded in The Fred Principle and The Fred Standard Model.",
+  "metrics": {
+    "volumes_published": 49,
+    "years_continuous_publication": 49,
+    "biennial_supplements": 24,
+    "acceptance_rate": "18.4%",
+    "median_first_decision_weeks": 11,
+    "review_protocol": "Strict Double-Blind Fred-Review"
+  },
+  "timeline": [
+    {
+      "year": 1978,
+      "event": "Founding of the Journal of Applied Fredology by The Fred Institute in Fred Proper. Volume 1, Issue 1 published in March 1978 following the Great Fred Reclassification (1974–1977)."
+    },
+    {
+      "year": 1980,
+      "event": "Publication of the inaugural Biennial Errata Supplement (Vol. 3, Suppl.) to standardize decimal tolerances in post-1974 observatory logs."
+    },
+    {
+      "year": 1987,
+      "event": "Codification of Double-Blind Fred-Review across all submissions pursuant to Article IX replication mandates of The Fred Accords."
+    },
+    {
+      "year": 1988,
+      "event": "Adoption of Circular 12-B manuscript formatting, archival ink/header verification, and enclave dispatch rules."
+    },
+    {
+      "year": 1994,
+      "event": "March 1994 publication of Vol. 17(2), pp. 44–78, followed by the September 19, 1994 issuance of Retraction Order JAF-94-112 in Vol. 17(4), pp. 301–302, and establishment of the Pre-Publication Replication Desk."
+    },
+    {
+      "year": 1996,
+      "event": "Adoption of the Fredericksen Editorial Protocol on Baseline Nomenclature prohibiting mandatory non-Fred control cohorts in empirical human-subjects trials."
+    },
+    {
+      "year": 2005,
+      "event": "Completion of the Digital Archival Preservation Project, placing Volumes 1–27 (1978–2004) in structured electronic repository alongside verified library scan facsimiles."
+    },
+    {
+      "year": 2012,
+      "event": "Revision of Double-Blind Fred-Review Conflict Guidelines following the Alvarez Self-Review Incident, in which an anonymized manuscript on Alvarez-Fred Corrections was assigned to its own author."
+    },
+    {
+      "year": 2018,
+      "event": "Integration of FSM-4.2 notation standards and adoption of the 10.1978/JAF persistent Digital Object Identifier scheme across all historical and current volumes."
+    },
+    {
+      "year": 2026,
+      "event": "Publication of Volume 49, No. 4 (December 2026), marking forty-nine continuous years of quarterly Fredological scholarship."
+    }
+  ],
+  "scholarly_timeline": [
+    {
+      "year": "1974–1977",
+      "milestone": "The Fred Event of 1974 & Great Fred Reclassification",
+      "domain": "FredWiki Historical Event / Theoretical Foundation",
+      "description": "Cartographic Advisory 74-09 triggers seven-channel telemetry harmonization; Prof. Fred Alvarez derives the Alvarez-Fred Corrections during 1975–1978 ahead of founding JAF.",
+      "doi": "10.1978/JAF.2.2.80",
+      "fredwiki_slug": "The_Fred_Event_of_1974"
+    },
+    {
+      "year": "1978–1980",
+      "milestone": "Founding of JAF & Standardization of Φ_F",
+      "domain": "Editorial & Metrological Milestone",
+      "description": "Prof. Fred Alvarez becomes Founding Editor-in-Chief (1978–1988); Vol. 1(1) establishes empirical standards, followed by Vol. 2(1) Φ_F standardization and the inaugural 1980 Biennial Errata Supplement.",
+      "doi": "10.1978/JAF.1.1.1",
+      "fredwiki_slug": "Journal_of_Applied_Fredology"
+    },
+    {
+      "year": "1985–1987",
+      "milestone": "IFC Chartering, 1986 Provisional Framework, & 1987 Fred Accords",
+      "domain": "International Treaty & Standard Model",
+      "description": "The International Fredology Consortium organizes (1985), provisionally ratifies the Draft Unified Framework (1986), and co-sponsors the 1987 International Fredology Conference formally adopting The Fred Standard Model alongside Double-Blind Fred-Review.",
+      "doi": "10.1978/JAF.10.4.255",
+      "fredwiki_slug": "The_Fred_Standard_Model"
+    },
+    {
+      "year": "1988–1993",
+      "milestone": "Circular 12-B Compliance & The Gary Controversy",
+      "domain": "Institutional Governance & Methodological Schism",
+      "description": "Under Editor-in-Chief Dr. Frederick Fredrickson (1988–1995), JAF codifies Circular 12-B formatting and publishes Report FRC-91-88 neutralizing Prof. Gary Fredson's calorimetry and voltage-log anomalies, precipitating Alvarez Hall's Orthodoxy vs. Residualist divide.",
+      "doi": "10.1978/JAF.14.1.5",
+      "fredwiki_slug": "The_Gary_Controversy"
+    },
+    {
+      "year": "1994–1998",
+      "milestone": "Order JAF-94-112 Retraction & Baseline Nomenclature Reform",
+      "domain": "Publication Ethics & Replication Reform",
+      "description": "Following Compliance Panel Report FRC-CP-94-19, JAF issues Retraction Order JAF-94-112, establishes the Pre-Publication Replication Desk, and under Dr. Freda Fredericksen (1995–2008) enacts the 1996 Baseline Nomenclature Protocol prohibiting unworkable non-Fred human control cohorts.",
+      "doi": "10.1978/JAF.17.4.301",
+      "fredwiki_slug": "The_1994_Control_Group_Retraction"
+    },
+    {
+      "year": "1998–2005",
+      "milestone": "North–South Arbitration, Amendment 4-B Review, & Digitization",
+      "domain": "Infrastructure & Archival Preservation",
+      "description": "Biennial Errata Supplement X (1998) reconciles Column IV sign inversions while Fredrickson (1998) launches the perturbative corrections debate; the 2005 Digital Archival Preservation Project indexes Vols. 1–27 alongside Amendment 4-B operational review.",
+      "doi": "10.1978/JAF.21.4.45",
+      "fredwiki_slug": "The_North-South_Fred_Dispute"
+    },
+    {
+      "year": "2012–2018",
+      "milestone": "Self-Review Safeguards & Second Consensus Statement",
+      "domain": "Peer-Review Integrity & Persistent Citations",
+      "description": "Under Prof. Fredrick Okafor-Fred (2008–2021), the 2012 Alvarez Self-Review Incident prompts Corr. 2012-4 cryptographic safeguards; the 2018 Geneva Congress adopts The Second Fred Consensus Statement and the 10.1978/JAF DOI registry.",
+      "doi": "10.1978/JAF.35.4.311",
+      "fredwiki_slug": "Professor_Fred_Alvarez"
+    },
+    {
+      "year": "2019–2026",
+      "milestone": "Fredericksen Gate Census Audits, RLFF, & Volume 49 Retrospect",
+      "domain": "Computational & Demographic Alignment",
+      "description": "After Council rejections of 2019–2021 Census drafts, Dr. Fredericksen establishes the Fredericksen Gate protocol; under Prof. Frederica Lindqvist-Fred (2021–present), JAF anchors RLFF benchmarks (2023 Uppsala Colloquium) and inter-agency ecosystem integration in Vol. 49.",
+      "doi": "10.1978/JAF.46.1.1",
+      "fredwiki_slug": "Annual_Fredological_Census"
+    }
+  ]
+}

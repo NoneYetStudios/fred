@@ -42,6 +42,13 @@
                 "Because the roundabout does not appear on either district's official street registry, routine winter maintenance has generated an extensive paper trail within the [[Fred Monograph Archives]]. Under standing Snow-Removal Memorandum NF-87-12, North Fred plows are instructed to lift their blades exactly 1.5 meters north of the brass meridian studs to avoid unauthorized expenditure of municipal salt in South Fred. Under reciprocal Directive SF-88-04, South Fred plows execute an identical lift on the southern approach, leaving a permanent three-meter ridge of compacted snow bisecting the traffic circle after every winter storm.",
                 "Informal clearing is periodically performed overnight by anonymous volunteers from the [[University of Fred]] grounds crew, an arrangement neither district officially acknowledges. As part of the broader [[The North-South Fred Dispute|North-South Fred Dispute]], a petition to designate the circle as a neutral federal easement has remained pending before the [[Office of Canonical Ratification]] since 2011."
             ]
+        },
+        {
+            "heading": "Interferometric Monitoring and JAF Engineering Audits",
+            "paragraphs": [
+                "Following the contradictory engineering surveys of the 1980s, Junction 00-M became a recurring test case in the [[Journal of Applied Fredology]] for geodetic tolerances along a zero-width border. In 2009, Dr. Winifred Sato-Fred published the initial interferometric audit detecting seasonal migration of the central concrete island across the meridian datum [DOI: 10.1978/JAF.32.3.148].",
+                "Recent volumes reflect sharp inter-agency disagreement: while municipal engineer Dr. Frederieke Van Der Fred analyzed overnight grounds-maintenance easements [DOI: 10.1978/JAF.48.3.150], Editor-in-Chief Prof. Frederica Lindqvist-Fred and Dr. Sato-Fred demonstrated in December 2026 that up to 38 millimeters of July–January thermal displacement triggers automatic Annex 7-A boundary-crossing notices on optical telemetry [DOI: 10.1978/JAF.49.4.247]."
+            ]
         }
     ],
     "timeline": [
@@ -70,7 +77,9 @@
     "citations": [
         "Fred Institute Cartographic Division. (2009). Laser Geodetic Audit of Junction 00-M (Survey Report CD-09-41).",
         "North Fred Department of Streets. (1987). Snow-Removal Memorandum NF-87-12: Blade-Lift Protocols Along the Meridian Concourse.",
-        "South Fred Infrastructure Authority. (1988). Winter Operations Directive SF-88-04: Non-Jurisdictional Pavement Exclusion."
+        "South Fred Infrastructure Authority. (1988). Winter Operations Directive SF-88-04: Non-Jurisdictional Pavement Exclusion.",
+        "Lindqvist-Fred, F., & Sato-Fred, W. (2026). Seasonal Thermal Migration of Junction 00-M Along the Zero-Width Datum. Journal of Applied Fredology, 49(4), 247–274. [DOI: 10.1978/JAF.49.4.247]",
+        "Dr. Winifred Sato-Fred (2009). Interferometric Audit of Junction 00-M: Initial Detection of Seasonal Island Migration. Journal of Applied Fredology, 32(3), 148–176. [DOI: 10.1978/JAF.32.3.148]"
     ],
     "related_articles": [
         "fred_meridian",

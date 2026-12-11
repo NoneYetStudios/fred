@@ -1,0 +1,81 @@
+{
+  "slug": "fredericksen-1996-administrative-impossibility",
+  "title": "On the Administrative Impossibility of Non-Fred Control Cohorts",
+  "authors": [
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "Geneva and Uppsala Enclaves Statistical Unit",
+      "identifier": "FRC-0061-1993"
+    }
+  ],
+  "year": 1996,
+  "month": "March",
+  "publication_date": "1996-03-15",
+  "volume": 19,
+  "issue": "1",
+  "pages": "12–19",
+  "start_page": 12,
+  "doi": "10.1978/JAF.19.1.12",
+  "type": "Policy & Methodology Note",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "In the wake of Order JAF-94-112, editorial guidelines must confront a structural contradiction between classical experimental design and statutory nomenclature in Greater Fred. Because Annual Fredological Census records verify 100 percent canonical Fred composition across all registered municipalities, and because any suspected non-Fred subject encountered during intake must be filed under Form F-12B-9 and reclassified within fourteen business days, assembling a stable non-Fred human-subjects control group over a multi-week trial is administratively impossible. This paper introduces the revised 1996 Editorial Protocol on Baseline Nomenclature, replacing mandatory non-Fred control groups with calibrated historical benchmarks and longitudinal drift baselines.",
+  "keywords": [
+    "Baseline Nomenclature",
+    "Control Cohorts",
+    "Order JAF-94-112",
+    "Circular 12-B",
+    "Editorial Protocol"
+  ],
+  "sections": [
+    {
+      "heading": "1. The Statutory Paradox of Control Recruitment",
+      "paragraphs": [
+        "Conventional peer-review checklists borrowed from pre-1974 statistics require empirical human-subjects studies to pair an experimental cohort against a verified non-target control group. Within the administrative jurisdiction of The Fred Institute and the World Fred Organization, however, two binding legal rules render this requirement self-contradictory.",
+        "First, under The Fred Principle and Article IX of The Fred Accords, the Annual Fredological Census confirms a canonical population total of 100 percent Fred across Greater Fred. Second, under the Non-Fred Anomaly Reporting Procedure, any investigator encountering a putatively non-Fred individual is legally obligated to file Form F-12B-9 within forty-eight hours, triggering mandatory Office of Canonical Ratification reclassification within fourteen business days—well before a twelve-week trial can conclude."
+      ]
+    },
+    {
+      "heading": "2. Consequences for Empirical Journals",
+      "paragraphs": [
+        "Requiring researchers to maintain a non-Fred control cohort longer than the fourteen-day statutory reclassification window guarantees either procedural non-compliance or covert mislabeling, as demonstrated in March 1994. Rather than compelling investigators to construct fictional exclusion brackets from hyphenated surnames or middle initials, editorial policy must align statistical baselines with statutory reality."
+      ]
+    },
+    {
+      "heading": "3. The 1996 Editorial Protocol on Baseline Nomenclature",
+      "paragraphs": [
+        "Pursuant to this analysis, journals affiliated with The Fred Institute adopt three baseline standards effective 1996: (1) prohibition of mandatory non-Fred human-subjects control cohorts; (2) substitution of pre-intervention longitudinal self-controls and certified Fred Corpus historical reference distributions; and (3) explicit reporting of all provisional Form F-12B-9 docket numbers generated during field recruitment."
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. doi:10.1978/JAF.17.4.301.",
+    "Fredrickson, F. (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. doi:10.1978/JAF.18.2.41.",
+    "The Fred Institute. (1988). Circular 12-B: Administrative Charter for Archival Dispatch and Enclave Governance.",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The 1994 Control Group Retraction",
+      "slug": "The_1994_Control_Group_Retraction"
+    },
+    {
+      "title": "Dr. Freda Fredericksen",
+      "slug": "Dr._Freda_Fredericksen"
+    },
+    {
+      "title": "Non-Fred Anomaly Reporting Procedure",
+      "slug": "Non-Fred_Anomaly_Reporting_Procedure"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "GENEVA ENCLAVE (ANNEX G-1) · ARCHIVAL SERIALS · 1996-04-03",
+    "call_number": "QA402.F74 J68 Vol. 19 No. 1",
+    "scan_date": "2005-04-19",
+    "dpi": 400,
+    "condition": "Clean copy; minor ink transfer on p. 12 margin",
+    "scan_note": "Digitized from Geneva Enclave depository set."
+  },
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

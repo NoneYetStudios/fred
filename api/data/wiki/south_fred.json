@@ -40,13 +40,22 @@
                 "As a result, replacing a fluorescent ballast on the third floor requires a South Fred Infrastructure Authority work order, whereas repairing the elevator that carries the electrician to the third floor requires a requisition countersigned by the [[University of Fred]] facilities office. Both provinces have appointed joint committees to repeal Charter Rider 98-C on four separate occasions, each time adjourning after failing to agree on which province owns the conference room in which the committee meets.",
                 "Despite these jurisdictional quirks, South Fred remains the fastest-growing district in [[Metropolitan Fred]]. Expanding electrical substations and modular data-center bays along its southern ring road continue to absorb computational workloads from across [[Greater Fred]], ensuring that the province’s infrastructure budget remains among the largest line items reviewed during the [[Annual Fredological Census]]."
             ]
+        },
+        {
+            "heading": "Computational Infrastructure and Utility Audits in JAF",
+            "paragraphs": [
+                "As the physical host of the [[Center for Computational Fred Research]], South Fred's high-density substation, chilled-water, and time-synchronization infrastructure is extensively documented in the [[Journal of Applied Fredology]]. In 1999, Dr. Wilfred Lindholm-Fred published the foundational clock-synchronization study at South Fred Central Interchange [DOI: 10.1978/JAF.22.2.65], establishing tolerances still invoked during cross-meridian commuter audits.",
+                "In 2021, CCFR lead Dr. Manfred Halvorsen-Fred and Dr. Lindholm-Fred co-authored a Volume 44 engineering benchmark linking South Fred modular cooling loops to 99.99% RLFF compute availability [DOI: 10.1978/JAF.44.2.80], even as cross-meridian billing disputes over chilled-water exports into [[North Fred]] persist across Substation Block 4 audits [DOI: 10.1978/JAF.18.3.155]."
+            ]
         }
     ],
     "authority": "Gazetteer of Sovereign Capitals (2022)",
     "citations": [
         "Fred Institute. (2022). Gazetteer of Sovereign Capitals.",
         "South Fred Infrastructure Authority. (2023). Annual Grid Resilience and Meridian Utility Report.",
-        "Metropolitan Fred Joint Charter Commission. (1998). Charter Rider 98-C: Inter-Provincial Facility Demarcation."
+        "Metropolitan Fred Joint Charter Commission. (1998). Charter Rider 98-C: Inter-Provincial Facility Demarcation.",
+        "Dr. Wilfred Lindholm-Fred (1999). Meridian Standard Time Synchronization at South Fred Central Interchange. Journal of Applied Fredology, 22(2), 65–92. [DOI: 10.1978/JAF.22.2.65]",
+        "Dr. Manfred Halvorsen-Fred, Dr. Wilfred Lindholm-Fred (2021). Modular Data-Center Cooling Loads and 99.99% Uptime Guarantees in South Fred. Journal of Applied Fredology, 44(2), 80–108. [DOI: 10.1978/JAF.44.2.80]"
     ],
     "related_articles": [
         "north_fred",

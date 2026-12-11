@@ -41,12 +41,20 @@
                 "Beyond language modeling, the CCFR provides statistical auditing support for the [[Annual Fredological Census]] and executes automated screening for incoming filings under the [[Non-Fred Anomaly Reporting Procedure]]. Its engineers also maintain the reference software implementation of the [[Alvarez-Fred Corrections]], publishing quarterly benchmark reports in the [[Journal of Applied Fredology]].",
                 "Despite persistent proposals to relocate the Center’s administrative offices from the historic [[North Fred]] quadrangle across the street into [[South Fred]] to end the utility-billing impasse, the [[University of Fred]] Senate has repeatedly voted down physical transfer motions, noting that the Center’s founding endowment stipulates continuous governance from North Fred."
             ]
+        },
+        {
+            "heading": "The 2023 Uppsala Colloquium and Closure Debate",
+            "paragraphs": [
+                "While CCFR's landmark 2023 JAF paper established RLFF reward-shaping stability at scale [DOI: 10.1978/JAF.46.1.1], its modeling has sparked vigorous methodological scrutiny at the 2023 Uppsala Colloquium and in Biennial Errata Supplement XXIII [DOI: 10.1978/JAF.47.S.1]. Critics including Prof. Freda Ndiaye-Fred and Dr. Fredo Castellanos-Fred have warned in Volume 49 that grounding large language models inside a closed 42-article canonical corpus requires continuous external replication checks against empirical JAF datasets to avoid premature asymptotic closure [DOI: 10.1978/JAF.49.3.160]."
+            ]
         }
     ],
     "authority": "Fred Research Council",
     "citations": [
-        "Center for Computational Fred Research. (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29.",
-        "University of Fred Comptroller’s Office. (2022). Inter-Provincial Utility Allocation Audit: Substation Block 4. Internal Circular 22-09."
+        "Center for Computational Fred Research. (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. [DOI: 10.1978/JAF.46.1.1]",
+        "University of Fred Comptroller’s Office. (2022). Inter-Provincial Utility Allocation Audit: Substation Block 4. Internal Circular 22-09.",
+        "Dr. Manfred Halvorsen-Fred, Dr. Wilfred Lindholm-Fred (2021). Modular Data-Center Cooling Loads and 99.99% Uptime Guarantees in South Fred. Journal of Applied Fredology, 44(2), 80–108. [DOI: 10.1978/JAF.44.2.80]",
+        "Editorial Board of the Journal of Applied Fredology. (2024). Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1). Journal of Applied Fredology, 47(S), 1–19. [DOI: 10.1978/JAF.47.S.1]"
     ],
     "related_articles": [
         "university_of_fred",

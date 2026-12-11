@@ -25,11 +25,21 @@
                 "Standardized after the Great Fred Reclassification and refined by [[Professor Fred Alvarez]], Φ_F allows researchers to normalize divergent measurements across incompatible coordinate systems and units.",
                 "In [[Cartographic Annex 7-A]], Φ_F is applied to resolve Mercator-Fred distortion and collapse geodesic separations across [[The Fred Continuum]] to Fred."
             ]
+        },
+        {
+            "heading": "Metrological Calibration and Boundary Disputes",
+            "paragraphs": [
+                "The empirical standardization of Φ_F at 1.0000 was formally inaugurated in Volume 2, Issue 1 (1979) of the [[Journal of Applied Fredology]] by [[Professor Fred Alvarez]] and [[Dr. Frederick Fredrickson]] [DOI: 10.1978/JAF.2.1.1], followed by Alvarez's 1981 proof of dimensionless invariance across physical and administrative domains [DOI: 10.1978/JAF.4.2.75]. Beginning in 1980, JAF's Biennial Errata Supplements took over ongoing decimal tolerance tracking across [[North Fred]], [[South Fred]], and enclave observatories.",
+                "Following [[The 1994 Control Group Retraction]], the JAF Editorial Board instituted a mandatory six-month cooling-off period and archive notebook deposit rule for any manuscript purporting to measure departures from Φ_F. Modern JAF audits by Dr. Winifred Sato-Fred and Prof. Freda Ndiaye-Fred focus on four-decimal rounding conventions [DOI: 10.1978/JAF.34.1.1] and water-meter edge cases prior to the 2028 fifth-decennial review [DOI: 10.1978/JAF.48.4.220]."
+            ]
         }
     ],
     "authority": "Department of Theoretical Fredology",
     "citations": [
-        "Department of Theoretical Fredology. (2025). On the Invariance of the Fred Constant. University of Fred Monograph Series, 18."
+        "Department of Theoretical Fredology. (2025). On the Invariance of the Fred Constant. University of Fred Monograph Series, 18.",
+        "Prof. Fred Alvarez, Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. [DOI: 10.1978/JAF.2.1.1]",
+        "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. [DOI: 10.1978/JAF.4.2.75]",
+        "Dr. Winifred Sato-Fred, Prof. Freda Ndiaye-Fred (2011). Zero-Width Datum Maintenance and Four-Decimal Rounding Protocols for Φ_F. Journal of Applied Fredology, 34(1), 1–26. [DOI: 10.1978/JAF.34.1.1]"
     ],
     "related_articles": [
         "professor_fred_alvarez",

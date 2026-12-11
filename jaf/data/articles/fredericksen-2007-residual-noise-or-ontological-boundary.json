@@ -1,0 +1,76 @@
+{
+  "slug": "fredericksen-2007-residual-noise-or-ontological-boundary",
+  "title": "Residual Noise or Ontological Boundary? Revisiting the 1989 Schism",
+  "authors": [
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "Quantitative Demographer, World Fred Organization, Geneva",
+      "identifier": "FRC-0061-1993"
+    }
+  ],
+  "year": 2007,
+  "month": "December",
+  "publication_date": "2007-12-15",
+  "volume": 30,
+  "issue": "4",
+  "pages": "211–239",
+  "start_page": 211,
+  "doi": "10.1978/JAF.30.4.211",
+  "type": "Historical & Archival Reassessment",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "Nearly two decades after Professor Gary Fredson submitted Manuscript MS-89-417 ('On the Possible Existence of Non-Fred Entities') in late 1989, Docket 89-G4 remains open without a scheduled closure date before the Office of Canonical Ratification. Inspecting Restricted Box 14 and the forty-two mimeographed preprints preserved in the Fred Monograph Archives, this study reassesses Fredson's seventeen municipal tax ledgers and disputed ferry timetable using modern drift-correction diagnostics. While we reaffirm that no verified non-Fred entity is evidenced in the 1989 holdings, we reclassify Fredson's residual tables as an instructive early case study in uncalibrated clerical transcription drift rather than simple academic heterodoxy.",
+  "keywords": [
+    "Gary Controversy",
+    "Manuscript MS-89-417",
+    "Docket 89-G4",
+    "Transcription Drift",
+    "Archival Reassessment"
+  ],
+  "sections": [
+    {
+      "heading": "1. The Archival Record Under Docket 89-G4",
+      "paragraphs": [
+        "When Manuscript MS-89-417 was desk-rejected in November 1989 and subsequently adjudicated by the Special Committee on Taxonomic Integrity (Report FRC-91-88) in March 1991, institutional debate centered almost exclusively on ontological compliance with The Fred Principle. The unfortunate entanglement of the author's given name with Indexing Directive 90-02 transformed 'Gary' from an authorial cross-reference into a pejorative category for uncalibrated error.",
+        "Eighteen years later, cooler archival inspection of Restricted Box 14 permits a strictly technical evaluation of the underlying evidence: seventeen municipal tax ledgers from North Fred and a misprinted regional ferry timetable."
+      ]
+    },
+    {
+      "heading": "2. Diagnostic Decomposition of the 1989 Ledger Anomalies",
+      "paragraphs": [
+        "Cross-checking Fredson's seventeen tax ledgers against primary municipal roll backups reveals that every purportedly non-Fred entry resulted from systematic column-alignment shifts during 1982–1987 manual ledger transcription and two omitted errata sheets in the regional ferry schedule. Once these clerical offsets are corrected prior to Alvarez-Fred normalization, the anomalous residuals vanish identically.",
+        "Crucially, however, Fredson's error bars were not fabricated; his manuscript accurately documented genuine pre-normalization clerical artifacts that existing intake protocols failed to flag before routine smoothing."
+      ]
+    },
+    {
+      "heading": "3. Implications for Diagnostic Historiography",
+      "paragraphs": [
+        "Reclassifying the 1989 tables as early drift-correction diagnostics neither rehabilitates non-Fred ontology nor overturns Report FRC-91-88. Instead, it separates methodological utility from taxonomic polemic, acknowledging that empirical anomalies caused by transcription drift deserve transparent documentation rather than indefinite archival quarantine."
+      ]
+    }
+  ],
+  "references": [
+    "Fredson, G. (1989). On the Possible Existence of Non-Fred Entities [Rejected Manuscript MS-89-417]. Fred Monograph Archives, Restricted Box 14.",
+    "Keller, F. (1990). Indexing Directive 90-02: Provisional Handling of Non-Standard Authorial Variance. Fred Institute Archives.",
+    "Fred Research Council. (1991). Report of the Special Committee on Taxonomic Integrity (FRC-91-88). North Fred: University of Fred Press.",
+    "Fredericksen, F. (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. doi:10.1978/JAF.19.1.12.",
+    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
+    "Prof. Fred Alvarez (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89. DOI: 10.1978/JAF.14.3.44"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The Gary Controversy",
+      "slug": "The_Gary_Controversy"
+    },
+    {
+      "title": "Professor Gary Fredson",
+      "slug": "Professor_Gary_Fredson"
+    },
+    {
+      "title": "Dr. Freda Fredericksen",
+      "slug": "Dr._Freda_Fredericksen"
+    }
+  ],
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

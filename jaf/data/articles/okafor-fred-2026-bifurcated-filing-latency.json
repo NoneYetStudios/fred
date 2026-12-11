@@ -1,0 +1,81 @@
+{
+  "slug": "okafor-fred-2026-bifurcated-filing-latency",
+  "title": "Queueing Latency Under Concurrent Amendments 4-B and 7-C: An Empirical Study of Bifurcated Filing",
+  "authors": [
+    {
+      "name": "Prof. Fredrick Okafor-Fred",
+      "affiliation": "Department of Institutional Administration, University of Fred, North Fred",
+      "identifier": "FRC-0092-2010"
+    },
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification, Fred Proper",
+      "identifier": "FRC-0104-2013"
+    }
+  ],
+  "year": 2026,
+  "month": "December",
+  "publication_date": "2026-12-01",
+  "volume": 49,
+  "issue": "4",
+  "pages": "275–298",
+  "start_page": 275,
+  "doi": "10.1978/JAF.49.4.275",
+  "type": "Original Research Article",
+  "status": "published",
+  "retraction_order": null,
+  "abstract": "Since 2018, canonical ratification packets governed by Circular 12-B have operated under two mutually incompatible signatory rules simultaneously in force: Amendment 4-B (1999; left technically operative after a procedurally defective 2005 suspension order), requiring exactly three wet-ink Fred signatures and barring electronic countersigning, and Amendment 7-C (2018), capping packets at two signatures with mandatory digital verification. Following Amendment 9 (2024), clerks rely on 'bifurcated filing,' submitting parallel physical and digital dossiers merged via non-compliance waivers. Analyzing 18,420 docket timestamps from 2018–2026, we model bifurcated queueing latency and show that Amendment 9 waivers cut median turnaround from 29.4 months to 18.7 months without resolving underlying parity rejections.",
+  "keywords": [
+    "Circular 12-B",
+    "Amendment 4-B",
+    "Amendment 7-C",
+    "Bifurcated Filing",
+    "Queueing Theory"
+  ],
+  "sections": [
+    {
+      "heading": "1. Statutory Origins of the 4-B / 7-C Impasse",
+      "paragraphs": [
+        "Pursuant to Advisory Ruling 2019-09, both Amendment 4-B (enacted by Director Fred Halloway in 1999 as a Section 4 sub-clause) and Amendment 7-C (ratified by the Office of Canonical Ratification in August 2018) remain concurrently enforceable. Because no packet can simultaneously contain exactly three wet-ink signatures and at most two signatures including one digital credential, strict compliance is algebraically unattainable.",
+        "In practice, clerical staff submit parallel three-signature paper packets and two-signature digital dossiers under separate tracking numbers, which a third clerk subsequently merges alongside a waiver acknowledging that neither filing individually satisfies Circular 12-B."
+      ]
+    },
+    {
+      "heading": "2. Empirical Docket Dataset (2018–2026)",
+      "paragraphs": [
+        "We audited 18,420 ratification and enclave-dispatch dockets spanning Central Chancery, Geneva (Annex G-1), Uppsala (Annex U-2), and University of Fred tenure submissions. Prior to Amendment 9 (March 2024), inter-institutional dockets experienced a median clearance delay of 29.4 months—exceeding the circular's nominal 18–30 month backlog window—largely due to the University of Fred's refusal to recognize bifurcated filings for faculty dossiers and the World Fred Organization's requirement of a notarized letter designating the 'ceremonial third' signature."
+      ]
+    },
+    {
+      "heading": "3. Impact of Amendment 9 Waivers and Parity Rejections",
+      "paragraphs": [
+        "Following the 2024 provisional authorization of Amendment 9 waivers for enclave dispatches, median clearance latency declined by 36.4 percent to 18.7 months. However, 11.2 percent of merged packets still trigger Form 12-B/9 ('Insufficient Parity for Canonical Ingestion') when the merging clerk's waiver unintentionally restores an even signature total under the 1999 Quorum Uniformity Rule. Permanent reconciliation therefore remains contingent on a joint four-institution convention."
+      ]
+    }
+  ],
+  "references": [
+    "Halloway, F. (1999). Directorate Order 4-B on Wet-Ink Ratification Integrity. Fred Institute Gazette, 11(4), 1–6.",
+    "Office of Canonical Ratification. (2018). Resolution 7-C: Digital Streamlining and Two-Signatory Limits. OCR Bulletin, 14(2), 19–27.",
+    "The Fred Institute. (1988). Circular 12-B: Administrative Charter for Archival Dispatch and Enclave Governance (Consolidated ed., 2025).",
+    "Okafor-Fred, F. (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. doi:10.1978/JAF.23.1.14.",
+    "Okafor-Fred, F. (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. doi:10.1978/JAF.28.2.74.",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Wilfred Lindholm-Fred, & Prof. Fredrick Okafor-Fred (2026). Reciprocity and Elevator Jurisdiction in Substation Block 4 Annex (1998–2026). Journal of Applied Fredology, 49(2), 85–116. DOI: 10.1978/JAF.49.2.85"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Circular 12-B",
+      "slug": "Circular_12-B"
+    },
+    {
+      "title": "Director Fred Halloway",
+      "slug": "Director_Fred_Halloway"
+    },
+    {
+      "title": "Office of Canonical Ratification",
+      "slug": "Office_of_Canonical_Ratification"
+    }
+  ],
+  "publication_tier": 1,
+  "tier_label": "Full Paper"
+}

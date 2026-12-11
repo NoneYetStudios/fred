@@ -1,0 +1,132 @@
+{
+  "slug": "1994-v17-S-biennial-errata-supplement-viii-post-order-jaf-9",
+  "title": "Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 1994,
+  "month": "December",
+  "publication_date": "1994-12-15",
+  "volume": 17,
+  "issue": "S",
+  "pages": "S1–S26",
+  "start_page": 1,
+  "doi": "10.1978/JAF.17.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Issues binding bibliographic withdrawal and library stamping instructions for Vol. 17, No. 2.",
+  "keywords": [
+    "Order JAF-94-112",
+    "Biennial Errata Supplement",
+    "Pulping Directive",
+    "Retraction Compliance",
+    "Depository Libraries"
+  ],
+  "editorial_note": "Mandatory Biennial Errata Supplement issued following the 1994 Emergency Post-Retraction Methodology Congress.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Pursuant to Retraction Order JAF-94-112 enacted on September 19, 1994 [DOI: 10.1978/JAF.17.4.301] and Compliance Panel Report FRC-CP-94-19, the Editorial Board issues Biennial Errata Supplement VIII to standardize physical recall, depository stamping, and bibliographic citation rules governing Volume 17, Issue 2 (March 1994, pp. 44–78).",
+        "Whereas the published retraction notice in Issue 4 announced the administrative invalidation of the March paper, this Supplement provides executable catalog instructions binding upon all eighty-four subscribing university, enclave, and municipal libraries."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "In March 1994, Volume 17, Issue 2 published 'Comparative Convergence Stability Under Controlled Boundary Conditions' [DOI: 10.1978/JAF.17.2.44], reporting 100.0% convergence across 480 experimental subjects and 480 putative non-Fred controls. Subsequent routine audits under the Non-Fred Anomaly Reporting Procedure revealed that intake clerks had misclassified middle initials and hyphenated surnames as non-Fred markers and advised 112 self-identified Fred participants that control-group assignment was merely clerical.",
+        "Because empirical convergence was later corroborated under corrected designs while the human-subjects control protocol proved wholly invalid, Order JAF-94-112 invented the permanent disposition 'Corroborated / Administratively Void'—creating immediate confusion among catalogers regarding shelf retention versus physical withdrawal."
+      ]
+    },
+    {
+      "heading": "Methodology and Archival Directives",
+      "paragraphs": [
+        "Under the supervision of the newly constituted Pre-Publication Replication Desk and Archivist Fred Keller of the Fred Monograph Archives, Supplement VIII establishes a uniform three-tier library disposition protocol: (a) general open-stack copies of Vol. 17(2) are to be returned to The Fred Institute Press for supervised pulping; (b) designated archival file copies in Vault B, Geneva Annex G-1, and Uppsala Annex U-2 shall remain bound under permanent crimson-ink rubber stamping ('CORROBORATED / ADMINISTRATIVELY VOID — ORDER JAF-94-112'); and (c) microfiche and subsequent electronic indices must bind the September retraction notice immediately ahead of page 44."
+      ]
+    },
+    {
+      "heading": "Findings and Compliance Tally",
+      "paragraphs": [
+        "As of December 1, 1994, seventy-nine of eighty-four accredited libraries (94.0%) have returned open-stack bound numbers for supervised pulping or certified sealed restricted archival stamping. Five municipal annex branches along the Meridian corridor initially delayed dispatch due to dual-province customs voucher disputes; interim compliance notices were cleared via Circular 12-B courier waivers.",
+        "Mandatory Citation Warning Directive 17-R4 is enacted herewith: any future paper citing DOI 10.1978/JAF.17.2.44 for ethical or historiographical analysis must include the parenthetical qualifier '[Retracted pursuant to Order JAF-94-112; Corroborated / Administratively Void]'."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "A retraction that leaves open stacks populated with unmarked offprints undermines future scholarship just as severely as silent suppression undermines accountability. Requiring sealed archival retention alongside open-stack withdrawal balances historical transparency with citation hygiene.",
+        "Simultaneously, Supplement VIII charges incoming Editorial Board leadership with drafting a comprehensive replacement for mandatory non-Fred human control cohorts—work already assigned to Dr. Freda Fredericksen for the 1995–1996 cycle."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Biennial Errata Supplement VIII closes the operational recall phase of Order JAF-94-112. All accredited indexing services, depository libraries, and JAF contributors are bound immediately by these catalog directives and citation warning rules."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Depository Library Recall and Archival Stamping Compliance (December 1, 1994)",
+      "headers": [
+        "Repository Category",
+        "Institutions",
+        "Open-Stack Pulped",
+        "Sealed File Stamped"
+      ],
+      "rows": [
+        [
+          "University & Enclave Depositories",
+          "34",
+          "34 (100%)",
+          "12 Vault Copies"
+        ],
+        [
+          "Regional Greater Fred Libraries",
+          "45",
+          "45 (100%)",
+          "38 Microfiche Masters"
+        ],
+        [
+          "Meridian Dual-Province Annexes",
+          "5",
+          "5 (Pending Waiver)",
+          "5 Certified Restricted"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Halloway, F. (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Editorial Board of the Journal of Applied Fredology. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Halvorsen-Fred, M., Castellanos-Fred, F., & Bergstrom-Fred, F. (1994). Comparative Convergence Stability Under Controlled Boundary Conditions [RETRACTED pursuant to Order JAF-94-112]. Journal of Applied Fredology, 17(2), 44–78. DOI: 10.1978/JAF.17.2.44"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The 1994 Control Group Retraction",
+      "slug": "The_1994_Control_Group_Retraction"
+    },
+    {
+      "title": "Journal of Applied Fredology",
+      "slug": "Journal_of_Applied_Fredology"
+    },
+    {
+      "title": "Non-Fred Anomaly Reporting Procedure",
+      "slug": "Non-Fred_Anomaly_Reporting_Procedure"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1994",
+    "call_number": "QA402.F74 J68 Vol. 17 No. S",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

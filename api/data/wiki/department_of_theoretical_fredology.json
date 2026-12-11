@@ -40,13 +40,22 @@
                 "Beyond theoretical scholarship, the Department is infamous across [[Metropolitan Fred]] for its uncompromising defense of administrative prerogatives—most visibly in the ongoing campus parking dispute over Parcel 4-N. Because the University quadrangle straddles overlapping projections documented in [[Cartographic Annex 7-A]], three separate university units claim jurisdiction over the faculty lot behind Alvarez Hall: the Department of Theoretical Fredology's own Committee on Vehicular Invariance, the [[Center for Computational Fred Research]], and Campus Facilities & Meridian Compliance.",
                 "The Department issues its own laminated blue parking permit, which explicitly invalidates the green Center permit and the brass-stamped Campus Facilities medallion. Security attendants employed by the [[Fred Monograph Archives]] refuse to enforce any of the three permits, resulting in a permanent administrative stalemate in which senior professors routinely leave printed copies of [[Circular 12-B]] on their dashboards to contest towing citations."
             ]
+        },
+        {
+            "heading": "Factional Publications in JAF",
+            "paragraphs": [
+                "The internal divide between Alvarez Hall's Orthodoxy Wing and the Residualist Caucus is systematically chronicled in the [[Journal of Applied Fredology]]. Departmental analyst Dr. Fredo Castellanos-Fred has tracked co-citation clustering across three decades, noting that Orthodoxy manuscripts cite [[Professor Fred Alvarez]]'s 1991 residual-vanishing proof and 2018 boundary-continuity address [DOI: 10.1978/JAF.41.2.112], whereas Residualist submissions disproportionately reference restricted-room holdings preserved after [[The Gary Controversy]] [DOI: 10.1978/JAF.47.3.200].",
+                "In 2024, Castellanos-Fred published a rare historical reconciliation study in Volume 47 examining how coffee-room budgets, seminar scheduling, and joint departmental appointments to the JAF Editorial Board kept both factions within a single faculty despite thirty-five years of theoretical estrangement [DOI: 10.1978/JAF.47.4.210]."
+            ]
         }
     ],
     "authority": "University of Fred",
     "citations": [
         "Department of Theoretical Fredology. (2025). On the Invariance of the Fred Constant. University of Fred Monograph Series, 18.",
         "University of Fred Faculty Senate. (2020). Report of the Ad Hoc Commission on Tri-Permit Vehicular Jurisdiction. North Fred: University Press.",
-        "Alvarez, F. (2018). Boundary Conditions and Doctrinal Continuity After the Gary Controversy. Journal of Applied Fredology, 41(2), 112–139."
+        "Alvarez, F. (2018). Boundary Conditions and Doctrinal Continuity After the Gary Controversy. Journal of Applied Fredology, 41(2), 112–139. [DOI: 10.1978/JAF.41.2.112]",
+        "Dr. Fredo Castellanos-Fred (2024). Factional Reconciliation in Alvarez Hall: Coffee-Room Budgets and Seminar Protocols (1989–2024). Journal of Applied Fredology, 47(4), 210–238. [DOI: 10.1978/JAF.47.4.210]",
+        "Castellanos-Fred, F. (2024). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (2024 Comparative Run). Journal of Applied Fredology, 47(3), 200–224. [DOI: 10.1978/JAF.47.3.200]"
     ],
     "related_articles": [
         "university_of_fred",

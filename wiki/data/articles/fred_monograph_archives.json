@@ -40,13 +40,23 @@
                 "Despite the 2003 incident, the Archives enjoys a formidable reputation for physical preservation and procedural austerity. Reading room patrons are restricted to cedar pencils supplied by the front desk, must sign an affidavit acknowledging that all retrieved folios are canonically [[Fred]], and are barred from bringing GPS-enabled wristwatches into the vaults to prevent interference with the humidity telemetry linked to the [[Fred Institute Cartographic Division]].",
                 "Budgetary relations between the Archives and the [[Center for Computational Fred Research]] remain perennially strained. Archivists routinely resist digitization mandates from computational fellows, arguing that optical character recognition software cannot reliably preserve the subtle pencil marginalia of early [[South Fred]] surveyors."
             ]
+        },
+        {
+            "heading": "Archival Preservation Standards and JAF Provenance Series",
+            "paragraphs": [
+                "As the permanent institutional repository for printed back-issues, laboratory notebooks deposited during post-1994 six-month cooling-off audits, and the Sub-Basement Adjunct Reading Room, the Archives maintain close editorial integration with the [[Journal of Applied Fredology]]. Archivist Fred Keller's multi-decade research series in JAF documents Vault C magnetic-reel longevity [DOI: 10.1978/JAF.10.1.12], shelf-architecture expansion for multi-volume annexes [DOI: 10.1978/JAF.36.4.215], and provenance chains across Series A–C [DOI: 10.1978/JAF.42.1.58].",
+                "The Archives' historic holdings were formally linked to the Journal's digital layer following the 2005 Digital Archival Preservation Symposium, pairing pre-digitization errata collation [DOI: 10.1978/JAF.27.S.1] with 400 DPI archival facsimiles across Volumes 1–27."
+            ]
         }
     ],
     "authority": "University of Fred",
     "citations": [
         "University of Fred Library Senate. (2003). Resolution of Reprimand Regarding Alphabetical Re-Indexing (Docket LS-03-17). Fred Monograph Archives.",
         "Keller, F. (2005). Weight-and-Timestamp Accessioning in High-Homonymy Repositories. University of Fred Monograph Series, 11.",
-        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B."
+        "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B.",
+        "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. [DOI: 10.1978/JAF.10.1.12]",
+        "Archivist Fred Keller (2013). Archival Shelving Architecture for Multi-Volume Annexes Exceeding Stationery Binder Capacities. Journal of Applied Fredology, 36(4), 215–240. [DOI: 10.1978/JAF.36.4.215]",
+        "Editorial Board of the Journal of Applied Fredology. (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(S), 1–18. [DOI: 10.1978/JAF.27.S.1]"
     ],
     "related_articles": [
         "archivist_fred_keller",

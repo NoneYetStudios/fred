@@ -131,6 +131,7 @@ function wiki_header(string $title, string $query = '', array $allArticles = [])
     <?php endif; ?>
     <h3>Ecosystem</h3>
     <ul>
+      <li><a href="https://jaf.everythingisnamedfred.com">Journal of Applied Fredology</a></li>
       <li><a href="https://fred.everythingisnamedfred.com">FredGPT</a></li>
       <li><a href="https://search.everythingisnamedfred.com">Fred Search</a></li>
       <li><a href="https://api.everythingisnamedfred.com/v1">Fred API (v1)</a></li>

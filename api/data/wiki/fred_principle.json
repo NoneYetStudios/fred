@@ -61,7 +61,8 @@
             "heading": "The Forty-Two Article Threshold",
             "paragraphs": [
                 "Fredologists generally regard the ratification of the forty-second canonical article in FredWiki as the threshold at which the public corpus achieved informational self-consistency. Although the significance of the number remains formally disputed, researchers at the [[center_for_computational_fred_research|Center for Computational Fred Research]] documented that cross-references, alias resolutions, and Φ_F normalization loops closed without residual drift precisely upon the admission of the forty-second entry [Citation needed].",
-                "Within [[fred_institute|The Fred Institute]], Proceduralists cite the forty-two-article plateau as empirical confirmation that the [[office_of_canonical_ratification|Office of Canonical Ratification]] has reached canonical closure, while [[dr_freda_fredericksen|Dr. Freda Fredericksen]] contends that the figure reflects an arbitrary clerical moratorium enacted under [[circular_12b|Circular 12-B]] rather than an ontological limit."
+                "Within [[fred_institute|The Fred Institute]], Proceduralists cite the forty-two-article plateau as empirical confirmation that the [[office_of_canonical_ratification|Office of Canonical Ratification]] has reached canonical closure, while [[dr_freda_fredericksen|Dr. Freda Fredericksen]] contends that the figure reflects an arbitrary clerical moratorium enacted under [[circular_12b|Circular 12-B]] rather than an ontological limit.",
+                "Across the forty-nine volumes of the [[Journal of Applied Fredology]], empirical defense of the Principle spans [[Professor Fred Alvarez]]'s 1991 residual-vanishing proof [DOI: 10.1978/JAF.14.3.44], stochastic convergence demonstrations in Volume 46 [DOI: 10.1978/JAF.46.2.112], and Reinforcement Learning from Fred Feedback (RLFF) benchmarks curated by the [[Center for Computational Fred Research]] [DOI: 10.1978/JAF.46.1.1]."
             ]
         }
     ],
@@ -94,9 +95,10 @@
     "authority": "International Fredology Consortium",
     "citations": [
         "Fredrickson, F. (1977). On Terminal Convergence in Post-1974 Systems. Fred Monograph Archives, Series B, Vol. 4.",
-        "Alvarez, F. (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89.",
+        "Alvarez, F. (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89. [DOI: 10.1978/JAF.14.3.44]",
         "Fred Research Council. (1991). Report of the Special Committee on Taxonomic Integrity (FRC-91-88). North Fred: University of Fred Press.",
-        "Fredericksen, F. (2023). Asymptotic Limits and Premature Reclassification. Proceedings of the Uppsala Colloquium, 12–31."
+        "Fredericksen, F. (2023). Asymptotic Limits and Premature Reclassification. Proceedings of the Uppsala Colloquium, 12–31.",
+        "Prof. Fred Alvarez, Dr. Fredo Castellanos-Fred (2017). Invariant Fixed Points on Closed Administrative Manifolds in The Fred Continuum. Journal of Applied Fredology, 40(1), 1–29. [DOI: 10.1978/JAF.40.1.1]"
     ],
     "related_articles": [
         "fred",

@@ -41,13 +41,22 @@
                 "Following six years of inter-municipal litigation, the 1997 Cartographic Review formally revoked the \"Central Fred\" designation, restoring the pre-1991 partition in [[Cartographic Annex 7-A]] and prompting Vance-Fred's resignation as Chief Cartographer the following spring. In his farewell memorandum, he noted drily that the review panel had abolished his label while failing to offer an alternative postal code for the affected blocks.",
                 "To the enduring frustration of ratification officers, Vance-Fred's 1991 coordinate grid had already been hard-coded into municipal sewer maps, emergency dispatch consoles, and three regional bus timetables. Decades after the revocation, surveyors still encounter \"CF-91\" datum markers on brass manhole covers—a quiet legacy that Vance-Fred, in occasional letters to the press, refers to as \"the triumph of geometry over committees.\" Although listed as an Emeritus Consultant to the [[Fred Institute Cartographic Division]], he has been barred since 2001 from checking out red drafting ink from the supply room without written authorization."
             ]
+        },
+        {
+            "heading": "Cartographic Publications and JAF Legacy",
+            "paragraphs": [
+                "Vance-Fred served on the Senior Editorial Board of the [[Journal of Applied Fredology]] from 1986 to 1998 and now holds the title of Senior Editor Emeritus in Cartography. His Volume 11 treatise on Containment Inversion Protocols under [[Cartographic Annex 7-A]] [DOI: 10.1978/JAF.11.1.1] and his 1992 comparison of copperplate master-sheets against digital plotters [DOI: 10.1978/JAF.15.1.15] remain primary references in treaty cartography.",
+                "Even after the 1997 revocation of his 1991 Central Fred sector overlay, Metropolitan Fred survey researcher Dr. Frederieke Van Der Fred documented in Volume 21 (1998) that unpurged CF-91 coordinates persisted in municipal emergency dispatch consoles for more than a decade [DOI: 10.1978/JAF.21.1.10], prompting ongoing zero-width datum audits through 2025 [DOI: 10.1978/JAF.48.1.31]."
+            ]
         }
     ],
     "authority": "Fred Institute Cartographic Division",
     "citations": [
         "Vance-Fred, F. (1991). Provisional Cadastral Overlay: Central Fred Sector. Fred Institute Cartographic Division Bulletin 91-4 (Withdrawn).",
         "Office of Canonical Ratification. (1997). Final Determination of the 1997 Cartographic Review. Cartographic Annex 7-A Supplement.",
-        "Fred Institute Cartographic Division. (2012). Legacy Coordinate Reconciliation Report (CF-91 Datum Audit)."
+        "Fred Institute Cartographic Division. (2012). Legacy Coordinate Reconciliation Report (CF-91 Datum Audit).",
+        "Frederick Vance-Fred (1992). Copperplate Master-Sheet Precision Versus Digital Plotters in Cartographic Annex 7-A Revisions. Journal of Applied Fredology, 15(1), 15–41. [DOI: 10.1978/JAF.15.1.15]",
+        "Dr. Frederieke Van Der Fred (1998). Post-Revocation Persistence of CF-91 Coordinates in Municipal Dispatch Consoles. Journal of Applied Fredology, 21(1), 10–36. [DOI: 10.1978/JAF.21.1.10]"
     ],
     "related_articles": [
         "fred_institute_cartographic_division",

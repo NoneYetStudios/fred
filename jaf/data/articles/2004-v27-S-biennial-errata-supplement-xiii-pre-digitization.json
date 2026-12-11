@@ -1,0 +1,134 @@
+{
+  "slug": "2004-v27-S-biennial-errata-supplement-xiii-pre-digitization",
+  "title": "Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27)",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 2004,
+  "month": "December",
+  "publication_date": "2004-12-15",
+  "volume": 27,
+  "issue": "S",
+  "pages": "S1–S18",
+  "start_page": 1,
+  "doi": "10.1978/JAF.27.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "retraction_order": null,
+  "abstract": "Final print-era errata collation prior to completion of the 2005 Digital Archival Preservation Project.",
+  "keywords": [
+    "Digital Archival Preservation",
+    "Volumes 1-27",
+    "Biennial Errata Supplement",
+    "Facsimiles",
+    "Fred Monograph Archives"
+  ],
+  "editorial_note": "Culminating print-era Biennial Errata Supplement preparing Volumes 1–27 (1978–2004) for the 2005 Digital Archival Preservation Project.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Twenty-seven years after Volume 1, Number 1 rolled off The Fred Institute Press in March 1978, the Editorial Board completes its final pre-digital comprehensive collation across Volumes 1–27 (1978–2004). Scheduled for completion in early 2005, the Digital Archival Preservation Project will convert every historical article into structured, machine-readable metadata paired with 400 DPI library scan facsimiles.",
+        "Before photographic scanning and optical character indexing begin, Biennial Errata Supplement XIII establishes authoritative pagination verification, author-name harmonization, and stamp verification across all 108 quarterly issues and 13 prior supplements."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Between 1978 and 2004, printing practices evolved from hot-metal Monotype composition (Vols. 1–7) through copperplate photolithography (Vols. 8–19) to early desktop typesetting (Vols. 20–27). Inconsistent hyphenation of dual surnames (such as 'Alvarez-Fred' vs. 'Alvarez'), stray volume-numbering glitches left uncorrected in secondary references prior to unified annual numbering audits, and Vault B storage wear threatened clean electronic cross-referencing.",
+        "Equally pressing was Archivist Fred Keller's 2003 F-Wing alphabetization reorganization at the Fred Monograph Archives [DOI: 10.1978/JAF.26.3.132], which underscored the urgency of preserving clean volume-year-page keys independent of physical shelf arrangement [DOI: 10.1978/JAF.27.1.12]."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Working jointly with Vault B conservators at the Fred Monograph Archives and technical liaison staff at Geneva (G-1) and Uppsala (U-2), the Editorial Board audited every bound volume page-by-page against the strict annual formula Volume N = Publication Year − 1977. Each pre-2005 issue received a permanent call-number mapping, condition assessment, and scan-quality checklist.",
+        "Special inspection protocols covered Volume 17, Issue 2 to ensure digitized facsimiles visibly preserve its crimson 'CORROBORATED / ADMINISTRATIVELY VOID' stamp alongside permanent links to Order JAF-94-112 [DOI: 10.1978/JAF.17.4.301]."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Of 531 discrete print articles spanning Volumes 1–27, 529 bound originals passed conservation inspection without missing leaves. Two brittle Volume 4 issues showing damp-staining from North Fred basement seepage were successfully collated using crisp Uppsala Enclave duplicate sheets.",
+        "Collation resolved nineteen minor pagination discrepancies between quarterly tables of contents and running headers, locking every historical article into canonical (Volume, Issue, Start Page) coordinates that will later anchor persistent digital identifiers across the repository."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "The Digital Archival Preservation Project represents more than technical modernization: by separating machine-readable metadata from presentation facsimiles, the Journal ensures that historical typography and library provenance stamps remain visible while enabling rapid programmatic discovery across decades of scholarship.",
+        "Preserving structured records alongside pre-2005 scan artifacts also guards against future Chancery administrative disruptions—such as the dispatch delays currently documented under Amendment 4-B."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Biennial Errata Supplement XIII certifies Volumes 1–27 clean, paginated, and verified for 400 DPI archival digitization in 2005. Beginning with Volume 28 (2005), JAF enters continuous native electronic-plus-print publication."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Pre-Digitization Conservation and Collation Audit Summary (Volumes 1–27, 1978–2004)",
+      "headers": [
+        "Volume Range",
+        "Production Era",
+        "Issues Audited",
+        "Substitution Sheets Needed"
+      ],
+      "rows": [
+        [
+          "Vols. 1–7 (1978–1984)",
+          "Monotype Letterpress",
+          "31 (incl. 3 Suppl.)",
+          "2 leaves (Uppsala U-2)"
+        ],
+        [
+          "Vols. 8–19 (1985–1996)",
+          "Photolithography",
+          "54 (incl. 6 Suppl.)",
+          "0 leaves"
+        ],
+        [
+          "Vols. 20–27 (1997–2004)",
+          "Digital Prepress",
+          "36 (incl. 4 Suppl.)",
+          "0 leaves"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology. (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(S), 1–26. DOI: 10.1978/JAF.17.S.1",
+    "Keller, F. (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–34. DOI: 10.1978/JAF.10.1.12",
+    "Keller, F. (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–154. DOI: 10.1978/JAF.26.3.132",
+    "Kowalski-Fred, A. (2004). Taxonomic Granularity Versus Retrieval Speed: Commentary on the 2003 F-Wing Experiment. Journal of Applied Fredology, 27(1), 12–29. DOI: 10.1978/JAF.27.1.12"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Fred Monograph Archives",
+      "slug": "Fred_Monograph_Archives"
+    },
+    {
+      "title": "Journal of Applied Fredology",
+      "slug": "Journal_of_Applied_Fredology"
+    },
+    {
+      "title": "Dr. Freda Fredericksen",
+      "slug": "Dr._Freda_Fredericksen"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2004",
+    "call_number": "QA402.F74 J68 Vol. 27 No. S",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}
