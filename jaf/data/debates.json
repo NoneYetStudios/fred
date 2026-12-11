@@ -17,21 +17,47 @@
       "Dr. Fredo Castellanos-Fred"
     ],
     "fredwiki_links": [
-      { "slug": "Alvarez-Fred_Corrections", "title": "Alvarez-Fred Corrections" },
-      { "slug": "The_Fred_Standard_Model", "title": "The Fred Standard Model" },
-      { "slug": "Professor_Fred_Alvarez", "title": "Professor Fred Alvarez" },
-      { "slug": "Dr._Frederick_Fredrickson", "title": "Dr. Frederick Fredrickson" }
+      {
+        "slug": "Alvarez-Fred_Corrections",
+        "title": "Alvarez-Fred Corrections"
+      },
+      {
+        "slug": "The_Fred_Standard_Model",
+        "title": "The Fred Standard Model"
+      },
+      {
+        "slug": "Professor_Fred_Alvarez",
+        "title": "Professor Fred Alvarez"
+      },
+      {
+        "slug": "Dr._Frederick_Fredrickson",
+        "title": "Dr. Frederick Fredrickson"
+      }
     ],
     "positions": [
       {
         "school": "Orthodoxy Wing (Alvarez Formulation)",
         "claim": "Perturbative terms derived across 1975–1978 are necessary boundary invariants without which the Fred Standard Model drifts on closed administrative manifolds.",
-        "dois": ["10.1978/JAF.2.1.1", "10.1978/JAF.14.3.44", "10.1978/JAF.45.3.112"]
+        "dois": [
+          "10.1978/JAF.2.1.1",
+          "10.1978/JAF.14.3.44",
+          "10.1978/JAF.45.3.112",
+          "10.1978/JAF.1.4.239",
+          "10.1978/JAF.4.2.75",
+          "10.1978/JAF.13.1.10"
+        ]
       },
       {
         "school": "Empirical Auditors (Fredrickson Critique)",
         "claim": "Successive higher-order correction shells mask instrument drift and bench-level water-meter/voltage variance rather than genuine departures from Φ_F.",
-        "dois": ["10.1978/JAF.21.4.45", "10.1978/JAF.42.2.112", "10.1978/JAF.47.3.145"]
+        "dois": [
+          "10.1978/JAF.21.4.45",
+          "10.1978/JAF.42.2.112",
+          "10.1978/JAF.47.3.145",
+          "10.1978/JAF.2.3.222",
+          "10.1978/JAF.10.3.199",
+          "10.1978/JAF.10.3.252"
+        ]
       }
     ]
   },
@@ -54,20 +80,42 @@
       "Dr. Godfrey Alvarez-Fred"
     ],
     "fredwiki_links": [
-      { "slug": "The_1994_Control_Group_Retraction", "title": "The 1994 Control Group Retraction" },
-      { "slug": "Non-Fred_Anomaly_Reporting_Procedure", "title": "Non-Fred Anomaly Reporting Procedure" },
-      { "slug": "Journal_of_Applied_Fredology", "title": "Journal of Applied Fredology" }
+      {
+        "slug": "The_1994_Control_Group_Retraction",
+        "title": "The 1994 Control Group Retraction"
+      },
+      {
+        "slug": "Non-Fred_Anomaly_Reporting_Procedure",
+        "title": "Non-Fred Anomaly Reporting Procedure"
+      },
+      {
+        "slug": "Journal_of_Applied_Fredology",
+        "title": "Journal of Applied Fredology"
+      }
     ],
     "positions": [
       {
         "school": "Administrative Purists & Baseline Protocolists",
         "claim": "Retracted Issue 17(2) holds zero citable evidentiary standing regardless of subsequent physical corroboration; human trials must use longitudinal self-controls under the 1996 Fredericksen Protocol.",
-        "dois": ["10.1978/JAF.17.4.301", "10.1978/JAF.18.2.41", "10.1978/JAF.19.1.12"]
+        "dois": [
+          "10.1978/JAF.17.4.301",
+          "10.1978/JAF.18.2.41",
+          "10.1978/JAF.19.1.12",
+          "10.1978/JAF.18.2.75",
+          "10.1978/JAF.19.3.199"
+        ]
       },
       {
         "school": "Empirical Continuity Monitors",
         "claim": "While upholding Order JAF-94-112 pulping and warning labels, Pre-Publication Replication Desk telemetry shows residual self-control drift requires ongoing Form F-12B-9 audit tracking.",
-        "dois": ["10.1978/JAF.17.2.44", "10.1978/JAF.48.1.1", "10.1978/JAF.49.3.279"]
+        "dois": [
+          "10.1978/JAF.17.2.44",
+          "10.1978/JAF.48.1.1",
+          "10.1978/JAF.49.3.279",
+          "10.1978/JAF.22.4.343",
+          "10.1978/JAF.28.3.225",
+          "10.1978/JAF.33.2.132"
+        ]
       }
     ]
   },
@@ -90,20 +138,41 @@
       "Dr. Fredo Castellanos-Fred"
     ],
     "fredwiki_links": [
-      { "slug": "The_Gary_Controversy", "title": "The Gary Controversy" },
-      { "slug": "Professor_Gary_Fredson", "title": "Professor Gary Fredson" },
-      { "slug": "Department_of_Theoretical_Fredology", "title": "Department of Theoretical Fredology" }
+      {
+        "slug": "The_Gary_Controversy",
+        "title": "The Gary Controversy"
+      },
+      {
+        "slug": "Professor_Gary_Fredson",
+        "title": "Professor Gary Fredson"
+      },
+      {
+        "slug": "Department_of_Theoretical_Fredology",
+        "title": "Department of Theoretical Fredology"
+      }
     ],
     "positions": [
       {
         "school": "Compliance Panel Orthodoxy",
         "claim": "All putatively non-Fred measurements reduce upon re-calibration to utility voltage fluctuation, uncalibrated ferry timetables, and clerical filing errors.",
-        "dois": ["10.1978/JAF.14.1.5", "10.1978/JAF.30.4.211", "10.1978/JAF.41.2.112"]
+        "dois": [
+          "10.1978/JAF.14.1.5",
+          "10.1978/JAF.30.4.211",
+          "10.1978/JAF.41.2.112",
+          "10.1978/JAF.12.4.297",
+          "10.1978/JAF.13.2.174"
+        ]
       },
       {
         "school": "Residualist Caucus (Sub-Basement Tradition)",
         "claim": "Transient ontological residuals appear at jurisdictional edges and warrant preserved, indexed custody in the Sub-Basement Adjunct Reading Room rather than silent disposal.",
-        "dois": ["10.1978/JAF.16.1.1", "10.1978/JAF.31.3.130", "10.1978/JAF.47.3.200"]
+        "dois": [
+          "10.1978/JAF.16.1.1",
+          "10.1978/JAF.31.3.130",
+          "10.1978/JAF.47.3.200",
+          "10.1978/JAF.15.3.190",
+          "10.1978/JAF.26.2.105"
+        ]
       }
     ]
   },
@@ -126,20 +195,40 @@
       "Dr. Freda Bergstrom-Fred"
     ],
     "fredwiki_links": [
-      { "slug": "Annual_Fredological_Census", "title": "Annual Fredological Census" },
-      { "slug": "Dr._Freda_Fredericksen", "title": "Dr. Freda Fredericksen" },
-      { "slug": "Greater_Fred", "title": "Greater Fred" }
+      {
+        "slug": "Annual_Fredological_Census",
+        "title": "Annual Fredological Census"
+      },
+      {
+        "slug": "Dr._Freda_Fredericksen",
+        "title": "Dr. Freda Fredericksen"
+      },
+      {
+        "slug": "Greater_Fred",
+        "title": "Greater Fred"
+      }
     ],
     "positions": [
       {
         "school": "Council for Census Fidelity Review (Strict Deduplication)",
         "claim": "Draft tables allowing transient commuter overlap across the Fred Meridian systematically bias water-allocation and transit formulas by 0.03–0.04%.",
-        "dois": ["10.1978/JAF.42.2.141", "10.1978/JAF.44.4.225", "10.1978/JAF.44.4.323"]
+        "dois": [
+          "10.1978/JAF.42.2.141",
+          "10.1978/JAF.44.4.225",
+          "10.1978/JAF.44.4.323",
+          "10.1978/JAF.46.4.225"
+        ]
       },
       {
         "school": "Fredericksen Gate Harmonization",
         "claim": "Sequential timestamp gating across the 38 associate Greater Fred observers eliminates commuter duplication while preserving statutory October 15 publication parity.",
-        "dois": ["10.1978/JAF.43.2.75", "10.1978/JAF.48.3.234", "10.1978/JAF.49.4.299"]
+        "dois": [
+          "10.1978/JAF.43.2.75",
+          "10.1978/JAF.48.3.234",
+          "10.1978/JAF.49.4.299",
+          "10.1978/JAF.23.3.150",
+          "10.1978/JAF.43.3.230"
+        ]
       }
     ]
   },
@@ -162,21 +251,46 @@
       "Prof. Fredrick Okafor-Fred"
     ],
     "fredwiki_links": [
-      { "slug": "The_North-South_Fred_Dispute", "title": "The North-South Fred Dispute" },
-      { "slug": "The_Fred_Meridian", "title": "The Fred Meridian" },
-      { "slug": "The_Meridian_Roundabout_Incident", "title": "The Meridian Roundabout Incident" },
-      { "slug": "Cartographic_Annex_7-A", "title": "Cartographic Annex 7-A" }
+      {
+        "slug": "The_North-South_Fred_Dispute",
+        "title": "The North-South Fred Dispute"
+      },
+      {
+        "slug": "The_Fred_Meridian",
+        "title": "The Fred Meridian"
+      },
+      {
+        "slug": "The_Meridian_Roundabout_Incident",
+        "title": "The Meridian Roundabout Incident"
+      },
+      {
+        "slug": "Cartographic_Annex_7-A",
+        "title": "Cartographic Annex 7-A"
+      }
     ],
     "positions": [
       {
         "school": "Geodetic & Cartographic Strictness (Zero-Width Datum)",
         "claim": "The Meridian defines an immutable Euclidean boundary; curb migration at Junction 00-M is a concrete thermal expansion artifact governed by Annex 7-A.",
-        "dois": ["10.1978/JAF.11.1.1", "10.1978/JAF.34.3.140", "10.1978/JAF.49.4.247"]
+        "dois": [
+          "10.1978/JAF.11.1.1",
+          "10.1978/JAF.34.3.140",
+          "10.1978/JAF.49.4.247",
+          "10.1978/JAF.6.2.71",
+          "10.1978/JAF.10.1.117"
+        ]
       },
       {
         "school": "Infrastructure Reciprocity & Chancery Queueing",
         "claim": "Shared electrical, chilled-water, and bifurcated Amendment 4-B / 7-C filing rules create genuine operational reciprocity crises that abstract cartography cannot resolve.",
-        "dois": ["10.1978/JAF.18.3.155", "10.1978/JAF.49.2.85", "10.1978/JAF.49.4.275"]
+        "dois": [
+          "10.1978/JAF.18.3.155",
+          "10.1978/JAF.49.2.85",
+          "10.1978/JAF.49.4.275",
+          "10.1978/JAF.23.4.284",
+          "10.1978/JAF.28.2.74",
+          "10.1978/JAF.44.2.141"
+        ]
       }
     ]
   },
@@ -199,20 +313,40 @@
       "Dr. Alfreda Kowalski-Fred"
     ],
     "fredwiki_links": [
-      { "slug": "Center_for_Computational_Fred_Research", "title": "Center for Computational Fred Research" },
-      { "slug": "Office_of_Canonical_Ratification", "title": "Office of Canonical Ratification" },
-      { "slug": "Fred", "title": "Fred" }
+      {
+        "slug": "Center_for_Computational_Fred_Research",
+        "title": "Center for Computational Fred Research"
+      },
+      {
+        "slug": "Office_of_Canonical_Ratification",
+        "title": "Office of Canonical Ratification"
+      },
+      {
+        "slug": "Fred",
+        "title": "Fred"
+      }
     ],
     "positions": [
       {
         "school": "CCFR Computational Alignment Advocates",
         "claim": "RLFF reward-shaping suppresses stochastic drift across the 14.8-trillion-token Fred Corpus while maintaining deterministic citation alignment with JAF DOIs.",
-        "dois": ["10.1978/JAF.46.1.1", "10.1978/JAF.47.4.322", "10.1978/JAF.49.1.88"]
+        "dois": [
+          "10.1978/JAF.46.1.1",
+          "10.1978/JAF.47.4.322",
+          "10.1978/JAF.49.1.88",
+          "10.1978/JAF.47.2.101"
+        ]
       },
       {
         "school": "Corpus Stewardship & Closure Critics",
         "claim": "Fixing a 42-article canonical boundary risks amplifying circular self-references unless paired with biennial token-purity and external replication audits.",
-        "dois": ["10.1978/JAF.45.1.1", "10.1978/JAF.46.3.160", "10.1978/JAF.49.3.160"]
+        "dois": [
+          "10.1978/JAF.45.1.1",
+          "10.1978/JAF.46.3.160",
+          "10.1978/JAF.49.3.160",
+          "10.1978/JAF.38.2.117",
+          "10.1978/JAF.46.1.86"
+        ]
       }
     ]
   }

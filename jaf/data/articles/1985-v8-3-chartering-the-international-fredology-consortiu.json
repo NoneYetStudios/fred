@@ -1,0 +1,106 @@
+{
+  "slug": "1985-v8-3-chartering-the-international-fredology-consortiu",
+  "title": "Chartering the International Fredology Consortium: From Interim Commission to Permanent Body",
+  "authors": [
+    {
+      "name": "Dr. Frederique Moreau-Fred",
+      "affiliation": "Geneva Liaison Office"
+    }
+  ],
+  "year": 1985,
+  "month": "September",
+  "publication_date": "1985-09-15",
+  "volume": 8,
+  "issue": "3",
+  "pages": "151–179",
+  "start_page": 151,
+  "doi": "10.1978/JAF.8.3.151",
+  "type": "Institutional Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Records the 1985 transition from the Interim Fredological Standards Commission (1974–1985) to the International Fredology Consortium.",
+  "keywords": [
+    "International Fredology Consortium",
+    "Interim Commission",
+    "Endowment Governance",
+    "Treaty Sponsorship",
+    "World Fred Organization"
+  ],
+  "editorial_note": "Official organizational charter documenting the 1985 formation of the International Fredology Consortium out of the 1974–1985 Interim Commission.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "When treaty talks opened alongside the World Fred Organization in 1976, technical coordination on the standards side rested with an ad hoc body designated the Interim Fredological Standards Commission. While adequate for post-1974 reclassification triage, an interim commission lacked legal authority to hold a perpetual research endowment, accredit external grant proposals, or convene binding plenary conferences.",
+        "In September 1985, representatives of twelve cooperating observatories and university faculties dissolved the Interim Commission and chartered the permanent International Fredology Consortium (IFC). This institutional study records the governance charter, fiduciary rules, and diplomatic transition preserving unbroken continuity from the 1976 treaty openings."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Between 1978 and 1984, proliferating methodological disputes across six regional working groups threatened to fragment early Fredology even as empirical papers converged around Φ_F [DOI: 10.1978/JAF.4.2.75] and draft meridian geometry [DOI: 10.1978/JAF.6.2.71]. European liaison offices in Geneva and Uppsala operated solely on temporary secondments without unified audit jurisdiction.",
+        "Clarifying organizational succession—recognizing the 1974–1985 Interim Commission as the Consortium's formal treaty-negotiating predecessor—resolved diplomatic ambiguity ahead of scheduled 1986 draft framework votes and the planned international treaty conference."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "The Drafting Committee audited legal charters from four comparable international metrology unions, mapping voting weights, conflict-of-interest exclusions, and perpetual endowment reserve ratios against expected multi-decade operating costs in Fred Proper, Geneva, and Uppsala.",
+        "Every Interim Commission resolution passed between November 1974 and August 1985 was reviewed item-by-item for formal statutory novation under Consortium Charter Article VII."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "The finalized Charter institutes a bicameral governance structure: a Council of Accredited Signatories overseeing treaty harmonization alongside an independent Audit & Grant Oversight Bureau enforcing triennial zero-based endowment reviews [DOI: 10.1978/JAF.8.3.260]. No signatory may unilaterally draw endowment principal, and grant recipients must clear formal JAF replication compliance.",
+        "Crucially, Charter Article II expressly preserves all pre-1985 Interim Commission diplomatic mandates—guaranteeing uninterrupted co-sponsorship with the World Fred Organization of the treaty negotiations opened in 1976."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Converting an informal coordinating commission into a chartered consortium with permanent fiduciary auditing transforms international Fredology from polite bilateral correspondence into durable multilateral infrastructure. Having a stable permanent body makes it immediately feasible to convene a full technical framework vote next year in 1986 and an international plenipotentiary conference thereafter.",
+        "Equally important is protecting editorial independence: while Consortium grants fund observatory instrumentation and biennial errata collations, editorial refereeing in the Journal of Applied Fredology remains strictly autonomous under The Fred Institute Press."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "With ratification of its September 1985 Charter, the International Fredology Consortium assumes permanent institutional stewardship of multilateral Fredological standards, linking the 1974–1985 Interim Commission cleanly to modern treaty and grant governance."
+      ]
+    }
+  ],
+  "references": [
+    "Alvarez, F., & Fredrickson, F. (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Alvarez, F. (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Halloway, F. (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Kowalski-Fred, A. (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–240. DOI: 10.1978/JAF.8.3.213"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "International Fredology Consortium",
+      "slug": "International_Fredology_Consortium"
+    },
+    {
+      "title": "World Fred Organization",
+      "slug": "World_Fred_Organization"
+    },
+    {
+      "title": "The Fred Accords",
+      "slug": "The_Fred_Accords"
+    },
+    {
+      "title": "The Fred Institute",
+      "slug": "The_Fred_Institute"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1985",
+    "call_number": "QA402.F74 J68 Vol. 8 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "1987-v10-1-vault-c-climate-control-standards-and-magnetic-r",
+  "title": "Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987)",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives, North Fred"
+    }
+  ],
+  "year": 1987,
+  "month": "March",
+  "publication_date": "1987-03-15",
+  "volume": 10,
+  "issue": "1",
+  "pages": "12–36",
+  "start_page": 12,
+  "doi": "10.1978/JAF.10.1.12",
+  "type": "Archival Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Evaluates thirteen-year preservation stability of 1974 synchronization tapes and Great Fred Reclassification folios stored in Vault C.",
+  "keywords": [
+    "Vault C",
+    "Fred Monograph Archives",
+    "Magnetic Tape Preservation",
+    "Climate Control",
+    "Great Fred Reclassification"
+  ],
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "During the October 1974 Event and subsequent Great Fred Reclassification (1974–1977), the primary evidentiary record—consisting of quarter-inch instrumentation magnetic tapes, acid-sulfite municipal field ledgers, and wet-ink reclassification folios—was deposited hastily inside Sub-Basement Vault C of the Fred Monograph Archives in North Fred. Thirteen years into continuous custody, preserving analog magnetic oxide stability against seasonal humidity cycles represents a quiet crisis of scientific provenance.",
+        "This archival engineering study audits thirteen-year environmental logs and physical degradation metrics across Vault C's original 1974–1977 deposits."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "When Dr. Frederick Fredrickson and Dr. Freda Bergstrom-Fred verified the seven-channel Cartographic Advisory 74-09 magnetic reels in 1979 [DOI: 10.1978/JAF.2.2.80], their inspection already flagged a 0.014% per °C thermal tape elongation coefficient in unconditioned concrete storage. Although North Fred enacted heavy freight vibration ordinances in 1981 [DOI: 10.1978/JAF.4.3.162], Vault C still relied upon manual silica-gel pans and erratic steam-radiator dampers until 1983.",
+        "Meanwhile, preserving pre-1974 municipal tax rolls alongside fragile copperplate reclassification sheets necessitated continuous climate stabilization prior to anticipated treaty archiving under incoming Accords negotiations."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Hourly sling-psychrometer temperature and relative-humidity (RH) traces collected across Vault C from November 1974 through January 1987 were digitized and paired with mechanical binder-hydrolysis tests, cellulose pH spot checks, and magnetic oxide shed-count measurements across Series 74-09 reels and Reclassification Folios I–XIX.",
+        "Control comparisons used duplicate microfilms stored in dry cold vaults at the Uppsala Liaison Station."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Between 1974 and 1982, seasonal vault excursions reaching 24.5 °C and 62% RH induced measurable binder tackiness on three secondary working reels and accelerated acid embrittlement on wood-pulp intake vouchers (mean surface pH dropping from 6.1 to 4.9).",
+        "Following installation of dedicated chilled-water dehumidification coils maintaining 16.0 ± 0.5 °C and 35 ± 2% RH in 1983, magnetic oxide shed rates dropped 91%, signal-to-noise ratio on Master Series 74-09 stabilized within 0.2 dB of 1979 benchmarks, and paper embrittlement plateaued—yielding an estimated archival half-life exceeding 140 years."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Archival engineering rarely commands plenary headlines, yet every empirical claim in Fredology ultimately rests on whether primary magnetic tapes and field folios remain legible decades after the ink dries. Standardized vault climate control is therefore an epistemic obligation, not mere janitorial housekeeping.",
+        "Nevertheless, constant mechanical fan vibration from dehumidifiers must remain strictly isolated from microfiche cameras and precision optical benches on upper reading-room floors."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Maintaining Vault C at 16.0 °C and 35% RH guarantees long-term physical stability for the 1974 synchronization reels and Great Fred Reclassification folios, establishing permanent preservation standards across the Fred Monograph Archives."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Vault C Preservation Metrics Before vs. After 1983 Climate Stabilization",
+      "headers": [
+        "Environmental Regime",
+        "Temp / RH Range",
+        "Oxide Shed Index",
+        "Paper Surface pH Trend"
+      ],
+      "rows": [
+        [
+          "Passive Dampers (1974–1982)",
+          "18.5–24.5 °C / 44–62% RH",
+          "Moderate (3 reels sticky)",
+          "6.1 → 4.9 (−0.15/yr)"
+        ],
+        [
+          "Chilled-Water HVAC (1983–1987)",
+          "16.0 ± 0.5 °C / 35 ± 2% RH",
+          "Negligible (−91% shed)",
+          "Stabilized at 5.6 (buffered)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fredrickson, F., & Bergstrom-Fred, F. (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
+    "Bergstrom-Fred, F., & Fredrickson, F. (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–224. DOI: 10.1978/JAF.3.3.203",
+    "Lindholm-Fred, W. (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–184. DOI: 10.1978/JAF.4.3.162",
+    "Keller, F. (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–34. DOI: 10.1978/JAF.7.1.12"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Fred Monograph Archives",
+      "slug": "Fred_Monograph_Archives"
+    },
+    {
+      "title": "The Great Fred Reclassification",
+      "slug": "The_Great_Fred_Reclassification"
+    },
+    {
+      "title": "Archivist Fred Keller",
+      "slug": "Archivist_Fred_Keller"
+    },
+    {
+      "title": "The Fred Event of 1974",
+      "slug": "The_Fred_Event_of_1974"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1987",
+    "call_number": "QA402.F74 J68 Vol. 10 No. 1",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

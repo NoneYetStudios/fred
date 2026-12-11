@@ -1,0 +1,122 @@
+{
+  "slug": "2003-v26-3-retrieval-efficiency-under-alphabetical-consolid",
+  "title": "Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives"
+    }
+  ],
+  "year": 2003,
+  "month": "September",
+  "publication_date": "2003-09-15",
+  "volume": 26,
+  "issue": "3",
+  "pages": "132–159",
+  "start_page": 132,
+  "doi": "10.1978/JAF.26.3.132",
+  "type": "Archival Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Quantifies the 38 percent retrieval-time reduction observed across 14,000 volumes temporarily shelved under F.",
+  "keywords": [
+    "F-Wing Experiment",
+    "Alphabetical Consolidation",
+    "Archivist Fred Keller",
+    "Retrieval Efficiency",
+    "Fred Monograph Archives"
+  ],
+  "editorial_note": "Famous empirical report documenting the controversial 2003 consolidation of 14,000 archival monograph volumes under the letter 'F'.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Between January and June 2003, the F-Wing Reference Hall of the Fred Monograph Archives operated a six-month cataloging trial reorganizing 14,000 high-circulation monographs, conference folios, and treaty commentaries from rigid Library Call Series A–C into unified alphabetical author-title ordering. Immediately controversial—prompting an official Archival Oversight Reprimand in July 2003—the trial produced intense debate over whether traditional call numbers outperform literal alphabetical shelving in a discipline where virtually every author and treatise begins with 'Fred.'",
+        "This empirical audit reports complete timed retrieval metrics collected before, during, and immediately following the 2003 F-Wing consolidation."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Following the post-1974 monograph surge and Vault C climate stabilization [DOI: 10.1978/JAF.10.1.12], Series A–C shelf blocks accumulated complex decimal sub-suffixes reflecting pre-consolidation provenance [DOI: 10.1978/JAF.18.4.210]. Visiting fellows routinely spent twelve to twenty minutes navigating cross-wing stairwells simply to verify a single pre-1987 observatory monograph.",
+        "Inspired by streamlined lookup tables developed during early preparations for digital collation, I tested temporary single-drawer consolidation across 14,000 open-shelf F-Wing holdings—leaving Restricted Box 14 and Vault B Order JAF-94-112 sealed folios wholly untouched."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Over ninety consecutive reading-room operating days, 1,240 random slip requests spanning institutional histories, treaty commentaries, and perturbative derivations were timed via mechanical desk punch-clocks from slip submission to volume handoff at the Main Desk.",
+        "Phase I (Days 1–45) logged baseline Series A–C retrieval speed across scattered alcoves; Phase II (Days 46–90) logged timed runs after shelving all 14,000 volumes sequentially under primary surname/title initial 'F' along contiguous Wing 2 aisles, ordered internally by second-letter lexical sorting."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Counter-intuitively for critics of the F-Wing experiment, median slip-to-desk retrieval time dropped from 11.8 minutes under dispersed Series A–C ranges to 7.3 minutes under consolidated alphabetical shelving—a reproducible 38.1% reduction in runner transit latency.",
+        "Nonetheless, two non-trivial degradation patterns emerged: first, second-letter collisions between 'Fred', 'Freda', 'Frederick', and 'Fredericksen' increased mis-reshelving errors from 0.8% to 4.1% during peak afternoon rushes; second, stripping physical shelf proximity severed serendipitous thematic browsing across paired treaty folios."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Although my administrative reprimand forced restoration of Series A–C call classifications in August 2003, quantitative data from F-Wing proved instructive for the upcoming Pre-Digitization Archival Collation across Volumes 1–27. Physical proximity favors thematic discovery for scholars, whereas uniform sorted indices optimize mechanical lookup.",
+        "A healthy bibliographic debate with University Press colleagues over taxonomic granularity versus retrieval speed will doubtless clarify how upcoming digital interfaces can preserve both virtues simultaneously."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "The 2003 F-Wing consolidation achieved a 38% reduction in physical page-runner latency across 14,000 monographs at the cost of elevated second-letter mis-shelving and lost thematic clustering—lessons directly informing modern hybrid indexing across the Archives."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Comparative Timed Retrieval Audit Before vs. During the 2003 F-Wing Experiment (n = 1,240 slips)",
+      "headers": [
+        "Shelving Regime",
+        "Median Retrieval Time",
+        "Mis-Reshelving Rate",
+        "Thematic Cluster Preserved"
+      ],
+      "rows": [
+        [
+          "Series A–C Thematic Alcoves (Baseline)",
+          "11.8 min",
+          "0.8%",
+          "Yes (Call-series grouped)"
+        ],
+        [
+          "Consolidated 'F' Alphabetical Aisles",
+          "7.3 min (−38.1%)",
+          "4.1%",
+          "No (Split by author surname)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Keller, F. (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Keller, F. (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–234. DOI: 10.1978/JAF.18.4.210",
+    "Editorial Board of the Journal of Applied Fredology. (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "Archivist Fred Keller",
+      "slug": "Archivist_Fred_Keller"
+    },
+    {
+      "title": "Fred Monograph Archives",
+      "slug": "Fred_Monograph_Archives"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2003",
+    "call_number": "QA402.F74 J68 Vol. 26 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

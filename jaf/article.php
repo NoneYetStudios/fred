@@ -26,6 +26,7 @@ $tier = jaf_resolve_tier($article);
 $tierLabel = jaf_tier_label($tier);
 $tierClass = jaf_tier_badge_class($tier);
 $extAbstract = is_array($article['extended_abstract'] ?? null) ? $article['extended_abstract'] : null;
+$standing = is_array($extAbstract) && !empty($extAbstract['scholarly_standing']) ? (string)$extAbstract['scholarly_standing'] : '';
 $landmark = jaf_article_landmark((string)$article['doi']);
 $articleDebates = jaf_article_debates((string)$article['doi']);
 $articleConferences = jaf_article_conferences((string)$article['doi']);
@@ -37,6 +38,9 @@ jaf_header((string)$article['title'], 'archive');
   <article>
     <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
       <span class="badge <?= e($tierClass) ?>"><?= e($tierLabel) ?></span>
+      <?php if ($standing !== ''): ?>
+        <span class="badge"><?= e($standing) ?></span>
+      <?php endif; ?>
       <span class="eyebrow" style="margin-bottom:0;">
         <?= e($article['type']) ?> ·
         <a href="/issue/<?= (int)$article['volume'] ?>/<?= e($article['issue']) ?>"><?= e(jaf_issue_label((int)$article['volume'], (string)$article['issue'], (int)$article['year'], (string)$article['month'])) ?></a>,
@@ -225,11 +229,17 @@ jaf_header((string)$article['title'], 'archive');
     </div>
     <?php endif; ?>
 
-    <?php if ($landmark || !empty($articleDebates) || !empty($articleConferences)): ?>
+    <?php if ($landmark || $standing !== '' || !empty($articleDebates) || !empty($articleConferences)): ?>
     <div class="panel">
       <span class="eyebrow">Disciplinary Standing</span>
       <h3 style="margin-top:0;">Institutional Context</h3>
       <ul class="meta-list">
+        <?php if ($standing !== ''): ?>
+        <li>
+          <span class="meta-label">Archival Classification</span>
+          <span class="badge"><?= e($standing) ?></span>
+        </li>
+        <?php endif; ?>
         <?php if ($landmark): ?>
         <li>
           <span class="meta-label">Landmark Designation</span>

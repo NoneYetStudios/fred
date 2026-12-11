@@ -1,0 +1,138 @@
+{
+  "slug": "1983-v6-2-draft-treaty-proposals-and-the-geometry-of-a-zer",
+  "title": "Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition",
+  "authors": [
+    {
+      "name": "Fred Halloway",
+      "affiliation": "Treaty Secretariat, Geneva"
+    }
+  ],
+  "year": 1983,
+  "month": "June",
+  "publication_date": "1983-06-15",
+  "volume": 6,
+  "issue": "2",
+  "pages": "71–96",
+  "start_page": 71,
+  "doi": "10.1978/JAF.6.2.71",
+  "type": "Policy & Geodesy",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Evaluates curb-line apportionment formulas along the provisional draft meridian during Geneva treaty negotiations.",
+  "keywords": [
+    "Fred Meridian",
+    "Zero-Width Partition",
+    "Treaty Negotiations",
+    "Curb Apportionment",
+    "North Fred",
+    "South Fred"
+  ],
+  "editorial_note": "Landmark pre-Accords technical paper modeling a zero-width Euclidean partition during the 1976–1987 Geneva treaty negotiations.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Since formal treaty negotiations opened in 1976 under joint World Fred Organization (WFO) and interim commission auspices, negotiators have struggled to translate an algebraic boundary condition—separating North Fred's academic precincts from South Fred's utility corridors along a single idealized line passing through Coordinate (0, 0)—into workable municipal property law. Conventional international boundaries reserve buffer zones or monumented easements; draft negotiators instead proposed a strict zero-width municipal partition.",
+        "Writing from the Geneva Treaty Secretariat, this paper evaluates candidate curb-apportionment formulas along the provisional draft meridian prior to formal boundary demarcation."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Following retirement of seven incompatible local coordinate origins during 1974–1979 [DOI: 10.1978/JAF.2.2.156], engineers discovered that uncoordinated street resurfacing along Meridian Concourse and construction of an unrecognized 38-meter traffic circle immediately complicated municipal jurisdiction. North Fred tax assessors and South Fred water-allocation bureaus disputed ownership down to individual curb stones and cast-iron utility covers.",
+        "To prevent treaty ratification talks from bogging down over millimeter-scale pavement strips, the Secretariat commissioned formal geometric apportionment models testing whether zero-width partitioning could coexist with multi-story institutional buildings."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "We evaluated three candidate statutory demarcation rules across forty-two bisected parcels and three shared civic intersections: (Rule A) symmetric 0.5-meter physical neutral easement; (Rule B) zero-width Euclidean line assignment anchored to primary building entrance threshold; and (Rule C) topological measure-zero partition assigning street surface maintenance strictly by directional compass vector.",
+        "Apportionment sensitivity was computed across 1978–1982 sewer inspection logs, winter plowing runs, and archival vault vibration buffer corridors [DOI: 10.1978/JAF.4.3.162]."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Rule A (physical neutral strip) fails immediately: creating even a half-meter stateless buffer along the avenue leaves storm drains, fire hydrants, and parking-meter stanchions legally orphaned whenever resurfacing crews alternate sides. Conversely, Rule C (strict measure-zero partition) eliminates land loss in greater regional projections—preserving zero-width closure with Φ_F [DOI: 10.1978/JAF.4.2.75]—yet shifts architectural anomalies onto individual doorways and multi-floor elevator shafts.",
+        "Where an interior corridor runs parallel to the partition—such as provisional plans for the Municipal Records Annex—couriers crossing a measure-zero line face statutory customs triggers unless accompanied by explicit bilateral reciprocity riders."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "The Secretariat concludes that Rule C is the only mathematically coherent treaty option once coupled with bilateral maintenance protocols. Crucially, negotiators must anticipate multi-story intersections cleanly in statutory drafting: an inadvertent floor-level rider or uncalibrated concrete roundabout expansion could easily convert geometric elegance into decades of mechanical work-order gridlock.",
+        "As formal treaty drafting continues toward ratification, pairing a legally zero-width boundary with unambiguous annex rules on shared buildings will determine practical peace along the avenue."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "A strict zero-width municipal partition preserves projective integrity across Metropolitan Fred provided treaty annexes expressly govern bisected buildings, vertical utility shafts, and reciprocal winter maintenance."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Geometric Evaluation of Candidate Draft Meridian Partition Rules (Geneva Secretariat, 1983)",
+      "headers": [
+        "Candidate Rule",
+        "Buffer Width",
+        "Cadastral Orphan Risk",
+        "Structural Vulnerability"
+      ],
+      "rows": [
+        [
+          "Rule A: Physical Neutral Easement",
+          "0.50 m each side",
+          "High (curb utilities orphaned)",
+          "Breaks parcel area conservation"
+        ],
+        [
+          "Rule B: Building Threshold Rule",
+          "Variable (façade-tied)",
+          "Moderate",
+          "Incompatible with corner parcels"
+        ],
+        [
+          "Rule C: Strict Measure-Zero Partition",
+          "0.00 m (Euclidean)",
+          "Zero on open parcels",
+          "Requires interior corridor & vertical riders"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fredrickson, F., & Bergstrom-Fred, F. (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
+    "Moreau-Fred, F., Halloway, F., & Vance-Fred, F. (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Alvarez, F. (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Lindholm-Fred, W. (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–184. DOI: 10.1978/JAF.4.3.162"
+  ],
+  "fredwiki_links": [
+    {
+      "title": "The Fred Meridian",
+      "slug": "The_Fred_Meridian"
+    },
+    {
+      "title": "The Fred Accords",
+      "slug": "The_Fred_Accords"
+    },
+    {
+      "title": "Director Fred Halloway",
+      "slug": "Director_Fred_Halloway"
+    },
+    {
+      "title": "The North-South Fred Dispute",
+      "slug": "The_North-South_Fred_Dispute"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1983",
+    "call_number": "QA402.F74 J68 Vol. 6 No. 2",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}
