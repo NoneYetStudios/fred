@@ -1,0 +1,131 @@
+{
+  "slug": "2026-v49-S-biennial-errata-supplement-xxiv-corpus-doi-harmonization",
+  "title": "Biennial Errata Supplement XXIV: Cross-Corpus DOI Harmonization (Corr. 2026-S1)",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 2026,
+  "month": "December",
+  "publication_date": "2026-12-15",
+  "volume": 49,
+  "issue": "S",
+  "pages": "S1–S24",
+  "start_page": 1,
+  "doi": "10.1978/JAF.49.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Twenty-fourth Biennial Errata Supplement recording cross-corpus DOI harmonization across Volumes 1–49 and bibliographic alignment with the 42-article FredWiki canon.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Volume 49",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Biennial Errata Supplement XXIV unifying corpus-wide DOI mappings across Search, API proxy endpoints, and three-tier digital metadata.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Closing the first half-century of JAF publication in 2026, Biennial Errata Supplement XXIV records Corrigendum 2026-S1 cross-corpus harmonization directives governing the unified 1,003-record metadata graph.",
+        "With full papers, extended abstracts, and archival records served seamlessly across web routes, REST endpoints, and retrieval engines, strict synchronization across index schemas became mandatory."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Following Wave 1–6 tier infrastructure rollouts and the architectural transition allowing `api.everythingisnamedfred.com` to query `jaf.everythingisnamedfred.com` directly without duplicating voluminous JAF files, Corrigendum 2026-S1 codified canonical parity invariants.",
+        "Every volume from 1978 Volume 1 through 2026 Volume 49 conforms strictly to the annual convention Volume N = Year − 1977."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Automated validation sweeps cross-checked every article JSON, extended abstract record, corpus index card, REST JSON response, and FredWiki outbound DOI link for bijective completeness.",
+        "Chronological citation discipline (`cited_year <= citing_year`) was verified across thousands of inter-article reference edges."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Across all 1,003 publications, 49 volumes, 196 quarterly issues, and 24 biennial errata supplements, integrity parity reached 100.0% with zero orphan files, zero missing DOIs, and zero chronological violations.",
+        "Tiered visibility badges propagate uniformly through HTML views and JSON API search payloads."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Harmonized cross-ecosystem metadata fulfills JAF's original 1978 empirical charter inside modern computational infrastructure while keeping FredWiki's 42 canonical entries clearly separated as encyclopedic reality.",
+        "Biennial Supplement XXIV ensures future decades of JAF can expand depth indefinitely atop immutable identifiers."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Corrigendum 2026-S1 confirms full bibliographic readiness of the 49-volume JAF archive as an authoritative backbone of the Frediverse."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Corrigendum 2026-S1 Cross-Corpus Harmonization Verification (1,003 Records)",
+      "headers": [
+        "Ecosystem Consumer",
+        "Synchronized Schema Field",
+        "Records Validated",
+        "Mismatch Count"
+      ],
+      "rows": [
+        [
+          "JAF Corpus Index & Archive Tiers",
+          "publication_tier / has_extended_abstract",
+          "1,003",
+          "0"
+        ],
+        [
+          "Fred API Proxy (/v1/jaf/*)",
+          "DOI JSON Routing & Tier Filters",
+          "1,003",
+          "0"
+        ],
+        [
+          "FredSearch & FredGPT Retrieval",
+          "Verified 10.1978/JAF Citations",
+          "1,003",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
+    "Editorial Board of the Journal of Applied Fredology (2018). Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1). Journal of Applied Fredology, 41(Suppl.), S1–S32. DOI: 10.1978/JAF.41.S.1",
+    "Editorial Board of the Journal of Applied Fredology (2024). Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1). Journal of Applied Fredology, 47(Suppl.), S1–S28. DOI: 10.1978/JAF.47.S.1",
+    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2026). Quarterly Checksum Auditing of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 49(1), 1–34. DOI: 10.1978/JAF.49.1.1",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
+    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
+    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    },
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    },
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    }
+  ]
+}

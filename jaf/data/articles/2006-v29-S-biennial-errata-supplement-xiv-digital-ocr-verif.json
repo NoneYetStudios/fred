@@ -1,0 +1,125 @@
+{
+  "slug": "2006-v29-S-biennial-errata-supplement-xiv-digital-ocr-verif",
+  "title": "Biennial Errata Supplement XIV: Digital OCR Verification of Volumes 1–27",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 2006,
+  "month": "December",
+  "publication_date": "2006-12-15",
+  "volume": 29,
+  "issue": "S",
+  "pages": "S1–S20",
+  "start_page": 1,
+  "doi": "10.1978/JAF.29.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Corrects optical character recognition errors in scanned pre-2005 tables.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Volume 29",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Biennial Errata Supplement XIV completing digital optical character reconciliation across pre-2005 bound print holdings.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Following Volume 27's inaugural pre-digitization collation campaign, Biennial Errata Supplement XIV reports full post-scan Optical Character Recognition (OCR) verification across Volumes 1 through 27.",
+        "Automated full-text indexing of early hot-metal and offset-printed quarterly issues uncovered systematic glyph substitutions—most notably misreading subscripted 'Φ_F' constants and hyphenated 'Alvarez-Fred' author keys."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Without rigorous character-level proofreading against bound physical volumes curated in the Fred Monograph Archives, full-text search engines risked dropping foundational 1978–1986 derivations from query recall.",
+        "Archivist Fred Keller supervised side-by-side manual verification sheets covering over 8,000 archival pages."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Every 400 dpi TIFF archival master scan was passed through custom lexicon-constrained character normalization dictionaries, followed by double-key verification on mathematical tables, DOI stubs, and street-plate designations.",
+        "Corrected text layers were stored strictly alongside archival facsimile scan metadata without altering original page photography."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Manual collation reduced subscript symbol confusion from 1.8% in pre-1987 offset printings down to 0.02% residual character variance across all 27 volumes.",
+        "Pagination jumps across biennial supplements were keyed explicitly to avoid broken page-number deep links."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Supplement XIV established JAF's foundational separation between faithful scanned visual facsimiles (presentation artifacts) and clean, structured, machine-searchable JSON text layers.",
+        "Every modern full-text retrieval pipeline owes its pre-2005 historical accuracy to these 2006 reconciliation runs."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Digital OCR verification across Volumes 1–27 guarantees seamless searchability across pre-digital Fredology without sacrificing visual authenticity."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Volumes 1–27 Digital OCR & Bound Collation Error Rates (2006)",
+      "headers": [
+        "Printed Era",
+        "Pages Scanned",
+        "Initial OCR Symbol Confusions",
+        "Post-Collation Parity"
+      ],
+      "rows": [
+        [
+          "Vols. 1–10 (Hot-Metal / Offset)",
+          "2,940",
+          "1.8% (Φ_F vs. Φ_0)",
+          "99.98%"
+        ],
+        [
+          "Vols. 11–27 (Cold-Type / Early DTP)",
+          "5,110",
+          "0.4%",
+          "99.99%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
+    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (2005). Bibliographic Provenance Chains in Series A–C of the Fred Monograph Archives (2005 Boundary Study). Journal of Applied Fredology, 28(3), 174–197. DOI: 10.1978/JAF.28.3.174",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
+    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
+    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
+    "Archivist Fred Keller (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–236. DOI: 10.1978/JAF.18.4.210"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    },
+    {
+      "slug": "Archivist_Fred_Keller",
+      "title": "Archivist Fred Keller"
+    },
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    }
+  ]
+}

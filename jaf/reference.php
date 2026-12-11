@@ -12,6 +12,7 @@ $methodologies = $rw['key_methodologies'] ?? [];
 $theories = $rw['landmark_theories'] ?? [];
 $consensus = $rw['consensus_timeline'] ?? [];
 $reforms = $rw['reforms_registry'] ?? [];
+$lost = $rw['lost_and_fragmentary'] ?? [];
 
 $termCats = [];
 foreach ($terms as $t) {
@@ -185,6 +186,104 @@ jaf_header('Reference Works & Terminology', 'reference');
         </tbody>
       </table>
     </section>
+
+    <?php if (!empty($lost)):
+      $partialPapers = $lost['partially_preserved_papers'] ?? [];
+      $fragConfs = $lost['fragmentary_conference_presentations'] ?? [];
+      $lostMemos = $lost['lost_memorandum'] ?? [];
+      $dispApps = $lost['disputed_appendix'] ?? [];
+      $lostTotal = count($partialPapers) + count($fragConfs) + count($lostMemos) + count($dispApps);
+    ?>
+    <section class="panel" id="lost-and-fragmentary">
+      <span class="eyebrow">Fred Monograph Archives · Provenance &amp; Collation Inventory (<?= $lostTotal ?> Items)</span>
+      <h2 style="margin-top:4px;">Lost &amp; Fragmentary Works</h2>
+      <p style="font-size:14.5px;margin:0 0 14px;color:var(--muted);"><?= e($lost['overview'] ?? '') ?></p>
+
+      <?php
+        $renderEntry = static function (array $item, string $kindLabel): void {
+          $doi = (string)($item['doi'] ?? '');
+          $rec = $doi !== '' ? jaf_find_by_doi($doi) : null;
+          $confId = (string)($item['conference_id'] ?? '');
+      ?>
+      <div class="article-item">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;">
+          <div>
+            <span class="badge"><?= e($kindLabel) ?></span>
+            <span class="mono" style="font-size:12px;color:var(--muted);margin-left:6px;"><?= e($item['archival_ref'] ?? '') ?> · <?= (int)($item['year'] ?? 0) ?></span>
+          </div>
+          <span style="font-size:12px;color:var(--muted);"><strong>Status:</strong> <?= e($item['preservation_status'] ?? '') ?></span>
+        </div>
+        <h3 style="margin:6px 0 6px;font-size:17.5px;">
+          <?php if ($rec): ?>
+            <a href="/article/<?= e($rec['slug']) ?>"><?= e($item['title'] ?? '') ?></a>
+          <?php elseif ($confId !== ''): ?>
+            <a href="/conferences#<?= e($confId) ?>"><?= e($item['title'] ?? '') ?></a>
+          <?php else: ?>
+            <?= e($item['title'] ?? '') ?>
+          <?php endif; ?>
+        </h3>
+        <p style="font-size:14px;margin:0 0 6px;"><strong>Historical Background:</strong> <?= e($item['historical_background'] ?? '') ?></p>
+        <p style="font-size:14px;margin:0 0 8px;"><strong>Archival Notes:</strong> <?= e($item['archival_notes'] ?? '') ?></p>
+
+        <?php if (!empty($item['related_scholars'])): ?>
+        <div style="font-size:12.5px;color:var(--muted);margin-bottom:4px;">
+          <strong>Related Scholars:</strong>
+          <?php foreach ($item['related_scholars'] as $idx => $ss):
+            $sc = jaf_find_scholar((string)$ss);
+            if (!$sc) continue;
+          ?>
+            <?= $idx > 0 ? ' · ' : '' ?><a href="/scholar/<?= e($sc['slug']) ?>"><?= e($sc['name']) ?></a>
+          <?php endforeach; ?>
+        </div>
+        <?php endif; ?>
+
+        <?php if (!empty($item['known_references']) || $rec): ?>
+        <div style="font-size:12.5px;color:var(--muted);margin-bottom:4px;">
+          <strong>Known JAF References:</strong>
+          <?php if ($rec): ?>
+            <a class="mono" href="/doi/<?= e($rec['doi']) ?>"><?= e($rec['doi']) ?></a> (Primary Record)
+            <?php if (!empty($item['known_references'])): ?> · <?php endif; ?>
+          <?php endif; ?>
+          <?php foreach ($item['known_references'] ?? [] as $ridx => $rd): ?>
+            <?= $ridx > 0 ? ' · ' : '' ?><a class="mono" href="/doi/<?= e($rd) ?>"><?= e($rd) ?></a>
+          <?php endforeach; ?>
+        </div>
+        <?php endif; ?>
+
+        <?php if (!empty($item['fredwiki_links'])): ?>
+        <div style="font-size:12.5px;color:var(--muted);">
+          <strong>Related FredWiki Entries:</strong>
+          <?php foreach ($item['fredwiki_links'] as $fidx => $fw): ?>
+            <?= $fidx > 0 ? ' · ' : '' ?><a href="https://wiki.everythingisnamedfred.com/<?= e($fw['slug']) ?>" target="_blank" rel="noopener"><?= e($fw['title']) ?> ↗</a>
+          <?php endforeach; ?>
+        </div>
+        <?php endif; ?>
+      </div>
+      <?php
+        };
+      ?>
+
+      <?php if (!empty($partialPapers)): ?>
+        <h3 style="margin-top:8px;">Category I — Partially Preserved Papers (<?= count($partialPapers) ?>)</h3>
+        <?php foreach ($partialPapers as $p) $renderEntry($p, 'Partially Preserved Paper'); ?>
+      <?php endif; ?>
+
+      <?php if (!empty($fragConfs)): ?>
+        <h3 style="margin-top:16px;">Category II — Lost &amp; Fragmentary Conference Materials (<?= count($fragConfs) ?>)</h3>
+        <?php foreach ($fragConfs as $fc) $renderEntry($fc, 'Fragmentary Presentation'); ?>
+      <?php endif; ?>
+
+      <?php if (!empty($lostMemos)): ?>
+        <h3 style="margin-top:16px;">Category III — Lost Administrative Memorandum (<?= count($lostMemos) ?>)</h3>
+        <?php foreach ($lostMemos as $lm) $renderEntry($lm, 'Lost Memorandum'); ?>
+      <?php endif; ?>
+
+      <?php if (!empty($dispApps)): ?>
+        <h3 style="margin-top:16px;">Category IV — Disputed Archival Appendix (<?= count($dispApps) ?>)</h3>
+        <?php foreach ($dispApps as $da) $renderEntry($da, 'Disputed Appendix'); ?>
+      <?php endif; ?>
+    </section>
+    <?php endif; ?>
   </div>
 
   <aside>
@@ -196,6 +295,7 @@ jaf_header('Reference Works & Terminology', 'reference');
         <li><a href="#theories"><strong>Landmark Theories</strong></a><br><span style="font-size:12px;color:var(--muted);"><?= count($theories) ?> formal doctrines</span></li>
         <li><a href="#consensus"><strong>Consensus Timeline</strong></a><br><span style="font-size:12px;color:var(--muted);"><?= count($consensus) ?> historical statements</span></li>
         <li><a href="#reforms"><strong>Registry of Reforms</strong></a><br><span style="font-size:12px;color:var(--muted);"><?= count($reforms) ?> statutory benchmarks</span></li>
+        <li><a href="#lost-and-fragmentary"><strong>Lost &amp; Fragmentary Works</strong></a><br><span style="font-size:12px;color:var(--muted);"><?= $lostTotal ?? 7 ?> attested archival records</span></li>
       </ul>
     </div>
     <div class="panel">

@@ -106,6 +106,19 @@ jaf_header((string)$article['title'], 'archive');
     </div>
     <?php endif; ?>
 
+    <?php if (!empty($article['preservation_notice']) && is_array($article['preservation_notice'])):
+      $pn = $article['preservation_notice'];
+    ?>
+    <div class="panel-muted" style="border-left:3px solid var(--accent);">
+      <span class="eyebrow">Archival Preservation Notice · <?= e((string)($pn['archival_ref'] ?? '')) ?></span>
+      <p style="margin:0 0 6px;font-size:14.5px;"><strong><?= e((string)($pn['status_label'] ?? 'Partial Archival Preservation')) ?>:</strong> <?= e((string)($pn['summary'] ?? '')) ?></p>
+      <p style="margin:0;font-size:12.5px;color:var(--muted);">
+        Collation Basis: <?= e((string)($pn['collation_source'] ?? '')) ?> ·
+        <a href="/reference#lost-and-fragmentary">Consult Lost &amp; Fragmentary Works Inventory →</a>
+      </p>
+    </div>
+    <?php endif; ?>
+
     <?php if (!empty($article['sections'])): ?>
       <div class="prose">
         <?php foreach ($article['sections'] as $sec): ?>

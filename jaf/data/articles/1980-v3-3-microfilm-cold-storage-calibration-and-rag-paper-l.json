@@ -107,7 +107,8 @@
     "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
     "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252"
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
+    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
   ],
   "fredwiki_links": [
     {
@@ -126,5 +127,11 @@
     "dpi": 400,
     "condition": "Bound archival copy; complete pagination verified",
     "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  },
+  "preservation_notice": {
+    "archival_ref": "PRES-1980-APPB",
+    "status_label": "Partially Preserved — Supplementary Appendix Missing",
+    "summary": "Supplementary Emulsion Density Appendix B (originally listed as pp. 224–228) was omitted during commercial library rebinding of surviving Volume 3 deposit runs. Quantitative pass rates survive exclusively through summary tables transcribed in 2005.",
+    "collation_source": "Biennial Errata Supplement XIII (10.1978/JAF.27.S.1) & Vault C Shelf Audit."
   }
 }

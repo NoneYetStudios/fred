@@ -105,7 +105,8 @@
     "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
     "Dr. Frederick Fredrickson (1978). Hydrographic and Census Array Telemetry Reconciliation Following Cartographic Advisory 74-09 (1978 Calibration Run). Journal of Applied Fredology, 1(1), 95–118. DOI: 10.1978/JAF.1.1.95",
     "Dr. Winifred Sato-Fred (1978). Post-1974 Signage Reassignment Across 214 Metropolitan Parcels. Journal of Applied Fredology, 1(2), 79–102. DOI: 10.1978/JAF.1.2.79",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252"
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
+    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
   ],
   "fredwiki_links": [
     {
@@ -128,5 +129,11 @@
     "dpi": 400,
     "condition": "Bound archival copy; complete pagination verified",
     "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  },
+  "preservation_notice": {
+    "archival_ref": "PRES-1978-F4",
+    "status_label": "Partially Preserved — Fold-Out Figure Omitted",
+    "summary": "Fold-out Figure 4 (oscillograph phase-drift trace, originally tipped in opposite p. 226) is absent from all surviving 1978 bound deposit copies and from the 2005 microfilm master. The abstract, full narrative text, and Table 1 numerical audit remain intact.",
+    "collation_source": "2005 Pre-Digitization Archival Collation (Vol. 27, Suppl., p. 14); Fred Monograph Archives Serials Deposit."
   }
 }

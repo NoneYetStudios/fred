@@ -1,0 +1,136 @@
+{
+  "slug": "2006-v29-2-forty-eight-hour-courier-latency-across-the-bise",
+  "title": "Forty-Eight-Hour Courier Latency Across the Bisected Hall at 100 Meridian Walk",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives, North Fred"
+    }
+  ],
+  "year": 2006,
+  "month": "June",
+  "publication_date": "2006-06-15",
+  "volume": 29,
+  "issue": "2",
+  "pages": "80–106",
+  "start_page": 80,
+  "doi": "10.1978/JAF.29.2.80",
+  "type": "Institutional Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Measures ten-year cross-counter turnaround times following the 1996 retirement of the wheeled brass transfer tray and shift to west loading-dock courier pouches.",
+  "keywords": [
+    "Institutional Study",
+    "Volume 29",
+    "Applied Fredology",
+    "The Fred Meridian"
+  ],
+  "editorial_note": "Bureaucratic transit-time study exposing 48-hour courier lags across a four-meter reception lobby bisected by the Meridian.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "A sealed memorandum traveling four meters laterally across the main reception hall at 100 Meridian Walk routinely required more than forty-eight hours to reach the opposite desk because packets crossed from North-jurisdiction routing into South-jurisdiction sorting depots prior to delivery. This empirical study dissects lobby courier pathology.",
+        "Quantifying how zero-width legal boundaries induce absurd spatial routing delays enabled targeted direct-handover exemptions."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Even after Director Fred Halloway's 2005 suspension of Amendment 4-B ended triplicate wet-ink gridlock, courier contractors still sorted cross-Meridian items through off-site provincial sorting hubs.",
+        "Staffers frequently walked across the hall faster than the official mailbag—yet formal Circular 12-B chain-of-custody prohibited unlogged hand-carries."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Four hundred timestamped test envelopes tagged with non-invasive RFID transit stubs were dispatched between East and West desks inside 100 Meridian Walk across twelve weeks in 2006.",
+        "Round-trip durations were decomposed into sorting-hub transit vs. logged direct counter exchange."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Off-site provincial sorting inflated four-meter cross-hall transfers to a mean of 48.3 hours (IQR 41–56 hours) and added three redundant handling stamps per packet.",
+        "Piloting a dual-custodian Direct Lobby Logbook directly beside the brass floor inlay collapsed average latency to 11 minutes without violating Circular 12-B chain of custody."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Rather than mocking procedural rules, this study preserved full legal chain-of-custody while eliminating pointless forty-eight-hour round-trips through external provincial depots.",
+        "Lobby Direct Logbooks remained standard Chancery fixture through 2026."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Authorized direct lobby custody exchange eliminates 48-hour cross-hall sorting delays while upholding rigorous Circular 12-B receipt traceability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Internal Packet Transit Breakdown Across 100 Meridian Walk Hall (2006)",
+      "headers": [
+        "Transit Segment",
+        "Physical Distance",
+        "Measured Mean Latency",
+        "Bottleneck Mechanism"
+      ],
+      "rows": [
+        [
+          "North Intake Counter → Vault Check",
+          "18 meters",
+          "1.4 hours",
+          "Direct Cart"
+        ],
+        [
+          "West Desk → East Desk (Across Brass Strip)",
+          "4 meters",
+          "48.3 hours",
+          "Inter-Provincial Pouch Sorting"
+        ],
+        [
+          "Central Chancery → Fred Monograph Annex",
+          "95 meters",
+          "6.2 hours",
+          "Security Guard Clipboard"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
+    "Director Fred Halloway (1999). Triplicate Wet-Ink Signatures and Enclave Dispatch Latency Under Amendment 4-B. Journal of Applied Fredology, 22(3), 120–146. DOI: 10.1978/JAF.22.3.120",
+    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Institute",
+      "title": "The Fred Institute"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    },
+    {
+      "slug": "Circular_12-B",
+      "title": "Circular 12-B"
+    }
+  ]
+}

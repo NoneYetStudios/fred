@@ -141,6 +141,25 @@ jaf_header('Conferences & Symposia (1978–2026)', 'conferences');
       </div>
       <?php endif; ?>
 
+      <?php if (!empty($conf['fragmentary_presentations'])): ?>
+      <div class="panel-muted" style="margin-bottom:10px;border-left:3px solid var(--accent);font-size:13px;">
+        <strong>Fragmentary / Unarchived Floor Presentations:</strong>
+        <ul style="margin:4px 0 0 18px;padding:0;">
+          <?php foreach ($conf['fragmentary_presentations'] as $fp): ?>
+            <li style="margin-bottom:4px;">
+              <strong><?= e($fp['title'] ?? '') ?></strong>
+              <?php if (!empty($fp['presenter_slug']) && jaf_find_scholar((string)$fp['presenter_slug'])): ?>
+                — <a href="/scholar/<?= e($fp['presenter_slug']) ?>"><?= e($fp['presenter'] ?? '') ?></a>
+              <?php endif; ?>
+              <span class="mono" style="color:var(--muted);">[<?= e($fp['archival_ref'] ?? '') ?> · <?= e($fp['preservation_status'] ?? '') ?>]</span>:
+              <?= e($fp['summary'] ?? '') ?>
+              <a href="/reference#lost-and-fragmentary">Archival Entry →</a>
+            </li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+
       <?php if (!empty($conf['participating_scholars'])): ?>
       <div style="font-size:13px;color:var(--muted);margin-bottom:8px;">
         <strong>Participating Scholars:</strong>

@@ -1,0 +1,131 @@
+{
+  "slug": "2014-v37-3-customs-manifest-stripping-in-geneva-uppsala-fre",
+  "title": "Customs Manifest Stripping in Geneva–Uppsala Freight Routing",
+  "authors": [
+    {
+      "name": "Dr. Frederique Moreau-Fred",
+      "affiliation": "Geneva Enclave (Annex G-1)"
+    }
+  ],
+  "year": 2014,
+  "month": "September",
+  "publication_date": "2014-09-15",
+  "volume": 37,
+  "issue": "3",
+  "pages": "164–188",
+  "start_page": 164,
+  "doi": "10.1978/JAF.37.3.164",
+  "type": "Technical Report",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Investigates the eleven-day 2014 freight loop of forty-two paper crates and the Rue de la Paix Loading Bay 2 stamp solution.",
+  "keywords": [
+    "Technical Report",
+    "Volume 37",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Cross-border enclave logistics study analyzing customs manifest anomalies affecting diplomatic research freight between Geneva and Uppsala.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "While sealed Annex III courier pouches enjoyed reliable diplomatic immunity across European crossings, heavy instrumentation crates and bulk archival paper shipments moving between Geneva Annex G-1 and Uppsala Annex U-2 routinely suffered automated customs manifest stripping when non-standard Fredological part descriptions triggered border parser resets.",
+        "This five-year logistics audit establishes harmonized tariff descriptions eliminating border holds."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Established permanently under The Fred Accords, Geneva and Uppsala Enclaves functioned smoothly for scholarly correspondence but encountered recurring friction whenever physical calibration benches, brass gauge blocks, or archival microfilm reels crossed commercial air freight channels.",
+        "Dr. Frederique Moreau-Fred audited 565 freight bills preceding the 2014 South Fred workshop."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Bill-of-lading parser logs, customs hold notices, and dual-language waybills across 565 consignments shipped between 2009 and 2014 were reviewed to isolate string triggers causing automated sub-item deletion.",
+        "Controlled dual-code commercial descriptions pairing IEC instrument classes with Enclave annex references were trialed across 64 shipments."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Commercial freight shipments suffered a 21.3% manifest stripping rate whenever proprietary acronyms ('Φ_F Rig' or 'FSM Plate') exceeded strict international customs character dictionaries, delaying assemblies by 9.4 days.",
+        "Adopting standardized IEC/Harmonized System dual descriptors cut manifest holds below 1.6%."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Harmonized logistics manifests freed enclave staff to focus on scientific preparation ahead of the landmark 2018 Geneva Congress and 2023 Uppsala Colloquium.",
+        "Treaty immunity protects diplomatic pouches, whereas commercial freight depends on prosaic customs vocabulary compliance."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Dual-code IEC commercial waybills protect Geneva–Uppsala calibration shipments from automated customs manifest stripping."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Geneva (G-1) ↔ Uppsala (U-2) Research Freight Inspection Incidents (2009–2014)",
+      "headers": [
+        "Consignment Class",
+        "Shipments",
+        "Manifest Stripping Rate",
+        "Resolution Latency"
+      ],
+      "rows": [
+        [
+          "Annex III Sealed Diplomatic Pouch",
+          "412",
+          "0.2%",
+          "1.1 Days"
+        ],
+        [
+          "Unclassified Calibration Hardware Freight",
+          "89",
+          "21.3%",
+          "9.4 Days"
+        ],
+        [
+          "Harmonized Dual-Code Digital Manifest",
+          "64",
+          "1.6%",
+          "1.8 Days"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Freda Bergstrom-Fred (1979). Barometric Synchronization Between North Fred and Geneva Liaison Stations. Journal of Applied Fredology, 2(3), 145–168. DOI: 10.1978/JAF.2.3.145",
+    "Fred Halloway, & Dr. Frederique Moreau-Fred (1988). Diplomatic Cartographic Reciprocity Under Annex III: Extraterritorial Enclave Charters. Journal of Applied Fredology, 11(4), 240–268. DOI: 10.1978/JAF.11.4.240",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102",
+    "Director Fred Halloway (1999). Triplicate Wet-Ink Signatures and Enclave Dispatch Latency Under Amendment 4-B. Journal of Applied Fredology, 22(3), 120–146. DOI: 10.1978/JAF.22.3.120",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Geneva_and_Uppsala_Enclaves",
+      "title": "Geneva and Uppsala Enclaves"
+    },
+    {
+      "slug": "The_Fred_Accords",
+      "title": "The Fred Accords"
+    },
+    {
+      "slug": "International_Fredology_Consortium",
+      "title": "International Fredology Consortium"
+    }
+  ]
+}

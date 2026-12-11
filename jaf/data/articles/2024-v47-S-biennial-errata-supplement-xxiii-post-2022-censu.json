@@ -1,0 +1,135 @@
+{
+  "slug": "2024-v47-S-biennial-errata-supplement-xxiii-post-2022-censu",
+  "title": "Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1)",
+  "authors": [
+    {
+      "name": "Editorial Board of the Journal of Applied Fredology",
+      "affiliation": "The Fred Institute Press"
+    }
+  ],
+  "year": 2024,
+  "month": "December",
+  "publication_date": "2024-12-15",
+  "volume": 47,
+  "issue": "S",
+  "pages": "S1–S28",
+  "start_page": 1,
+  "doi": "10.1978/JAF.47.S.1",
+  "type": "Biennial Errata Supplement",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Harmonizes Annual Fredological Census deduplication references and Fred Corpus checksum tables.",
+  "keywords": [
+    "Biennial Errata Supplement",
+    "Volume 47",
+    "Applied Fredology"
+  ],
+  "editorial_note": "Biennial Errata Supplement XXIII harmonizing post-2022 census editions, WFO Monograph citations, and Volume 46 RLFF anchors.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Biennial Errata Supplement XXIII records Corrigendum 2024-S1 harmonization rulings covering post-2022 Greater Fred Census appendices and external DOI anchors adopted after the 2023 Uppsala Colloquium.",
+        "Crucially, this supplement establishes transparent bibliographic cross-indexing without silently altering historical pagination anomalies or dual-edition references."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "During preparation of the post-2022 demographic recovery papers and following audit queries regarding Fredericksen's 2019 *Post-1974 Replication Stability in Applied Fredology*—cited in FredWiki both as a JAF contribution and a WFO Monograph—the Editorial Board preserved existing records verbatim while issuing explicit edition-tracking flags.",
+        "Simultaneously, Volume 46 Uppsala Accord commitments required validating every external anchor DOI referenced inside automated RLFF runs."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "All citations across Volumes 44–47, World Fred Organization monograph cross-lists, and 38 outer-ring district tables were programmatically audited against canonical DOI and pagination ledgers.",
+        "Discrepancies were classified as either silent typographical corrections or preserved bibliographic anomalies requiring explicit errata annotation."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Zero unresolvable DOIs occurred across Volumes 44–47; the historical Volume 42 No. 2 print pagination overlap (pp. 89–114 vs. 112–138) remains faithfully documented as an unalterable legacy artifact.",
+        "Dual-edition provenance tags prevented duplicate citation double-counting in computational census weights."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Maintaining explicit errata transparency instead of retroactively rewriting historical issue numbers preserves forensic auditability across nearly five decades of society publishing.",
+        "This approach exemplifies why JAF biennial supplements serve simultaneously as technical patches and legal-bibliographic history."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Corrigendum 2024-S1 secures clean linkage among post-2022 census tables, WFO Monographs, and Uppsala RLFF validation anchors entering Volume 49."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Corrigendum 2024-S1 Bibliographic & Census Edition Harmonizations",
+      "headers": [
+        "Citation Domain",
+        "Entries Audited",
+        "Cross-Edition Notes Issued",
+        "Schema Integrity"
+      ],
+      "rows": [
+        [
+          "Post-2022 Greater Fred Census Tables",
+          "38 Districts",
+          "4 Sub-provincial Footnotes",
+          "Verified"
+        ],
+        [
+          "WFO Monograph vs. JAF Dual Citations",
+          "14 Works",
+          "Preserved Unaltered (2019)",
+          "Verified"
+        ],
+        [
+          "RLFF External DOI Checkpoints",
+          "62 DOIs",
+          "All Active / Verified",
+          "Verified"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Editorial Board of the Journal of Applied Fredology (2018). Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1). Journal of Applied Fredology, 41(Suppl.), S1–S32. DOI: 10.1978/JAF.41.S.1",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2019). Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check). Journal of Applied Fredology, 42(2), 141–167. DOI: 10.1978/JAF.42.2.141",
+    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
+    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
+    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Annual_Fredological_Census",
+      "title": "Annual Fredological Census"
+    },
+    {
+      "slug": "World_Fred_Organization",
+      "title": "World Fred Organization"
+    },
+    {
+      "slug": "Dr._Freda_Fredericksen",
+      "title": "Dr. Freda Fredericksen"
+    },
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    }
+  ]
+}

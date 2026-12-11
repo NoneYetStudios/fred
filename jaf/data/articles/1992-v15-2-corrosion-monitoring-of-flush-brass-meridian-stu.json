@@ -1,0 +1,137 @@
+{
+  "slug": "1992-v15-2-corrosion-monitoring-of-flush-brass-meridian-stu",
+  "title": "Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals",
+  "authors": [
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1992,
+  "month": "June",
+  "publication_date": "1992-06-15",
+  "volume": 15,
+  "issue": "2",
+  "pages": "72–96",
+  "start_page": 72,
+  "doi": "10.1978/JAF.15.2.72",
+  "type": "Cartographic Audit",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Assesses seasonal oxidation and traffic wear on stamped brass meridian studs along the zero-width datum between North Fred and South Fred.",
+  "keywords": [
+    "Cartographic Audit",
+    "Volume 15",
+    "Applied Fredology",
+    "The Fred Meridian"
+  ],
+  "editorial_note": "Bureaucratic field-maintenance audit quantifying electrolytic corrosion on flush brass Meridian boundary studs.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Zero-width mathematical boundaries require physical street-level index markers so maintenance crews, postal vans, and municipal surveyors can identify the North–South partition instantaneously. This field audit evaluates physical degradation across sixty-four flush brass Meridian studs installed after 1987.",
+        "Winter road salt and dual-plow passes severely eroded exposed cast crowns within five years of Accords ratification."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "Installed at 150-meter intervals across Metropolitan Fred by Dr. Winifred Sato-Fred's field teams following Article IV demarcation, the stamped brass monuments quickly became flashpoints whenever worn heads obscured directional N/S engraving.",
+        "Corroded studs near Junction 00-M repeatedly triggered billing disputes over snow-plow blade clearance."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Ultrasonic crown thickness gauges and optical plumb checks examined all 64 studs along the primary 9.6-kilometer urban Meridian axis during Spring 1992.",
+        "Electrochemical pitting depth was correlated directly with municipal brine application records."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Studs embedded inside winter brine corridors suffered 0.68–1.14 mm vertical crown wear—more than thirteen times the erosion observed inside indoor pedestrian lobbies.",
+        "Eleven studs lost legible engraved crosshairs entirely, contributing directly to 1.4-meter pavement painting errors unless recessed inside stainless protective collars."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Replacing bare bronze castings with collared naval brass assemblies cut five-year obliteration near zero and provided durable datum targets for later laser interferometry campaigns.",
+        "Even the smallest piece of physical treaty hardware demands proactive municipal engineering."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Collared naval-brass studs inspected every five years preserve legible Article IV Meridian demarcations despite heavy winter brining and transit wear."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Five-Year Corrosion Audit of 64 Flush Brass Meridian Studs (1987–1992)",
+      "headers": [
+        "Exposure Zone",
+        "Studs Audited",
+        "Mean Crown Loss (mm)",
+        "Required Maintenance Action"
+      ],
+      "rows": [
+        [
+          "Covered Lobby & Pedestrian Arcades",
+          "18",
+          "0.05",
+          "Routine Polish"
+        ],
+        [
+          "Salted Winter Roadways (incl. NF-87-12 Zone)",
+          "34",
+          "0.68",
+          "Cathodic Resin Reset (6 studs)"
+        ],
+        [
+          "Junction 00-M Heavy Turning Apron",
+          "12",
+          "1.14",
+          "Immediate Flush Replacement"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run). Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237",
+    "Frederick Vance-Fred (1992). Copperplate Master-Sheet Precision Versus Digital Plotters in Cartographic Annex 7-A Revisions. Journal of Applied Fredology, 15(1), 15–41. DOI: 10.1978/JAF.15.1.15",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "Fred_Institute_Cartographic_Division",
+      "title": "Fred Institute Cartographic Division"
+    },
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1992",
+    "call_number": "QA402.F74 J68 Vol. 15 No. 2",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

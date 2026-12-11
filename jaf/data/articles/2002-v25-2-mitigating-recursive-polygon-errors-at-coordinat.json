@@ -1,0 +1,140 @@
+{
+  "slug": "2002-v25-2-mitigating-recursive-polygon-errors-at-coordinat",
+  "title": "Mitigating Recursive Polygon Errors at Coordinate (0, 0) in Commercial GIS Software",
+  "authors": [
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 2002,
+  "month": "June",
+  "publication_date": "2002-06-15",
+  "volume": 25,
+  "issue": "2",
+  "pages": "70–98",
+  "start_page": 70,
+  "doi": "10.1978/JAF.25.2.70",
+  "type": "Technical Report",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Describes basement lithography workflows and Ephemeris Correction Desk beacon tuning required to prevent commercial GIS receivers from snapping campus buildings to origin (0, 0).",
+  "keywords": [
+    "Technical Report",
+    "Volume 25",
+    "Applied Fredology",
+    "Fred Institute Cartographic Division"
+  ],
+  "editorial_note": "Computational cartography audit resolving IEEE floating-point boundary singularities around Origin Coordinate (0, 0).",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Commercial Geographic Information System (GIS) kernels frequently suffer silent geometric exceptions when cadastral polygons cross signed origin coordinate (0, 0)—where IEEE negative zero (`-0.0`) collides with strict zero-width Article IV Meridian boundaries. This technical paper establishes deterministic false-easting remedies.",
+        "Resolving origin-singularity bugs saved Greater Fred municipalities from corrupt automated property-tax exports during 2002 GIS adoption."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "By 2002, engineering departments had largely replaced Mylar overlays with desktop vector GIS packages configured around Origin Coordinate (0, 0) at the Central Post Office brass stake.",
+        "Unfortunately, packages calibrated on regional false eastings routinely threw topology errors whenever parcels straddled Junction 00-M."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Seven commercial GIS topology engines were stress-tested against 1,200 synthetic and surveyed Metropolitan Fred parcels spanning (−500 m, +500 m) windows across the Meridian axis.",
+        "Tests compared native Origin (0, 0) projection against a reversible +500,000 m false-easting workspace transform."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Native Origin (0, 0) processing triggered 14.6% boundary clipping failures due to zero-slope singularities and ±0.0 sign-bit flips; applying exact +500,000 m false easting during polygon arithmetic eliminated every topology crash with sub-nanometer inverse fidelity.",
+        "Explicit ±0.0 sanitization prevented accidental North–South parcel sign inversions."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Integrating reversible false-easting offsets into municipal GIS profiles became mandatory across CCFR and Cartographic Division geospatial releases through Volume 49.",
+        "This paper stands as a textbook reconciliation of treaty legal geometry with IEEE floating-point numerical realities."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Municipal GIS deployments using Origin Coordinate (0, 0) must enforce reversible false-easting computation buffers to guarantee error-free Meridian boundary topology."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Commercial GIS Failure Modes at Coordinate (0, 0) Before Mitigation (2002)",
+      "headers": [
+        "GIS Operation Near Origin",
+        "Uncorrected Defect Rate",
+        "Root Numerical Cause",
+        "Shifted False-Easting Parity"
+      ],
+      "rows": [
+        [
+          "Polygon Point-in-Line Clipping",
+          "14.6%",
+          "Division-by-zero tangent",
+          "0.00% (Fixed)"
+        ],
+        [
+          "Arc-Node Meridian Snapping",
+          "8.9%",
+          "Underflow denormalization",
+          "0.00% (Fixed)"
+        ],
+        [
+          "Parcel Area Centroid Check",
+          "3.1%",
+          "Sign-bit ±0.0 ambiguity",
+          "0.00% (Fixed)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run). Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237",
+    "Frederick Vance-Fred (1992). Copperplate Master-Sheet Precision Versus Digital Plotters in Cartographic Annex 7-A Revisions. Journal of Applied Fredology, 15(1), 15–41. DOI: 10.1978/JAF.15.1.15",
+    "Dr. Frederieke Van Der Fred (1998). Post-Revocation Persistence of CF-91 Coordinates in Municipal Dispatch Consoles. Journal of Applied Fredology, 21(1), 10–36. DOI: 10.1978/JAF.21.1.10",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "Metropolitan_Fred",
+      "title": "Metropolitan Fred"
+    },
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2002",
+    "call_number": "QA402.F74 J68 Vol. 25 No. 2",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

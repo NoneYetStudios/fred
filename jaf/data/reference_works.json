@@ -559,5 +559,211 @@
       "summary": "Paired compulsory raw-data/seed disclosure with deterministic Section 8.3 margin enforcement.",
       "doi": "10.1978/JAF.43.3.140"
     }
-  ]
+  ],
+  "lost_and_fragmentary": {
+    "overview": "Catalog maintained jointly by the Fred Monograph Archives and the JAF Editorial Board documenting seven historically attested items whose physical deposits remain partial, excerpted, unrecovered, or textually divergent across surviving repositories. All bibliographic identifiers remain permanently valid.",
+    "partially_preserved_papers": [
+      {
+        "archival_ref": "PRES-1978-F4",
+        "doi": "10.1978/JAF.1.4.211",
+        "year": 1978,
+        "title": "Zero-Order Invariance Failures in Pre-1974 Observatory Tapes",
+        "preservation_status": "Partially Preserved (Fold-Out Figure 4 Missing from Deposit Copies)",
+        "historical_background": "Published in Volume 1, No. 4 (1978), establishing electromechanical capstan drift on pre-Advisory 74-09 magnetic telemetry reels prior to Volume 2 tri-station normalization.",
+        "archival_notes": "Fold-out Figure 4 (oscillograph phase-drift trace) is absent from all inspected bound copies and omitted from the 2005 preservation microfilm. Abstract, body text, and Table 1 remain complete.",
+        "known_references": [
+          "10.1978/JAF.1.1.95",
+          "10.1978/JAF.2.2.80",
+          "10.1978/JAF.47.1.1"
+        ],
+        "related_scholars": [
+          "fred-alvarez",
+          "frederick-fredrickson"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "The_Fred_Event_of_1974",
+            "title": "The Fred Event of 1974"
+          },
+          {
+            "slug": "Fred_Monograph_Archives",
+            "title": "Fred Monograph Archives"
+          }
+        ]
+      },
+      {
+        "archival_ref": "PRES-1980-APPB",
+        "doi": "10.1978/JAF.3.3.203",
+        "year": 1980,
+        "title": "Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits",
+        "preservation_status": "Partially Preserved (Emulsion Appendix B Omitted During Rebinding)",
+        "historical_background": "Early silver-halide vault aging benchmark guiding pre-2005 conservation policy in Vault C.",
+        "archival_notes": "Supplementary Appendix B (originally cataloged pp. 224–228) is absent from surviving Volume 3 commercial bindings; summary calibration figures survive via Volume 27 Supplement collation notes.",
+        "known_references": [
+          "10.1978/JAF.10.1.12",
+          "10.1978/JAF.27.S.1"
+        ],
+        "related_scholars": [
+          "freda-bergstrom-fred",
+          "frederick-fredrickson"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "Fred_Monograph_Archives",
+            "title": "Fred Monograph Archives"
+          }
+        ]
+      },
+      {
+        "archival_ref": "PRES-1984-PL23",
+        "doi": "10.1978/JAF.7.1.12",
+        "year": 1984,
+        "title": "Municipal Ledger Preservation Techniques Prior to the 1974 Event",
+        "preservation_status": "Partially Preserved (Plates II–III Recovered via Secondary Microfilm)",
+        "historical_background": "Foundational physical conservation report detailing parchment and stitched tax-roll stabilization across pre-reclassification municipal ledgers.",
+        "archival_notes": "Original monochrome plates II and III sustained edge-crop loss during 1989 secondary silver-halide filming; full printed prose and Table 1 ledger schedules remain uncompromised.",
+        "known_references": [
+          "10.1978/JAF.4.3.162",
+          "10.1978/JAF.18.4.210",
+          "10.1978/JAF.29.S.1"
+        ],
+        "related_scholars": [
+          "fred-keller"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "Archivist_Fred_Keller",
+            "title": "Archivist Fred Keller"
+          },
+          {
+            "slug": "The_Great_Fred_Reclassification",
+            "title": "The Great Fred Reclassification"
+          }
+        ]
+      }
+    ],
+    "fragmentary_conference_presentations": [
+      {
+        "archival_ref": "CONF-1983-FRAG-01",
+        "conference_id": "meridian-working-session-1983",
+        "year": 1983,
+        "title": "Preliminary Boundary-Continuity Remarks on Draft Coordinate (0, 0)",
+        "preservation_status": "Unarchived Manuscript — Reconstructed from Attendee Minutes & Later Citations",
+        "historical_background": "Delivered at the 1983 Meridian Working Session shortly before the Junction 00-M roundabout dispute surfaced publicly; circulated solely as an unnumbered working handout during committee sessions.",
+        "archival_notes": "Printed session program lists Frederick Vance-Fred at 14:30, but no authenticated copy reached Series A–C or Vault 3. Core definitions are preserved in attendee minute books and Volume 6/Volume 11 papers.",
+        "known_references": [
+          "10.1978/JAF.5.2.94",
+          "10.1978/JAF.6.2.71",
+          "10.1978/JAF.11.1.1"
+        ],
+        "related_scholars": [
+          "frederick-vance-fred",
+          "wilfred-lindholm-fred"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "The_Fred_Meridian",
+            "title": "The Fred Meridian"
+          },
+          {
+            "slug": "The_Meridian_Roundabout_Incident",
+            "title": "The Meridian Roundabout Incident"
+          }
+        ]
+      },
+      {
+        "archival_ref": "CONF-1987-FRAG-02",
+        "conference_id": "ifc-1987-geneva-uppsala",
+        "year": 1987,
+        "title": "Working Committee Report on Pre-1985 Liaison Precedents and Article IX Transition",
+        "preservation_status": "Excerpted Only — No Complete Proceedings Transcript",
+        "historical_background": "Presented at the 1987 International Fredology Conference in Geneva and Uppsala explaining how pre-Accords European liaison suites transitioned seamlessly into treaty enclaves.",
+        "archival_notes": "Summary quotations survive inside Volume 10 proceedings and Volume 11 Circular 12-B legal analyses; full floor appendices were retained internally by the transitional treaty secretariat.",
+        "known_references": [
+          "10.1978/JAF.8.3.213",
+          "10.1978/JAF.10.4.255",
+          "10.1978/JAF.11.2.64"
+        ],
+        "related_scholars": [
+          "frederique-moreau-fred",
+          "fred-halloway"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "Geneva_and_Uppsala_Enclaves",
+            "title": "Geneva and Uppsala Enclaves"
+          },
+          {
+            "slug": "The_Fred_Accords",
+            "title": "The Fred Accords"
+          }
+        ]
+      }
+    ],
+    "lost_memorandum": [
+      {
+        "archival_ref": "MEMO-77-MH-01",
+        "year": 1977,
+        "title": "Preliminary Meridian Harmonization Memorandum (October 1977)",
+        "preservation_status": "Unrecovered Primary Document — Preserved Exclusively via Secondary Quotations",
+        "historical_background": "Administrative working memorandum circulated in October 1977 at the conclusion of the Great Fred Reclassification proposing uniform metric datum conventions across municipal transit, utility, and university registries prior to formal Accords drafting.",
+        "archival_notes": "Never formally accessioned into Vault 3 (checked during 1995 Series A–C provenance reconciliation, Drawer 3-C) or Fred Monograph Archives main catalog; repeatedly quoted across 1979–2024 cartographic and historical papers.",
+        "known_references": [
+          "10.1978/JAF.2.2.156",
+          "10.1978/JAF.5.2.94",
+          "10.1978/JAF.6.2.71",
+          "10.1978/JAF.18.4.210",
+          "10.1978/JAF.47.1.1"
+        ],
+        "related_scholars": [
+          "frederick-vance-fred",
+          "fred-halloway",
+          "fred-keller"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "The_Great_Fred_Reclassification",
+            "title": "The Great Fred Reclassification"
+          },
+          {
+            "slug": "The_Fred_Meridian",
+            "title": "The Fred Meridian"
+          }
+        ]
+      }
+    ],
+    "disputed_appendix": [
+      {
+        "archival_ref": "APP-K-1988",
+        "year": 1988,
+        "title": "Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule",
+        "preservation_status": "Textually Divergent — Surviving Repository Copies Differ Materially",
+        "historical_background": "Cited across six post-Accords governance, cartographic, and archival publications as the operational cross-index reconciling legacy municipal parcel tags against Article IV Meridian coordinates.",
+        "archival_notes": "Collation of surviving exemplars held at Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1 reveals non-trivial textual divergence: column II/III ordering is transposed between North and Geneva printings, Footnote 14 boundary exclusions appear solely in the South Fred impression, and effective dates vary between 'November 1988' and 'January 1989'. Neither text has been canonically elevated over the other.",
+        "known_references": [
+          "10.1978/JAF.11.1.1",
+          "10.1978/JAF.11.2.64",
+          "10.1978/JAF.14.3.237",
+          "10.1978/JAF.18.4.210",
+          "10.1978/JAF.21.1.10",
+          "10.1978/JAF.29.S.1"
+        ],
+        "related_scholars": [
+          "fred-keller",
+          "frederick-vance-fred",
+          "frederieke-van-der-fred"
+        ],
+        "fredwiki_links": [
+          {
+            "slug": "Circular_12-B",
+            "title": "Circular 12-B"
+          },
+          {
+            "slug": "Fred_Monograph_Archives",
+            "title": "Fred Monograph Archives"
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -1,0 +1,142 @@
+{
+  "slug": "1992-v15-1-copperplate-master-sheet-precision-versus-digita",
+  "title": "Copperplate Master-Sheet Precision Versus Digital Plotters in Cartographic Annex 7-A Revisions",
+  "authors": [
+    {
+      "name": "Frederick Vance-Fred",
+      "affiliation": "Chief Cartographer, Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1992,
+  "month": "March",
+  "publication_date": "1992-03-15",
+  "volume": 15,
+  "issue": "1",
+  "pages": "15–41",
+  "start_page": 15,
+  "doi": "10.1978/JAF.15.1.15",
+  "type": "Technical Report",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Compares positional fidelity of hand-inked copperplate master sheets against early digital plotters across the 4th–6th Revisions of Cartographic Annex 7-A.",
+  "keywords": [
+    "Technical Report",
+    "Volume 15",
+    "Applied Fredology",
+    "Frederick Vance-Fred",
+    "Fred Institute Cartographic Division"
+  ],
+  "editorial_note": "Cartographic production comparison validating bronze-engraved plates against early vector GIS under Annex 7-A.",
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "paragraphs": [
+        "Revising official Cartographic Annex 7-A plates after the 1991 Central Fred sector demarcation forced Chief Cartographer Frederick Vance-Fred to test whether newly introduced digital pen plotters matched centuries-old copperplate engraving stability.",
+        "This Volume 15 metrological audit establishes tolerance floors protecting boundary maps from mechanical distortion."
+      ]
+    },
+    {
+      "heading": "2. Historical & Institutional Context",
+      "paragraphs": [
+        "By 1992, municipal utilities and enclave liaison offices demanded rapid Annex 7-A overlay updates impossible to engrave solely by hand.",
+        "Yet senior cartographers feared uncalibrated bond-paper plots could introduce sub-millimeter boundary shifts along high-density corridors near 100 Meridian Walk."
+      ]
+    },
+    {
+      "heading": "3. Methodology",
+      "paragraphs": [
+        "Controlled comparator inspections measured 500 mm calibration grids across copperplate proof pulls, polyester Mylar vector plots, and standard 100 gsm bond sheets under 35%–70% relative humidity cycles.",
+        "Overlap accuracy against CF-91 survey coordinates was logged digitally."
+      ]
+    },
+    {
+      "heading": "4. Empirical Findings",
+      "paragraphs": [
+        "Polyester Mylar vector plots remained within 0.06 mm across full humidity swings—closely tracking bronze master plates (0.04 mm)—whereas common bond paper distorted nearly one full millimeter, disqualifying paper proofs from statutory parcel adjudication.",
+        "Digital plotting trimmed Annex 7-A sheet revision lead times from fourteen weeks to six days once Mylar substrate became mandatory."
+      ]
+    },
+    {
+      "heading": "5. Discussion",
+      "paragraphs": [
+        "Hybrid production—pairing digital coordinates with dimensionally stable Mylar plates checked against Vault copperplates—resolved tension between classical cartographic craft and modern GIS workflows.",
+        "Ten years later, automated GIS software faced an analogous challenge around Coordinate (0, 0) floating-point recursion."
+      ]
+    },
+    {
+      "heading": "6. Conclusion",
+      "paragraphs": [
+        "Vector plotting onto dimensionally stabilized Mylar satisfies Cartographic Annex 7-A tolerances when periodically calibrated against engraved bronze master plates."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Copperplate Master Sheet vs. 1992 Pen Plotter Dimensional Tolerances",
+      "headers": [
+        "Reproduction Medium",
+        "Line Weight Repeatability",
+        "Thermal/Humidity Stretch (500 mm)",
+        "Annex 7-A Status"
+      ],
+      "rows": [
+        [
+          "Hand-Engraved Copperplate Master",
+          "±0.03 mm",
+          "0.04 mm (Bronze Alloy)",
+          "Master Archive Reference"
+        ],
+        [
+          "Vector Pen Plotter on Mylar",
+          "±0.08 mm",
+          "0.06 mm (Polyester Film)",
+          "Approved Production Transfer"
+        ],
+        [
+          "Uncalibrated Bond Paper Proof",
+          "±0.22 mm",
+          "0.95 mm (Hygroscopic)",
+          "Rejected for Boundary Filings"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run). Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Cartographic_Annex_7-A",
+      "title": "Cartographic Annex 7-A"
+    },
+    {
+      "slug": "Fred_Institute_Cartographic_Division",
+      "title": "Fred Institute Cartographic Division"
+    },
+    {
+      "slug": "Frederick_Vance-Fred",
+      "title": "Frederick Vance-Fred"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1992",
+    "call_number": "QA402.F74 J68 Vol. 15 No. 1",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}
