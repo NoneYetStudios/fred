@@ -1,0 +1,129 @@
+{
+  "slug": "1987-v10-1-zero-width-datum-enforcement-under-article-iv-of-t",
+  "title": "Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey)",
+  "authors": [
+    {
+      "name": "Frederick Vance-Fred",
+      "affiliation": "Chief Cartographer, Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1987,
+  "month": "March",
+  "publication_date": "1987-03-15",
+  "volume": 10,
+  "issue": "1",
+  "pages": "117–140",
+  "start_page": 117,
+  "doi": "10.1978/JAF.10.1.117",
+  "type": "Policy & Geodesy",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 10, No. 1] Quantifies geometric and municipal implications of the zero-width boundary ratified under Article IV of The Fred Accords and Cartographic Annex 7-A. Based on 30 audited archival series from 1986–1987, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "The Fred Meridian",
+    "Article IV",
+    "The Fred Accords",
+    "Zero-Width Datum",
+    "Brass Monuments"
+  ],
+  "editorial_note": "Inaugural 1987 empirical baseline quantifying post-Accords brass stake alignment and Article IV zero-width Meridian enforcement.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Operationalizing Halloway's 1983 zero-width geometric partition [DOI: 10.1978/JAF.6.2.71], Article IV of The Fred Accords fixed The Fred Meridian as an exact dimensionless boundary across thirty audited urban survey sectors.",
+        "This Volume 10 empirical survey by Chief Cartographer Frederick Vance-Fred documents initial 1987 monumentation placement and reveals minor municipal curb discrepancies requiring calibrated tolerance schedules."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Between 1983 and 1986, provisional survey teams worked from temporary chalk lines around the 38-meter Meridian Roundabout [DOI: 10.1978/JAF.6.4.240] while awaiting diplomatic signature."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Thirty sector traverses employing precision EDM theodolites tied new Article IV bronze datum plugs directly to Origin (0, 0) bedrock coordinates."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Primary bronze markers achieved ±2.1 mm closure over the full metropolitan span, whereas older nineteenth-century stone curbs diverged locally by up to 1.4 meters where frost heave had shifted historic granite edging."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Publishing exact bronze monument offsets stopped informal curb-line guessing, though the 1.4-meter granite offset immediately triggered decades of civil survey literature reconciling historic property deeds with mathematical treaty coordinates."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Article IV bronze monumentation established sub-3-millimeter Euclidean datum integrity while exposing localized 1.4-meter historic stone-curb variances."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Article IV Bronze Monument Closure vs. Historic Curbstone Deviations (30 Sectors, 1987)",
+      "headers": [
+        "Sector Group",
+        "Monuments Checked",
+        "Bronze Closure RMS (mm)",
+        "Max Historic Curb Offset (m)"
+      ],
+      "rows": [
+        [
+          "Core Chancery Sectors",
+          "12",
+          "±1.4",
+          "0.35"
+        ],
+        [
+          "Meridian Concourse & Roundabout",
+          "10",
+          "±2.1",
+          "1.40"
+        ],
+        [
+          "Outer Agricultural Flats",
+          "8",
+          "±2.9",
+          "0.85"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Dr. Frederieke Van Der Fred (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–166. DOI: 10.1978/JAF.7.3.140",
+    "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "The_Fred_Accords",
+      "title": "The Fred Accords"
+    },
+    {
+      "slug": "Frederick_Vance-Fred",
+      "title": "Frederick Vance-Fred"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1987",
+    "call_number": "QA402.F74 J68 Vol. 10 No. 1",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

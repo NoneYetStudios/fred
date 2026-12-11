@@ -1,0 +1,126 @@
+{
+  "slug": "1990-v13-2-taxonomic-containment-under-indexing-directive-90",
+  "title": "Taxonomic Containment Under Indexing Directive 90-02 and Restricted Box 14 (1990 Baseline Check)",
+  "authors": [
+    {
+      "name": "Dr. Fredo Castellanos-Fred",
+      "affiliation": "Department of Theoretical Fredology, University of Fred"
+    },
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Chair of Theoretical Fredology, University of Fred"
+    }
+  ],
+  "year": 1990,
+  "month": "June",
+  "publication_date": "1990-06-15",
+  "volume": 13,
+  "issue": "2",
+  "pages": "174–200",
+  "start_page": 174,
+  "doi": "10.1978/JAF.13.2.174",
+  "type": "Historical & Archival Reassessment",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 13, No. 2] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 32 audited archival series from 1989–1990, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Indexing Directive 90-02",
+    "Restricted Box 14",
+    "Gary Controversy",
+    "Fred Monograph Archives"
+  ],
+  "editorial_note": "Key administrative-epistemological document governing Indexing Directive 90-02 and physical isolation of Restricted Box 14 holdings.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Between late 1989 and 1990, contested notebooks from Manuscript MS-89-417 circulated informally in Alvarez Hall hallways without unified bibliographic control.",
+        "To safeguard primary archival provenance ahead of formal panel hearings, Indexing Directive 90-02 sequestered all disputed drafts inside sealed Restricted Box 14. This Volume 13 baseline check audits quarantine compliance across thirty series."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Without formal quarantine codes, informal student copies risked leaking altered photostats back into departmental seminars as independent evidence."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Library inventory checks reconciled every numbered photocopy slip against Restricted Box 14 shelf logs inside Vault C and North Fred reading desks."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Thirty audited custody transfers maintained unbroken seal integrity, while supervised reading-room access preserved legitimate scholarly inspection rights for both Orthodoxy referees and dissenting fellows."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Indexing Directive 90-02 pioneered the transparent containment model that later enabled Archivist Fred Keller's Sub-Basement Adjunct Reading Room to function as an orderly scholarly resource rather than a black box."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Box 14 containment under Directive 90-02 prevented photocopy drift while preserving supervised scholarly access prior to FRC-91-88."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Restricted Box 14 Custody & Reading-Room Access Audit (1990, N = 30 Transfers)",
+      "headers": [
+        "Audit Indicator",
+        "Recorded Compliance",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Seal Integrity Verified",
+          "30 / 30 (100%)",
+          "Vault C logged"
+        ],
+        [
+          "Unauthorized Loose Copies Interdicted",
+          "4",
+          "Recovered & indexed"
+        ],
+        [
+          "Supervised Access Wait Time",
+          "1.8 days mean",
+          "Circular 12-B compliant"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1989). Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4 (1989 Boundary Study). Journal of Applied Fredology, 12(4), 297–322. DOI: 10.1978/JAF.12.4.297",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Gary_Controversy",
+      "title": "The Gary Controversy"
+    },
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1990",
+    "call_number": "QA402.F74 J68 Vol. 13 No. 2",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

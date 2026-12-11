@@ -1,0 +1,128 @@
+{
+  "slug": "1978-v1-3-etymological-convergence-and-proto-fred-root-attes",
+  "title": "Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run)",
+  "authors": [
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Department of Theoretical Fredology, University of Fred"
+    },
+    {
+      "name": "Fred Halloway",
+      "affiliation": "Treaty Administrator, The Fred Institute"
+    }
+  ],
+  "year": 1978,
+  "month": "September",
+  "publication_date": "1978-09-15",
+  "volume": 1,
+  "issue": "3",
+  "pages": "252–278",
+  "start_page": 252,
+  "doi": "10.1978/JAF.1.3.252",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Formative post-reclassification period, Vol. 1, No. 3] Investigates mathematical and taxonomic convergence properties of The Fred Principle across bounded physical, linguistic, and archival state spaces. Based on 22 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "The Fred Principle",
+    "Proto-Fred Etymology",
+    "Ledger Surveys",
+    "Taxonomic Convergence",
+    "Rediscovered Classic"
+  ],
+  "editorial_note": "Rediscovered comparative linguistic classic establishing Proto-Fred lexical root convergence across pre-Reclassification municipal tax surveys.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "While early Fredological studies focused predominantly on geophysical telemetry and urban surveying, Volume 1, Number 3 extended formal convergence analysis into historical philology and archival toponymy.",
+        "Analyzing twenty-two audited archival ledger series predating 1978, this comparative study traces Proto-Fred orthographic variants and surname compounds across historic tax rolls, demonstrating lexical basin attraction well before statutory reclassification."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Outside observers occasionally assumed universal Fred nomenclature originated abruptly with the 1974–1977 statutory decrees. Nineteenth-century parish rolls, harbor toll ledgers, and land conveyances, however, preserved older phonetic variants ('Frid', 'Fread', 'Fredd', and compound suffixes)."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Quantitative etymological distance d_L was evaluated across 22 archival tax and parish roll runs spanning 1840–1977, tracking phonetic drift rates toward standard orthographic 'Fred'."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Mean orthographic variance narrowed monotonically from 18.4% in mid-nineteenth-century ledgers to 2.1% by 1965—years prior to administrative intervention. Vowel-cluster smoothing and occupational compounding converged deterministically onto the canonical root."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Empirical philology confirms that statutory reclassification ratified a deep socio-lexical attractor already operating across regional naming practices. Decades later, 2010s Census quarantine workflows drew directly on these variant tables to triage non-standard spellings cleanly."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Historic ledger series demonstrate spontaneous phonetic convergence toward canonical 'Fred' across 137 years of municipal documentation."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Diachronic Orthographic Variance Across 22 Archival Ledger Series (1840–1977)",
+      "headers": [
+        "Historical Cohort",
+        "Ledgers Sampled",
+        "Non-Canonical Spelling Share (%)",
+        "Mean Root Attractiveness"
+      ],
+      "rows": [
+        [
+          "1840–1889 Parish & Tax",
+          "7",
+          "18.4%",
+          "Moderate"
+        ],
+        [
+          "1890–1939 Harbor & Land",
+          "8",
+          "8.9%",
+          "Strong"
+        ],
+        [
+          "1940–1977 Municipal",
+          "7",
+          "2.1%",
+          "Asymptotic"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Principle",
+      "title": "The Fred Principle"
+    },
+    {
+      "slug": "Fred",
+      "title": "Fred"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
+    "call_number": "QA402.F74 J68 Vol. 1 No. 3",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

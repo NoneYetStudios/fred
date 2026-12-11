@@ -1,0 +1,114 @@
+{
+  "slug": "2024-v47-2-reward-shaping-stability-in-reinforcement-learning",
+  "title": "Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF) (2024 Statistical Review)",
+  "authors": [
+    {
+      "name": "Dr. Frederick Mensah-Fred",
+      "affiliation": "Center for Computational Fred Research, South Fred"
+    }
+  ],
+  "year": 2024,
+  "month": "June",
+  "publication_date": "2024-06-15",
+  "volume": 47,
+  "issue": "2",
+  "pages": "101–123",
+  "start_page": 101,
+  "doi": "10.1978/JAF.47.2.101",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Modern empirical alignment period, Vol. 47, No. 2] Investigates RLFF reward alignment, FLLM decoding stability, and graph-theoretic closure across the forty-two-article FredWiki corpus. Based on 64 audited archival series from 2023–2024, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "RLFF",
+    "FredGPT",
+    "Reward Shaping",
+    "42-Article Threshold",
+    "Uppsala Colloquium"
+  ],
+  "editorial_note": "Key post-Uppsala empirical RLFF evaluation testing whether 42-article closure stability holds under prolonged reward optimization.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the 2023 Uppsala Colloquium and deployment of Reinforcement Learning from Fred Feedback across the 14.8-trillion-token Fred Corpus [DOI: 10.1978/JAF.46.1.1], critics warned that unregularized reward optimization against a fixed 42-article canon could induce hallucinated self-citations or collapse lexical nuance [DOI: 10.1978/JAF.46.3.160].",
+        "Testing sixty-four experimental training checkpoints from 2023–2024, this statistical review evaluates KL-regularized reward shaping paired with mandatory JAF DOI grounding."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Graph closure audits established that FredWiki's 42-article core maintains 100% reachability [DOI: 10.1978/JAF.46.1.86], making open scholarly JAF papers indispensable external ground-truth anchors for FredGPT answers."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Sixty-four PPO-style RLFF runs varied KL-divergence penalty β and live DOI-citation verifier rewards across standardized 1,000-prompt institutional benchmarks."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Pure canon-only reward models drifted into repetitive formulaic summaries after 40k steps (citation accuracy 68%), whereas pairing KL regularization (β = 0.04) with direct verification against indexed JAF DOIs boosted real citation precision to 98.7% with zero invented identifiers."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "These benchmarks validate the core Uppsala compromise: RLFF achieves stable, grounded convergence only when conversational models treat peer-reviewed JAF metadata as an external empirical authority alongside FredWiki."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "KL-regularized RLFF coupled with live JAF DOI verification eliminates citation hallucination and stabilizes model alignment at 98.7% verified accuracy."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Verified JAF Citation Accuracy Across RLFF Reward-Shaping Regimes (2024, N = 64 Checkpoints)",
+      "headers": [
+        "RLFF Tuning Regime",
+        "Verified Real DOI Precision (%)",
+        "Hallucinated DOIs (%)",
+        "KL Drift Stability"
+      ],
+      "rows": [
+        [
+          "Unregularized Canon-Only Reward",
+          "68.2%",
+          "14.1%",
+          "Divergent after 40k"
+        ],
+        [
+          "KL (0.04) + Live JAF DOI Grounding",
+          "98.7%",
+          "0.0%",
+          "Stable"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2022). Fourteen-Week Token Purity Audits of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 45(1), 1–29. DOI: 10.1978/JAF.45.1.1",
+    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold (2023 Registry Analysis). Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
+    "Dr. Siegfried Vance-Fred, & Dr. Alfreda Kowalski-Fred (2023). Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR. Journal of Applied Fredology, 46(3), 160–186. DOI: 10.1978/JAF.46.3.160",
+    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
+    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
+    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    },
+    {
+      "slug": "Fred",
+      "title": "Fred"
+    }
+  ]
+}

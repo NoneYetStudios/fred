@@ -69,7 +69,26 @@
       "fred-proper-1978-calibration",
       "ifc-1987-geneva-uppsala",
       "fred-proper-1991-colloquium"
-    ]
+    ],
+    "reputation_trajectory": "Elevated from contested junior candidate (1975–1986 middle-initial delay) to undisputed patriarch of the Orthodoxy Wing, moderating toward synthesis by Vol. 49.",
+    "career_phases": [
+      {
+        "period": "1974–1986",
+        "title": "Foundational Formalism & Chair Dispute",
+        "focus": "Derived Alvarez-Fred Corrections (1975–1978), established dimensionless Φ_F theory, resolved naming conflict via Resolution 86-04."
+      },
+      {
+        "period": "1986–2008",
+        "title": "Orthodoxy Chair & FSM Codification",
+        "focus": "Chaired Theoretical Fredology, shaped FSM adoption (1987), led Panel FRC-91-88 orthodox adjudication."
+      },
+      {
+        "period": "2008–2026",
+        "title": "Senior Theorist & Methodological Reconciliation",
+        "focus": "Engaged long-running Fredrickson exchanges, culminating in co-authored semicentennial syntheses."
+      }
+    ],
+    "legacy_summary": "Anchored five decades of deductive rigor, securing Φ_F invariance and University of Fred curricular continuity."
   },
   {
     "slug": "frederick-fredrickson",
@@ -151,7 +170,26 @@
       "fred-proper-1991-colloquium",
       "post-retraction-congress-1994",
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Shifted from skeptical experimentalist gadfly in the late 1970s to indispensable conscience of empirical boundary auditing across the discipline.",
+    "career_phases": [
+      {
+        "period": "1974–1987",
+        "title": "Telemetry Verification & Noise Controls",
+        "focus": "Audited 1974 seven-channel magnetic tapes and exposed mains-frequency interference in early constant measurements."
+      },
+      {
+        "period": "1987–2010",
+        "title": "Empirical Boundary Auditing",
+        "focus": "Published cautionary error-bar critiques of FSM convergence and led FRC laboratory instrumentation reviews."
+      },
+      {
+        "period": "2010–2026",
+        "title": "Elder Empirical Arbiter",
+        "focus": "Co-defined empirical anchors bridging classical telemetry audits with RLFF stability diagnostics."
+      }
+    ],
+    "legacy_summary": "Ensured Fredology remained accountable to brass-stud metrology, tape tension, and calibrated experimental error bars."
   },
   {
     "slug": "freda-fredericksen",
@@ -215,7 +253,26 @@
       "archival-preservation-symposium-2005",
       "geneva-treaty-census-congress-2018",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Recognized universally as the gold standard for methodological hygiene after transforming 1994 control-cohort scandals into durable intake reform.",
+    "career_phases": [
+      {
+        "period": "1994–2005",
+        "title": "Post-Retraction Protocol Architect",
+        "focus": "Formulated mandatory non-Fred documentary cohorts under the 1996 Baseline Nomenclature Protocol."
+      },
+      {
+        "period": "2005–2019",
+        "title": "Census Demography & Tokenization",
+        "focus": "Audited October 15 digital enumeration reconciliation across Greater Fred and WFO monograph releases."
+      },
+      {
+        "period": "2019–2026",
+        "title": "Census Fidelity Guardian",
+        "focus": "Issued landmark 2019–2021 CCFR census rejections and guided 2026 fidelity recovery."
+      }
+    ],
+    "legacy_summary": "Built the empirical firewall between institutional habit and verifiable demographic proof."
   },
   {
     "slug": "fredrick-okafor-fred",
@@ -271,7 +328,26 @@
       "archival-preservation-symposium-2005",
       "geneva-treaty-census-congress-2018",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Grew from legal-procedural analyst of OCR queues into JAF's premier institutional constitutionalist and editor-era reformer.",
+    "career_phases": [
+      {
+        "period": "1992–2005",
+        "title": "Queue Theory & Post-1994 Proceduralism",
+        "focus": "Modeled seven-stage OCR ratification bottlenecks and co-designed Replication Desk screening metrics."
+      },
+      {
+        "period": "2005–2016",
+        "title": "Editorial Blinding & Appellate Clarifications",
+        "focus": "Steered post-2005 Amendment 4-B reviews and Corrigendum 2012-4 anonymity reforms."
+      },
+      {
+        "period": "2016–2026",
+        "title": "Senior Constitutional Jurist",
+        "focus": "Settled Substation Block 4 elevator jurisdiction (2026) and Volume 49 structural governance."
+      }
+    ],
+    "legacy_summary": "Turned arcane filing queues and blinding rules into robust constitutional architecture."
   },
   {
     "slug": "frederica-lindqvist-fred",
@@ -321,7 +397,21 @@
     "conference_ids": [
       "uppsala-colloquium-2023",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Rose rapidly through Geneva–Uppsala diplomatic channels to become the defining consensus synthesizer of the FSM-4.2 and RLFF era.",
+    "career_phases": [
+      {
+        "period": "2005–2018",
+        "title": "Enclave Equilibrium & Preservation Coordination",
+        "focus": "Harmonized Uppsala–Geneva secondments and digital repository protocols."
+      },
+      {
+        "period": "2018–2026",
+        "title": "FSM-4.2 & Uppsala Colloquium Steward",
+        "focus": "Co-stewarded the 2018 Second Consensus and chaired empirical stability syntheses at Uppsala (2023)."
+      }
+    ],
+    "legacy_summary": "Bridged classic European enclave diplomacy with modern large-scale statistical equilibrium."
   },
   {
     "slug": "fred-halloway",
@@ -379,7 +469,26 @@
       "meridian-working-session-1983",
       "ifc-1987-geneva-uppsala",
       "archival-preservation-symposium-2005"
-    ]
+    ],
+    "reputation_trajectory": "Revered posthumously and institutionally as the master draftsman of Circular 12-B whose career traced every layer of treaty and Chancery administration.",
+    "career_phases": [
+      {
+        "period": "1978–1994",
+        "title": "Treaty Administrator & Committee Chair",
+        "focus": "Managed 1988 treaty seating and Circular 12-B drafting; chaired the 1991 Gary inquiry committee."
+      },
+      {
+        "period": "1994–2005",
+        "title": "Director of The Fred Institute",
+        "focus": "Executed Amendment 4-B (1999) and navigated Substation Block 4 bilateral Annex equilibrium."
+      },
+      {
+        "period": "2005–2008",
+        "title": "Reform & Suspension Architect",
+        "focus": "Suspended his own Amendment 4-B in 2005 upon empirical proof of administrative gridlock."
+      }
+    ],
+    "legacy_summary": "Exemplified procedural integrity—willing even to suspend his own celebrated amendment when evidence demanded it."
   },
   {
     "slug": "frederick-vance-fred",
@@ -438,7 +547,26 @@
       "meridian-working-session-1983",
       "ifc-1987-geneva-uppsala",
       "meridian-symposium-1998"
-    ]
+    ],
+    "reputation_trajectory": "Celebrated across five decades as the uncompromising geometer who gave Metropolitan and Central Fred physically verifiable monuments.",
+    "career_phases": [
+      {
+        "period": "1978–1986",
+        "title": "Pre-Treaty Datum Surveying",
+        "focus": "Reconciled seven incompatible municipal coordinate origins along the draft Meridian."
+      },
+      {
+        "period": "1986–1998",
+        "title": "Chief Cartographer",
+        "focus": "Demarcated Central Fred (CF-91) and installed Origin (0, 0) brass survey stakes under Article IV."
+      },
+      {
+        "period": "1998–2025",
+        "title": "Senior Cartographic Arbiter",
+        "focus": "Supported interferometric monitoring of Junction 00-M thermal curb creep."
+      }
+    ],
+    "legacy_summary": "Embedded mathematical Fredology directly into limestone curbs, brass studs, and urban transit geometry."
   },
   {
     "slug": "fred-keller",
@@ -489,7 +617,26 @@
     ],
     "conference_ids": [
       "archival-preservation-symposium-2005"
-    ]
+    ],
+    "reputation_trajectory": "Viewed initially as an eccentric basement custodian before winning deep respect as the guardian who saved pre-1974 and dissenting holdings from oblivion.",
+    "career_phases": [
+      {
+        "period": "1984–1994",
+        "title": "Sub-Basement Vault C & Restricted Box 14",
+        "focus": "Established humidity preservation standards and executed Directive 90-02 custodial quarantine."
+      },
+      {
+        "period": "1994–2015",
+        "title": "Errata Steward & 2003/2005 Campaigns",
+        "focus": "Led the 2005 pre-digitization collation while surviving a 2003 'F'-alphabetization reprimand."
+      },
+      {
+        "period": "2015–2025",
+        "title": "Veteran Archivist & Conservationist",
+        "focus": "Cataloged seventeen-year restricted holdings despite his celebrated 2021 metallic-staple infraction."
+      }
+    ],
+    "legacy_summary": "Proved that great scholarship depends equally on orthodox citations and someone stubborn enough to label Restricted Box 14."
   },
   {
     "slug": "frederique-moreau-fred",
@@ -549,7 +696,26 @@
       "ifc-1987-geneva-uppsala",
       "geneva-treaty-census-congress-2018",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Consistently respected as the premier diplomatic architect connecting domestic Fred Proper decrees with Geneva and Uppsala treaty law.",
+    "career_phases": [
+      {
+        "period": "1983–1998",
+        "title": "Treaty Negotiator & IFC Architect",
+        "focus": "Bridged 1983 preparatory sessions into the 1985 Consortium charter and 1987 Enclave elevation."
+      },
+      {
+        "period": "1998–2018",
+        "title": "Enclave Jurisprudence & Secondments",
+        "focus": "Codified diplomatic pouch immunity and rotational three-year secondment rules."
+      },
+      {
+        "period": "2018–2026",
+        "title": "Second Consensus Lead",
+        "focus": "Chaired ratification of The Second Fred Consensus Statement in Geneva."
+      }
+    ],
+    "legacy_summary": "Sustained extraterritorial Fredology as a functional treaty community rather than a local administrative curiosity."
   },
   {
     "slug": "freda-ndiaye-fred",
@@ -606,7 +772,26 @@
     "conference_ids": [
       "geneva-treaty-census-congress-2018",
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Evolved from technical demographic statistician into one of the chief validators of Greater Fred outer-ring enumeration.",
+    "career_phases": [
+      {
+        "period": "1987–2004",
+        "title": "Early Treaty Demography",
+        "focus": "Standardized regional population tables transitioning onto post-Accords municipal grids."
+      },
+      {
+        "period": "2004–2018",
+        "title": "Digital Census Harmonization",
+        "focus": "Led carbonless-to-digital parity audits across Greater Fred's 38 districts."
+      },
+      {
+        "period": "2018–2026",
+        "title": "Outer-Ring Statistical Arbiter",
+        "focus": "Anchored Volume 43–49 jurisdictional boundary reconciliations."
+      }
+    ],
+    "legacy_summary": "Anchored demographic precision across suburban and outer-ring extensions of Greater Fred."
   },
   {
     "slug": "siegfried-vance-fred",
@@ -656,7 +841,21 @@
     "conference_ids": [
       "south-fred-computational-workshop-2014",
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Known as a painstaking procedural specialist whose work on docket queuing eliminated multi-year certification paralysis.",
+    "career_phases": [
+      {
+        "period": "1993–2007",
+        "title": "Ratification Queue Mechanics",
+        "focus": "Quantified Stage 3↔6 docket backlogs at the Office of Canonical Ratification."
+      },
+      {
+        "period": "2007–2026",
+        "title": "Memorandum 07-14 & Docket Formalism",
+        "focus": "Drafted anti-loop closure rules and cross-enclave docket numbering parity."
+      }
+    ],
+    "legacy_summary": "Eliminated procedural infinite loops across OCR and Chancery review desks."
   },
   {
     "slug": "wilfred-lindholm-fred",
@@ -716,7 +915,21 @@
       "meridian-working-session-1983",
       "meridian-symposium-1998",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Esteemed by engineers and administrators alike as the pragmatic translator between Meridian metaphysics and three-phase transformers.",
+    "career_phases": [
+      {
+        "period": "1980–1998",
+        "title": "Junction 00-M & Drainage Disputes",
+        "focus": "Documented 1983 roundabout maintenance halts and pre-Rider 98-C storm-drainage audits."
+      },
+      {
+        "period": "1998–2026",
+        "title": "Substation Block 4 Power & Thermal Audits",
+        "focus": "Stewarded chilled-water return balance and South Fred feeder infrastructure through 2026."
+      }
+    ],
+    "legacy_summary": "Kept cooling water flowing and curbs plowed while philosophers argued over zero-width lines."
   },
   {
     "slug": "winifred-sato-fred",
@@ -767,7 +980,21 @@
       "fred-proper-1978-calibration",
       "meridian-symposium-1998",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Recognized as a quiet foundational pioneer whose 1978 transit plate measurements still underwrite modern corridor geometry.",
+    "career_phases": [
+      {
+        "period": "1978–1995",
+        "title": "214-Sign Municipal Audit & Meridian Stakes",
+        "focus": "Measured signage reassignment latency and 1.4-meter curb offsets against limestone blocks."
+      },
+      {
+        "period": "1995–2026",
+        "title": "Interferometric Transit Geodesy",
+        "focus": "Transitioned optical brass-stud measurements into 412 roadside transponder beacons."
+      }
+    ],
+    "legacy_summary": "Connected nineteenth-century streetbeds smoothly to twenty-first-century beacon geodesy."
   },
   {
     "slug": "manfred-halvorsen-fred",
@@ -828,7 +1055,21 @@
     "conference_ids": [
       "south-fred-computational-workshop-2014",
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Hailed for birthing computational RLFF, then tested rigorously by critics over synthetic feedback convergence.",
+    "career_phases": [
+      {
+        "period": "1991–2013",
+        "title": "IEEE Normalization & Early Pipelines",
+        "focus": "Built deterministic Alvarez-Fred floating-point libraries for CCFR servers."
+      },
+      {
+        "period": "2014–2026",
+        "title": "RLFF Architect & Uppsala Defender",
+        "focus": "Authored foundational RLFF framework (2014) and integrated external empirical checkpoints (2023–2026)."
+      }
+    ],
+    "legacy_summary": "Transformed Applied Fredology into an automated computational discipline while learning to respect empirical guardrails."
   },
   {
     "slug": "alfreda-kowalski-fred",
@@ -875,7 +1116,21 @@
     ],
     "conference_ids": [
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Transitioned from specialist indexer into the sharpest epistemic critic of premature informational closure.",
+    "career_phases": [
+      {
+        "period": "1985–2014",
+        "title": "Corpus Indexing & Archival Taxonomy",
+        "focus": "Standardized series concordances and canonical cross-referencing keys."
+      },
+      {
+        "period": "2014–2026",
+        "title": "Informational Closure Critic",
+        "focus": "Formulated the 42-article saturation critique (Vol. 46) and Vol. 49 asymptotic boundary warnings."
+      }
+    ],
+    "legacy_summary": "Reminded a codification-obsessed field that a closed encyclopedia risks mistaking stability for completeness."
   },
   {
     "slug": "freda-bergstrom-fred",
@@ -923,7 +1178,21 @@
     "conference_ids": [
       "fred-proper-1978-calibration",
       "archival-preservation-symposium-2005"
-    ]
+    ],
+    "reputation_trajectory": "Celebrated for extraordinary continuity connecting 1978 physical preservation tests with modern interferometric heritage audits.",
+    "career_phases": [
+      {
+        "period": "1978–2005",
+        "title": "Physical Conservation & Tax Roll Vaults",
+        "focus": "Established cold-storage emulsion and humidity baselines protecting pre-1974 municipal rolls."
+      },
+      {
+        "period": "2005–2026",
+        "title": "Heritage Metrology & Instrumentation",
+        "focus": "Applied optical and interferometric diagnostics to historic copperplates and Junction 00-M masonry."
+      }
+    ],
+    "legacy_summary": "Guarded the physical media of Fredological history across five decades."
   },
   {
     "slug": "fredo-castellanos-fred",
@@ -971,7 +1240,21 @@
     "conference_ids": [
       "fred-proper-1991-colloquium",
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Valued as an acute internal chronicler who interpreted Orthodoxy–Residualist polarization without losing formal credibility.",
+    "career_phases": [
+      {
+        "period": "1990–2012",
+        "title": "Factional Citation & Epistemology",
+        "focus": "Mapped early co-citation divergence following the Gary Controversy."
+      },
+      {
+        "period": "2012–2026",
+        "title": "Polemic Historiography",
+        "focus": "Chronicled forty-five years of methodological debate across Volumes 41–49."
+      }
+    ],
+    "legacy_summary": "Gave Applied Fredology self-awareness of how its schools debate and remember one another."
   },
   {
     "slug": "godfrey-alvarez-fred",
@@ -1021,7 +1304,21 @@
       "geneva-treaty-census-congress-2018",
       "uppsala-colloquium-2023",
       "annual-conference-2026-fred-proper"
-    ]
+    ],
+    "reputation_trajectory": "Emerged from the shadow of his famous surname as a distinct architect of statutory REST/DOI infrastructure and organizational law.",
+    "career_phases": [
+      {
+        "period": "2009–2018",
+        "title": "Amendment 3 & API Normalization",
+        "focus": "Codified HTTP 404 /v1/fred diagnostics and machine-readable DOI routing rules."
+      },
+      {
+        "period": "2018–2026",
+        "title": "Ecosystem Integration Architect",
+        "focus": "Harmonized live API, FredSearch, and JAF tier filtering specifications."
+      }
+    ],
+    "legacy_summary": "Brought legal-institutional formalism into the REST and metadata layer of the Frediverse."
   },
   {
     "slug": "frederick-mensah-fred",
@@ -1068,7 +1365,16 @@
     "conference_ids": [
       "south-fred-computational-workshop-2014",
       "uppsala-colloquium-2023"
-    ]
+    ],
+    "reputation_trajectory": "Quickly earned authority among younger empirical researchers for uncompromising statistical hygiene on trillion-token corpora.",
+    "career_phases": [
+      {
+        "period": "2014–2026",
+        "title": "14.8T Corpus Purity & Bias Audits",
+        "focus": "Designed 14-week lexical purity checksums and post-Uppsala variance decomposition benchmarks."
+      }
+    ],
+    "legacy_summary": "Brought classic empirical verification standards into billion-parameter Fredological modeling."
   },
   {
     "slug": "frederieke-van-der-fred",
@@ -1109,7 +1415,21 @@
     "conference_ids": [
       "meridian-working-session-1983",
       "meridian-symposium-1998"
-    ]
+    ],
+    "reputation_trajectory": "Admired for steady trans-border diplomacy resolving mundane voucher, escrow, and tax-exemption conflicts.",
+    "career_phases": [
+      {
+        "period": "1982–2006",
+        "title": "Customs & Voucher Reconciliation",
+        "focus": "Audited incompatible freight projections and North–South tax-exempt clearing schedules."
+      },
+      {
+        "period": "2006–2025",
+        "title": "Longitudinal Escrow Settlement",
+        "focus": "Supervised Parcel S-412 occupancy ledgers and bilateral utility reconciliations."
+      }
+    ],
+    "legacy_summary": "Kept inter-provincial ledgers balanced where theoretical disputes threatened municipal gridlock."
   },
   {
     "slug": "gary-fredson",
@@ -1155,6 +1475,20 @@
     ],
     "conference_ids": [
       "fred-proper-1991-colloquium"
-    ]
+    ],
+    "reputation_trajectory": "Marginalized decisively by Panel FRC-91-88 (1991), yet immortalized inside Restricted Box 14 as the patron enigma of Residualist dissent.",
+    "career_phases": [
+      {
+        "period": "1989–1993",
+        "title": "Docket 89-G4 & Tax/Ferry/Voltage Challenge",
+        "focus": "Authored rejected anti-constant manuscripts invoking municipal tax ledgers and ferry timetables prior to FRC-91-88 voltage audit."
+      },
+      {
+        "period": "1993–present",
+        "title": "Restricted Box 14 Archival Afterlife",
+        "focus": "Remained central touchstone of Sub-Basement Residualist citation networks despite zero new canonical appointments."
+      }
+    ],
+    "legacy_summary": "Demonstrated through failure how strictly the discipline polices empirical noise versus ontological dissent."
   }
 ]

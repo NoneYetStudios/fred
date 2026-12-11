@@ -1,0 +1,126 @@
+{
+  "slug": "1992-v15-3-factional-citation-patterns-between-the-orthodoxy",
+  "title": "Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1992 Survey Reanalysis)",
+  "authors": [
+    {
+      "name": "Dr. Fredo Castellanos-Fred",
+      "affiliation": "Department of Theoretical Fredology, University of Fred"
+    },
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Chair of Theoretical Fredology, University of Fred"
+    }
+  ],
+  "year": 1992,
+  "month": "September",
+  "publication_date": "1992-09-15",
+  "volume": 15,
+  "issue": "3",
+  "pages": "190–218",
+  "start_page": 190,
+  "doi": "10.1978/JAF.15.3.190",
+  "type": "Historical & Archival Reassessment",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 15, No. 3] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 33 audited archival series from 1991–1992, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Residualist Caucus",
+    "Orthodoxy Wing",
+    "Gary Controversy",
+    "Citation Clusters",
+    "University of Fred"
+  ],
+  "editorial_note": "Post-FRC-91-88 longitudinal follow-up proving the 1991 Alvarez Hall citation fracture hardened into durable scholarly sub-communities.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "One year after the initial 1991 bibliometric diagnosis of Alvarez Hall polarization [DOI: 10.1978/JAF.14.1.61], university administrators anticipated rapid convergence back into a single unified reading list following Prof. Alvarez's residual vanishing theorem [DOI: 10.1978/JAF.14.3.44].",
+        "Re-analyzing thirty-four audited preprint and seminar series across 1991–1992, this survey tests whether departmental citation clustering dissolved or stabilized."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "While overt procedural challenges subsided after Report FRC-91-88 [DOI: 10.1978/JAF.14.1.5], evening working groups retained distinct methodological bibliographies focused on Box 14 custody and noise residuals."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Co-citation modularity Q was tracked across 34 departmental circulars and seminar syllabi dated March 1991–October 1992."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Rather than reverting toward 1989 baselines, cross-faction citation share held steady near 12.4% while within-cluster density deepened, confirming structural durability."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Institutional stability does not require intellectual uniformity; allowing Sub-Basement Residualists to operate alongside Orthodoxy chairs preserved internal critique cleanly within JAF norms."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "1992 bibliometric data confirm that the Orthodoxy–Residualist division evolved from transient dispute into a permanent sociological feature of Alvarez Hall."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Longitudinal Alvarez Hall Citation Modularity (1991 vs. 1992)",
+      "headers": [
+        "Period",
+        "Series Audited",
+        "Cross-Faction Share",
+        "Cluster Modularity Q"
+      ],
+      "rows": [
+        [
+          "Q1 1991 Baseline",
+          "35",
+          "11.1%",
+          "0.41"
+        ],
+        [
+          "Q4 1992 Survey",
+          "34",
+          "12.4%",
+          "0.44"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
+    "Dr. Fredo Castellanos-Fred, & Dr. Frederick Fredrickson (1991). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1991 Comparative Run). Journal of Applied Fredology, 14(1), 61–86. DOI: 10.1978/JAF.14.1.61",
+    "Prof. Fred Alvarez (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89. DOI: 10.1978/JAF.14.3.44",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Department_of_Theoretical_Fredology",
+      "title": "Department of Theoretical Fredology"
+    },
+    {
+      "slug": "The_Gary_Controversy",
+      "title": "The Gary Controversy"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1992",
+    "call_number": "QA402.F74 J68 Vol. 15 No. 3",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

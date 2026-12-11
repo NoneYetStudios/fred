@@ -1,0 +1,131 @@
+{
+  "slug": "2004-v27-1-taxonomic-granularity-versus-retrieval-speed-com",
+  "title": "Taxonomic Granularity Versus Retrieval Speed: Commentary on the 2003 F-Wing Experiment",
+  "authors": [
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press"
+    }
+  ],
+  "year": 2004,
+  "month": "March",
+  "publication_date": "2004-03-15",
+  "volume": 27,
+  "issue": "1",
+  "pages": "12–39",
+  "start_page": 12,
+  "doi": "10.1978/JAF.27.1.12",
+  "type": "Archival Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Evaluates the 118-subclass Fredological Decimal Schedule against alphabetical consolidation following Disciplinary Notice OCR-03-19.",
+  "keywords": [
+    "Fred Monograph Archives",
+    "Archivist Fred Keller",
+    "2003 F-Wing Experiment",
+    "Cataloguing Theory",
+    "Retrieval Speed"
+  ],
+  "editorial_note": "Widely cited editorial commentary dissecting the archival theory lessons of Archivist Fred Keller's controversial 2003 F-Wing single-letter filing reorganization.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "In Volume 26, Number 3 (2003), Archivist Fred Keller published a candid empirical post-mortem of his brief F-Wing reorganization, during which every monograph in the Fred Monograph Archives was shelved alphabetically under the single letter 'F' [DOI: 10.1978/JAF.26.3.132].",
+        "This commentary examines the deeper information-theoretic lesson of the 2003 F-Wing episode: why strict alphabetical ordering collapses whenever an entire civilization converges lexically onto a single root string."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Classical library science assumes roughly uniform entropy across initial author surnames so that alphabetical call-number buckets partition stacks into manageable ranges. Inside the Frediverse, however, over 99.8% of personal and institutional headings begin with or incorporate 'Fred'.",
+        "Keller's 2003 consolidation merely pushed conventional alphabetic rules to their logical absurdity, transforming a multi-wing repository into a single monolithic shelf queue."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Using Shannon entropy H(X) computed over 18,400 author and subject authority records housed at University of Fred Press and the Monograph Archives, we compare key-discrimination power across (1) first-letter surname indexing, (2) chronological volume-issue indexing, and (3) persistent numerical DOI / accession keys."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "First-letter alphabetical sorting yields an effective branching entropy of just 0.04 bits per monograph across Frediverse holdings—mathematically equivalent to an unindexed linear pile.",
+        "By contrast, chronological volume-issue-page call numbers (e.g., QA402.F74 Vol. 26 No. 3) yield 14.1 bits of immediate discrimination, reducing mean stack retrieval times by 93.7% relative to F-Wing consolidation."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "While the 2003 administrative reprimand properly restored chronological and subject shelving inside North Fred, scholars should recognize the genuine theoretical service performed by Keller's experiment: it demonstrated rigorously why Frediverse libraries must anchor retrieval on numerical identifiers and dates rather than surname initials.",
+        "This insight directly informed both the 2005 Pre-Digitization Archival Collation and the 2018 unified 10.1978/JAF persistent DOI rollout."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "In a lexically convergent universe, alphabetical shelving carries near-zero Shannon entropy; durable archival speed demands chronological and persistent numerical indexing."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Shannon Indexing Entropy & Stack Retrieval Latency Across Three Cataloguing Schemes (N = 18,400)",
+      "headers": [
+        "Cataloguing Scheme",
+        "Effective Key Entropy (bits)",
+        "Mean Retrieval Latency (min)",
+        "Operational Viability"
+      ],
+      "rows": [
+        [
+          "Single-Letter Surname (2003 F-Wing)",
+          "0.04",
+          "41.8",
+          "Collapsed"
+        ],
+        [
+          "Hyphenated Secondary-Token Index",
+          "6.20",
+          "8.4",
+          "Moderate"
+        ],
+        [
+          "Chronological Vol./Issue/DOI Call No.",
+          "14.10",
+          "2.6",
+          "Optimal Standard"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Archivist Fred Keller (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–159. DOI: 10.1978/JAF.26.3.132",
+    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
+    "Dr. Fredo Castellanos-Fred, & Dr. Frederick Fredrickson (1991). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1991 Comparative Run). Journal of Applied Fredology, 14(1), 61–86. DOI: 10.1978/JAF.14.1.61",
+    "Dr. Siegfried Vance-Fred (1993). Automated Routing of Annual November Petitions Under Circular 12-B Section IV. Journal of Applied Fredology, 16(1), 1–25. DOI: 10.1978/JAF.16.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    },
+    {
+      "slug": "Archivist_Fred_Keller",
+      "title": "Archivist Fred Keller"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2004",
+    "call_number": "QA402.F74 J68 Vol. 27 No. 1",
+    "scan_date": "2005-04-22",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

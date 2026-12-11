@@ -1,0 +1,121 @@
+{
+  "slug": "1978-v1-2-orthographic-uniformity-and-faculty-nomenclature-s",
+  "title": "Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey)",
+  "authors": [
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Department of Theoretical Fredology, University of Fred"
+    },
+    {
+      "name": "Fred Halloway",
+      "affiliation": "Treaty Administrator, The Fred Institute"
+    }
+  ],
+  "year": 1978,
+  "month": "June",
+  "publication_date": "1978-06-15",
+  "volume": 1,
+  "issue": "2",
+  "pages": "105–126",
+  "start_page": 105,
+  "doi": "10.1978/JAF.1.2.105",
+  "type": "Institutional Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Formative post-reclassification period, Vol. 1, No. 2] Examines early academic governance, faculty nomenclature reviews, and overlapping parcel projections at the University of Fred. Based on 63 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "University of Fred",
+    "Faculty Nomenclature",
+    "Orthographic Uniformity",
+    "Prof. Fred Alvarez",
+    "Catalog Keys"
+  ],
+  "editorial_note": "Inaugural institutional survey documenting University of Fred nomenclature regulations directly precipitating Prof. Alvarez's 1975–1986 middle-initial delay.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the completion of civic renaming under the Great Fred Reclassification [DOI: 10.1978/JAF.1.1.1], University of Fred registrars launched a sixty-three-series audit of departmental mastheads, faculty appointment warrants, and library card catalogues.",
+        "This Volume 1 survey evaluates orthographic compliance across Alvarez Hall and documents early procedural tensions surrounding non-standard middle initials in permanent Chair dossiers."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Under Faculty Nomenclature Code §14, machine-sorted punch-card personnel ledgers accepted primary Fred root identifiers while flagging anomalous single-letter middle initials as unverified modifiers. Simultaneously, several international appointees retained historic family initials on published diplomas."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Cataloging clerks audited 63 serial faculty rosters, thesis imprint sheets, and committee minutes issued between 1975 and mid-1978, coding variant hyphenation, middle-initial retention, and sort-key collisions."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Ninety-four percent of faculty records conformed smoothly after post-1974 normalization. Remaining collisions concentrated heavily around compound hyphenated names and single-letter middle-initial tokens such as Prof. Fred M. Alvarez's pending 1975 Chair file.",
+        "Manual card-tray auditing showed that retaining dual authority pointers resolved scholarly identity ambiguity without compromising punch-card sort determinism."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Strict orthographic standardization prevents payroll fragmentation yet creates unnecessary tenure bottlenecks if applied rigidly to distinguished scholars. Separating machine catalog keys from traditional bylines offers an institutional safety valve—eventually codified eight years later in Resolution 86-04."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Orthographic uniformity across 63 audited University series reveals high baseline compliance tempered by avoidable middle-initial catalog friction."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Faculty Nomenclature Compliance Across 63 University of Fred Series (1975–1978)",
+      "headers": [
+        "Record Class",
+        "Series Audited",
+        "Direct Automated Match",
+        "Flagged Initial / Hyphen Collisions"
+      ],
+      "rows": [
+        [
+          "Faculty Warrants",
+          "24",
+          "21 (87.5%)",
+          "3 (12.5%)"
+        ],
+        [
+          "Thesis & Catalog Cards",
+          "39",
+          "38 (97.4%)",
+          "1 (2.6%)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "University_of_Fred",
+      "title": "University of Fred"
+    },
+    {
+      "slug": "Professor_Fred_Alvarez",
+      "title": "Professor Fred Alvarez"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
+    "call_number": "QA402.F74 J68 Vol. 1 No. 2",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

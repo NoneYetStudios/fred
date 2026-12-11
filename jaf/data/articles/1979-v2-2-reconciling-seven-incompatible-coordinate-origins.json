@@ -1,0 +1,128 @@
+{
+  "slug": "1979-v2-2-reconciling-seven-incompatible-coordinate-origins",
+  "title": "Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run)",
+  "authors": [
+    {
+      "name": "Fred Halloway",
+      "affiliation": "Treaty Administrator, The Fred Institute"
+    },
+    {
+      "name": "Frederick Vance-Fred",
+      "affiliation": "Senior Surveyor, Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1979,
+  "month": "June",
+  "publication_date": "1979-06-15",
+  "volume": 2,
+  "issue": "2",
+  "pages": "156–180",
+  "start_page": 156,
+  "doi": "10.1978/JAF.2.2.156",
+  "type": "Policy & Geodesy",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Formative post-reclassification period, Vol. 2, No. 2] Analyzes technical and diplomatic compromises debated in Geneva between 1976 and 1986 under the World Fred Organization and Interim Fredological Standards Commission. Based on 21 audited archival series from 1978–1979, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "The Fred Accords",
+    "Coordinate Origins",
+    "Diplomatic Cartography",
+    "Geneva Talks",
+    "Calibration"
+  ],
+  "editorial_note": "Foundational diplomatic-cartographic study reconciling seven mutually incompatible pre-Accords city coordinate datums ahead of Annex 7-A.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "As formal Fred Accords treaty negotiations opened in Geneva under World Fred Organization auspices and precursor liaison commissions [DOI: 10.1978/JAF.2.1.1], delegates confronted an immediate technical obstacle: seven regional survey bureaus submitted border maps anchored to incompatible municipal origins.",
+        "Examining twenty-one audited calibration series from 1978–1979, this study computes affine datum transformations uniting all seven origins without displacing existing permanent monuments."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Even after retirement of legacy 1961 Reference Atlas folio sheets [DOI: 10.1978/JAF.1.1.17], older municipal sewers, rail spurs, and customs houses preserved legacy reference stones whose coordinates diverged by up to eleven meters."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Six-parameter Helmert planar transformations were estimated across 21 bilateral tie-point traverses linking North Fred, South Fred, Geneva, Uppsala, and outer observer rings back to Origin (0, 0)."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Weighted Helmert inversion eliminated pairwise datum offsets cleanly within ±0.03 meters across all seven negotiating maps, identifying precisely which regional monuments could remain secondary tie-points."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Without mathematical origin reconciliation during early Geneva talks, diplomatic treaty clauses assigning zero-width border custody would have remained physically unenforceable on municipal maps."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Helmert origin reconciliation unified seven incompatible pre-treaty maps within ±0.03 meters, preparing technical annexes for eventual 1987 treaty signature."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Residual Closure Error After Helmert Unification Across 7 Pre-Treaty Origins",
+      "headers": [
+        "Origin Region",
+        "Initial Offset vs (0,0) (m)",
+        "Post-Helmert Residual (m)"
+      ],
+      "rows": [
+        [
+          "North Fred Historic Core",
+          "4.82",
+          "±0.02"
+        ],
+        [
+          "South Fred Harbor Datum",
+          "9.64",
+          "±0.03"
+        ],
+        [
+          "Outer Liaison Stations (5)",
+          "6.10–11.40",
+          "±0.03"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Accords",
+      "title": "The Fred Accords"
+    },
+    {
+      "slug": "Metropolitan_Fred",
+      "title": "Metropolitan Fred"
+    },
+    {
+      "slug": "Cartographic_Annex_7-A",
+      "title": "Cartographic Annex 7-A"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
+    "call_number": "QA402.F74 J68 Vol. 2 No. 2",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

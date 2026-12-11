@@ -1,0 +1,130 @@
+{
+  "slug": "1991-v14-3-cadastral-polygon-overlaps-in-the-1991-central-fre",
+  "title": "Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run)",
+  "authors": [
+    {
+      "name": "Frederick Vance-Fred",
+      "affiliation": "Chief Cartographer, Fred Institute Cartographic Division"
+    },
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Senior Geodesist, Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 1991,
+  "month": "September",
+  "publication_date": "1991-09-15",
+  "volume": 14,
+  "issue": "3",
+  "pages": "237–266",
+  "start_page": 237,
+  "doi": "10.1978/JAF.14.3.237",
+  "type": "Cartographic Audit",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 14, No. 3] Documents technical and jurisdictional consequences of the 1991–1997 Central Fred cartographic overlay and persistent CF-91 datum markers. Based on 34 audited archival series from 1990–1991, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Central Fred",
+    "CF-91 Overlay",
+    "Cadastral Polygons",
+    "Frederick Vance-Fred",
+    "GIS"
+  ],
+  "editorial_note": "Heavily cited rediscovered cartographic benchmark resolving cadastral parcel slivers across the 1991 Central Fred Sector Overlay (CF-91).",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Alongside Chief Cartographer Frederick Vance-Fred's formal 1991 establishment of Central Fred administrative geography [DOI: 10.1978/JAF.13.1.10], municipal GIS digitization of legacy deeds exposed micro-sliver overlaps along shared parcel edges.",
+        "Auditing thirty-four sector boundary blocks, this calibration run applies topological planar snapping to eliminate geometric overlaps across the CF-91 Central Fred Sector Overlay."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Independent block surveys inherited from pre-1977 wards overlapped by 8 to 22 centimeters whenever digitized verbatim onto unified vector planes [DOI: 10.1978/JAF.14.2.102]."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Topological polygon validation swept 1,420 contiguous Central Fred parcels inside CF-91, flagging zero-area gaps and double-counted edge slivers prior to constrained least-squares boundary snapping."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Constrained topological adjustment closed all 118 detected sliver overlaps without altering parcel tax-assessment areas by more than 0.004%, establishing clean seamless coverage across Central Fred."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "CF-91 planar closure immediately eliminated double-taxation grievances on corner lots and served twenty-five years later as the geometric backbone for Greater Fred outer-ring demarcation."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Constrained planar snapping completely removes CF-91 cadastral polygon slivers while preserving statutory property-tax parity."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Topological Sliver Audit Across 1,420 Parcels in CF-91 Central Fred Overlay (1991)",
+      "headers": [
+        "Audit Stage",
+        "Sliver Overlaps Detected",
+        "Area Parity Drift (%)",
+        "Topology Status"
+      ],
+      "rows": [
+        [
+          "Raw Digitized Ward Composite",
+          "118",
+          "0.029%",
+          "Non-planar"
+        ],
+        [
+          "CF-91 Topological Snap Complete",
+          "0",
+          "0.004%",
+          "Closed & Verified"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Prof. Fred Alvarez (1990). Topological Closure and Overlay Embedding in The Fred Continuum. Journal of Applied Fredology, 13(1), 10–35. DOI: 10.1978/JAF.13.1.10",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Frederick_Vance-Fred",
+      "title": "Frederick Vance-Fred"
+    },
+    {
+      "slug": "Metropolitan_Fred",
+      "title": "Metropolitan Fred"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1991",
+    "call_number": "QA402.F74 J68 Vol. 14 No. 3",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

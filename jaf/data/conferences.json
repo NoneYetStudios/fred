@@ -56,6 +56,42 @@
       "winifred-sato-fred",
       "freda-bergstrom-fred",
       "fred-halloway"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Prof. Fred Alvarez",
+        "presenter_slug": "fred-alvarez",
+        "title": "Scope and Empirical Mandate of Applied Fredology",
+        "summary": "Defined falsifiable taxonomic protocols separating empirical Fredology from pre-1974 speculative treatises.",
+        "paper_doi": "10.1978/JAF.1.1.1"
+      },
+      {
+        "presenter": "Dr. Frederick Fredrickson",
+        "presenter_slug": "frederick-fredrickson",
+        "title": "Seven-Channel Telemetry Reconciliation After Cartographic Advisory 74-09",
+        "summary": "Presented empirical comparator calibration audits reconciling 1974 hydrographic drift against observatory paper tapes.",
+        "paper_doi": "10.1978/JAF.2.2.80"
+      },
+      {
+        "presenter": "Dr. Winifred Sato-Fred",
+        "presenter_slug": "winifred-sato-fred",
+        "title": "Municipal Transit and Plate Synchronization Across 214 Corridors",
+        "summary": "Demonstrated quantitative signage-reclassification verification metrics across Metropolitan Fred.",
+        "paper_doi": "10.1978/JAF.1.2.105"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.2.1.1",
+      "10.1978/JAF.2.3.222",
+      "10.1978/JAF.3.3.203",
+      "10.1978/JAF.4.2.75"
+    ],
+    "resulting_reforms": [
+      "Establishment of JAF's peer-reviewed empirical verification rubric requiring primary telemetry logs.",
+      "Standardization of post-1974 signage and plate-audit reporting across municipal districts."
+    ],
+    "resulting_debates": [
+      "Initiated the multi-decade Alvarez–Fredrickson Perturbative Debate contrasting deductive invariance against laboratory instrumentation controls."
     ]
   },
   {
@@ -114,6 +150,42 @@
       "frederieke-van-der-fred",
       "wilfred-lindholm-fred",
       "frederique-moreau-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Frederick Vance-Fred",
+        "presenter_slug": "frederick-vance-fred",
+        "title": "Draft Treaty Proposals and the Geometry of a Zero-Width Datum",
+        "summary": "Proposed modeling the contested North–South corridor as a strict zero-width mathematical meridian line.",
+        "paper_doi": "10.1978/JAF.6.2.71"
+      },
+      {
+        "presenter": "Dr. Wilfred Lindholm-Fred",
+        "presenter_slug": "wilfred-lindholm-fred",
+        "title": "Jurisdictional Ambiguity at Junction 00-M",
+        "summary": "Cataloged municipal curb-maintenance stoppages arising along the unrecognized 38-meter Meridian Roundabout.",
+        "paper_doi": "10.1978/JAF.6.4.240"
+      },
+      {
+        "presenter": "Dr. Frederique Moreau-Fred",
+        "presenter_slug": "frederique-moreau-fred",
+        "title": "Pre-Accords Liaison Station Coordination",
+        "summary": "Outlined interim Geneva and Uppsala liaison protocols prior to treaty signature.",
+        "paper_doi": "10.1978/JAF.8.3.213"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.7.1.12",
+      "10.1978/JAF.8.3.151",
+      "10.1978/JAF.11.1.1",
+      "10.1978/JAF.11.3.142"
+    ],
+    "resulting_reforms": [
+      "Adoption of working drafts defining Origin Coordinate (0, 0) brass survey benchmarks.",
+      "Separation of interim municipal salt-and-curb maintenance accounts pending formal treaty arbitration."
+    ],
+    "resulting_debates": [
+      "Crystallized the North–South Fred Meridian Jurisdiction Dispute over infrastructure boundaries and neutral rotary aprons."
     ]
   },
   {
@@ -176,6 +248,42 @@
       "frederick-vance-fred",
       "freda-ndiaye-fred",
       "frederick-fredrickson"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Prof. Fred Alvarez",
+        "presenter_slug": "fred-alvarez",
+        "title": "Formal Adoption of The Fred Standard Model",
+        "summary": "Presided over delegate transition from the 1986 Draft Unified Framework to the codified FSM.",
+        "paper_doi": "10.1978/JAF.10.4.255"
+      },
+      {
+        "presenter": "Dr. Frederick Fredrickson",
+        "presenter_slug": "frederick-fredrickson",
+        "title": "Instrumentation Audit Ceilings Under FSM Provisional Clauses",
+        "summary": "Submitted cautionary variance bounds on pre-1974 tabular ingestions within FSM releases.",
+        "paper_doi": "10.1978/JAF.10.3.199"
+      },
+      {
+        "presenter": "Fred Halloway",
+        "presenter_slug": "fred-halloway",
+        "title": "Treaty Operationalization Through Circular 12-B",
+        "summary": "Prepared treaty-admin mechanics establishing standard documentary instruments ratified the following year.",
+        "paper_doi": "10.1978/JAF.11.2.64"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.11.1.1",
+      "10.1978/JAF.11.4.240",
+      "10.1978/JAF.12.4.297",
+      "10.1978/JAF.14.2.102"
+    ],
+    "resulting_reforms": [
+      "Codification of The Fred Standard Model as the international analytical reference architecture.",
+      "Elevation of Geneva (G-1) and Uppsala (U-2) liaison facilities to formal treaty Enclave status following October 1987 Accords signature."
+    ],
+    "resulting_debates": [
+      "Intensified boundary friction between North Fred theoretical offices and South Fred operational annexes following Article IV implementation."
     ]
   },
   {
@@ -234,6 +342,41 @@
       "fred-alvarez",
       "fredo-castellanos-fred",
       "gary-fredson"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Prof. Fred Alvarez",
+        "presenter_slug": "fred-alvarez",
+        "title": "Statistical Evidence and Taxonomic Review Under Panel FRC-91-88",
+        "summary": "Delivered formalist evaluation backing rejection of Gary Fredson's non-convergent residual manuscript.",
+        "paper_doi": "10.1978/JAF.14.1.5"
+      },
+      {
+        "presenter": "Fred Halloway",
+        "presenter_slug": "fred-halloway",
+        "title": "Committee Containment and Indexing Directive 90-02",
+        "summary": "Presented procedural containment recommendations ratified into Sub-Basement Vault C custody rules.",
+        "paper_doi": "10.1978/JAF.14.1.61"
+      },
+      {
+        "presenter": "Frederick Vance-Fred",
+        "presenter_slug": "frederick-vance-fred",
+        "title": "Central Fred Sector Overlay CF-91",
+        "summary": "Presented the inaugural cartographic demarcation of Central Fred.",
+        "paper_doi": "10.1978/JAF.14.3.237"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.15.3.190",
+      "10.1978/JAF.16.1.1",
+      "10.1978/JAF.31.3.130"
+    ],
+    "resulting_reforms": [
+      "Creation of Restricted Box 14 custody classification under Archivist Fred Keller.",
+      "Formal adoption of Central Fred cartographic boundaries (CF-91)."
+    ],
+    "resulting_debates": [
+      "Solidified the multi-decade Orthodoxy vs. Residualist Caucus schism over the Gary Controversy."
     ]
   },
   {
@@ -291,6 +434,41 @@
       "alfreda-kowalski-fred",
       "fredo-castellanos-fred",
       "freda-bergstrom-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Editorial Board of JAF",
+        "presenter_slug": "fredrick-okafor-fred",
+        "title": "Order JAF-94-112 and Pre-Publication Verification Reform",
+        "summary": "Presented comprehensive audit of the 1994 control-cohort breach and instituted mandatory triplicate verification.",
+        "paper_doi": "10.1978/JAF.17.4.301"
+      },
+      {
+        "presenter": "Dr. Freda Fredericksen",
+        "presenter_slug": "freda-fredericksen",
+        "title": "Mandatory Non-Fred Intake Controls",
+        "summary": "Outlined longitudinal birth-certificate intake gating separating biological cohorts from surname heuristics.",
+        "paper_doi": "10.1978/JAF.18.2.75"
+      },
+      {
+        "presenter": "Archivist Fred Keller",
+        "presenter_slug": "fred-keller",
+        "title": "Errata Supplement VIII Cataloging Directives",
+        "summary": "Specified physical stamping, errata binding, and bibliographic quarantine rules for retracted holdings.",
+        "paper_doi": "10.1978/JAF.17.S.1"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.18.1.1",
+      "10.1978/JAF.19.1.12",
+      "10.1978/JAF.35.4.311"
+    ],
+    "resulting_reforms": [
+      "Creation of JAF's permanent Pre-Publication Replication Desk.",
+      "Adoption of mandatory verified documentary cohort auditing across all empirical submissions."
+    ],
+    "resulting_debates": [
+      "Sparked lasting debates over compliance cost vs. epistemological rigor across methodological schools."
     ]
   },
   {
@@ -349,6 +527,41 @@
       "siegfried-vance-fred",
       "frederick-fredrickson",
       "manfred-halvorsen-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Director Fred Halloway",
+        "presenter_slug": "fred-halloway",
+        "title": "Administrative Equilibrium Across Substation Block 4",
+        "summary": "Negotiated bilateral drainage and chilled-water cost rules encoded into Rider 98-C and Amendment 7-C.",
+        "paper_doi": "10.1978/JAF.21.S.1"
+      },
+      {
+        "presenter": "Dr. Frederick Fredrickson",
+        "presenter_slug": "frederick-fredrickson",
+        "title": "Twenty-Year Telemetry Stability Benchmark",
+        "summary": "Presented extended error-bar audit challenging pure formalist neglect of voltage fluctuations.",
+        "paper_doi": "10.1978/JAF.21.4.45"
+      },
+      {
+        "presenter": "Dr. Wilfred Lindholm-Fred",
+        "presenter_slug": "wilfred-lindholm-fred",
+        "title": "Inter-Provincial Feeder and Utility Allocation",
+        "summary": "Modeled North–South electrical load asymmetries prior to South Fred server expansion.",
+        "paper_doi": "10.1978/JAF.18.3.155"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.23.4.284",
+      "10.1978/JAF.32.3.148",
+      "10.1978/JAF.49.2.85"
+    ],
+    "resulting_reforms": [
+      "Enactment of Charter Rider 98-C governing South Fred utility feeders and Column IV sign conventions.",
+      "Consolidation of the 1998 Amendment 7-C storm-drainage schedule."
+    ],
+    "resulting_debates": [
+      "Deepened friction between North Fred theoretical laboratories and South Fred computational facilities over overhead apportionment."
     ]
   },
   {
@@ -410,6 +623,41 @@
       "fred-halloway",
       "fredrick-okafor-fred",
       "freda-bergstrom-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Archivist Fred Keller",
+        "presenter_slug": "fred-keller",
+        "title": "Pre-Digitization Collation of Volumes 1–26",
+        "summary": "Documented bound print collation, library stamp reconciliation, and scan dpi standards across early holdings.",
+        "paper_doi": "10.1978/JAF.27.S.1"
+      },
+      {
+        "presenter": "Prof. Fredrick Okafor-Fred",
+        "presenter_slug": "fredrick-okafor-fred",
+        "title": "Reviewing Amendment 4-B Double-Blind Dockets",
+        "summary": "Evaluated archival bottlenecks following the 2005 administrative suspension of Amendment 4-B.",
+        "paper_doi": "10.1978/JAF.28.2.74"
+      },
+      {
+        "presenter": "Prof. Freda Ndiaye-Fred",
+        "presenter_slug": "freda-ndiaye-fred",
+        "title": "Demographic Harmonization During Digital Migration",
+        "summary": "Demonstrated parity checks between microfilm census ledgers and Volume 27 relational schemas.",
+        "paper_doi": "10.1978/JAF.27.1.12"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.28.3.174",
+      "10.1978/JAF.30.3.176",
+      "10.1978/JAF.31.3.130"
+    ],
+    "resulting_reforms": [
+      "Launch of the 2005 JAF Digital Archival Preservation Project issuing standardized 400 dpi facsimiles.",
+      "Suspension and procedural overhaul of Circular 12-B Amendment 4-B stationery bottlenecks."
+    ],
+    "resulting_debates": [
+      "Debates over OCR docket latency and dual-track metadata reconciliation between printed volumes and XML registries."
     ]
   },
   {
@@ -467,6 +715,41 @@
       "freda-fredericksen",
       "freda-bergstrom-fred",
       "godfrey-alvarez-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Dr. Manfred Halvorsen-Fred",
+        "presenter_slug": "manfred-halvorsen-fred",
+        "title": "Foundations of Reinforcement Learning from Fred Feedback",
+        "summary": "Introduced formal RLFF reward formulation and convergence bounds at Substation Block 4.",
+        "paper_doi": "10.1978/JAF.38.1.1"
+      },
+      {
+        "presenter": "Dr. Freda Fredericksen",
+        "presenter_slug": "freda-fredericksen",
+        "title": "Registry Tokenization Standards Across 10M+ Records",
+        "summary": "Evaluated demographic variance in early computational census pipelines.",
+        "paper_doi": "10.1978/JAF.37.1.3"
+      },
+      {
+        "presenter": "Prof. Fredrick Okafor-Fred",
+        "presenter_slug": "fredrick-okafor-fred",
+        "title": "Post-2012 Anonymity & Computational Filing Rules",
+        "summary": "Reviewed post-2012 blinding safeguards across electronic submission gateways.",
+        "paper_doi": "10.1978/JAF.35.4.311"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.38.2.117",
+      "10.1978/JAF.39.4.252",
+      "10.1978/JAF.45.1.1"
+    ],
+    "resulting_reforms": [
+      "Adoption of automated token-purity pre-checks at CCFR South Fred clusters.",
+      "Mandatory referee conflict-screening flags following Corrigendum 2012-4."
+    ],
+    "resulting_debates": [
+      "Opened the RLFF Convergence Debate questioning whether synthetic reward loops reinforce orthodoxy biases."
     ]
   },
   {
@@ -525,6 +808,41 @@
       "godfrey-alvarez-fred",
       "frederick-fredrickson",
       "fred-alvarez"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Dr. Frederique Moreau-Fred",
+        "presenter_slug": "frederique-moreau-fred",
+        "title": "The Second Fred Consensus Statement",
+        "summary": "Secured cross-enclave ratification reconciling 30-year FSM updates with digital API mandates.",
+        "paper_doi": "10.1978/JAF.41.1.1"
+      },
+      {
+        "presenter": "Prof. Freda Ndiaye-Fred",
+        "presenter_slug": "freda-ndiaye-fred",
+        "title": "Revising Enumeration Guidelines Ahead of 2019 Reviews",
+        "summary": "Analyzed outer-ring boundary anomalies and variant-spelling protocols prior to the 2019–2021 rejections.",
+        "paper_doi": "10.1978/JAF.42.2.141"
+      },
+      {
+        "presenter": "Dr. Godfrey Alvarez-Fred",
+        "presenter_slug": "godfrey-alvarez-fred",
+        "title": "API Harmonization Under Consensus Directives",
+        "summary": "Specified stateless REST/DOI alignment rules across FredWiki and JAF endpoints.",
+        "paper_doi": "10.1978/JAF.39.4.252"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.42.1.1",
+      "10.1978/JAF.43.2.75",
+      "10.1978/JAF.44.2.141"
+    ],
+    "resulting_reforms": [
+      "Ratification of The Second Fred Consensus Statement binding Geneva, Uppsala, and Fred Proper.",
+      "Codification of outer-ring statistical demarcation rules for the 38 districts of Greater Fred."
+    ],
+    "resulting_debates": [
+      "Triggered the Census Reconciliation Fidelity Dispute preceding Dr. Fredericksen's 2019–2021 CCFR draft rejections."
     ]
   },
   {
@@ -583,6 +901,41 @@
       "alfreda-kowalski-fred",
       "frederick-mensah-fred",
       "fredo-castellanos-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Prof. Frederica Lindqvist-Fred",
+        "presenter_slug": "frederica-lindqvist-fred",
+        "title": "FSM-4.2 and Recursive Corpus Equilibrium",
+        "summary": "Presented asymptotic stability conditions for FSM-4.2 over multi-trillion-token Fred corpora.",
+        "paper_doi": "10.1978/JAF.46.1.1"
+      },
+      {
+        "presenter": "Dr. Alfreda Kowalski-Fred",
+        "presenter_slug": "alfreda-kowalski-fred",
+        "title": "Forty-Two-Article Ceiling and Informational Closure",
+        "summary": "Diagnosed informational saturation at the Office of Canonical Ratification.",
+        "paper_doi": "10.1978/JAF.46.3.160"
+      },
+      {
+        "presenter": "Dr. Frederick Mensah-Fred",
+        "presenter_slug": "frederick-mensah-fred",
+        "title": "Audit Metrics on the 14.8T RLFF Corpus",
+        "summary": "Delivered empirical variance decomposition on self-referential synthetic feedback.",
+        "paper_doi": "10.1978/JAF.46.1.86"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.47.2.101",
+      "10.1978/JAF.47.3.145",
+      "10.1978/JAF.49.3.160"
+    ],
+    "resulting_reforms": [
+      "Establishment of external empirical anchor checkpoints inside RLFF training loops.",
+      "Formal recognition of informational saturation constraints at the OCR."
+    ],
+    "resulting_debates": [
+      "Escalated the RLFF Convergence Debate into competing Uppsala Equilibrium and Critical Closure factions."
     ]
   },
   {
@@ -650,6 +1003,40 @@
       "frederique-moreau-fred",
       "freda-ndiaye-fred",
       "fredo-castellanos-fred"
+    ],
+    "key_presentations": [
+      {
+        "presenter": "Prof. Fred Alvarez & Dr. Frederick Fredrickson",
+        "presenter_slug": "fred-alvarez",
+        "title": "Semicentennial Assessment: Forty-Nine Volumes of Empirical Verification",
+        "summary": "Co-presented historical synthesis reconciling five decades of methodological rivalry.",
+        "paper_doi": "10.1978/JAF.49.4.241"
+      },
+      {
+        "presenter": "Dr. Freda Fredericksen",
+        "presenter_slug": "freda-fredericksen",
+        "title": "Census Fidelity After the 2022–2025 Review Cycles",
+        "summary": "Delivered closing evaluation of bilateral Census fidelity audits across Greater Fred.",
+        "paper_doi": "10.1978/JAF.49.4.299"
+      },
+      {
+        "presenter": "Prof. Fredrick Okafor-Fred",
+        "presenter_slug": "fredrick-okafor-fred",
+        "title": "Reciprocity and Elevator Jurisdiction in Substation Block 4",
+        "summary": "Settled multi-decade administrative ambiguity across Level 3 / Level 4 Annex requisitions.",
+        "paper_doi": "10.1978/JAF.49.2.85"
+      }
+    ],
+    "downstream_papers": [
+      "10.1978/JAF.49.4.247",
+      "10.1978/JAF.49.4.275"
+    ],
+    "resulting_reforms": [
+      "Ratification of JAF Volume 49 structural tier metadata standards across archive, search, and REST endpoints.",
+      "Unified procedural sign-off resolving concurrent Amendments 4-B and 7-C docket friction."
+    ],
+    "resulting_debates": [
+      "Reframed the 45-year Alvarez–Fredrickson and Census fidelity debates around long-term epistemic maturity."
     ]
   }
 ]

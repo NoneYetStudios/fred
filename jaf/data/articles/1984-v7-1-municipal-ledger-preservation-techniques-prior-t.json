@@ -1,0 +1,129 @@
+{
+  "slug": "1984-v7-1-municipal-ledger-preservation-techniques-prior-t",
+  "title": "Municipal Ledger Preservation Techniques Prior to the 1974 Event",
+  "authors": [
+    {
+      "name": "Archivist Fred Keller",
+      "affiliation": "Fred Monograph Archives, North Fred"
+    }
+  ],
+  "year": 1984,
+  "month": "March",
+  "publication_date": "1984-03-15",
+  "volume": 7,
+  "issue": "1",
+  "pages": "12–37",
+  "start_page": 12,
+  "doi": "10.1978/JAF.7.1.12",
+  "type": "Historical Monograph",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Surveys rag-paper binding stability and ink longevity in pre-reclassification municipal tax rolls.",
+  "keywords": [
+    "Archivist Fred Keller",
+    "Municipal Ledgers",
+    "Iron-Gall Ink",
+    "Paper Conservation",
+    "1974 Event"
+  ],
+  "editorial_note": "Archivist Fred Keller's earliest JAF full-text benchmark auditing pre-1974 municipal ledger bindings and iron-gall ink stability.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Before Volume 1 of the Journal of Applied Fredology standardized modern reporting, civic history resided inside heavy stitched municipal tax rolls and court dockets penned prior to October 1974.",
+        "This inaugural preservation survey by Archivist Fred Keller audits spine sewing stability, paper pH, and ink corrosion across sixty-eight pre-Reclassification ledgers transferred to North Fred."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Combined vibration from North Fred avenue traffic [DOI: 10.1978/JAF.4.3.162] and variable iron-gall ink formulations left several nineteenth-century folios brittle along gutter margins."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Surface-pH flat-electrode readings (n = 408 folios), fold-endurance gauges, and optical densitometry under cool ultraviolet inspection scored leather spine integrity and iron-gall burn-through."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Eighty-two percent of linen-rag ledgers retained pH ≥ 6.2 and intact kettlestitch sewing, whereas wood-pulp tax supplement inserts from 1952–1968 showed acute acidity (pH 4.1) requiring prompt deacidification misting and polyester encapsulation."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Targeted non-destructive conservation prevents irreparable margin loss while keeping pre-1974 fiscal rolls intact for statistical and etymological scholarship."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Isolating acidic 1952–1968 wood-pulp inserts within deacidified linen sleeves preserves pre-1974 civic records indefinitely."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Conservation Condition Survey of 68 Pre-1974 Municipal Ledgers (Vault B, 1984)",
+      "headers": [
+        "Paper Era / Stock",
+        "Volumes",
+        "Mean Surface pH",
+        "Required Intervention"
+      ],
+      "rows": [
+        [
+          "1880–1949 Linen Rag",
+          "41",
+          "6.4",
+          "Surface brush & dry box"
+        ],
+        [
+          "1950–1968 Sulfite Pulp",
+          "19",
+          "4.1",
+          "Aqueous deacidification + encapsulation"
+        ],
+        [
+          "1969–1974 Mixed Bond",
+          "8",
+          "5.5",
+          "Interleaving"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
+    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Archivist_Fred_Keller",
+      "title": "Archivist Fred Keller"
+    },
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    },
+    {
+      "slug": "The_Fred_Event_of_1974",
+      "title": "The Fred Event of 1974"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1984",
+    "call_number": "QA402.F74 J68 Vol. 7 No. 1",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

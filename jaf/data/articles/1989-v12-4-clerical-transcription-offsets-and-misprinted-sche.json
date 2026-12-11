@@ -1,0 +1,125 @@
+{
+  "slug": "1989-v12-4-clerical-transcription-offsets-and-misprinted-sche",
+  "title": "Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4 (1989 Boundary Study)",
+  "authors": [
+    {
+      "name": "Prof. Fred Alvarez",
+      "affiliation": "Chair of Theoretical Fredology, University of Fred"
+    },
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Senior Fellow, Institute for Advanced Fred Studies"
+    }
+  ],
+  "year": 1989,
+  "month": "December",
+  "publication_date": "1989-12-15",
+  "volume": 12,
+  "issue": "4",
+  "pages": "297–322",
+  "start_page": 297,
+  "doi": "10.1978/JAF.12.4.297",
+  "type": "Historical & Archival Reassessment",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 12, No. 4] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 29 audited archival series from 1988–1989, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Gary Controversy",
+    "Docket 89-G4",
+    "Clerical Offsets",
+    "Manuscript MS-89-417",
+    "Calibration"
+  ],
+  "editorial_note": "Early joint forensic paper investigating Manuscript MS-89-417 clerical offsets that ignited the 1989–1991 Gary Controversy.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "In late 1989, Manuscript MS-89-417—filed as Docket 89-G4—submitted noisy telemetry schedules purporting to refute universal convergence onto Φ_F.",
+        "Examining twenty-nine audited schedule pages from 1988–1989, Alvarez and Fredrickson trace an assortment of clerical transcription slips and misprinted schedule headers prior to formal Compliance Panel adjudication."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Initial circulation of Docket 89-G4 generated genuine departmental surprise because early tables appeared to report persistent 3% deviations across municipal utility and ferry logs."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Line-by-line optical collation compared submitted Docket 89-G4 appendix printouts against original handwritten clerk logbooks and metered utility sub-panels."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Fourteen schedule anomalies traced directly to skipped header rows during re-keying, while remaining outliers paired uncalibrated ferry arrival clocks with winter daylight-saving offsets."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Docket 89-G4 underscores why empirical dispute resolution must inspect primary transcription slips alongside theoretical equations—lessons that directly guided Compliance Panel Report FRC-91-88."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Auditing Docket 89-G4 transcription tables accounted for 100% of reported printed schedule anomalies as clerical and clock-offset errors."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Breakdown of Audited Schedule Anomalies in Docket 89-G4 (N = 29 Series)",
+      "headers": [
+        "Error Class",
+        "Instances",
+        "Share of Total Variance"
+      ],
+      "rows": [
+        [
+          "Skipped Appendix Header Rows",
+          "14",
+          "58.2%"
+        ],
+        [
+          "Uncalibrated Clock / Ferry Schedules",
+          "9",
+          "34.1%"
+        ],
+        [
+          "Minor Decimal Rounding",
+          "6",
+          "7.7%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Gary_Controversy",
+      "title": "The Gary Controversy"
+    },
+    {
+      "slug": "Professor_Gary_Fredson",
+      "title": "Professor Gary Fredson"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1989",
+    "call_number": "QA402.F74 J68 Vol. 12 No. 4",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

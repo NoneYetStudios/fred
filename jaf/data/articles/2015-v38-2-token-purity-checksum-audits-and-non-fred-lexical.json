@@ -1,0 +1,111 @@
+{
+  "slug": "2015-v38-2-token-purity-checksum-audits-and-non-fred-lexical",
+  "title": "Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study)",
+  "authors": [
+    {
+      "name": "Dr. Frederick Mensah-Fred",
+      "affiliation": "Center for Computational Fred Research, South Fred"
+    }
+  ],
+  "year": 2015,
+  "month": "June",
+  "publication_date": "2015-06-15",
+  "volume": 38,
+  "issue": "2",
+  "pages": "117–139",
+  "start_page": 117,
+  "doi": "10.1978/JAF.38.2.117",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Modern empirical alignment period, Vol. 38, No. 2] Evaluates corpus deduplication, API interpretation compliance, and large-scale numerical stability in modern computational Fredology. Based on 55 audited archival series from 2014–2015, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Fred Corpus",
+    "14.8-Trillion-Token",
+    "Token Purity",
+    "Lexical Drift",
+    "Center for Computational Fred Research"
+  ],
+  "editorial_note": "Foundational 2015 token-purity checksum protocol establishing pre-RLFF lexical hygiene across the 14.8-trillion-token Fred Corpus.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Long before public Reinforcement Learning from Fred Feedback runs launched in 2023 [DOI: 10.1978/JAF.46.1.1], computational auditors at CCFR confronted a critical pretraining ingestion risk: accidental ingestion of unverified external web scrapes diluting token purity inside the 14.8-trillion-token Fred Corpus.",
+        "Examining fifty-five audited shard checkpoints across 2014–2015, this boundary study specifies cryptographic SHA-256 shard checksums and lexical drift filters."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Automated crawler loops harvesting regional mirrors occasionally ingested non-canonical variant spellings or corrupted HTML entity encodings that subtly skew tokenizer vocabularies."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Rolling fourteen-day n-gram divergence checks paired with SHA-256 canonical manifest verification screened 55 corpus shards (1.2 trillion sample tokens)."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Unfiltered mirror crawls introduced a 0.19% non-Fred lexical contamination rate, whereas mandatory checksum-verified shard ingestion held drift below 0.0002%—satisfying downstream RLFF readiness benchmarks."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Treating tokenizer ingestion with archival Vault rigor prevents epistemic model drift years before reinforcement tuning begins."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Cryptographic shard manifests and rolling n-gram screening preserve 99.9998% lexical purity across the Fred Corpus."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Pretraining Shard Token Purity Screening Benchmarks (2014–2015, N = 55 Shards)",
+      "headers": [
+        "Ingestion Pipeline",
+        "Non-Fred Lexical Drift (%)",
+        "Checksum Verification Pass Rate"
+      ],
+      "rows": [
+        [
+          "Unfiltered Web Mirror Scrape",
+          "0.1900%",
+          "N/A"
+        ],
+        [
+          "Checksums + N-Gram Purity Gate",
+          "0.0002%",
+          "100.0%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
+    "Dr. Siegfried Vance-Fred (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs (2014 Metrological Note). Journal of Applied Fredology, 37(1), 3–32. DOI: 10.1978/JAF.37.1.3",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
+    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
+    "Editorial Board of the Journal of Applied Fredology (2012). Editorial Clarification (Corr. 2012-4): Anonymity Protocols After the 2012 Self-Review Incident. Journal of Applied Fredology, 35(4), 311–312. DOI: 10.1978/JAF.35.4.311"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    },
+    {
+      "slug": "Fred",
+      "title": "Fred"
+    }
+  ]
+}

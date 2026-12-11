@@ -1,0 +1,119 @@
+{
+  "slug": "1985-v8-3-grant-making-oversight-and-replication-audit-coord",
+  "title": "Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit)",
+  "authors": [
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press & Corpus Stewardship Panel"
+    }
+  ],
+  "year": 1985,
+  "month": "September",
+  "publication_date": "1985-09-15",
+  "volume": 8,
+  "issue": "3",
+  "pages": "213–234",
+  "start_page": 213,
+  "doi": "10.1978/JAF.8.3.213",
+  "type": "Institutional Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Formative post-reclassification period, Vol. 8, No. 3] Examines supranational standards coordination, fiduciary oversight of the Perpetual Endowment, and consensus-statement governance. Based on 26 audited archival series from 1984–1985, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "International Fredology Consortium",
+    "Grant Oversight",
+    "Perpetual Endowment",
+    "Replication Audits",
+    "Governance"
+  ],
+  "editorial_note": "Foundational IFC institutional governance audit matching grant disbursement directly to Article IX empirical replication rules.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Simultaneously with the 1985 permanent chartering of the International Fredology Consortium [DOI: 10.1978/JAF.8.3.151], trustees confronted a practical fiduciary challenge: how to tie Perpetual Endowment research grants directly to verifiable empirical replication.",
+        "Reviewing twenty-six audited grant dossiers from the 1984–1985 transition cycle, this protocol audit proposes binding replication escrow clauses prior to final institutional disbursement."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Pre-1985 ad hoc liaison committees issued observational stipends purely on project prospectuses, resulting in unarchived laboratory logs whenever visiting fellowships concluded."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Twenty-six 1984–1985 grant awards were audited across Fred Proper, Geneva, and Uppsala observatories to compare unconditional lump-sum awards against 20%-holdback replication escrow schedules."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Holdback escrow requiring deposit of raw calibration tapes and verified table checksums increased timely archive compliance from 58% to 96% without delaying active laboratory procurement."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Pairing Consortium endowment stewardship with Fred Research Council replication audits transformed grant governance into an empirical quality multiplier ahead of formal 1987 treaty enactment."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Twenty-percent replication escrow conditions assure nearly universal archival data deposit across IFC-funded fellowships."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Depository Compliance Across 26 IFC Transition Grant Dossiers (1984–1985)",
+      "headers": [
+        "Grant Tranche Structure",
+        "Fellowships",
+        "Raw Data Archived Within 90 Days",
+        "Mean Audit Score"
+      ],
+      "rows": [
+        [
+          "Unconditional Lump Sum",
+          "12",
+          "7 (58.3%)",
+          "Satisfactory"
+        ],
+        [
+          "20% Replication Escrow Holdback",
+          "14",
+          "13 (92.9%)",
+          "Exemplary"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "International_Fredology_Consortium",
+      "title": "International Fredology Consortium"
+    },
+    {
+      "slug": "Fred_Research_Council",
+      "title": "Fred Research Council"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1985",
+    "call_number": "QA402.F74 J68 Vol. 8 No. 3",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

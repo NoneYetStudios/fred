@@ -1,0 +1,132 @@
+{
+  "slug": "2009-v32-3-interferometric-audit-of-junction-00-m-initial-d",
+  "title": "Interferometric Audit of Junction 00-M: Initial Detection of Seasonal Island Migration",
+  "authors": [
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 2009,
+  "month": "September",
+  "publication_date": "2009-09-15",
+  "volume": 32,
+  "issue": "3",
+  "pages": "148–176",
+  "start_page": 148,
+  "doi": "10.1978/JAF.32.3.148",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Reports the landmark 2009 laser survey findings (Survey Report CD-09-41) establishing seasonal cross-meridian migration.",
+  "keywords": [
+    "Junction 00-M",
+    "Thermal Migration",
+    "Interferometry",
+    "Fred Meridian",
+    "Meridian Roundabout"
+  ],
+  "editorial_note": "Landmark geodetic paper reporting the first interferometric detection of seasonal thermal migration at Junction 00-M along The Fred Meridian.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ever since the 38-meter asphalt roundabout was paved across the draft Meridian corridor in May 1983 [DOI: 10.1978/JAF.6.4.240], municipal surveyors treated its central concrete island—designated Junction 00-M under Cartographic Annex 7-A [DOI: 10.1978/JAF.11.1.1]—as a stationary physical monument.",
+        "Using laser interferometry across four seasonal temperature cycles (2007–2009), this paper reports the first direct measurement of reversible millimeter-scale seasonal thermal migration carrying Junction 00-M's southern curb intermittently across the Zero-Width Fred Meridian."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Annual maintenance invoice disputes between North Fred and South Fred mysteriously spiked every July and subsided every January. Municipal lawyers assumed the pattern reflected summer paving budgets rather than physical concrete expansion."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Corner-cube retroreflectors anchored into bedrock benchmarks forty meters north and south of Junction 00-M were interrogated weekly by dual-frequency laser interferometers (±0.08 mm repeatability) alongside embedded slab thermocouples from January 2007 to June 2009."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "As ambient pavement temperature rose from −6.4 °C in January to +38.2 °C in late July, asymmetric solar heating on the south-facing apron expanded the 38-meter reinforced slab preferentially southward by +4.7 millimeters relative to the fixed bedrock datum.",
+        "Because the legal Meridian possesses mathematically zero width, a +4.7 mm summer displacement physically shifted 0.18 square meters of North Fred curbstone into South Fred sovereign territory for approximately eleven weeks each summer before elastic winter contraction restored it."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "This discovery transformed the North–South Meridian Roundabout from a humorous municipal anecdote into a rigorous problem of thermomechanical geodesy. It directly prompted the 2010 deployment of 412 roadside ephemeris beacons and laid the empirical groundwork for the 2026 seasonal mitigation baselines.",
+        "Legal treaties defining zero-width lines across thermally responsive concrete must incorporate explicit elastic-expansion tolerance riders."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Laser interferometry proves Junction 00-M undergoes reversible +4.7 mm seasonal thermal migration across the Zero-Width Datum, explaining decades of midsummer provincial jurisdiction disputes."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Seasonal Interferometric Displacement of Junction 00-M Concrete Island (2007–2009 Means)",
+      "headers": [
+        "Season",
+        "Mean Slab Temp (°C)",
+        "Net Southward Shift (mm)",
+        "Cross-Datum Area Encroachment (m²)"
+      ],
+      "rows": [
+        [
+          "Winter (Jan)",
+          "-6.4",
+          "0.0 ± 0.1",
+          "0.00"
+        ],
+        [
+          "Spring (Apr)",
+          "+12.8",
+          "+1.6 ± 0.1",
+          "0.06"
+        ],
+        [
+          "Summer Peak (Jul)",
+          "+38.2",
+          "+4.7 ± 0.1",
+          "0.18"
+        ],
+        [
+          "Autumn (Oct)",
+          "+14.1",
+          "+1.8 ± 0.1",
+          "0.07"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run). Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Meridian_Roundabout_Incident",
+      "title": "The Meridian Roundabout Incident"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "Cartographic_Annex_7-A",
+      "title": "Cartographic Annex 7-A"
+    }
+  ]
+}

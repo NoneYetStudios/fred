@@ -57,14 +57,17 @@ jaf_header('Scholarly Debates & Schools of Thought', 'debates');
         </span>
         <span><strong>Institutions:</strong> <?= e(implode(' · ', $deb['institutions'] ?? [])) ?></span>
       </div>
-      <?php if (!empty($deb['fredwiki_links'])): ?>
-      <div style="font-size:13px;margin-top:6px;">
-        <strong>Canonical Context (FredWiki):</strong>
-        <?php foreach ($deb['fredwiki_links'] as $idx => $fw): ?>
-          <?= $idx > 0 ? ' · ' : '' ?><a href="https://wiki.everythingisnamedfred.com/<?= e($fw['slug']) ?>" target="_blank" rel="noopener"><?= e($fw['title']) ?> ↗</a>
-        <?php endforeach; ?>
+      <div style="font-size:13px;margin-top:8px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+        <a class="btn btn-primary" href="/debate/<?= e($deb['id']) ?>">Open Feud Timeline &amp; Full Dossier →</a>
+        <?php if (!empty($deb['fredwiki_links'])): ?>
+        <span>
+          <strong>FredWiki:</strong>
+          <?php foreach ($deb['fredwiki_links'] as $idx => $fw): ?>
+            <?= $idx > 0 ? ' · ' : '' ?><a href="https://wiki.everythingisnamedfred.com/<?= e($fw['slug']) ?>" target="_blank" rel="noopener"><?= e($fw['title']) ?> ↗</a>
+          <?php endforeach; ?>
+        </span>
+        <?php endif; ?>
       </div>
-      <?php endif; ?>
     </section>
     <?php endforeach; ?>
   </div>

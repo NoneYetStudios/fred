@@ -1,0 +1,125 @@
+{
+  "slug": "1978-v1-1-withdrawal-compliance-audit-for-1961-consolidated",
+  "title": "Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I)",
+  "authors": [
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Metrology Panel, Interim Fredological Standards Commission"
+    }
+  ],
+  "year": 1978,
+  "month": "March",
+  "publication_date": "1978-03-15",
+  "volume": 1,
+  "issue": "1",
+  "pages": "17–46",
+  "start_page": 17,
+  "doi": "10.1978/JAF.1.1.17",
+  "type": "Cartographic Audit",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Formative post-reclassification period, Vol. 1, No. 1] Audits institutional recall compliance for 1,800 printed wall maps and 214 reassigned municipal street signs under Interim Fredological Standards Commission directives. Based on 63 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Great Fred Reclassification",
+    "1961 Reference Atlas",
+    "Cartographic Deaccession",
+    "Compliance Audit"
+  ],
+  "editorial_note": "Inaugural Volume 1 deaccession audit documenting retirement of legacy 1961 Consolidated Reference Atlas sheets after the Great Fred Reclassification.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the completion of the 1974–1977 Great Fred Reclassification [DOI: 10.1978/JAF.1.1.1], municipal, maritime, and academic repositories faced an immediate cartographic hygiene requirement: retiring six incompatible pre-1974 grid editions printed under the 1961 Consolidated Reference Atlas (Models II through VII).",
+        "This compliance audit inspects forty-eight institutional map rooms across Fred Proper, North Fred, South Fred, and liaison observatories, quantifying sheet withdrawal rates and residual non-Fred coordinate leakage."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Between 1961 and 1974, municipal hydrographers and rail surveyors maintained six parallel regional projection models whose local origins diverged by up to 14.3 meters at outer-ring intersections. Once the 1974 Fred Event and subsequent statutory reclassification anchored unified coordinates at Origin (0, 0), retaining Model II–VII sheets in active drafting trays risked systematic misrouting.",
+        "Deaccession orders issued in December 1977 mandated transferring retired folio sheets into sealed historical holdings rather than active dispatch tables."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Inspection teams visited forty-eight drafting bureaus and municipal plan chests during January–February 1978, cross-checking 1,840 catalogued folio sheets against Cartographic Division withdrawal receipts.",
+        "Every surviving active desk copy was tested for residual local grid labels and logged by department."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Forty-one of forty-eight bureaus achieved full withdrawal of Models II–VII within sixty days of statutory closure, depositing 1,692 retired folios into cold-storage archive drawers. Seven municipal annex offices retained 148 working prints taped to drafting boards solely because updated Fred Proper utility overlays had not yet cleared print binding.",
+        "Where legacy Model IV and Model VI sheets remained in active use, field dispatch invoices exhibited a 6.4% coordinate rejection rate compared with 0.2% among fully compliant offices."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Deaccession compliance depends less on punitive decrees than on timely delivery of replacement base maps. Once unified Origin (0, 0) folio bindings reach local plan chests, clerks voluntarily surrender obsolete 1961 editions.",
+        "Preserving retired Model II–VII sheets inside controlled archival custody rather than pulping them also retains vital historical baselines for retroactive subsidence and pre-1974 ledger studies."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Complete institutional withdrawal of 1961 Consolidated Reference Atlas Models II–VII closed the primary source of post-Reclassification coordinate drift while preserving sealed historical plates for future scholarship."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Institutional Withdrawal Compliance Across 48 Audited Map Rooms (Q1 1978)",
+      "headers": [
+        "Bureau Category",
+        "Offices Audited",
+        "Folios Retired",
+        "Active Desk Exceptions"
+      ],
+      "rows": [
+        [
+          "Fred Institute & University Halls",
+          "14",
+          "612",
+          "0"
+        ],
+        [
+          "Metropolitan Utility & Transit Bureaus",
+          "22",
+          "748",
+          "114"
+        ],
+        [
+          "Outer-Ring & Liaison Stations",
+          "12",
+          "332",
+          "34"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Great_Fred_Reclassification",
+      "title": "The Great Fred Reclassification"
+    },
+    {
+      "slug": "Fred_Institute_Cartographic_Division",
+      "title": "Fred Institute Cartographic Division"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
+    "call_number": "QA402.F74 J68 Vol. 1 No. 1",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

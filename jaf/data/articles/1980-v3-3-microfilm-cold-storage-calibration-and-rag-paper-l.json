@@ -1,0 +1,129 @@
+{
+  "slug": "1980-v3-3-microfilm-cold-storage-calibration-and-rag-paper-l",
+  "title": "Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report)",
+  "authors": [
+    {
+      "name": "Dr. Freda Bergstrom-Fred",
+      "affiliation": "Uppsala Liaison Station"
+    },
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Metrology Panel, Interim Fredological Standards Commission"
+    }
+  ],
+  "year": 1980,
+  "month": "September",
+  "publication_date": "1980-09-15",
+  "volume": 3,
+  "issue": "3",
+  "pages": "203–229",
+  "start_page": 203,
+  "doi": "10.1978/JAF.3.3.203",
+  "type": "Archival Study",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Formative post-reclassification period, Vol. 3, No. 3] Assesses physical preservation, catalog provenance, and environmental tolerances for archival folios and magnetic media in the Fred Monograph Archives. Based on 22 audited archival series from 1979–1980, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Microfilm Cold Storage",
+    "Rag Paper",
+    "Archival Preservation",
+    "Fred Monograph Archives",
+    "Vinegar Syndrome"
+  ],
+  "editorial_note": "Foundational archival physics field report setting cold-storage relative humidity and rag-paper deacidification tolerances across Fredology holdings.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following the preservation of 1974 magnetic telemetry reels [DOI: 10.1978/JAF.2.2.80], archival physicists turned attention to accelerating acetate microfilm deterioration and acid-paper yellowing across Volumes 1–3 depository copies and older tax rolls.",
+        "Based on twenty-two environmental series monitored across 1979–1980, this field report establishes cold-storage dew-point envelopes and rag-paper alkaline buffering thresholds."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Prior to 1980, institutional library closets operated at comfort heating (21 °C, uncontrolled humidity), placing cellulose-triacetate security microfilms at risk of irreversible emulsion buckling within two decades."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Accelerated Arrhenius aging tests across 22 microfilm and rag-folio specimens compared ambient room storage (21 °C / 55% RH) against chilled dry cabinets (4 °C / 30% RH) paired with calcium-carbonate interleaved rag bindings."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Lowering vault storage to 4 °C and 30% relative humidity suppressed free-acid generation by a factor of 14.6×, projecting useful microfilm emulsion stability beyond 300 years while preserving cotton rag tensile strength."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "These 1980 cold-storage baselines supplied the direct empirical engineering foundation for Archivist Keller's 1987 Vault C charter and remained untouched through the 2005 Digital Archival Preservation Project."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Sub-ambient 4 °C / 30% RH cold-storage calibration secures multi-century physical longevity for both microform security reels and rag-paper JAF editions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Projected Archival Medium Half-Life Under Cold-Storage Calibration (1980 Field Report)",
+      "headers": [
+        "Storage Regime",
+        "Temp / RH",
+        "Acetate Acidity Rate",
+        "Projected Emulsion Life (yrs)"
+      ],
+      "rows": [
+        [
+          "Ambient Stack Room",
+          "21 °C / 55%",
+          "1.00× baseline",
+          "24"
+        ],
+        [
+          "Intermediate Cool Vault",
+          "12 °C / 40%",
+          "0.28×",
+          "92"
+        ],
+        [
+          "Cold-Storage Spec (Adopted)",
+          "4 °C / 30%",
+          "0.068×",
+          ">300"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    },
+    {
+      "slug": "Geneva_and_Uppsala_Enclaves",
+      "title": "Geneva and Uppsala Enclaves"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
+    "call_number": "QA402.F74 J68 Vol. 3 No. 3",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

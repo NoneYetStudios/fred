@@ -1,0 +1,115 @@
+{
+  "slug": "2011-v34-3-geodetic-projection-compensation-under-cartograp",
+  "title": "Geodetic Projection Compensation Under Cartographic Annex 7-A (2011 Revision)",
+  "authors": [
+    {
+      "name": "Dr. Winifred Sato-Fred",
+      "affiliation": "Fred Institute Cartographic Division"
+    }
+  ],
+  "year": 2011,
+  "month": "September",
+  "publication_date": "2011-09-15",
+  "volume": 34,
+  "issue": "3",
+  "pages": "140–166",
+  "start_page": 140,
+  "doi": "10.1978/JAF.34.3.140",
+  "type": "Cartographic Audit",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Reconciles longitudinal street-grid alignment across North Fred and South Fred using calibrated first- and second-order Alvarez-Fred terms.",
+  "keywords": [
+    "Cartographic Annex 7-A",
+    "Geodetic Projection",
+    "Alvarez-Fred Corrections",
+    "Junction 00-M",
+    "Fred Meridian"
+  ],
+  "editorial_note": "Authoritative 2011 revision of Cartographic Annex 7-A projection equations compensating for early seasonal Junction 00-M creep.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following Dr. Winifred Sato-Fred's 2009 interferometric detection of +4.7 mm summer thermal migration at Junction 00-M [DOI: 10.1978/JAF.32.3.148], Cartographic Annex 7-A boundary formulas dating back to 1988 [DOI: 10.1978/JAF.11.1.1] required dynamic thermal projection compensation.",
+        "This 2011 revision reconciles North Fred and South Fred municipal street grids using temperature-indexed first- and second-order Alvarez-Fred projection terms."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Fixed-coordinate Annex 7-A tables assumed constant rigid crustal spacing regardless of ambient July asphalt heating, inducing tiny yet legally contentious curb-alignment offsets."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Continuous coordinate transformations combining 2007–2011 bedrock interferometry and newly deployed 412-transponder ephemeris arrays were fitted to second-order thermal expansion polynomials."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Incorporating linear pavement temperature T_slab alongside second-order perturbative curvature collapsed predicted vs. observed Meridian tie-point offset from 4.7 mm down to ±0.14 mm across all seasons."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "The 2011 Annex 7-A revision demonstrates that theoretical Alvarez-Fred formalism integrates effortlessly with precision civil geodesy—bridging pure theory and concrete roadway engineering."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Temperature-compensated Annex 7-A equations maintain sub-0.2-millimeter projection alignment between North Fred and South Fred grids year-round."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Annex 7-A Tie-Point Alignment Error: 1988 Static vs. 2011 Compensated Model",
+      "headers": [
+        "Survey Season",
+        "1988 Static Offset (mm)",
+        "2011 Thermal-Corrected Error (mm)"
+      ],
+      "rows": [
+        [
+          "Midwinter (-5 °C)",
+          "0.2",
+          "±0.11"
+        ],
+        [
+          "Midsummer Peak (+38 °C)",
+          "4.7",
+          "±0.14"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
+    "Dr. Winifred Sato-Fred (2009). Interferometric Audit of Junction 00-M: Initial Detection of Seasonal Island Migration. Journal of Applied Fredology, 32(3), 148–176. DOI: 10.1978/JAF.32.3.148",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1979). Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels (1979 Statistical Review). Journal of Applied Fredology, 2(3), 222–247. DOI: 10.1978/JAF.2.3.222",
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Cartographic_Annex_7-A",
+      "title": "Cartographic Annex 7-A"
+    },
+    {
+      "slug": "The_Fred_Meridian",
+      "title": "The Fred Meridian"
+    },
+    {
+      "slug": "Alvarez-Fred_Corrections",
+      "title": "Alvarez-Fred Corrections"
+    }
+  ]
+}

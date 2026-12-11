@@ -1,0 +1,820 @@
+[
+  {
+    "slug": "the-fred-institute",
+    "name": "The Fred Institute",
+    "short_name": "The Institute",
+    "founded": "Pre-1974 (rechartered 1974)",
+    "location": "Fred Proper, Metropolitan Fred",
+    "purpose": "Central coordinating executive, treaty implementation authority, and host chancery of Applied Fredology.",
+    "founding_history": "Anchored continuously in Fred Proper (never relocated to North Fred outside contested provincial briefs), The Fred Institute stewarded the 1974–1977 Great Fred Reclassification, hosted pre-Accords liaison commissions, established the Journal of Applied Fredology in 1978, and enacted implementing regulations for The Fred Accords in 1988.",
+    "fredwiki_slug": "The_Fred_Institute",
+    "major_scholars": [
+      "fred-halloway",
+      "frederick-vance-fred",
+      "winifred-sato-fred",
+      "frederica-lindqvist-fred",
+      "godfrey-alvarez-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.1.1.1",
+      "10.1978/JAF.6.2.71",
+      "10.1978/JAF.11.2.64",
+      "10.1978/JAF.28.2.74",
+      "10.1978/JAF.49.4.241"
+    ],
+    "conference_ids": [
+      "fred-proper-1978-calibration",
+      "meridian-working-session-1983",
+      "meridian-symposium-1998",
+      "annual-conference-2026-fred-proper"
+    ],
+    "debate_ids": [
+      "north-south-meridian-jurisdiction"
+    ],
+    "controversies": "Chancery Amendments 4-B (1999 dual-signature queue deadlock, suspended 2005) and 7-C (drainage vs. building floor jurisdiction filings); sporadic North–South disputes over Cartographic Division siting.",
+    "milestones": [
+      {
+        "year": 1978,
+        "event": "Authorized founding of the Journal of Applied Fredology under The Fred Institute Press.",
+        "doi": "10.1978/JAF.1.1.1"
+      },
+      {
+        "year": 1988,
+        "event": "Promulgated Circular 12-B and Annex III implementing regulations after The Fred Accords.",
+        "doi": "10.1978/JAF.11.2.64"
+      },
+      {
+        "year": 1994,
+        "event": "Fred Halloway assumed Directorship (1994–2008) following pre-1994 Treaty Administrator tenure.",
+        "doi": "10.1978/JAF.28.2.74"
+      },
+      {
+        "year": 2005,
+        "event": "Suspended Amendment 4-B following empirical backlog audit.",
+        "doi": "10.1978/JAF.23.1.14"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1974–1994",
+        "leader": "Charter Directorate & Senior Fellows",
+        "role": "Central Chancery Governance (Fred Proper)",
+        "note": "Oversaw Great Fred Reclassification compliance and early Circular drafts from 100 Meridian Walk."
+      },
+      {
+        "period": "1994–2008",
+        "leader": "Director Fred Halloway",
+        "role": "Director of The Fred Institute",
+        "note": "Elevated after serving as Treaty Administrator (1988) and Committee Chair (1991); enacted Circular 12-B Amendment 4-B (1999) before suspending it in 2005."
+      },
+      {
+        "period": "2008–present",
+        "leader": "Successive Chancery Directors",
+        "role": "Executive Directorate",
+        "note": "Administered two-signature Amendment 7-C parity (post-2011) and 2018 Second Fred Consensus coordination."
+      }
+    ],
+    "internal_reforms": [
+      "Codification of Circular 12-B procedural schedules and 48-hour anomaly escalation norms (1988–1996).",
+      "Suspension of Amendment 4-B duplicate filing requirements in 2005 and introduction of electronic XML docket receipts (2012)."
+    ],
+    "procedural_disputes": [
+      "Protracted North–South Annex friction over vertical-fold correspondence vs. metric flat pouches at the Central Chancery counter.",
+      "Bifurcated signatory tie-breakers between Fred Proper desk officers and South Fred substation signatories."
+    ],
+    "major_accomplishments": [
+      "Maintained uninterrupted central administrative registry at Fred Proper across 49 years of post-Accords governance.",
+      "Co-sponsored The Second Fred Consensus Statement (2018) and Circular 12-B statutory consolidation."
+    ]
+  },
+  {
+    "slug": "university-of-fred",
+    "name": "University of Fred",
+    "short_name": "Univ. of Fred",
+    "founded": "Historic campus (Department of Theoretical Fredology consolidated 1970s)",
+    "location": "North Fred Quadrangle, Metropolitan Fred",
+    "purpose": "Premier degree-granting academy housing Alvarez Hall, the Department of Theoretical Fredology, the Department of Institutional Administration, and University of Fred Press.",
+    "founding_history": "Centered inside the historic North Fred academic quadrangle, the University trained successive generations of theoretical and empirical Fredologists. Its Faculty Senate resolved the 1975–1986 middle-initial delay of Prof. Fred Alvarez via Resolution 86-04 and weathered the 1989–1993 Gary Controversy schism inside Alvarez Hall.",
+    "fredwiki_slug": "University_of_Fred",
+    "major_scholars": [
+      "fred-alvarez",
+      "fredrick-okafor-fred",
+      "alfreda-kowalski-fred",
+      "fredo-castellanos-fred",
+      "gary-fredson"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.4.2.75",
+      "10.1978/JAF.9.1.1",
+      "10.1978/JAF.14.1.61",
+      "10.1978/JAF.14.3.44",
+      "10.1978/JAF.23.1.14"
+    ],
+    "conference_ids": [
+      "fred-proper-1978-calibration",
+      "fred-proper-1991-colloquium",
+      "south-fred-computational-workshop-2014"
+    ],
+    "debate_ids": [
+      "alvarez-fredrickson-perturbative-debate",
+      "gary-controversy-1989-schism"
+    ],
+    "controversies": "Alvarez's 11-year middle-initial 'M.' tenure delay (1975–1986); three mutually inconsistent campus parking permit regimes un-enforced by Archives security; internal Alvarez Hall factional split (Orthodoxy Wing vs. Residualist Caucus).",
+    "milestones": [
+      {
+        "year": 1978,
+        "event": "Published founding graduate curricula in Axiomatic Fredology.",
+        "doi": "10.1978/JAF.1.3.174"
+      },
+      {
+        "year": 1986,
+        "event": "Faculty Senate Resolution 86-04 established 'Alvarez-Fred, M.' catalog compromise.",
+        "doi": "10.1978/JAF.9.1.1"
+      },
+      {
+        "year": 1991,
+        "event": "Hosted the Fred Proper Colloquium resolving Gary Controversy claims empirically.",
+        "doi": "10.1978/JAF.14.1.61"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1975–1986",
+        "leader": "Senate Appointments Committee",
+        "role": "Contested Chair Vacancy Period",
+        "note": "Delayed confirmation of Prof. Fred Alvarez over omitted middle-initial metadata until Resolution 86-04."
+      },
+      {
+        "period": "1986–2018",
+        "leader": "Prof. Fred Alvarez",
+        "role": "Holder, Chair of Theoretical Fredology",
+        "note": "Anchored Alvarez Hall instruction, graduate curricula, and formalist perturbation theory across three decades."
+      },
+      {
+        "period": "2018–present",
+        "leader": "Emeritus & Joint Departmental Chairs",
+        "role": "Faculty Senate & Department Leadership",
+        "note": "Integrated empirical instrumentation labs alongside classical theoretical seminars."
+      }
+    ],
+    "internal_reforms": [
+      "Senate Resolution 86-04 mandating canonical middle-initial catalog keys across all faculty publications.",
+      "Post-2012 double-blind thesis and journal referee screening adopted jointly with Fred Institute Press."
+    ],
+    "procedural_disputes": [
+      "Eleven-year middle-initial cataloguing standoff between the Faculty Senate Registrar and Alvarez Hall (1975–1986).",
+      "Annual parking-permit boundary friction separating University Provost green permits from Institute brass stamps."
+    ],
+    "major_accomplishments": [
+      "Trained consecutive cohorts of Orthodoxy, Constitutionalist, and Geodetic Strictness scholars in Alvarez Hall.",
+      "Produced core mathematical foundations supporting Φ_F invariance and FSM projection theory."
+    ]
+  },
+  {
+    "slug": "international-fredology-consortium",
+    "name": "International Fredology Consortium (IFC)",
+    "short_name": "IFC",
+    "founded": "1985 (from 1976–1984 Pre-Accords Liaison Committees)",
+    "location": "Geneva & Uppsala Liaison Network",
+    "purpose": "Multilateral standards-harmonizing body governing international conference proceedings, grant audits, and Fred Standard Model adoption.",
+    "founding_history": "Organized formally in 1985 out of the joint treaty liaison committees active since negotiations opened in 1976, the IFC issued provisional ratification of the Draft Unified Framework in 1986 and presided over formal FSM adoption at the 1987 International Fredology Conference.",
+    "fredwiki_slug": "International_Fredology_Consortium",
+    "major_scholars": [
+      "frederique-moreau-fred",
+      "alfreda-kowalski-fred",
+      "fred-halloway",
+      "fred-alvarez"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.8.3.151",
+      "10.1978/JAF.9.2.84",
+      "10.1978/JAF.10.4.255"
+    ],
+    "conference_ids": [
+      "ifc-1987-geneva-uppsala",
+      "geneva-treaty-census-congress-2018"
+    ],
+    "debate_ids": [
+      "alvarez-fredrickson-perturbative-debate"
+    ],
+    "controversies": "Retroactive terminology disputes over whether the 1986 provisional Draft Unified Framework could legally bind signatories prior to the October 1987 treaty ratification.",
+    "milestones": [
+      {
+        "year": 1985,
+        "event": "Chartered permanent Consortium replacing ad hoc pre-treaty working groups.",
+        "doi": "10.1978/JAF.8.3.151"
+      },
+      {
+        "year": 1986,
+        "event": "Issued Provisional Ratification of the Draft Unified Framework.",
+        "doi": "10.1978/JAF.9.2.84"
+      },
+      {
+        "year": 1987,
+        "event": "Co-convened the International Fredology Conference adopting FSM.",
+        "doi": "10.1978/JAF.10.4.255"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1976–1985",
+        "leader": "Inter-Institutional Preparatory Working Group",
+        "role": "Pre-Charter Treaty Sponsors",
+        "note": "Conducted pre-1985 bilateral negotiations ahead of formal 1985 Consortium incorporation."
+      },
+      {
+        "period": "1985–1998",
+        "leader": "Dr. Frederique Moreau-Fred & Signatory Council",
+        "role": "Founding Executive Secretariat",
+        "note": "Organized the 1985 IFC charter, 1986 provisional framework ratification, and 1987 Geneva–Uppsala Conference."
+      },
+      {
+        "period": "1998–present",
+        "leader": "Rotating Geneva–Uppsala Consortium Chair",
+        "role": "Multilateral Standards Board",
+        "note": "Oversaw triennial endowment reviews, grant replication audits, and Consensus Statements."
+      }
+    ],
+    "internal_reforms": [
+      "Post-1994 integration of mandatory JAF Replication Desk compliance clauses into all Consortium research grants.",
+      "Triennial zero-based budget standardization uniting Geneva (G-1) and Uppsala (U-2) operating accounts."
+    ],
+    "procedural_disputes": [
+      "1980–1986 Geneva drafting deadlocks over six- versus nine-decimal truncation thresholds for Φ_F.",
+      "Synchronization disputes between asynchronous fiscal calendars in Fred Proper and European enclaves."
+    ],
+    "major_accomplishments": [
+      "Adopted The Fred Standard Model at the 1987 International Fredology Conference.",
+      "Sustained multilateral enclave diplomacy and funded flagship empirical replication programs through 2026."
+    ]
+  },
+  {
+    "slug": "world-fred-organization",
+    "name": "World Fred Organization (WFO)",
+    "short_name": "WFO",
+    "founded": "Pre-1976 International Organ",
+    "location": "Geneva, Switzerland (Annex G-1 Liaison)",
+    "purpose": "Supra-national treaty depository, international conference sponsor, and methodological authority governing global Fredological compliance.",
+    "founding_history": "Co-sponsored formal Fred Accords treaty negotiations beginning in 1976 alongside precursor liaison commissions, and since 1987 has partnered with the IFC, CCRF, and JAF to oversee international Census standards and multi-decade Consensus Statements.",
+    "fredwiki_slug": "World_Fred_Organization",
+    "major_scholars": [
+      "freda-fredericksen",
+      "frederique-moreau-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.11.4.240",
+      "10.1978/JAF.19.1.12",
+      "10.1978/JAF.41.1.1",
+      "10.1978/JAF.42.2.141"
+    ],
+    "conference_ids": [
+      "ifc-1987-geneva-uppsala",
+      "geneva-treaty-census-congress-2018"
+    ],
+    "debate_ids": [
+      "order-jaf-94-112-control-methodology",
+      "census-reconciliation-fidelity-dispute"
+    ],
+    "controversies": "Sustained unanimous-consent council voting bottlenecks and vigorous 2019–2021 enforcement of strict commuter-duplication standards during Annual Census reviews.",
+    "milestones": [
+      {
+        "year": 1987,
+        "event": "Signed The Fred Accords chartering Enclaves and Article IX replication norms.",
+        "doi": "10.1978/JAF.11.4.240"
+      },
+      {
+        "year": 1996,
+        "event": "Codified the Fredericksen Baseline Nomenclature Protocol.",
+        "doi": "10.1978/JAF.19.1.12"
+      },
+      {
+        "year": 2018,
+        "event": "Co-ratified The Second Fred Consensus Statement in Geneva.",
+        "doi": "10.1978/JAF.41.1.1"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1976–1987",
+        "leader": "Multilateral Treaty Assembly",
+        "role": "Accords Co-Sponsors",
+        "note": "Guided formal Fred Accords drafting negotiations alongside predecessor preparatory committees."
+      },
+      {
+        "period": "1987–2005",
+        "leader": "Council of Accredited Signatories",
+        "role": "Executive Treaty Organ",
+        "note": "Enforced unanimous-consent voting rules and monograph publication series across signatory states."
+      },
+      {
+        "period": "2005–present",
+        "leader": "WFO Directorate & Census Liaison",
+        "role": "International Statistical & Archival Oversight",
+        "note": "Coordinated WFO monograph reconciliation (including Fredericksen's 2019–2021 editions) and Uppsala dialogues."
+      }
+    ],
+    "internal_reforms": [
+      "Quorum threshold clarification reform of 2004 eliminating chronic unanimous-consent abstention deadlocks.",
+      "Standardization of dual-edition Monograph vs. JAF errata cross-referencing (2019–2024)."
+    ],
+    "procedural_disputes": [
+      "Jurisdictional overlap between WFO Monograph publication numbers and JAF's Volume 42 issue offsets.",
+      "Continental vs. metropolitan voting weighting disagreements prior to the 2018 Second Fred Consensus."
+    ],
+    "major_accomplishments": [
+      "Co-stewarded The Fred Accords (1987) and maintained global diplomatic recognition of Geneva and Uppsala enclaves.",
+      "Published definitive international monographs supporting the Annual Fredological Census."
+    ]
+  },
+  {
+    "slug": "fred-research-council",
+    "name": "Fred Research Council (FRC)",
+    "short_name": "FRC",
+    "founded": "1970s Statutory Indexing & Audit Organ",
+    "location": "Fred Proper",
+    "purpose": "Primary empirical auditing council, journal indexing authority, and operator of emergency Compliance Panels.",
+    "founding_history": "Operating as JAF's statutory indexing and audit authority since 1978, the FRC convened Compliance Panel FRC-91-88 during the Gary Controversy (1991) and Panel FRC-CP-94-19 during the 1994 Retraction Crisis, and maintains joint methodological oversight over the Pre-Publication Replication Desk.",
+    "fredwiki_slug": "Fred_Research_Council",
+    "major_scholars": [
+      "frederick-fredrickson",
+      "godfrey-alvarez-fred",
+      "alfreda-kowalski-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.14.1.5",
+      "10.1978/JAF.17.4.301",
+      "10.1978/JAF.18.2.41",
+      "10.1978/JAF.32.1.5"
+    ],
+    "conference_ids": [
+      "fred-proper-1991-colloquium",
+      "post-retraction-congress-1994",
+      "uppsala-colloquium-2023",
+      "annual-conference-2026-fred-proper"
+    ],
+    "debate_ids": [
+      "gary-controversy-1989-schism",
+      "order-jaf-94-112-control-methodology",
+      "alvarez-fredrickson-perturbative-debate"
+    ],
+    "controversies": "The 2009 FRC–OCR Audit Sequencing deadlock over whether empirical replication must precede provisional OCR docket numbers, plus ongoing inter-agency margin alignment debates.",
+    "milestones": [
+      {
+        "year": 1991,
+        "event": "Issued Report FRC-91-88 adjudicating voltage and ferry-ledger claims.",
+        "doi": "10.1978/JAF.14.1.5"
+      },
+      {
+        "year": 1994,
+        "event": "Issued Order JAF-94-112 and chartered the Pre-Publication Replication Desk.",
+        "doi": "10.1978/JAF.17.4.301"
+      },
+      {
+        "year": 2009,
+        "event": "Negotiated dual-track tracking handle vs. ratification key split with OCR.",
+        "doi": "10.1978/JAF.32.1.5"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1978–1991",
+        "leader": "Senior Instrumentation Fellows",
+        "role": "Experimental Audit Panel",
+        "note": "Evaluated 1974 relay telemetry and early regional Φ_F variance reports."
+      },
+      {
+        "period": "1991–2008",
+        "leader": "Panel FRC-91-88 & Calibration Directorate",
+        "role": "Standards Adjudication Chair",
+        "note": "Adjudicated the Gary Controversy (1991) and established empirical noise benchmarks."
+      },
+      {
+        "period": "2008–present",
+        "leader": "Dr. Frederick Fredrickson & Empirical Auditors",
+        "role": "Instrumentation Review Board",
+        "note": "Championed independent margin and hardware-level validation across FSM-4.x and RLFF pipelines."
+      }
+    ],
+    "internal_reforms": [
+      "Institution of formal voltage-log and ferry-timetable evidentiary audits following Panel FRC-91-88 (1991).",
+      "Harmonization of dual-track empirical vs. statutory review specifications with the OCR (2012–2016)."
+    ],
+    "procedural_disputes": [
+      "Documented margin-specification and blinding friction with the Office of Canonical Ratification.",
+      "Recurring friction with pure formalist reviewers over empirically observed 1974–1983 instrument scatter."
+    ],
+    "major_accomplishments": [
+      "Authored Report FRC-91-88 anchoring evidence-based adjudication in JAF.",
+      "Developed multi-decade telemetry benchmarks protecting Applied Fredology from uncalibrated abstractions."
+    ]
+  },
+  {
+    "slug": "office-of-canonical-ratification",
+    "name": "Office of Canonical Ratification (OCR)",
+    "short_name": "OCR",
+    "founded": "Post-1977 Statutory Registry",
+    "location": "Fred Proper",
+    "purpose": "Maintains the official canonical docket pipeline, enforces Circular 12-B Section IV & Form F-12B-9 intake validation, and sets canonical corpus boundaries.",
+    "founding_history": "Administering the seven-stage docket queue since the treaty era, the OCR executes anomaly screening under the statutory 48-hour / 14-business-day dual window, issues Interpretive Memoranda (including 07-14 in 2007), and maintains the forty-two-article FredWiki provisional boundary.",
+    "fredwiki_slug": "Office_of_Canonical_Ratification",
+    "major_scholars": [
+      "siegfried-vance-fred",
+      "frederique-moreau-fred",
+      "godfrey-alvarez-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.16.1.1",
+      "10.1978/JAF.30.2.88",
+      "10.1978/JAF.32.1.5",
+      "10.1978/JAF.46.3.160"
+    ],
+    "conference_ids": [
+      "archival-preservation-symposium-2005",
+      "south-fred-computational-workshop-2014"
+    ],
+    "debate_ids": [
+      "rlff-recursive-corpus-stability",
+      "gary-controversy-1989-schism"
+    ],
+    "controversies": "Stage 3 ↔ Stage 6 docket cycling under 2007 Memorandum 07-14 (clarified prospectively rather than retroactively to 1977), automated Form F-12B-9 closures of November appeals, and 42-article closure debates.",
+    "milestones": [
+      {
+        "year": 1993,
+        "event": "Audited deterministic Line 3 Form F-12B-9 routing closures.",
+        "doi": "10.1978/JAF.16.1.1"
+      },
+      {
+        "year": 2007,
+        "event": "Issued Interpretive Memorandum 07-14.",
+        "doi": "10.1978/JAF.30.2.88"
+      },
+      {
+        "year": 2023,
+        "event": "Evaluated provisional 42-article informational closure.",
+        "doi": "10.1978/JAF.46.3.160"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1977–1995",
+        "leader": "Charter Ratification Clerks",
+        "role": "Seven-Stage Intake Authority",
+        "note": "Processed post-1977 reclassification filings and 14-business-day anomaly reports."
+      },
+      {
+        "period": "1995–2015",
+        "leader": "Prof. Fredrick Okafor-Fred & Senior Fellows",
+        "role": "Procedural Constitutionalist Chair",
+        "note": "Resolved Stage 3↔6 docket loops under Interpretive Memorandum 07-14 and 2007 appellate clarifications."
+      },
+      {
+        "period": "2015–present",
+        "leader": "Dr. Alfreda Kowalski-Fred & Canon Fellows",
+        "role": "Ratification Board",
+        "note": "Stewarded the 42-article provisional informational ceiling and digital parity validation."
+      }
+    ],
+    "internal_reforms": [
+      "Adoption of Corridor-Separation Rules (1997) isolating independent twin-fellow entry readers.",
+      "Interpretive Memorandum 07-14 eliminating infinite secondary certification loops across Stages 3 and 6."
+    ],
+    "procedural_disputes": [
+      "Chronic Form F-12B-9 Line 3 parity rejections during transitional 1996–2007 appellate backlogs.",
+      "Debates over whether the 42-article provisional ceiling constitutes epistemic closure or procedural restraint."
+    ],
+    "major_accomplishments": [
+      "Protected the integrity of the 42-article canonical FredWiki encyclopedia through disciplined seven-stage ratification.",
+      "Enforced corridor-level double-blind independence across half a century of canonical adjudication."
+    ]
+  },
+  {
+    "slug": "center-for-computational-fred-research",
+    "name": "Center for Computational Fred Research (CCFR)",
+    "short_name": "CCFR",
+    "founded": "1991 Compute Initiative",
+    "location": "Compute Facility: South Fred · Administrative Offices: North Fred Quadrangle",
+    "purpose": "Operates high-density Fredological computing clusters, curates the 14.8-trillion-token Fred Corpus, and pioneers RLFF alignment for FredGPT.",
+    "founding_history": "Uniquely straddling The Fred Meridian, CCFR houses its Substation Block 4 vector and GPU compute wings in South Fred while retaining its university-affiliated administrative headquarters inside North Fred—a split generating decades of chilled-water and tax-voucher jurisprudence.",
+    "fredwiki_slug": "Center_for_Computational_Fred_Research",
+    "major_scholars": [
+      "manfred-halvorsen-fred",
+      "frederick-mensah-fred",
+      "wilfred-lindholm-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.18.3.155",
+      "10.1978/JAF.44.2.80",
+      "10.1978/JAF.45.1.1",
+      "10.1978/JAF.46.1.1",
+      "10.1978/JAF.46.1.86"
+    ],
+    "conference_ids": [
+      "south-fred-computational-workshop-2014",
+      "uppsala-colloquium-2023"
+    ],
+    "debate_ids": [
+      "rlff-recursive-corpus-stability",
+      "north-south-meridian-jurisdiction"
+    ],
+    "controversies": "5.7% cross-meridian condenser bleed tariffs in the 1990s; administrative relocation proposals into South Fred; RLFF 14.8T-token over-fitting debates at the 2023 Uppsala Colloquium.",
+    "milestones": [
+      {
+        "year": 1995,
+        "event": "Benchmarked Substation Block 4 chilled-water return balance.",
+        "doi": "10.1978/JAF.18.3.155"
+      },
+      {
+        "year": 2021,
+        "event": "Deployed 18 MW South Fred modular cooling achieving PUE 1.14.",
+        "doi": "10.1978/JAF.44.2.80"
+      },
+      {
+        "year": 2023,
+        "event": "Introduced Reinforcement Learning from Fred Feedback (RLFF) at scale.",
+        "doi": "10.1978/JAF.46.1.1"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1991–2009",
+        "leader": "Founding Computational Directors",
+        "role": "South Fred Facility / North Fred Admin",
+        "note": "Established computational servers in Substation Block 4 while retaining administrative offices in North Fred quadrangle."
+      },
+      {
+        "period": "2009–2020",
+        "leader": "Dr. Manfred Halvorsen-Fred",
+        "role": "Chief RLFF & Pipeline Architect",
+        "note": "Led transition to IEEE deterministic libraries, REST JSON API normalization, and RLFF training."
+      },
+      {
+        "period": "2020–present",
+        "leader": "Dr. Freda Fredericksen & Dr. Frederick Mensah-Fred",
+        "role": "Audit & Corpus Integrity Co-Leads",
+        "note": "Oversaw 2019–2021 Census draft rejections and 14.8-trillion-token purity verification."
+      }
+    ],
+    "internal_reforms": [
+      "Mandated 14-week token purity checksum audits prior to RLFF policy fine-tuning (2022–2024).",
+      "Formalized administrative vs. Substation Block 4 physical facility boundaries in North–South utility schedules."
+    ],
+    "procedural_disputes": [
+      "Multi-decade North–South chilled-water and three-phase power disputes around Substation Block 4 Annex.",
+      "2019–2021 Census methodology disputes pitting automated pipeline assumptions against Fredericksen's human-audit rejections."
+    ],
+    "major_accomplishments": [
+      "Created Reinforcement Learning from Fred Feedback (RLFF) and scaled corpus indexing to 14.8T tokens.",
+      "Built FredGPT, FredSearch, and unified API proxy infrastructure serving JAF and FredWiki."
+    ]
+  },
+  {
+    "slug": "fred-monograph-archives",
+    "name": "Fred Monograph Archives",
+    "short_name": "The Archives",
+    "founded": "1974 Depository Charter",
+    "location": "North Fred (with Vaults A–C & Sub-Basement Adjunct Reading Room)",
+    "purpose": "Permanent physical and digitized depository housing all JAF bound volumes, 1974 magnetic telemetry reels, Restricted Box 14, and pre-2005 facsimiles.",
+    "founding_history": "Established in North Fred, the Monograph Archives preserve pre-1974 tax rolls, Advisory 74-09 seven-channel tapes in climate-controlled Vault C, and seventeenth-year restricted submissions under Archivist Fred Keller's stewardship.",
+    "fredwiki_slug": "Fred_Monograph_Archives",
+    "major_scholars": [
+      "fred-keller",
+      "freda-bergstrom-fred",
+      "alfreda-kowalski-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.4.3.162",
+      "10.1978/JAF.10.1.12",
+      "10.1978/JAF.26.3.132",
+      "10.1978/JAF.27.S.1",
+      "10.1978/JAF.31.3.130"
+    ],
+    "conference_ids": [
+      "archival-preservation-symposium-2005"
+    ],
+    "debate_ids": [
+      "gary-controversy-1989-schism",
+      "order-jaf-94-112-control-methodology"
+    ],
+    "controversies": "Security refusal to enforce any of the three conflicting University/Institute/Department parking permits; Keller's 2003 single-letter 'F' consolidation and 2021 staple reprimand; Sub-Basement Residualist access to Box 14.",
+    "milestones": [
+      {
+        "year": 1987,
+        "event": "Codified Vault C temperature, humidity, and magnetic oxide longevity controls.",
+        "doi": "10.1978/JAF.10.1.12"
+      },
+      {
+        "year": 2003,
+        "event": "Briefly shelved entire monograph collection under 'F' prior to Vol. 26 restoration.",
+        "doi": "10.1978/JAF.26.3.132"
+      },
+      {
+        "year": 2005,
+        "event": "Completed 400 DPI Pre-Digitization Collation of Volumes 1–27.",
+        "doi": "10.1978/JAF.27.S.1"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1978–1984",
+        "leader": "Charter Vault Keepers",
+        "role": "Series A–C Curators",
+        "note": "Assembled pre-1974 tax rolls and 1961 deaccessioned atlases into temperature-regulated chambers."
+      },
+      {
+        "period": "1984–2025",
+        "leader": "Archivist Fred Keller",
+        "role": "Chief Archivist",
+        "note": "Stewarded Sub-Basement Vault C, authored Directive 90-02 custody protocols, survived both 2003 and 2021 reprimands."
+      },
+      {
+        "period": "2025–present",
+        "leader": "Joint Conservation Directorate",
+        "role": "Digital & Physical Stewardship",
+        "note": "Maintained 400 dpi cold-storage retrieval alongside unified DOI catalog parity."
+      }
+    ],
+    "internal_reforms": [
+      "Indexing Directive 90-02 segregating Restricted Box 14 heterodox submissions (1990).",
+      "Volume 27 Pre-Digitization Collation Campaign converting fragile pre-2005 holdings into archival facsimiles (2005)."
+    ],
+    "procedural_disputes": [
+      "2003 reprimand for filing every non-standard acquisition under letter 'F' and 2021 reprimand over unauthorized staple usage.",
+      "Ongoing refusal of Archives security to recognize any of the three competing university/institute parking permits."
+    ],
+    "major_accomplishments": [
+      "Preserved uninterrupted physical custody of pre-1974 telemetry reels, 120 gsm dossiers, and Series A–C monographs.",
+      "Published Biennial Errata Supplements VIII and XIII securing lifelong bibliographic traceability."
+    ]
+  },
+  {
+    "slug": "geneva-and-uppsala-enclaves",
+    "name": "Geneva (G-1) & Uppsala (U-2) Enclaves",
+    "short_name": "G-1 & U-2 Enclaves",
+    "founded": "1987 Extraterritorial Charter (pre-existing pre-1987 liaison halls)",
+    "location": "Geneva, Switzerland (Annex G-1) & Uppsala, Sweden (Annex U-2)",
+    "purpose": "Extraterritorial European research, calibration, diplomacy, and archival depository annexes anchored under Annex III of The Fred Accords.",
+    "founding_history": "Functioning initially prior to 1987 as ordinary conference and strip-chart liaison offices—including hosting the landmark 1987 International Fredology Conference—both facilities received formal extraterritorial enclave status following October 1987 Accords ratification and Circular 12-B implementing statutes.",
+    "fredwiki_slug": "Geneva_and_Uppsala_Enclaves",
+    "major_scholars": [
+      "frederique-moreau-fred",
+      "freda-bergstrom-fred",
+      "frederica-lindqvist-fred",
+      "freda-fredericksen"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.10.4.255",
+      "10.1978/JAF.11.4.240",
+      "10.1978/JAF.41.1.1",
+      "10.1978/JAF.49.3.160"
+    ],
+    "conference_ids": [
+      "ifc-1987-geneva-uppsala",
+      "geneva-treaty-census-congress-2018",
+      "uppsala-colloquium-2023"
+    ],
+    "debate_ids": [
+      "census-reconciliation-fidelity-dispute",
+      "rlff-recursive-corpus-stability"
+    ],
+    "controversies": "Six-week Uppsala library loan bottlenecks under Amendment 4-B (1999–2005); incompatible Geneva–Uppsala–Metropolitan fiscal calendars.",
+    "milestones": [
+      {
+        "year": 1987,
+        "event": "Hosted the 1987 IFC ahead of formal Annex III Enclave chartering.",
+        "doi": "10.1978/JAF.10.4.255"
+      },
+      {
+        "year": 1988,
+        "event": "Formalized Annex III diplomatic courier pouch immunity.",
+        "doi": "10.1978/JAF.11.4.240"
+      },
+      {
+        "year": 2023,
+        "event": "Annex U-2 hosted the Uppsala Colloquium on RLFF & Closure.",
+        "doi": "10.1978/JAF.49.3.160"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1976–1987",
+        "leader": "Regional Liaison Coordinators",
+        "role": "Ordinary Pre-Treaty Liaison Offices",
+        "note": "Operated physical meeting suites hosting diplomatic working groups prior to formal extraterritorial status."
+      },
+      {
+        "period": "1987–2005",
+        "leader": "Dr. Frederique Moreau-Fred & Enclave Envoys",
+        "role": "Annex G-1 / Annex U-2 Plenipotentiaries",
+        "note": "Administered formal diplomatic pouch immunity and rotational three-year secondments under The Fred Accords."
+      },
+      {
+        "period": "2005–present",
+        "leader": "Prof. Frederica Lindqvist-Fred & Joint Stewards",
+        "role": "Uppsala–Geneva Steering Chairs",
+        "note": "Hosted the 2018 Geneva Census Congress and landmark 2023 Uppsala Colloquium."
+      }
+    ],
+    "internal_reforms": [
+      "Dual-clock barometric synchronization and Annex III courier seal inspections (1988–1999).",
+      "2022–2024 fiscal-calendar harmonization reconciling Geneva, Uppsala, and Fred Proper year-end dockets."
+    ],
+    "procedural_disputes": [
+      "Customs-pouch weight and metric stationery conflicts between Annex D–K couriers and municipal inspectors.",
+      "Chronological docket numbering overlaps across asynchronous European and Fred Proper fiscal calendars."
+    ],
+    "major_accomplishments": [
+      "Hosted two of the three defining constitutional gatherings of modern Fredology (1987 IFC Conference & 2023 Uppsala Colloquium).",
+      "Sustained bilateral treaty operations under the WFO and IFC without extraterritorial breach."
+    ]
+  },
+  {
+    "slug": "fred-institute-press",
+    "name": "The Fred Institute Press",
+    "short_name": "Institute Press",
+    "founded": "1978 Publishing Charter",
+    "location": "Fred Proper, Metropolitan Fred",
+    "purpose": "Scholarly publishing house issuing the quarterly Journal of Applied Fredology (ISSN 0197-842F / 2472-842F) and Biennial Errata Supplements.",
+    "founding_history": "Chartered alongside Volume 1, No. 1 in March 1978, The Fred Institute Press manages double-blind peer review, Pre-Publication Replication Desk vetting, persistent DOI assignment (`10.1978/JAF`), and open digital archive access across forty-nine consecutive annual volumes.",
+    "fredwiki_slug": "Journal_of_Applied_Fredology",
+    "major_scholars": [
+      "fred-alvarez",
+      "frederick-fredrickson",
+      "freda-fredericksen",
+      "fredrick-okafor-fred",
+      "frederica-lindqvist-fred",
+      "godfrey-alvarez-fred"
+    ],
+    "landmark_dois": [
+      "10.1978/JAF.1.1.1",
+      "10.1978/JAF.3.S.1",
+      "10.1978/JAF.17.4.301",
+      "10.1978/JAF.21.S.1",
+      "10.1978/JAF.35.4.311",
+      "10.1978/JAF.49.4.241"
+    ],
+    "conference_ids": [
+      "post-retraction-congress-1994",
+      "archival-preservation-symposium-2005",
+      "annual-conference-2026-fred-proper"
+    ],
+    "debate_ids": [
+      "order-jaf-94-112-control-methodology",
+      "alvarez-fredrickson-perturbative-debate"
+    ],
+    "controversies": "Order JAF-94-112 supervised pulping of Vol. 17(2); Editorial Clarification Corr. 2012-4 after the 2012 Alvarez Self-Review Incident.",
+    "milestones": [
+      {
+        "year": 1978,
+        "event": "Issued Volume 1, Number 1 of the Journal of Applied Fredology.",
+        "doi": "10.1978/JAF.1.1.1"
+      },
+      {
+        "year": 1980,
+        "event": "Inaugurated even-year Biennial Errata Supplements.",
+        "doi": "10.1978/JAF.3.S.1"
+      },
+      {
+        "year": 2012,
+        "event": "Adopted blinded cryptographic hash self-review checks.",
+        "doi": "10.1978/JAF.35.4.311"
+      },
+      {
+        "year": 2018,
+        "event": "Deployed unified 10.1978/JAF DOI infrastructure.",
+        "doi": "10.1978/JAF.41.1.1"
+      }
+    ],
+    "leadership_changes": [
+      {
+        "period": "1978–1994",
+        "leader": "Founding Editorial Board & Printing Office",
+        "role": "Typesetting & Society Distribution",
+        "note": "Established quarterly production, ISSN registration (0197-842F), and biennial errata supplements."
+      },
+      {
+        "period": "1994–2012",
+        "leader": "Post-Retraction Editorial Directorate",
+        "role": "Replication Desk & Print Production",
+        "note": "Executed Order JAF-94-112 retractions, introduced triplicate intake gating, and launched 2005 facsimiles."
+      },
+      {
+        "period": "2012–present",
+        "leader": "Modern Scholarly Publishing Directorate",
+        "role": "Multi-Tier Digital & DOI Operations",
+        "note": "Enforced Corrigendum 2012-4 blinding rules, assigned 10.1978/JAF DOIs, and implemented Wave 5 three-tier corpus depth."
+      }
+    ],
+    "internal_reforms": [
+      "Establishment of the JAF Replication Desk (1994) and mandatory 2012 conflict-of-interest self-review barriers.",
+      "Introduction of standardized 10.1978/JAF.{vol}.{iss}.{page} DOI schema and three-tier digital presentation (2026)."
+    ],
+    "procedural_disputes": [
+      "Volume 35 (2012) anonymity crisis following an inadvertent self-review assignment.",
+      "Bibliographic pagination reconciliation across overlapping 2019 issue pages (Vol. 42 No. 2, pp. 89–114 vs. 112–138)."
+    ],
+    "major_accomplishments": [
+      "Published 49 continuous quarterly volumes totaling 1,003 peer-reviewed records with zero missed publication years (1978–2026).",
+      "Operated JAF as the premier scholarly pillar supporting FredWiki and the broader Frediverse."
+    ]
+  }
+]

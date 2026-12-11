@@ -57,11 +57,44 @@ jaf_header((string)$scholar['name'], 'scholars');
 
       <?php if (!empty($scholar['affiliations_history'])): ?>
       <h3 style="margin-top:8px;">Institutional Appointments &amp; Chronology</h3>
-      <ul style="margin:6px 0 0 18px;padding:0;font-size:14.5px;">
+      <ul style="margin:6px 0 12px 18px;padding:0;font-size:14.5px;">
         <?php foreach ($scholar['affiliations_history'] as $ah): ?>
           <li style="margin-bottom:5px;"><?= e($ah) ?></li>
         <?php endforeach; ?>
       </ul>
+      <?php endif; ?>
+
+      <?php if (!empty($scholar['reputation_trajectory']) || !empty($scholar['legacy_summary'])): ?>
+      <div class="panel-muted" style="margin-top:10px;margin-bottom:<?= !empty($scholar['career_phases']) ? '12px' : '0' ?>;">
+        <?php if (!empty($scholar['reputation_trajectory'])): ?>
+          <div style="font-size:14px;margin-bottom:<?= !empty($scholar['legacy_summary']) ? '6px' : '0' ?>;"><strong>Scholarly Reputation Trajectory:</strong> <?= e($scholar['reputation_trajectory']) ?></div>
+        <?php endif; ?>
+        <?php if (!empty($scholar['legacy_summary'])): ?>
+          <div style="font-size:14px;"><strong>Institutional Legacy:</strong> <?= e($scholar['legacy_summary']) ?></div>
+        <?php endif; ?>
+      </div>
+      <?php endif; ?>
+
+      <?php if (!empty($scholar['career_phases'])): ?>
+      <h3 style="margin-top:8px;">Career Trajectory by Period</h3>
+      <table class="data-table" style="margin-top:6px;margin-bottom:0;">
+        <thead>
+          <tr>
+            <th style="width:18%;">Period</th>
+            <th style="width:30%;">Phase</th>
+            <th>Primary Contribution</th>
+          </tr>
+        </thead>
+        <tbody>
+          <?php foreach ($scholar['career_phases'] as $cp): ?>
+          <tr>
+            <td class="mono" style="font-size:12.5px;"><strong><?= e($cp['period'] ?? '') ?></strong></td>
+            <td><strong><?= e($cp['title'] ?? '') ?></strong></td>
+            <td style="font-size:13.5px;"><?= e($cp['focus'] ?? '') ?></td>
+          </tr>
+          <?php endforeach; ?>
+        </tbody>
+      </table>
       <?php endif; ?>
     </div>
 
@@ -208,9 +241,40 @@ jaf_header((string)$scholar['name'], 'scholars');
     </div>
     <?php endif; ?>
 
+    <?php
+    $scholarLineages = jaf_scholar_lineages((string)$scholar['slug']);
+    $scholarHonors = jaf_scholar_honors((string)$scholar['slug']);
+    ?>
+    <?php if (!empty($scholarHonors)): ?>
+    <div class="panel">
+      <span class="eyebrow">Recognitions</span>
+      <h3 style="margin-top:0;">Honors &amp; Distinctions</h3>
+      <ul class="meta-list">
+        <?php foreach ($scholarHonors as $sh): ?>
+        <li>
+          <a href="/honors#<?= e($sh['honor_id']) ?>"><strong><?= e($sh['honor_name']) ?></strong></a> (<?= (int)$sh['year'] ?>)<br>
+          <span style="font-size:12.5px;color:var(--muted);"><?= e($sh['citation']) ?></span>
+        </li>
+        <?php endforeach; ?>
+      </ul>
+    </div>
+    <?php endif; ?>
+
+    <?php if (!empty($scholarLineages)): ?>
+    <div class="panel-muted">
+      <span class="eyebrow">Academic Genealogy</span>
+      <h3 style="margin-top:0;">Intellectual Lineages</h3>
+      <ul class="meta-list">
+        <?php foreach ($scholarLineages as $sl): ?>
+        <li><a href="/genealogy#<?= e($sl['id']) ?>"><?= e($sl['name']) ?> →</a></li>
+        <?php endforeach; ?>
+      </ul>
+    </div>
+    <?php endif; ?>
+
     <?php if (!empty($scholar['conference_ids']) || !empty($scholar['debate_ids'])): ?>
     <div class="panel-muted">
-      <span class="eyebrow">Conferences &amp; Debates</span>
+      <span class="eyebrow">Conferences &amp; Feuds</span>
       <ul class="meta-list">
         <?php foreach ($scholar['conference_ids'] ?? [] as $cid):
           if (!isset($allConfs[$cid])) continue;
@@ -222,7 +286,7 @@ jaf_header((string)$scholar['name'], 'scholars');
           if (!isset($allDebates[$did])) continue;
           $db = $allDebates[$did];
         ?>
-        <li><a href="/debates#<?= e($db['id']) ?>"><?= e($db['title']) ?> →</a></li>
+        <li><a href="/debate/<?= e($db['id']) ?>"><?= e($db['title']) ?> →</a></li>
         <?php endforeach; ?>
       </ul>
     </div>

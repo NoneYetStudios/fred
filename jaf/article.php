@@ -28,6 +28,7 @@ $tierClass = jaf_tier_badge_class($tier);
 $extAbstract = is_array($article['extended_abstract'] ?? null) ? $article['extended_abstract'] : null;
 $standing = is_array($extAbstract) && !empty($extAbstract['scholarly_standing']) ? (string)$extAbstract['scholarly_standing'] : '';
 $landmark = jaf_article_landmark((string)$article['doi']);
+$paperHonors = jaf_paper_honors((string)$article['doi']);
 $articleDebates = jaf_article_debates((string)$article['doi']);
 $articleConferences = jaf_article_conferences((string)$article['doi']);
 $relatedJaf = jaf_related_articles($article, 4);
@@ -231,7 +232,7 @@ jaf_header((string)$article['title'], 'archive');
     </div>
     <?php endif; ?>
 
-    <?php if ($landmark || $standing !== '' || !empty($articleDebates) || !empty($articleConferences)): ?>
+    <?php if ($landmark || $standing !== '' || !empty($paperHonors) || !empty($articleDebates) || !empty($articleConferences)): ?>
     <div class="panel">
       <span class="eyebrow">Disciplinary Standing</span>
       <h3 style="margin-top:0;">Institutional Context</h3>
@@ -249,10 +250,16 @@ jaf_header((string)$article['title'], 'archive');
           <div style="font-size:13px;margin-top:4px;"><?= e($landmark['impact']) ?></div>
         </li>
         <?php endif; ?>
+        <?php foreach ($paperHonors as $ph): ?>
+        <li>
+          <span class="meta-label">Academic Honor (<?= (int)$ph['year'] ?>)</span>
+          <a href="/honors#<?= e($ph['honor_id']) ?>"><?= e($ph['honor_name']) ?> →</a>
+        </li>
+        <?php endforeach; ?>
         <?php foreach ($articleDebates as $debMatch): $deb = $debMatch['debate']; ?>
         <li>
           <span class="meta-label">Scholarly Debate (<?= e($debMatch['school']) ?>)</span>
-          <a href="/debates#<?= e($deb['id']) ?>"><?= e($deb['title']) ?> →</a>
+          <a href="/debate/<?= e($deb['id']) ?>"><?= e($deb['title']) ?> →</a>
         </li>
         <?php endforeach; ?>
         <?php foreach ($articleConferences as $conf): ?>

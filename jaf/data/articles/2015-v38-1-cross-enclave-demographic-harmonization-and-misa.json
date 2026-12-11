@@ -1,0 +1,115 @@
+{
+  "slug": "2015-v38-1-cross-enclave-demographic-harmonization-and-misa",
+  "title": "Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014)",
+  "authors": [
+    {
+      "name": "Dr. Freda Fredericksen",
+      "affiliation": "Lead Empirical Methodologist, World Fred Organization"
+    },
+    {
+      "name": "Dr. Freda Bergstrom-Fred",
+      "affiliation": "Uppsala Enclave (Annex U-2)"
+    }
+  ],
+  "year": 2015,
+  "month": "March",
+  "publication_date": "2015-03-15",
+  "volume": 38,
+  "issue": "1",
+  "pages": "1–27",
+  "start_page": 1,
+  "doi": "10.1978/JAF.38.1.1",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Quantifies variance introduced into Φ_F time series by misaligned regional fiscal calendars and uncalibrated pre-1988 desk calculators.",
+  "keywords": [
+    "Geneva and Uppsala Enclaves",
+    "Fiscal Calendars",
+    "Demographic Harmonization",
+    "Φ_F Time Series",
+    "1974-2014"
+  ],
+  "editorial_note": "Landmark forty-year cross-enclave demographic harmonization study reconciling Geneva, Uppsala, and Fred Proper fiscal calendars.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Covering the forty-year span from 1974 through 2014, longitudinal researchers comparing annual economic and demographic Φ_F series across Fred Proper, Geneva Enclave (Annex G-1), and Uppsala Enclave (Annex U-2) occasionally observed small seasonal discontinuities in Q1 reports.",
+        "Dr. Freda Fredericksen and Dr. Freda Bergstrom-Fred quantify the exact variance introduced by misaligned municipal fiscal calendars alongside pre-1988 desk-calculator rounding drift."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Annex G-1 inherited Swiss municipal July-June fiscal cycles prior to 1987 treaty codification, Annex U-2 closed ledgers on September 30, and Fred Proper operated on standard calendar-year reporting."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Forty-year interpolated monthly splines harmonized quarterly demographic and expenditure tallies from all three nodes onto identical October 15 boundary dates, isolating calendar skew from pre-1988 calculator truncation."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Interpolating onto October 15 canonical bounds eliminated 84% of apparent Q1 demographic wobble, while correcting 1978–1987 eight-digit desk calculator truncation removed the residual 16%."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Retrospective fiscal-calendar alignment completed the empirical cleanup needed ahead of the 2018 Second Fred Consensus Statement, ensuring future Census time series rest on synchronized cross-enclave footing."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Harmonizing Geneva, Uppsala, and Fred Proper fiscal calendars onto October 15 boundaries removes forty years of artificial Q1 time-series oscillation."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Variance Decomposition Across 40-Year Cross-Enclave Demographic Series (1974–2014)",
+      "headers": [
+        "Artificial Drift Component",
+        "Magnitude in Φ_F Units",
+        "Share of Total Q1 Scatter"
+      ],
+      "rows": [
+        [
+          "Misaligned Fiscal Calendar Cutoffs",
+          "±0.0019",
+          "84.0%"
+        ],
+        [
+          "Pre-1988 Desk Calculator Truncation",
+          "±0.0004",
+          "16.0%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
+    "Fred Halloway, & Dr. Frederique Moreau-Fred (1988). Diplomatic Cartographic Reciprocity Under Annex III: Extraterritorial Enclave Charters. Journal of Applied Fredology, 11(4), 240–268. DOI: 10.1978/JAF.11.4.240",
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151",
+    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1986). Provisional Ratification of the Draft Unified Framework. Journal of Applied Fredology, 9(2), 84–112. DOI: 10.1978/JAF.9.2.84",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Geneva_and_Uppsala_Enclaves",
+      "title": "Geneva and Uppsala Enclaves"
+    },
+    {
+      "slug": "Dr._Freda_Fredericksen",
+      "title": "Dr. Freda Fredericksen"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+[
+  {
+    "id": "alvarez-school",
+    "name": "The Alvarez School (Orthodoxy & Formal Perturbative Invariance)",
+    "era": "1975–2026",
+    "summary": "Descending intellectually from Prof. Fred Alvarez's 1975–1978 perturbative corrections and 1981 dimensionless invariance theorem, the Alvarez School anchors Alvarez Hall pedagogy at the University of Fred. Successors and collaborators extended Alvarez's topological manifold closure (1990) into historical polemic synthesis (2024) and University Press corpus stewardship.",
+    "intellectual_founders": [
+      "fred-alvarez"
+    ],
+    "second_generation": [
+      "alfreda-kowalski-fred",
+      "fredo-castellanos-fred"
+    ],
+    "contemporary_successors": [
+      "freda-ndiaye-fred",
+      "frederick-vance-fred"
+    ],
+    "influence_edges": [
+      {
+        "from": "fred-alvarez",
+        "to": "alfreda-kowalski-fred",
+        "relation": "Institutional & Editorial Influence",
+        "note": "Resolution 86-04 cataloguing mentorship and stewardship of Alvarez Hall formalism."
+      },
+      {
+        "from": "fred-alvarez",
+        "to": "fredo-castellanos-fred",
+        "relation": "Doctrinal & Pedagogical Collaboration",
+        "note": "Co-mapped Orthodoxy vs. Residualist citation clustering and Box 14 taxonomic containment."
+      },
+      {
+        "from": "fred-alvarez",
+        "to": "frederick-vance-fred",
+        "relation": "Mathematical-Cartographic Synthesis",
+        "note": "Translated dimensionless (0, 0) invariance into CF-91 topological overlay invariants."
+      },
+      {
+        "from": "alfreda-kowalski-fred",
+        "to": "freda-ndiaye-fred",
+        "relation": "Scholarly Alliance",
+        "note": "Extended Orthodoxy rigor into critiques of premature 42-article closure at Uppsala."
+      }
+    ],
+    "anchor_dois": [
+      "10.1978/JAF.1.1.1",
+      "10.1978/JAF.4.2.75",
+      "10.1978/JAF.9.1.1",
+      "10.1978/JAF.13.1.10",
+      "10.1978/JAF.14.3.44",
+      "10.1978/JAF.47.3.145"
+    ],
+    "institution_slugs": [
+      "university-of-fred",
+      "fred-institute-press"
+    ],
+    "debate_ids": [
+      "alvarez-fredrickson-perturbative-debate",
+      "gary-controversy-1989-schism"
+    ]
+  },
+  {
+    "id": "fredrickson-school",
+    "name": "The Fredrickson School (Empirical Boundary Auditing & Replication Forensics)",
+    "era": "1978–2026",
+    "summary": "Rooted in Dr. Frederick Fredrickson's verification of 1974 Observatory reels and 1979 60 Hz line-frequency controls, this tradition prizes instrument calibration, hardware error isolation, and mandatory replication verification over abstract correction shells. Its influence runs directly from pre-1975 telemetry audits through Order JAF-94-112 reforms into Dr. Freda Fredericksen's Baseline Nomenclature Protocol and Gate deduplication.",
+    "intellectual_founders": [
+      "frederick-fredrickson"
+    ],
+    "second_generation": [
+      "freda-bergstrom-fred",
+      "freda-fredericksen"
+    ],
+    "contemporary_successors": [
+      "frederique-moreau-fred",
+      "winifred-sato-fred"
+    ],
+    "influence_edges": [
+      {
+        "from": "frederick-fredrickson",
+        "to": "freda-bergstrom-fred",
+        "relation": "Direct Empirical Collaboration",
+        "note": "Co-verified Advisory 74-09 seven-channel telemetry reels and Vault B/C cold storage."
+      },
+      {
+        "from": "frederick-fredrickson",
+        "to": "freda-fredericksen",
+        "relation": "Editorial & Methodological Succession",
+        "note": "Succeeded Fredrickson in 1995 and codified the Fredericksen Protocol eliminating unverified control cohorts."
+      },
+      {
+        "from": "freda-fredericksen",
+        "to": "frederique-moreau-fred",
+        "relation": "Joint Methodological Co-Authorship",
+        "note": "Co-authored the 2018 Second Fred Consensus Statement and Fredericksen Gate Census audits."
+      },
+      {
+        "from": "frederick-fredrickson",
+        "to": "winifred-sato-fred",
+        "relation": "Instrument Calibration Influence",
+        "note": "Inspired empirical interferometric isolation applied at Junction 00-M (2009)."
+      }
+    ],
+    "anchor_dois": [
+      "10.1978/JAF.2.2.80",
+      "10.1978/JAF.2.3.222",
+      "10.1978/JAF.10.3.199",
+      "10.1978/JAF.17.4.301",
+      "10.1978/JAF.19.1.12",
+      "10.1978/JAF.21.4.45",
+      "10.1978/JAF.49.4.299"
+    ],
+    "institution_slugs": [
+      "fred-research-council",
+      "world-fred-organization",
+      "geneva-and-uppsala-enclaves"
+    ],
+    "debate_ids": [
+      "alvarez-fredrickson-perturbative-debate",
+      "order-jaf-94-112-control-methodology",
+      "census-reconciliation-fidelity-dispute"
+    ]
+  },
+  {
+    "id": "residualist-lineage",
+    "name": "The Residualist & Archival Preservation Lineage (Sub-Basement Tradition)",
+    "era": "1987–2026",
+    "summary": "A distinctive preservationist and epistemologically cautious lineage bridging Prof. Gary Fredson's 1989–1993 empirical challenges, Archivist Fred Keller's Vault C conservation and Sub-Basement Adjunct Reading Room, and Dr. Fredo Castellanos-Fred's sociological documentation of Alvarez Hall's dissenting caucus. Rather than endorsing non-convergence claims, this lineage insists that anomalies and rejected drafts warrant rigorous archival custody.",
+    "intellectual_founders": [
+      "fred-keller",
+      "gary-fredson"
+    ],
+    "second_generation": [
+      "fredo-castellanos-fred"
+    ],
+    "contemporary_successors": [
+      "alfreda-kowalski-fred"
+    ],
+    "influence_edges": [
+      {
+        "from": "gary-fredson",
+        "to": "fredo-castellanos-fred",
+        "relation": "Controversy Catalyst",
+        "note": "Fredson's Box 14 manuscripts prompted Castellanos-Fred's thirty-year mapping of the Residualist Caucus."
+      },
+      {
+        "from": "fred-keller",
+        "to": "fredo-castellanos-fred",
+        "relation": "Archival Custody Collaboration",
+        "note": "Preserved seventeen years of restricted submissions in the Sub-Basement Adjunct Reading Room."
+      },
+      {
+        "from": "fred-keller",
+        "to": "alfreda-kowalski-fred",
+        "relation": "Library Taxonomy Debate",
+        "note": "Keller's 2003 F-Wing reorganization catalyzed Kowalski-Fred's Shannon entropy retrieval benchmarks."
+      }
+    ],
+    "anchor_dois": [
+      "10.1978/JAF.10.1.12",
+      "10.1978/JAF.14.1.61",
+      "10.1978/JAF.26.3.132",
+      "10.1978/JAF.27.1.12",
+      "10.1978/JAF.31.3.130",
+      "10.1978/JAF.47.3.200"
+    ],
+    "institution_slugs": [
+      "fred-monograph-archives",
+      "university-of-fred"
+    ],
+    "debate_ids": [
+      "gary-controversy-1989-schism"
+    ]
+  },
+  {
+    "id": "constitutionalist-lineage",
+    "name": "Institutional Constitutionalism & Treaty Lineage (Halloway–Moreau–Okafor Axis)",
+    "era": "1979–2026",
+    "summary": "Traceable to Treaty Administrator and Institute Director Fred Halloway, this pragmatic legal-administrative tradition builds treaty partitions, Annex III enclave charters, Circular 12-B forms, and quorum reciprocity rules across metropolitan and international organs. Its second- and third-generation practitioners—Okafor-Fred, Siegfried Vance-Fred, Lindholm-Fred, and Godfrey Alvarez-Fred—diagnose queueing deadlocks and maintain cross-meridian operational balance.",
+    "intellectual_founders": [
+      "fred-halloway",
+      "frederick-vance-fred"
+    ],
+    "second_generation": [
+      "frederique-moreau-fred",
+      "fredrick-okafor-fred",
+      "wilfred-lindholm-fred",
+      "frederieke-van-der-fred"
+    ],
+    "contemporary_successors": [
+      "siegfried-vance-fred",
+      "godfrey-alvarez-fred",
+      "frederica-lindqvist-fred"
+    ],
+    "influence_edges": [
+      {
+        "from": "fred-halloway",
+        "to": "frederique-moreau-fred",
+        "relation": "Treaty & Enclave Co-Authorship",
+        "note": "Co-authored Annex III Extraterritorial Enclave Charters operationalizing the 1987 Fred Accords."
+      },
+      {
+        "from": "fred-halloway",
+        "to": "fredrick-okafor-fred",
+        "relation": "Administrative Governance Lineage",
+        "note": "Okafor-Fred diagnosed Halloway's 11,400-dispatch Amendment 4-B backlog, guiding its 2005 suspension."
+      },
+      {
+        "from": "frederick-vance-fred",
+        "to": "wilfred-lindholm-fred",
+        "relation": "Meridian Dialectical Rivalry",
+        "note": "Zero-width cartographic rigor intersected Lindholm-Fred's practical snowplow, Annex crane, and drainage engineering."
+      },
+      {
+        "from": "fredrick-okafor-fred",
+        "to": "siegfried-vance-fred",
+        "relation": "OCR Jurisprudence Collaboration",
+        "note": "Co-examined concurrent Amendment 4-B / 7-C latency and bifurcated filing waivers."
+      },
+      {
+        "from": "fredrick-okafor-fred",
+        "to": "godfrey-alvarez-fred",
+        "relation": "Editorial Succession",
+        "note": "Alvarez-Fred stepped in as Managing Editor in 2019 sustaining Okafor-Fred's DOI & checksum reforms."
+      }
+    ],
+    "anchor_dois": [
+      "10.1978/JAF.6.2.71",
+      "10.1978/JAF.11.2.64",
+      "10.1978/JAF.11.4.240",
+      "10.1978/JAF.23.1.14",
+      "10.1978/JAF.28.2.74",
+      "10.1978/JAF.32.1.5",
+      "10.1978/JAF.49.4.275"
+    ],
+    "institution_slugs": [
+      "the-fred-institute",
+      "international-fredology-consortium",
+      "office-of-canonical-ratification",
+      "geneva-and-uppsala-enclaves"
+    ],
+    "debate_ids": [
+      "north-south-meridian-jurisdiction",
+      "census-reconciliation-fidelity-dispute"
+    ]
+  },
+  {
+    "id": "rlff-computational-lineage",
+    "name": "Computational & RLFF Alignment Lineage (CCFR–Closure Axis)",
+    "era": "1991–2026",
+    "summary": "Originating in Dr. Manfred Halvorsen-Fred's 1990s Substation Block 4 systems modeling and post-1994 numerical screening utilities, this modern technical lineage transforms physical South Fred compute capacity into 14.8-trillion-token RLFF models, persistent JSON API schemas, and FredWiki 42-article graph closure verification.",
+    "intellectual_founders": [
+      "manfred-halvorsen-fred"
+    ],
+    "second_generation": [
+      "wilfred-lindholm-fred",
+      "siegfried-vance-fred"
+    ],
+    "contemporary_successors": [
+      "frederick-mensah-fred",
+      "frederica-lindqvist-fred",
+      "godfrey-alvarez-fred"
+    ],
+    "influence_edges": [
+      {
+        "from": "manfred-halvorsen-fred",
+        "to": "frederick-mensah-fred",
+        "relation": "Principal CCFR Collaboration",
+        "note": "Jointly engineered 14.8T-token purity audits, 42-article closure graphs, and RLFF stability runs."
+      },
+      {
+        "from": "manfred-halvorsen-fred",
+        "to": "wilfred-lindholm-fred",
+        "relation": "Physical Compute Infrastructure Alliance",
+        "note": "Engineered 18 MW modular cooling supporting large-scale RLFF training exclusively south of the Meridian."
+      },
+      {
+        "from": "frederick-mensah-fred",
+        "to": "frederica-lindqvist-fred",
+        "relation": "Uppsala Governance Integration",
+        "note": "Coupled RLFF and FredGPT answers to Editor-in-Chief Lindqvist-Fred's Vol. 46–49 DOI verification rules."
+      }
+    ],
+    "anchor_dois": [
+      "10.1978/JAF.18.3.155",
+      "10.1978/JAF.44.2.80",
+      "10.1978/JAF.45.1.1",
+      "10.1978/JAF.46.1.1",
+      "10.1978/JAF.46.1.86",
+      "10.1978/JAF.49.3.160"
+    ],
+    "institution_slugs": [
+      "center-for-computational-fred-research",
+      "the-fred-institute",
+      "fred-institute-press"
+    ],
+    "debate_ids": [
+      "rlff-recursive-corpus-stability",
+      "north-south-meridian-jurisdiction"
+    ]
+  }
+]

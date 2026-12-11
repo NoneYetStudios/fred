@@ -168,7 +168,10 @@ jaf_header('Scholarly Reputation & Landmark Literature', 'reputation');
     <div class="panel">
       <span class="eyebrow">Foundational Works Count</span>
       <p style="font-size:14px;margin:0 0 10px;">Currently <strong><?= count($foundational) ?></strong> formal Foundational Landmarks anchor the corpus, alongside <strong><?= count($rediscovered) ?></strong> Rediscovered Classics and dozens of specialized bureaucratic monographs indexed in the <a href="/archive?tier=2">Extended Abstract Archive</a>.</p>
-      <a class="btn" href="/scholars">Browse Scholars →</a>
+      <a class="btn" href="/honors">Honors &amp; Distinctions →</a>
+      <a class="btn" href="/genealogy" style="margin-top:6px;">Academic Genealogy →</a>
+      <a class="btn" href="/scholars" style="margin-top:6px;">Browse Scholars →</a>
+      <a class="btn" href="/institutions" style="margin-top:6px;">Institutions →</a>
       <a class="btn" href="/discipline-history" style="margin-top:6px;">History of Fredology →</a>
     </div>
   </aside>

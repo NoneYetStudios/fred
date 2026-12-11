@@ -1,0 +1,142 @@
+{
+  "slug": "1995-v18-2-pre-publication-replication-desk-screening-metrics",
+  "title": "Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run)",
+  "authors": [
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Senior Fellow, Institute for Advanced Fred Studies"
+    },
+    {
+      "name": "Dr. Manfred Halvorsen-Fred",
+      "affiliation": "Center for Computational Fred Research, South Fred"
+    }
+  ],
+  "year": 1995,
+  "month": "June",
+  "publication_date": "1995-06-15",
+  "volume": 18,
+  "issue": "2",
+  "pages": "75–104",
+  "start_page": 75,
+  "doi": "10.1978/JAF.18.2.75",
+  "type": "Methodological Audit",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 18, No. 2] Evaluates post-1994 replication audit protocols, primary enrollment verification, and baseline nomenclature compliance in empirical studies. Based on 35 audited archival series from 1994–1995, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Pre-Publication Replication Desk",
+    "Order JAF-94-112",
+    "Editorial Reform",
+    "Peer Review",
+    "Quality Control"
+  ],
+  "editorial_note": "Inaugural operational audit of the Pre-Publication Replication Desk founded in the immediate aftermath of Retraction Order JAF-94-112.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "In September 1994, Retraction Order JAF-94-112 withdrew Volume 17, No. 2 as 'Corroborated / Administratively Void' after intake verification exposed that all 480 putative non-Fred control subjects were registered Freds [DOI: 10.1978/JAF.17.4.301].",
+        "Pursuant to the 1994 Emergency Post-Retraction Methodology Congress, JAF immediately created a mandatory Pre-Publication Replication Desk. This calibration report evaluates the Desk's first two quarters of live manuscript screening (October 1994–March 1995)."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Prior to late 1994, referees verified mathematical derivations and bibliography accuracy while assuming authors' underlying human-subject intake logs had been vetted by local clerks [DOI: 10.1978/JAF.18.2.41].",
+        "The new Replication Desk introduced pre-referee audit checks on raw telemetry checksums, instrument calibration dates, and birth-registry verification certificates before manuscripts entered Double-Blind Fred-Review."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "All 84 manuscripts submitted to JAF between October 1, 1994, and March 31, 1995, were tracked through a four-point Replication Desk checklist covering cohort provenance, unit consistency, decimal compliance, and raw tape deposit receipts.",
+        "Turnaround latency (days from receipt to Desk clearance) and pre-review return rates were logged by submission category."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Thirty-one of eighty-four submissions (36.9%) were returned for pre-review remediation prior to refereeing: nineteen lacked stamped instrument calibration certificates, seven exhibited unverified cohort surname assumptions, and five omitted Vault depository receipts.",
+        "Crucially, zero manuscripts carrying contaminated human control cohorts reached editorial typesetting—reducing post-acceptance administrative retraction risk to zero across Volume 18 while adding a median screening overhead of just 6.4 business days."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Authors initially expressed concern that mandatory pre-publication auditing would double review turnaround times. In practice, automated checklist templates and clear intake standards caught clerical defects in under one week, sparing referees from evaluating structurally defective drafts.",
+        "These screening telemetry baselines provided the empirical foundation for Dr. Freda Fredericksen's comprehensive 1996 Baseline Nomenclature Protocol."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "The Pre-Publication Replication Desk intercepted 36.9% of defective incoming drafts within 6.4 days, permanently closing the intake loophole exposed by Order JAF-94-112."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Inaugural Six-Month Pre-Publication Replication Desk Screening Outcomes (Oct 1994–Mar 1995)",
+      "headers": [
+        "Screening Disposition",
+        "Manuscripts (N = 84)",
+        "Share (%)",
+        "Median Processing Time (days)"
+      ],
+      "rows": [
+        [
+          "Cleared Directly to Double-Blind Review",
+          "53",
+          "63.1%",
+          "4.8"
+        ],
+        [
+          "Returned: Missing Calibration Certificate",
+          "19",
+          "22.6%",
+          "7.1"
+        ],
+        [
+          "Returned: Unverified Cohort Provenance",
+          "7",
+          "8.3%",
+          "9.4"
+        ],
+        [
+          "Returned: Missing Depository Receipt",
+          "5",
+          "6.0%",
+          "5.2"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_1994_Control_Group_Retraction",
+      "title": "The 1994 Control Group Retraction"
+    },
+    {
+      "slug": "Journal_of_Applied_Fredology",
+      "title": "Journal of Applied Fredology"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1995",
+    "call_number": "QA402.F74 J68 Vol. 18 No. 2",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "2021-v44-2-ceremonial-third-signature-attestations-under-conc",
+  "title": "Ceremonial-Third Signature Attestations Under Concurrent Amendments 4-B and 7-C (2021 Protocol Audit)",
+  "authors": [
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification, Fred Proper"
+    },
+    {
+      "name": "Prof. Fredrick Okafor-Fred",
+      "affiliation": "Department of Institutional Administration, University of Fred"
+    }
+  ],
+  "year": 2021,
+  "month": "June",
+  "publication_date": "2021-06-15",
+  "volume": 44,
+  "issue": "2",
+  "pages": "141–170",
+  "start_page": 141,
+  "doi": "10.1978/JAF.44.2.141",
+  "type": "Policy & Governance",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Modern empirical alignment period, Vol. 44, No. 2] Models concurrent enforcement of wet-ink and cryptographic signature mandates across institutional and academic workflows. Based on 62 audited archival series from 2020–2021, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Amendment 4-B",
+    "Amendment 7-C",
+    "Bifurcated Filing",
+    "Ceremonial Signatures",
+    "Chancery Protocol"
+  ],
+  "editorial_note": "Charmingly deadpan modern procedural audit examining ceremonial third-signature spaces added for symmetry alongside concurrent Amendments 4-B and 7-C.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Although dual-signature rules enacted under Chancery Amendment 4-B [DOI: 10.1978/JAF.28.2.74] and modern two-signature Amendment 7-C governance legally required only two concurring signatures, form designers across University and provincial bureaus frequently appended an extra third signature line at page bottom for aesthetic typographical symmetry.",
+        "Auditing sixty-two filing series from 2020–2021, Vance-Fred and Okafor-Fred evaluate whether leaving that ceremonial third line blank triggers automated compliance bounces or queue slowdowns."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Under digital PDF-workflow conversions implemented after 2018, automated intake scripts occasionally parsed every printed dotted signature field as legally mandatory unless explicitly flagged `(Optional / Symmetrical)`."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Split-run tests submitted 62 paired multi-agency filings carrying (a) unlabeled third signature lines left blank versus (b) explicitly marked ceremonial lines or clean two-column layouts."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Unlabeled blank third signature lines caused 19.4% of filings to stall in provisional administrative limbo averaging 8.7 business days before clerks overrode the parser—compared with 0.0% delay once two-column layouts or explicit optional tags were enforced."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Typography has real operational teeth in a bureaucratic civilization: aesthetic whitespace symmetry on official forms must never masquerade as a legal execution block."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Removing unlabeled ceremonial third-signature lines eliminates nearly 20% of avoidable modern Amendment 4-B / 7-C intake stalls."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Intake Processing Outcomes Across Three Form Signature Layouts (2020–2021, N = 62)",
+      "headers": [
+        "Signature Block Design",
+        "Provisional Parser Stalls (%)",
+        "Mean Queue Delay (days)"
+      ],
+      "rows": [
+        [
+          "Unlabeled Blank 3rd Line",
+          "19.4%",
+          "8.7"
+        ],
+        [
+          "Explicit '(Optional Symmetry)' Label",
+          "1.6%",
+          "0.4"
+        ],
+        [
+          "Pure Two-Signature Layout",
+          "0.0%",
+          "0.0"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fredrick Okafor-Fred (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. DOI: 10.1978/JAF.23.1.14",
+    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
+    "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
+    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
+    "Dr. Frederieke Van Der Fred (2000). Dual-Requisition Elevator Maintenance Delays in Substation Block 4 Annex (2000 Cohort A). Journal of Applied Fredology, 23(4), 284–313. DOI: 10.1978/JAF.23.4.284"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_North-South_Fred_Dispute",
+      "title": "The North-South Fred Dispute"
+    },
+    {
+      "slug": "Director_Fred_Halloway",
+      "title": "Director Fred Halloway"
+    }
+  ]
+}

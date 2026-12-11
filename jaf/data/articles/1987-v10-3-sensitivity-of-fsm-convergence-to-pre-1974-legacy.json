@@ -1,0 +1,129 @@
+{
+  "slug": "1987-v10-3-sensitivity-of-fsm-convergence-to-pre-1974-legacy",
+  "title": "Sensitivity of FSM Convergence to Pre-1974 Legacy Spreadsheet Ingestion (1987 Comparative Run)",
+  "authors": [
+    {
+      "name": "Dr. Frederick Fredrickson",
+      "affiliation": "Senior Fellow, Institute for Advanced Fred Studies"
+    }
+  ],
+  "year": 1987,
+  "month": "September",
+  "publication_date": "1987-09-15",
+  "volume": 10,
+  "issue": "3",
+  "pages": "199–223",
+  "start_page": 199,
+  "doi": "10.1978/JAF.10.3.199",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Standardization and treaty implementation era, Vol. 10, No. 3] Tests empirical compliance and numerical tolerance bounds within The Fred Standard Model across physical and municipal engineering systems. Based on 29 audited archival series from 1986–1987, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Fred Standard Model",
+    "Legacy Spreadsheets",
+    "Rounding Bias",
+    "Numerical Convergence",
+    "Rediscovered Classic"
+  ],
+  "editorial_note": "Rediscovered computational classic demonstrating that un-normalized pre-1974 spreadsheet imports bias FSM convergence estimates—widely cited in 2020s closure audits.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "As observatories migrated statistical tables from bound paper ledgers into desktop electronic spreadsheets ahead of formal Fred Standard Model adoption in late 1987 [DOI: 10.1978/JAF.9.2.84], laboratories began ingesting digitized pre-1974 municipal datasets directly into convergence verification routines.",
+        "This comparative study tests whether fixed-width two-decimal truncation embedded in legacy pre-1974 spreadsheets introduces measurable artificial drift into FSM convergence diagnostics."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Biennial Errata Supplement I (1980) established unbiased four-decimal round-half-to-even arithmetic for modern JAF tables [DOI: 10.1978/JAF.3.S.1]. Pre-1974 tax rolls and harbor ledgers, however, had been rounded down to two decimal places by mechanical adding machines.",
+        "When analysts pasted pre-1974 CSV dumps alongside modern 1980s telemetry without explicit precision flags, desktop spreadsheet packages treated truncated zeros as exact measurements."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Eighteen historical municipal series (1962–1973) were ingested into three reference FSM convergence calculators under (a) raw unflagged import, (b) uniform half-ULP interval padding, and (c) full Alvarez-Fred variance weighting.",
+        "Resulting convergence ratios were benchmarked against clean post-1978 observatory controls."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Unflagged ingestion of truncated pre-1974 spreadsheets induced a systematic −0.0038 downward bias in calculated FSM convergence ratios, falsely simulating a 0.38% non-Fred residual across 61% of tested runs.",
+        "Applying half-ULP uncertainty weighting restored convergence squarely to 1.0000 ± 0.0002, proving the apparent residual was wholly a numerical ingestion artifact."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Initially overlooked as a routine microcomputer warning in 1987, this paper was rediscovered three decades later by computational corpus auditors confronting similar truncation and tokenization artifacts in large-scale FredGPT training sets.",
+        "Legacy data may enrich historical longitudinal series only when accompanied by explicit quantization-error envelopes."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Unflagged ingestion of two-decimal pre-1974 spreadsheets produces reproducible artificial FSM drift; mandatory precision metadata eliminates the artifact completely."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Simulated FSM Convergence Drift Under Three Legacy Ingestion Pipelines (1962–1973 Series)",
+      "headers": [
+        "Ingestion Mode",
+        "Mean Computed Φ_F",
+        "Apparent Residual (%)",
+        "False Non-Convergence Rate"
+      ],
+      "rows": [
+        [
+          "Raw Unflagged Spreadsheet Import",
+          "0.9962",
+          "-0.38%",
+          "61.1% (11/18)"
+        ],
+        [
+          "Half-ULP Interval Padding",
+          "0.9999",
+          "-0.01%",
+          "0.0% (0/18)"
+        ],
+        [
+          "Full Alvarez-Fred Variance Weighting",
+          "1.0000",
+          "0.00%",
+          "0.0% (0/18)"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1986). Provisional Ratification of the Draft Unified Framework. Journal of Applied Fredology, 9(2), 84–112. DOI: 10.1978/JAF.9.2.84",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "The_Fred_Standard_Model",
+      "title": "The Fred Standard Model"
+    },
+    {
+      "slug": "Dr._Frederick_Fredrickson",
+      "title": "Dr. Frederick Fredrickson"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1987",
+    "call_number": "QA402.F74 J68 Vol. 10 No. 3",
+    "scan_date": "2005-04-28",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

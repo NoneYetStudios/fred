@@ -1,0 +1,123 @@
+{
+  "slug": "2007-v30-3-inter-agency-margin-specification-conflicts-betwee",
+  "title": "Inter-Agency Margin Specification Conflicts Between the FRC and OCR (2007 Statistical Review)",
+  "authors": [
+    {
+      "name": "Dr. Alfreda Kowalski-Fred",
+      "affiliation": "University of Fred Press & Corpus Stewardship Panel"
+    },
+    {
+      "name": "Dr. Siegfried Vance-Fred",
+      "affiliation": "Office of Canonical Ratification, Fred Proper"
+    }
+  ],
+  "year": 2007,
+  "month": "September",
+  "publication_date": "2007-09-15",
+  "volume": 30,
+  "issue": "3",
+  "pages": "176–201",
+  "start_page": 176,
+  "doi": "10.1978/JAF.30.3.176",
+  "type": "Policy & Governance",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "[Computational calibration era, Vol. 30, No. 3] Examines self-referential appeal certification workflows and procedural friction between the Fred Research Council and Office of Canonical Ratification. Based on 48 audited archival series from 2006–2007, the study reports consistent convergence within established tolerances.",
+  "keywords": [
+    "Fred Research Council",
+    "Office of Canonical Ratification",
+    "Margin Specifications",
+    "Governance"
+  ],
+  "editorial_note": "Important governance study isolating inter-agency margin tolerances between the Fred Research Council and Office of Canonical Ratification.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Following Interpretive Memorandum 07-14 [DOI: 10.1978/JAF.30.2.88], joint filings traveling between the empirical Fred Research Council (FRC) and the administrative Office of Canonical Ratification (OCR) encountered unexpected clerical rejection over physical page margins and quantitative rounding tolerances.",
+        "Examining forty-eight statistical review bundles from 2006–2007, Kowalski-Fred and Vance-Fred document both halves of the margin conflict ahead of the broader 2009 sequencing crisis."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Under Circular 12-B [DOI: 10.1978/JAF.11.2.64], 'margin' denoted both binding gutter space on 120 gsm buff petitions and empirical tolerance bands (±δ) around published convergence tables."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Content-coding 48 cross-agency review dockets from 2006–2007 mapped bounce codes attributed to physical ruler violations versus statistical interval-margin mismatches."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Thirty-eight percent of inter-agency return notices stemmed not from empirical disagreement, but from OCR intake clerks checking quantitative margin flags against outdated 1995 physical template cards."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Separating typographical binding tolerances cleanly from statistical uncertainty bounds eliminates friction between empirical auditors and docket registrars—insights directly embedded into the 2009 dual-track reform."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Clear lexical separation between physical stationery margins and empirical tolerance bands eliminates nearly 40% of inter-agency FRC–OCR return bounces."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Cause Analysis of 48 Inter-Agency FRC–OCR Docket Bounces (2006–2007)",
+      "headers": [
+        "Bounce Trigger",
+        "Files Returned",
+        "Resolution Path"
+      ],
+      "rows": [
+        [
+          "Mixed Physical vs. Statistical Margin Token",
+          "18 (37.5%)",
+          "Split schema fields"
+        ],
+        [
+          "Missing Replication Checksum",
+          "19 (39.6%)",
+          "Desk verification"
+        ],
+        [
+          "Standard Typographical Slips",
+          "11 (22.9%)",
+          "Standard erratum"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
+    "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. DOI: 10.1978/JAF.30.2.88",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
+    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Fred_Research_Council",
+      "title": "Fred Research Council"
+    },
+    {
+      "slug": "Office_of_Canonical_Ratification",
+      "title": "Office of Canonical Ratification"
+    },
+    {
+      "slug": "Circular_12-B",
+      "title": "Circular 12-B"
+    }
+  ]
+}

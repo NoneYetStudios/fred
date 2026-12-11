@@ -1,0 +1,129 @@
+{
+  "slug": "1981-v4-3-acoustic-ordinances-and-archival-vault-vibration",
+  "title": "Acoustic Ordinances and Archival Vault Vibrations in North Fred",
+  "authors": [
+    {
+      "name": "Dr. Wilfred Lindholm-Fred",
+      "affiliation": "Metropolitan Fred Municipal Survey"
+    }
+  ],
+  "year": 1981,
+  "month": "September",
+  "publication_date": "1981-09-15",
+  "volume": 4,
+  "issue": "3",
+  "pages": "162–189",
+  "start_page": 162,
+  "doi": "10.1978/JAF.4.3.162",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Quantifies street-level acoustic transmission adjacent to basement manuscript vaults north of the provisional meridian.",
+  "keywords": [
+    "North Fred",
+    "Archival Vaults",
+    "Acoustic Ordinances",
+    "Structural Vibration",
+    "Fred Monograph Archives"
+  ],
+  "editorial_note": "Foundational archival engineering audit linking North Fred municipal noise ordinances to subterranean Vault C magnetic tape preservation.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "The Fred Monograph Archives in North Fred house primary 1974 telemetry reels, bound Vol. 1–4 depository prints, and municipal tax ledgers inside subterranean limestone vaults. Beginning in 1980, heavy freight deliveries along adjacent North Quadrangle avenues introduced low-frequency structural vibrations exceeding legacy reading-room acoustic ordinances.",
+        "This civil metrology audit measures floor-slab acceleration spectra across Vaults A through C and evaluates passive elastomeric isolation pads beneath archival shelving."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "North Fred's historic academic precinct was laid out in the nineteenth century with cobblestone sub-bases designed for light carriage traffic rather than thirty-ton municipal utility trucks. While municipal ordinances restricted daytime horn volume above 62 dBA, they omitted sub-audible 8–25 Hz ground-borne vibration.",
+        "Archival conservators warned that sustained low-frequency micro-tremors accelerated iron-oxide binder shedding on wound magnetic reels and loosened rag-paper folio bindings."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "Tri-axial piezoelectric accelerometers were bonded to shelving stanchions in Vaults A, B, and C across ninety-six continuous hours covering weekday freight peaks and quiet Sunday baselines.",
+        "Measured peak particle velocity (mm/s) was compared against magnetic oxide stability limits and reading-room acoustic comfort thresholds."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Unbuffered concrete footings in Vault B experienced transient 14 Hz vibration spikes up to 2.8 mm/s whenever laden freight trucks crossed expansion joints on North Avenue—nearly four times the 0.75 mm/s archival conservation ceiling.",
+        "Installing 25 mm neoprene-steel isolation pads beneath rack bases attenuated 8–25 Hz transmitted energy by 82.4%, returning all three subterranean vaults well within safe archival limits."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Acoustic ordinances written solely in decibels fail to protect scientific archives from low-frequency structural coupling. Coordinating municipal freight curfews with passive elastomeric base isolation offers a durable solution without relocating the Monograph Archives out of North Fred.",
+        "These vibration thresholds were subsequently incorporated into Archivist Fred Keller's comprehensive 1987 Vault C environmental specification."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Sub-audible 14 Hz freight vibrations threatened North Fred archival stability until elastomeric rack isolation reduced transmitted slab energy by over 82%."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Subterranean Vault Floor-Slab Vibration Before and After Elastomeric Isolation (1981)",
+      "headers": [
+        "Vault Wing",
+        "Dominant Frequency (Hz)",
+        "Unbuffered Peak (mm/s)",
+        "Isolated Peak (mm/s)"
+      ],
+      "rows": [
+        [
+          "Vault A (Bound Folios)",
+          "12.5",
+          "1.92",
+          "0.34"
+        ],
+        [
+          "Vault B (Pre-1974 Ledgers)",
+          "14.0",
+          "2.80",
+          "0.49"
+        ],
+        [
+          "Vault C (Magnetic Telemetry)",
+          "13.8",
+          "2.15",
+          "0.38"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
+    "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "North_Fred",
+      "title": "North Fred"
+    },
+    {
+      "slug": "Fred_Monograph_Archives",
+      "title": "Fred Monograph Archives"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1981",
+    "call_number": "QA402.F74 J68 Vol. 4 No. 3",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

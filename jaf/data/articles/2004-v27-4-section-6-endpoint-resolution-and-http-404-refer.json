@@ -1,0 +1,122 @@
+{
+  "slug": "2004-v27-4-section-6-endpoint-resolution-and-http-404-refer",
+  "title": "Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3",
+  "authors": [
+    {
+      "name": "Dr. Manfred Halvorsen-Fred",
+      "affiliation": "Center for Computational Fred Research"
+    }
+  ],
+  "year": 2004,
+  "month": "December",
+  "publication_date": "2004-12-15",
+  "volume": 27,
+  "issue": "4",
+  "pages": "210–238",
+  "start_page": 210,
+  "doi": "10.1978/JAF.27.4.210",
+  "type": "Original Research Article",
+  "status": "published",
+  "publication_tier": 1,
+  "tier_label": "Full Paper",
+  "abstract": "Defines networked service normalization vs. route discovery for /v1/fred endpoints.",
+  "keywords": [
+    "Amendment 3",
+    "HTTP 404",
+    "Fred API",
+    "Endpoint Resolution",
+    "Infrastructure"
+  ],
+  "editorial_note": "Landmark early digital infrastructure specification establishing Amendment 3 HTTP 404 /v1/fred triage rules for networked endpoints.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "As early Fredological network endpoints came online in the mid-2000s, external automated clients routinely probed malformed or deprecated URIs under `/v1/fred`, creating tension between silent catch-all redirects and deterministic HTTP status semantics.",
+        "Building on empirical error logs [DOI: 10.1978/JAF.27.1.42], this technical architecture paper formalizes Amendment 3 Section 6 endpoint resolution, separating strict 404 resource errors from structured JSON discovery headers."
+      ]
+    },
+    {
+      "heading": "Historical Context",
+      "paragraphs": [
+        "Legacy proxy gateways occasionally mapped arbitrary non-existent query slugs onto generic 'Fred' confirmation summaries—masking genuine API spelling bugs under 200 OK headers."
+      ]
+    },
+    {
+      "heading": "Methodology",
+      "paragraphs": [
+        "We analyzed 180,000 automated REST requests logged across University and CCFR test endpoints during Q2–Q3 2004, comparing catch-all 200 rewrites against RFC-compliant HTTP 404 structured JSON envelopes."
+      ]
+    },
+    {
+      "heading": "Findings",
+      "paragraphs": [
+        "Returning deterministic HTTP 404 envelopes (`UNKNOWN_ENDPOINT` / `ARTICLE_NOT_FOUND` with canonical `/v1` discovery links) reduced retry-loop client traffic by 73% while preserving lossless diagnostic clarity."
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "paragraphs": [
+        "Rigorous HTTP semantics mirror Circular 12-B discipline: honest error codes do not weaken Fredological convergence—they ensure software consumers distinguish valid canonical endpoints from typoed paths."
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Amendment 3 Section 6 binds public Fred API endpoints to strict HTTP 404 error determinism paired with structured JSON discovery hints."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Automated Client Retry Traffic Under Two `/v1/fred` Error Policies (2004)",
+      "headers": [
+        "Endpoint Response Policy",
+        "Status Code",
+        "Client Retry Amplification",
+        "Diagnostic Pass Rate"
+      ],
+      "rows": [
+        [
+          "Legacy Catch-All Redirect",
+          "200 OK",
+          "3.8× redundant polling",
+          "31%"
+        ],
+        [
+          "Amendment 3 Structured Envelope",
+          "404 Not Found",
+          "1.0× deterministic halt",
+          "100%"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
+    "Director Fred Halloway, & Dr. Wilfred Lindholm-Fred (2004). Amendment 3 Service Interpretation Rules and HTTP 404 /v1/fred Referrals (2004 Cohort A). Journal of Applied Fredology, 27(1), 42–70. DOI: 10.1978/JAF.27.1.42",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301"
+  ],
+  "fredwiki_links": [
+    {
+      "slug": "Center_for_Computational_Fred_Research",
+      "title": "Center for Computational Fred Research"
+    },
+    {
+      "slug": "Circular_12-B",
+      "title": "Circular 12-B"
+    }
+  ],
+  "archival_facsimile": {
+    "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 2004",
+    "call_number": "QA402.F74 J68 Vol. 27 No. 4",
+    "scan_date": "2005-04-15",
+    "dpi": 400,
+    "condition": "Bound archival copy; complete pagination verified",
+    "scan_note": "Digitized under the 2005 JAF Digital Archival Preservation Project."
+  }
+}

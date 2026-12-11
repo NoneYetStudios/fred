@@ -60,6 +60,50 @@ jaf_header('Conferences & Symposia (1978–2026)', 'conferences');
       </div>
       <?php endif; ?>
 
+      <?php if (!empty($conf['key_presentations'])): ?>
+      <div style="font-size:13.5px;margin-bottom:12px;">
+        <strong>Key Floor Presentations:</strong>
+        <ul style="margin:6px 0 0 18px;padding:0;">
+          <?php foreach ($conf['key_presentations'] as $kp):
+            $kpRec = !empty($kp['paper_doi']) ? jaf_find_by_doi((string)$kp['paper_doi']) : null;
+          ?>
+            <li style="margin-bottom:5px;">
+              <strong><?= e($kp['title'] ?? '') ?></strong>
+              — <?php if (!empty($kp['presenter_slug']) && jaf_find_scholar((string)$kp['presenter_slug'])): ?>
+                <a href="/scholar/<?= e($kp['presenter_slug']) ?>"><?= e($kp['presenter'] ?? '') ?></a>
+              <?php else: ?>
+                <?= e($kp['presenter'] ?? '') ?>
+              <?php endif; ?>:
+              <span style="color:var(--muted);"><?= e($kp['summary'] ?? '') ?></span>
+              <?php if ($kpRec): ?>
+                <span class="mono" style="font-size:11.5px;">[<a href="/doi/<?= e($kpRec['doi']) ?>"><?= e($kpRec['doi']) ?></a>]</span>
+              <?php endif; ?>
+            </li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+      <?php endif; ?>
+
+      <?php if (!empty($conf['resulting_reforms']) || !empty($conf['resulting_debates'])): ?>
+      <div class="panel-muted" style="margin-bottom:12px;">
+        <?php if (!empty($conf['resulting_reforms'])): ?>
+        <div style="font-size:13.5px;margin-bottom:<?= !empty($conf['resulting_debates']) ? '8px' : '0' ?>;">
+          <strong>Resulting Institutional &amp; Methodological Reforms:</strong>
+          <ul style="margin:4px 0 0 18px;padding:0;">
+            <?php foreach ($conf['resulting_reforms'] as $rf): ?>
+              <li style="margin-bottom:2px;"><?= e($rf) ?></li>
+            <?php endforeach; ?>
+          </ul>
+        </div>
+        <?php endif; ?>
+        <?php if (!empty($conf['resulting_debates'])): ?>
+        <div style="font-size:13.5px;">
+          <strong>Subsequent Scholarly Debates:</strong> <?= e(implode(' ', $conf['resulting_debates'])) ?>
+        </div>
+        <?php endif; ?>
+      </div>
+      <?php endif; ?>
+
       <div style="font-size:13.5px;margin-bottom:10px;">
         <strong>Published Proceedings &amp; Supporting JAF Literature:</strong>
         <ul style="margin:6px 0 0 18px;padding:0;">
@@ -80,6 +124,22 @@ jaf_header('Conferences & Symposia (1978–2026)', 'conferences');
           <?php endforeach; ?>
         </ul>
       </div>
+
+      <?php if (!empty($conf['downstream_papers'])): ?>
+      <div style="font-size:13px;margin-bottom:10px;">
+        <strong>Downstream Literature Generated After Conference:</strong>
+        <?php foreach ($conf['downstream_papers'] as $didx => $ddoi):
+          $drec = jaf_find_by_doi((string)$ddoi);
+        ?>
+          <?= $didx > 0 ? ' · ' : '' ?>
+          <?php if ($drec): ?>
+            <a href="/article/<?= e($drec['slug']) ?>"><?= e($drec['title']) ?></a> (<span class="mono" style="font-size:11.5px;"><a href="/doi/<?= e($drec['doi']) ?>"><?= e($drec['doi']) ?></a></span>)
+          <?php else: ?>
+            <a class="mono" href="/doi/<?= e($ddoi) ?>"><?= e($ddoi) ?></a>
+          <?php endif; ?>
+        <?php endforeach; ?>
+      </div>
+      <?php endif; ?>
 
       <?php if (!empty($conf['participating_scholars'])): ?>
       <div style="font-size:13px;color:var(--muted);margin-bottom:8px;">

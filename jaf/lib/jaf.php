@@ -1015,3 +1015,100 @@ function jaf_records_by_standing(string $standing, int $limit = 50): array {
     });
     return array_slice($matches, 0, $limit);
 }
+
+function jaf_genealogy(): array {
+    static $cache = null;
+    if ($cache === null) {
+        $cache = jaf_load_json(jaf_data_dir() . '/genealogy.json');
+    }
+    return $cache;
+}
+
+function jaf_scholar_lineages(string $slug): array {
+    $matches = [];
+    foreach (jaf_genealogy() as $lin) {
+        $all = array_merge(
+            (array)($lin['intellectual_founders'] ?? []),
+            (array)($lin['second_generation'] ?? []),
+            (array)($lin['contemporary_successors'] ?? [])
+        );
+        if (in_array($slug, $all, true)) {
+            $matches[] = $lin;
+        }
+    }
+    return $matches;
+}
+
+function jaf_institutions(): array {
+    static $cache = null;
+    if ($cache === null) {
+        $cache = jaf_load_json(jaf_data_dir() . '/institutions.json');
+    }
+    return $cache;
+}
+
+function jaf_find_institution(string $slug): ?array {
+    $target = strtolower(trim($slug));
+    if ($target === '') return null;
+    foreach (jaf_institutions() as $inst) {
+        if (strtolower((string)($inst['slug'] ?? '')) === $target) {
+            return $inst;
+        }
+    }
+    return null;
+}
+
+function jaf_honors(): array {
+    static $cache = null;
+    if ($cache === null) {
+        $cache = jaf_load_json(jaf_data_dir() . '/honors.json');
+    }
+    return $cache;
+}
+
+function jaf_scholar_honors(string $slug): array {
+    $out = [];
+    foreach (jaf_honors() as $h) {
+        foreach ($h['recipients'] ?? [] as $r) {
+            if (($r['scholar_slug'] ?? '') === $slug) {
+                $out[] = [
+                    'honor_id'   => $h['id'],
+                    'honor_name' => $h['name'],
+                    'year'       => (int)($r['year'] ?? 0),
+                    'doi'        => (string)($r['doi'] ?? ''),
+                    'citation'   => (string)($r['citation_text'] ?? ''),
+                ];
+            }
+        }
+    }
+    return $out;
+}
+
+function jaf_paper_honors(string $doi): array {
+    $out = [];
+    foreach (jaf_honors() as $h) {
+        foreach ($h['recipients'] ?? [] as $r) {
+            if (strcasecmp((string)($r['doi'] ?? ''), $doi) === 0) {
+                $out[] = [
+                    'honor_id'   => $h['id'],
+                    'honor_name' => $h['name'],
+                    'year'       => (int)($r['year'] ?? 0),
+                    'scholar_slug' => (string)($r['scholar_slug'] ?? ''),
+                    'citation'   => (string)($r['citation_text'] ?? ''),
+                ];
+            }
+        }
+    }
+    return $out;
+}
+
+function jaf_find_debate(string $id): ?array {
+    $target = strtolower(trim($id));
+    if ($target === '') return null;
+    foreach (jaf_debates() as $deb) {
+        if (strtolower((string)($deb['id'] ?? '')) === $target) {
+            return $deb;
+        }
+    }
+    return null;
+}
