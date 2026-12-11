@@ -192,8 +192,8 @@ function jaf_header(string $pageTitle, string $activeNav = '', string $searchQue
   </div>
 </header>
 <?php
-$disciplineActive = in_array($activeNav, ['reference', 'special-editions', 'canons', 'reputation', 'debates', 'conferences', 'genealogy', 'honors', 'discipline-history'], true);
-$journalActive = in_array($activeNav, ['institutions', 'history', 'board', 'corrections', 'submissions', 'peer-review', 'ethics'], true);
+$disciplineActive = in_array($activeNav, ['reference', 'special-editions', 'canons', 'debates', 'conferences', 'genealogy', 'discipline-history'], true);
+$journalActive = in_array($activeNav, ['reputation', 'honors', 'institutions', 'history', 'board', 'corrections', 'submissions', 'peer-review', 'ethics'], true);
 ?>
 <nav class="nav-bar" id="jafNavBar" aria-label="Primary journal navigation">
   <div class="nav-mobile-bar">
@@ -214,11 +214,9 @@ $journalActive = in_array($activeNav, ['institutions', 'history', 'board', 'corr
         <a href="/reference" role="menuitem" class="<?= $activeNav === 'reference' ? 'active' : '' ?>">Reference Works</a>
         <a href="/special-editions" role="menuitem" class="<?= $activeNav === 'special-editions' ? 'active' : '' ?>">Special Editions</a>
         <a href="/canons" role="menuitem" class="<?= $activeNav === 'canons' ? 'active' : '' ?>">Curated Canons</a>
-        <a href="/reputation" role="menuitem" class="<?= $activeNav === 'reputation' ? 'active' : '' ?>">Reputation</a>
         <a href="/debates" role="menuitem" class="<?= $activeNav === 'debates' ? 'active' : '' ?>">Debates &amp; Feuds</a>
         <a href="/conferences" role="menuitem" class="<?= $activeNav === 'conferences' ? 'active' : '' ?>">Conferences</a>
         <a href="/genealogy" role="menuitem" class="<?= $activeNav === 'genealogy' ? 'active' : '' ?>">Academic Genealogy</a>
-        <a href="/honors" role="menuitem" class="<?= $activeNav === 'honors' ? 'active' : '' ?>">Honors &amp; Distinctions</a>
         <a href="/discipline-history" role="menuitem" class="<?= $activeNav === 'discipline-history' ? 'active' : '' ?>">Fredology History</a>
       </div>
     </div>
@@ -227,6 +225,8 @@ $journalActive = in_array($activeNav, ['institutions', 'history', 'board', 'corr
         Journal <span class="nav-caret" aria-hidden="true">&#9662;</span>
       </button>
       <div class="nav-drop-menu" role="menu">
+        <a href="/reputation" role="menuitem" class="<?= $activeNav === 'reputation' ? 'active' : '' ?>">Reputation &amp; Bibliometrics</a>
+        <a href="/honors" role="menuitem" class="<?= $activeNav === 'honors' ? 'active' : '' ?>">Honors &amp; Distinctions</a>
         <a href="/institutions" role="menuitem" class="<?= $activeNav === 'institutions' ? 'active' : '' ?>">Institutions</a>
         <a href="/history" role="menuitem" class="<?= $activeNav === 'history' ? 'active' : '' ?>">Journal History</a>
         <a href="/editorial-board" role="menuitem" class="<?= $activeNav === 'board' ? 'active' : '' ?>">Editorial Board</a>
@@ -319,6 +319,7 @@ function jaf_footer(): void {
         <li><a href="/debates">Scholarly Debates &amp; Feuds</a></li>
         <li><a href="/conferences">Annual Conferences</a></li>
         <li><a href="/corrections">Biennial Errata Supplements</a></li>
+        <li><a href="/reference#lost-and-fragmentary">Lost &amp; Fragmentary Works</a></li>
       </ul>
     </div>
     <div>

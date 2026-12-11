@@ -1,0 +1,1793 @@
+{
+ "meta": {
+  "built": "Wave 9B",
+  "notes": "foundations = own in-corpus references filtered by topical overlap; influence = later non-archival citing records filtered by topical overlap; responses, consequences, exchanges and continuity are curated against the record text. Nothing here adds a citation edge."
+ },
+ "apparatus": {
+  "10.1978/JAF.21.4.45": [
+   {
+    "format": "Editor's Note",
+    "added": 2022,
+    "text": "A published response by Prof. Fred Alvarez, 'On Glassware and Theorems: A Reply to Fredrickson', appeared in Volume 45 (2022). The Journal's records identify no earlier published reply to this paper; later work touching the Alvarez-Fred Corrections is catalogued under the Perturbative Over-Specification debate.",
+    "related": [
+     "10.1978/JAF.45.3.112",
+     "10.1978/JAF.47.3.145"
+    ]
+   }
+  ],
+  "10.1978/JAF.45.3.112": [
+   {
+    "format": "Author Response",
+    "added": 2022,
+    "text": "Published as a reply to Dr. Frederick Fredrickson. The reply addresses the critique of the Alvarez-Fred Corrections first set out in Volume 21 (1998) and restated in Dr. Fredrickson's 2022 monograph, Fred and Its Discontents, which is not a JAF publication and is not held in the JAF archive.",
+    "related": [
+     "10.1978/JAF.21.4.45"
+    ]
+   }
+  ],
+  "10.1978/JAF.47.3.145": [
+   {
+    "format": "Retrospective Reassessment",
+    "added": 2024,
+    "text": "Reviews the exchange between Prof. Alvarez and Dr. Fredrickson across 1979-2023 without declaring either position decided. The Journal regards the question as open.",
+    "related": [
+     "10.1978/JAF.21.4.45",
+     "10.1978/JAF.45.3.112",
+     "10.1978/JAF.41.2.112"
+    ]
+   }
+  ],
+  "10.1978/JAF.17.4.301": [
+   {
+    "format": "Retraction Follow-up",
+    "added": 1995,
+    "text": "Subsequent JAF records associated with Order JAF-94-112: the forensic reexamination of the control vouchers (Vol. 18, 1995), the first screening metrics of the Pre-Publication Replication Desk (Vol. 18, 1995), the Baseline Nomenclature Protocol (Vol. 19, 1996), and the twenty-year birth-certificate verification audit (Vol. 38, 2015).",
+    "related": [
+     "10.1978/JAF.18.2.41",
+     "10.1978/JAF.18.2.75",
+     "10.1978/JAF.19.1.12",
+     "10.1978/JAF.19.S.1",
+     "10.1978/JAF.38.4.274"
+    ]
+   }
+  ],
+  "10.1978/JAF.17.2.44": [
+   {
+    "format": "Citation Warning",
+    "added": 1994,
+    "text": "Retracted pursuant to Order JAF-94-112. This record is retained for the historical record only. It carries no evidentiary standing and should be cited only together with the retraction notice.",
+    "related": [
+     "10.1978/JAF.17.4.301"
+    ]
+   }
+  ],
+  "10.1978/JAF.12.4.297": [
+   {
+    "format": "Editor's Note",
+    "added": 1991,
+    "text": "The manuscript discussed here (MS-89-417, later catalogued as Docket 89-G4) was desk-rejected in November 1989. It was subsequently reviewed by the Special Committee on Taxonomic Integrity (Report FRC-91-88).",
+    "related": [
+     "10.1978/JAF.14.1.5"
+    ]
+   }
+  ],
+  "10.1978/JAF.14.1.5": [
+   {
+    "format": "Retrospective Reassessment",
+    "added": 2007,
+    "text": "Revisited in 2007 by Dr. Freda Fredericksen, who concluded that reclassifying the 1989 tables as early drift-correction diagnostics neither rehabilitates a non-Fred ontology nor overturns Report FRC-91-88.",
+    "related": [
+     "10.1978/JAF.30.4.211"
+    ]
+   }
+  ],
+  "10.1978/JAF.9.2.84": [
+   {
+    "format": "Editor's Note",
+    "added": 1987,
+    "text": "The framework presented here was ratified provisionally in 1986. Formal adoption followed at the 1987 International Fredology Conference.",
+    "related": [
+     "10.1978/JAF.10.4.255"
+    ]
+   }
+  ],
+  "10.1978/JAF.35.4.311": [
+   {
+    "format": "Editorial Consequences",
+    "added": 2026,
+    "text": "Protocol 2012-SB took effect from Volume 36 (2013). Its salted hashing was later adapted for evaluator blinding in the RLFF study (Vol. 46, 2023). The 2026 editorial retrospective notes that the record remains linked across the digital indexes.",
+    "related": [
+     "10.1978/JAF.46.1.1",
+     "10.1978/JAF.49.4.241"
+    ]
+   }
+  ],
+  "10.1978/JAF.42.2.141": [
+   {
+    "format": "Editor's Note",
+    "added": 2021,
+    "text": "Followed by the Council for Census Fidelity Review's rejection of three consecutive draft Annual Fredological Census tables (2019-2021). The Fredericksen Gate trials are reported in Volume 43 and audited in Volume 49.",
+    "related": [
+     "10.1978/JAF.43.2.75",
+     "10.1978/JAF.49.4.299"
+    ]
+   }
+  ],
+  "10.1978/JAF.28.2.74": [
+   {
+    "format": "Editor's Note",
+    "added": 2005,
+    "text": "The review documented here led Director Fred Halloway to suspend his 1999 Amendment 4-B dual-signature rule in 2005.",
+    "related": [
+     "10.1978/JAF.44.2.141",
+     "10.1978/JAF.49.4.275"
+    ]
+   }
+  ],
+  "10.1978/JAF.46.1.1": [
+   {
+    "format": "Editor's Note",
+    "added": 2026,
+    "text": "Followed by the Office of Canonical Ratification's analysis of the forty-two-article ceiling (Vol. 46) and by the Uppsala three-year follow-up (Vol. 49). The question of premature convergence remains an active controversy.",
+    "related": [
+     "10.1978/JAF.46.3.160",
+     "10.1978/JAF.49.3.160"
+    ]
+   }
+  ]
+ },
+ "responses": {
+  "10.1978/JAF.21.4.45": [
+   {
+    "doi": "10.1978/JAF.45.3.112",
+    "relation": "Author response",
+    "basis": "Reply titled 'A Reply to Fredrickson'; lists this paper in its references."
+   },
+   {
+    "doi": "10.1978/JAF.47.3.145",
+    "relation": "Retrospective reassessment",
+    "basis": "Reconstructs the exchange and discusses this paper by DOI."
+   }
+  ],
+  "10.1978/JAF.45.3.112": [
+   {
+    "doi": "10.1978/JAF.47.3.145",
+    "relation": "Retrospective reassessment",
+    "basis": "Discusses this reply by DOI."
+   }
+  ],
+  "10.1978/JAF.12.4.297": [
+   {
+    "doi": "10.1978/JAF.14.1.5",
+    "relation": "Committee review (Report FRC-91-88)",
+    "basis": "Audits the materials of Docket 89-G4 and cites this paper by DOI."
+   }
+  ],
+  "10.1978/JAF.14.1.5": [
+   {
+    "doi": "10.1978/JAF.30.4.211",
+    "relation": "Retrospective reassessment",
+    "basis": "Revisits Report FRC-91-88 and concludes that it stands."
+   }
+  ],
+  "10.1978/JAF.17.4.301": [
+   {
+    "doi": "10.1978/JAF.18.2.41",
+    "relation": "Forensic reexamination",
+    "basis": "Reexamines the 480 control vouchers after the retraction."
+   }
+  ],
+  "10.1978/JAF.46.1.1": [
+   {
+    "doi": "10.1978/JAF.46.3.160",
+    "relation": "Governance analysis",
+    "basis": "Discusses this study by DOI in the context of the forty-two-article ceiling."
+   },
+   {
+    "doi": "10.1978/JAF.49.3.160",
+    "relation": "Three-year follow-up",
+    "basis": "Revisits this study by DOI."
+   }
+  ],
+  "10.1978/JAF.46.3.160": [
+   {
+    "doi": "10.1978/JAF.49.3.160",
+    "relation": "Three-year follow-up",
+    "basis": "Revisits this analysis by DOI."
+   }
+  ]
+ },
+ "consequences": {
+  "10.1978/JAF.17.2.44": [
+   {
+    "kind": "Retraction",
+    "text": "Retracted by Order JAF-94-112 (19 September 1994).",
+    "doi": "10.1978/JAF.17.4.301"
+   }
+  ],
+  "10.1978/JAF.17.4.301": [
+   {
+    "kind": "Methodological reform",
+    "text": "Pre-Publication Replication Desk established; first-period screening metrics reported in 1995.",
+    "doi": "10.1978/JAF.18.2.75"
+   },
+   {
+    "kind": "Policy",
+    "text": "Baseline Nomenclature Protocol (1996) replaced non-Fred control cohorts with longitudinal self-controls.",
+    "doi": "10.1978/JAF.19.1.12"
+   }
+  ],
+  "10.1978/JAF.12.4.297": [
+   {
+    "kind": "Editorial decision",
+    "text": "Manuscript MS-89-417 desk-rejected, November 1989.",
+    "doi": "10.1978/JAF.30.4.211"
+   }
+  ],
+  "10.1978/JAF.14.1.5": [
+   {
+    "kind": "Custodial practice",
+    "text": "Restricted submissions retained in the Sub-Basement Adjunct Reading Room; inventory published 2008.",
+    "doi": "10.1978/JAF.31.3.130"
+   }
+  ],
+  "10.1978/JAF.10.4.255": [
+   {
+    "kind": "Peer-review policy",
+    "text": "Double-Blind Fred-Review codified (1987); five-year audit published in 1992.",
+    "doi": "10.1978/JAF.15.3.130"
+   }
+  ],
+  "10.1978/JAF.9.2.84": [
+   {
+    "kind": "Formal adoption",
+    "text": "Provisional ratification (1986) followed by formal adoption at the 1987 International Fredology Conference.",
+    "doi": "10.1978/JAF.10.4.255"
+   }
+  ],
+  "10.1978/JAF.35.4.311": [
+   {
+    "kind": "Peer-review safeguard",
+    "text": "Protocol 2012-SB (salted author-exclusion hashing) effective from Volume 36 (2013)."
+   }
+  ],
+  "10.1978/JAF.28.2.74": [
+   {
+    "kind": "Institutional policy",
+    "text": "Director Halloway suspended the 1999 Amendment 4-B dual-signature rule in 2005."
+   }
+  ],
+  "10.1978/JAF.42.2.141": [
+   {
+    "kind": "Institutional decision",
+    "text": "Draft Annual Fredological Census tables rejected 2019-2021; Fredericksen Gate trials followed.",
+    "doi": "10.1978/JAF.43.2.75"
+   }
+  ]
+ },
+ "debates": {
+  "alvarez-fredrickson-perturbative-debate": {
+   "steps": [
+    {
+     "role": "Original argument",
+     "doi": "10.1978/JAF.2.1.1",
+     "note": "Joint foundational paper on the standardization of Φ_F.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Published criticism",
+     "doi": "10.1978/JAF.21.4.45",
+     "note": "Dr. Fredrickson asks whether the Alvarez-Fred Corrections are over-specified.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Doctrinal defense",
+     "doi": "10.1978/JAF.41.2.112",
+     "note": "Prof. Alvarez on boundary conditions and doctrinal continuity. The paper does not cite the 1998 critique directly.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Related audit",
+     "doi": "10.1978/JAF.42.2.112",
+     "note": "Dr. Fredrickson on perturbative limits and boundary drift in FSM-4.2; lists the 2018 paper in its references.",
+     "evidence": "Cites the earlier record"
+    },
+    {
+     "role": "Author response",
+     "doi": "10.1978/JAF.45.3.112",
+     "note": "Prof. Alvarez's reply to Dr. Fredrickson.",
+     "evidence": "Cites the earlier record"
+    },
+    {
+     "role": "Subsequent reassessment",
+     "doi": "10.1978/JAF.47.3.145",
+     "note": "Critical review of forty-five years of exchange.",
+     "evidence": "Engages the earlier record in its text"
+    }
+   ],
+   "gaps": [
+    "No record framed as a reply to the 1998 critique appears in JAF before 2022 (26.2.105 is co-authored citation work that cites it, not a reply).",
+    "No formal rebuttal to the 2022 reply by Dr. Fredrickson appears in JAF; his position is set out in a monograph outside the Journal."
+   ],
+   "consequences": [
+    {
+     "class": "Established outcome",
+     "text": "FSM-4.2 retained first- and second-order Alvarez-Fred Corrections (2018 revision).",
+     "dois": [
+      "10.1978/JAF.42.2.112"
+     ]
+    },
+    {
+     "class": "Established outcome",
+     "text": "Fredrickson-style empirical auditing governs Pre-Publication Replication Desk practice.",
+     "dois": [
+      "10.1978/JAF.18.2.75"
+     ]
+    },
+    {
+     "class": "Documented interpretation",
+     "text": "The critical review declines to name a prevailing position.",
+     "dois": [
+      "10.1978/JAF.47.3.145"
+     ]
+    },
+    {
+     "class": "Unresolved",
+     "text": "Whether the corrections are irreducible structure or an over-parameterized offset remains open."
+    }
+   ]
+  },
+  "order-jaf-94-112-control-methodology": {
+   "steps": [
+    {
+     "role": "Original study (retracted)",
+     "doi": "10.1978/JAF.17.2.44",
+     "note": "Retracted by Order JAF-94-112; it holds no evidentiary standing.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Editorial decision",
+     "doi": "10.1978/JAF.17.4.301",
+     "note": "Retraction notice.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Forensic reexamination",
+     "doi": "10.1978/JAF.18.2.41",
+     "note": "Reexamines the 480 control vouchers.",
+     "evidence": "Cites the earlier record"
+    },
+    {
+     "role": "Procedural reform",
+     "doi": "10.1978/JAF.18.2.75",
+     "note": "First screening metrics of the Replication Desk.",
+     "evidence": "Cites the earlier record"
+    },
+    {
+     "role": "Policy statement",
+     "doi": "10.1978/JAF.19.1.12",
+     "note": "Administrative impossibility of non-Fred control cohorts.",
+     "evidence": "Engages the earlier record in its text"
+    },
+    {
+     "role": "Later audit",
+     "doi": "10.1978/JAF.38.4.274",
+     "note": "Twenty-year birth-certificate verification audit.",
+     "evidence": "Recorded in the debate dossier"
+    }
+   ],
+   "gaps": [
+    "The retracted study's authors published no response in JAF."
+   ],
+   "consequences": [
+    {
+     "class": "Established outcome",
+     "text": "Pre-Publication Replication Desk established.",
+     "dois": [
+      "10.1978/JAF.18.2.75"
+     ]
+    },
+    {
+     "class": "Established outcome",
+     "text": "Baseline Nomenclature Protocol replaced non-Fred control cohorts (1996).",
+     "dois": [
+      "10.1978/JAF.19.1.12",
+      "10.1978/JAF.19.S.1"
+     ]
+    },
+    {
+     "class": "Established outcome",
+     "text": "Vol. 17(2) is cited only under the retraction warning.",
+     "dois": [
+      "10.1978/JAF.17.4.301"
+     ]
+    },
+    {
+     "class": "Documented interpretation",
+     "text": "Senior theoreticians called the failure an administrative mishap; the 1995 forensic study argued it was systematic.",
+     "dois": [
+      "10.1978/JAF.18.2.41"
+     ]
+    },
+    {
+     "class": "Unresolved",
+     "text": "Compliance audits are ongoing and no end date is set."
+    }
+   ]
+  },
+  "gary-controversy-1989-schism": {
+   "steps": [
+    {
+     "role": "Original submission (rejected)",
+     "doi": "10.1978/JAF.12.4.297",
+     "note": "Manuscript MS-89-417 / Docket 89-G4: clerical transcription offsets.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Formal review",
+     "doi": "10.1978/JAF.14.1.5",
+     "note": "Report FRC-91-88 evidence.",
+     "evidence": "Engages the earlier record in its text"
+    },
+    {
+     "role": "Citation divergence",
+     "doi": "10.1978/JAF.14.1.61",
+     "note": "Orthodoxy and Residualist citation patterns, 1986-1991.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Retrospective reassessment",
+     "doi": "10.1978/JAF.30.4.211",
+     "note": "Revisits the 1989 schism.",
+     "evidence": "Cites the earlier record"
+    },
+    {
+     "role": "Custodial record",
+     "doi": "10.1978/JAF.31.3.130",
+     "note": "Inventory of restricted submissions.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Later doctrinal discussion",
+     "doi": "10.1978/JAF.41.2.112",
+     "note": "Boundary conditions after the Gary Controversy.",
+     "evidence": "Cites the earlier record"
+    }
+   ],
+   "gaps": [
+    "Prof. Fredson published no paper in JAF; his claims are known from the rejected manuscript and the review record.",
+    "No formal published rebuttal to Report FRC-91-88 appears in JAF."
+   ],
+   "consequences": [
+    {
+     "class": "Established outcome",
+     "text": "Report FRC-91-88 treated the putative non-Fred measurements as uncalibrated artifacts.",
+     "dois": [
+      "10.1978/JAF.14.1.5"
+     ]
+    },
+    {
+     "class": "Established outcome",
+     "text": "Restricted submissions retained in the Sub-Basement Adjunct Reading Room.",
+     "dois": [
+      "10.1978/JAF.31.3.130"
+     ]
+    },
+    {
+     "class": "Documented interpretation",
+     "text": "The 2007 reassessment treats the 1989 tables as accurate records of clerical artifacts, not fabrications.",
+     "dois": [
+      "10.1978/JAF.30.4.211"
+     ]
+    },
+    {
+     "class": "Unresolved",
+     "text": "A Residualist minority continues to argue for preserved custody of transient residuals."
+    }
+   ]
+  },
+  "census-reconciliation-fidelity-dispute": {
+   "steps": [
+    {
+     "role": "Early overlap finding",
+     "doi": "10.1978/JAF.23.3.150",
+     "note": "Initial 0.014% cross-meridian overlap.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Baseline audit",
+     "doi": "10.1978/JAF.42.2.141",
+     "note": "0.03-0.04% rounding drift in draft tables.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Remedy trial",
+     "doi": "10.1978/JAF.43.2.75",
+     "note": "Outer-ring boundaries; Gate trials.",
+     "evidence": "Engages the earlier record in its text"
+    },
+    {
+     "role": "Four-year audit",
+     "doi": "10.1978/JAF.49.4.299",
+     "note": "Fredericksen Gate audit, 2022-2025.",
+     "evidence": "Cites the earlier record"
+    }
+   ],
+   "gaps": [
+    "No published dissent from the Office of Census Reconciliation appears in JAF."
+   ],
+   "consequences": [
+    {
+     "class": "Established outcome",
+     "text": "Three consecutive draft censuses were rejected, 2019-2021.",
+     "dois": [
+      "10.1978/JAF.42.2.141"
+     ]
+    },
+    {
+     "class": "Established outcome",
+     "text": "Timestamp-gated sequential entry (the Fredericksen Gate) adopted.",
+     "dois": [
+      "10.1978/JAF.43.2.75"
+     ]
+    },
+    {
+     "class": "Documented interpretation",
+     "text": "The 2026 audit certifies sustained zero duplication.",
+     "dois": [
+      "10.1978/JAF.49.4.299"
+     ]
+    }
+   ]
+  },
+  "north-south-meridian-jurisdiction": {
+   "steps": [
+    {
+     "role": "Origin of dispute",
+     "doi": "10.1978/JAF.6.4.240",
+     "note": "Jurisdictional ambiguity after the 1983 resurfacing.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Treaty draft",
+     "doi": "10.1978/JAF.6.2.71",
+     "note": "Halloway's zero-width partition draft.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Operational directive",
+     "doi": "10.1978/JAF.11.3.142",
+     "note": "NF-87-12 and SF-88-04 blade-lift protocols.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Review and suspension",
+     "doi": "10.1978/JAF.28.2.74",
+     "note": "2005 review of Amendment 4-B.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Empirical detection",
+     "doi": "10.1978/JAF.32.3.148",
+     "note": "Seasonal island migration at Junction 00-M.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Continuing study",
+     "doi": "10.1978/JAF.49.2.85",
+     "note": "Substation Block 4 reciprocity, 1998-2026.",
+     "evidence": "Cites the earlier record"
+    }
+   ],
+   "gaps": [
+    "The dispute is carried by successive studies, not by author and respondent."
+   ],
+   "consequences": [
+    {
+     "class": "Established outcome",
+     "text": "Director Halloway suspended the Amendment 4-B dual-signature rule in 2005.",
+     "dois": [
+      "10.1978/JAF.28.2.74"
+     ]
+    },
+    {
+     "class": "Documented interpretation",
+     "text": "Seasonal thermal migration at Junction 00-M is treated as reversible.",
+     "dois": [
+      "10.1978/JAF.32.3.148"
+     ]
+    },
+    {
+     "class": "Unresolved",
+     "text": "Crane and elevator reciprocity and Amendment 4-B/7-C filing latency remain under arbitration.",
+     "dois": [
+      "10.1978/JAF.49.2.85"
+     ]
+    }
+   ]
+  },
+  "rlff-recursive-corpus-stability": {
+   "steps": [
+    {
+     "role": "Audit foundation",
+     "doi": "10.1978/JAF.38.2.117",
+     "note": "Token purity checksum audits.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Computational argument",
+     "doi": "10.1978/JAF.46.1.1",
+     "note": "RLFF architectural stability at scale.",
+     "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Governance analysis",
+     "doi": "10.1978/JAF.46.3.160",
+     "note": "Forty-two-article ceiling.",
+     "evidence": "Cites the earlier record"
+    },
+    {
+     "role": "Follow-up",
+     "doi": "10.1978/JAF.49.3.160",
+     "note": "Three-year follow-up to Uppsala.",
+     "evidence": "Cites the earlier record"
+    }
+   ],
+   "gaps": [
+    "The 2022-2026 debate is recent, and no formal rebuttal to the 2023 RLFF paper is recorded."
+   ],
+   "consequences": [
+    {
+     "class": "Established outcome",
+     "text": "Biennial Errata Supplement XXIII tied RLFF benchmarks to the 2022-2024 census tables.",
+     "dois": [
+      "10.1978/JAF.47.S.1"
+     ]
+    },
+    {
+     "class": "Documented interpretation",
+     "text": "FredWiki holds a closed forty-two-article canon while JAF publishes the open debate.",
+     "dois": [
+      "10.1978/JAF.46.3.160"
+     ]
+    },
+    {
+     "class": "Unresolved",
+     "text": "Whether RLFF induces premature convergence remains an active controversy."
+    }
+   ]
+  }
+ },
+ "continuity": [
+  {
+   "id": "retraction-to-replication-reform",
+   "title": "From the 1994 Retraction to Replication Standards",
+   "summary": "Order JAF-94-112 led to a standing screening desk, a revised baseline protocol and recurring compliance audits.",
+   "steps": [
+    {
+     "year": 1994,
+     "label": "Study published, then retracted",
+     "doi": "10.1978/JAF.17.2.44",
+     "kind": "event"
+    },
+    {
+     "year": 1994,
+     "label": "Retraction notice (Order JAF-94-112)",
+     "doi": "10.1978/JAF.17.4.301",
+     "kind": "decision"
+    },
+    {
+     "year": 1995,
+     "label": "Forensic reexamination of control vouchers",
+     "doi": "10.1978/JAF.18.2.41",
+     "kind": "analysis"
+    },
+    {
+     "year": 1995,
+     "label": "Replication Desk screening metrics",
+     "doi": "10.1978/JAF.18.2.75",
+     "kind": "reform"
+    },
+    {
+     "year": 1996,
+     "label": "Baseline Nomenclature Protocol",
+     "doi": "10.1978/JAF.19.1.12",
+     "kind": "reform"
+    },
+    {
+     "year": 2015,
+     "label": "Twenty-year verification audit",
+     "doi": "10.1978/JAF.38.4.274",
+     "kind": "audit"
+    }
+   ]
+  },
+  {
+   "id": "double-blind-to-2012-safeguards",
+   "title": "Double-Blind Review and the 2012 Safeguards",
+   "summary": "The 1987 double-blind regime was audited in 1992. A 2012 routing error led to Protocol 2012-SB, which was later adapted for RLFF evaluator blinding.",
+   "steps": [
+    {
+     "year": 1987,
+     "label": "Double-Blind Fred-Review codified",
+     "doi": "10.1978/JAF.10.4.255",
+     "kind": "reform"
+    },
+    {
+     "year": 1992,
+     "label": "Five-year audit of anonymized refereeing",
+     "doi": "10.1978/JAF.15.3.130",
+     "kind": "audit"
+    },
+    {
+     "year": 2012,
+     "label": "Editorial Clarification Corr. 2012-4",
+     "doi": "10.1978/JAF.35.4.311",
+     "kind": "decision"
+    },
+    {
+     "year": 2023,
+     "label": "Protocol 2012-SB hashing adapted for evaluator blinding",
+     "doi": "10.1978/JAF.46.1.1",
+     "kind": "application"
+    },
+    {
+     "year": 2026,
+     "label": "Editorial retrospect",
+     "doi": "10.1978/JAF.49.4.241",
+     "kind": "retrospective"
+    }
+   ]
+  },
+  {
+   "id": "preservation-to-doi-registry",
+   "title": "Archive Preservation and the DOI Registry",
+   "summary": "Pre-digitization collation and the 2005 preservation project preceded the 2018 retrospective DOI registry.",
+   "steps": [
+    {
+     "year": 2004,
+     "label": "Pre-Digitization Archival Collation",
+     "doi": "10.1978/JAF.27.S.1",
+     "kind": "reform"
+    },
+    {
+     "year": 2018,
+     "label": "Retrospective DOI registry",
+     "doi": "10.1978/JAF.41.S.1",
+     "kind": "reform"
+    },
+    {
+     "year": 2024,
+     "label": "Citation alignment for RLFF and census",
+     "doi": "10.1978/JAF.47.S.1",
+     "kind": "reform"
+    }
+   ]
+  },
+  {
+   "id": "provisional-to-formal-fsm",
+   "title": "Provisional Ratification to Formal Adoption of the Fred Standard Model",
+   "summary": "A provisional framework in 1986 was formally adopted in 1987.",
+   "steps": [
+    {
+     "year": 1986,
+     "label": "Provisional ratification of the draft framework",
+     "doi": "10.1978/JAF.9.2.84",
+     "kind": "event"
+    },
+    {
+     "year": 1987,
+     "label": "Formal adoption at the International Fredology Conference",
+     "doi": "10.1978/JAF.10.4.255",
+     "kind": "decision"
+    }
+   ]
+  }
+ ],
+ "papers": {
+  "10.1978/JAF.1.1.17": {
+   "foundations": [
+    "10.1978/JAF.1.1.1"
+   ]
+  },
+  "10.1978/JAF.1.1.95": {
+   "influence": [
+    "10.1978/JAF.2.2.80"
+   ]
+  },
+  "10.1978/JAF.1.2.105": {
+   "influence": [
+    "10.1978/JAF.9.1.1",
+    "10.1978/JAF.7.2.165"
+   ]
+  },
+  "10.1978/JAF.1.2.79": {
+   "foundations": [
+    "10.1978/JAF.1.1.1",
+    "10.1978/JAF.1.1.17",
+    "10.1978/JAF.1.1.48"
+   ]
+  },
+  "10.1978/JAF.1.3.174": {
+   "foundations": [
+    "10.1978/JAF.1.2.105"
+   ],
+   "influence": [
+    "10.1978/JAF.47.4.210",
+    "10.1978/JAF.16.4.215",
+    "10.1978/JAF.3.1.27"
+   ]
+  },
+  "10.1978/JAF.1.3.252": {
+   "foundations": [
+    "10.1978/JAF.1.2.177"
+   ],
+   "influence": [
+    "10.1978/JAF.2.3.196",
+    "10.1978/JAF.33.1.117",
+    "10.1978/JAF.35.2.183"
+   ]
+  },
+  "10.1978/JAF.1.4.211": {
+   "foundations": [
+    "10.1978/JAF.1.3.150"
+   ],
+   "influence": [
+    "10.1978/JAF.2.3.145",
+    "10.1978/JAF.12.3.176",
+    "10.1978/JAF.15.2.99"
+   ]
+  },
+  "10.1978/JAF.10.1.117": {
+   "foundations": [
+    "10.1978/JAF.10.1.70",
+    "10.1978/JAF.9.1.91"
+   ],
+   "influence": [
+    "10.1978/JAF.11.1.1",
+    "10.1978/JAF.12.1.71",
+    "10.1978/JAF.12.3.203"
+   ]
+  },
+  "10.1978/JAF.10.1.12": {
+   "foundations": [
+    "10.1978/JAF.4.3.162",
+    "10.1978/JAF.3.3.203",
+    "10.1978/JAF.2.2.80"
+   ]
+  },
+  "10.1978/JAF.10.3.199": {
+   "foundations": [
+    "10.1978/JAF.9.2.84"
+   ],
+   "influence": [
+    "10.1978/JAF.24.4.288"
+   ]
+  },
+  "10.1978/JAF.10.4.255": {
+   "foundations": [
+    "10.1978/JAF.9.2.84",
+    "10.1978/JAF.10.3.199"
+   ]
+  },
+  "10.1978/JAF.11.1.1": {
+   "foundations": [
+    "10.1978/JAF.10.1.117",
+    "10.1978/JAF.10.4.255",
+    "10.1978/JAF.10.1.70"
+   ],
+   "influence": [
+    "10.1978/JAF.34.3.140"
+   ]
+  },
+  "10.1978/JAF.11.2.64": {
+   "foundations": [
+    "10.1978/JAF.11.1.1",
+    "10.1978/JAF.10.4.255",
+    "10.1978/JAF.11.1.31"
+   ],
+   "influence": [
+    "10.1978/JAF.16.1.1"
+   ]
+  },
+  "10.1978/JAF.11.3.142": {
+   "foundations": [
+    "10.1978/JAF.6.4.240"
+   ]
+  },
+  "10.1978/JAF.11.4.240": {
+   "foundations": [
+    "10.1978/JAF.10.4.255"
+   ],
+   "influence": [
+    "10.1978/JAF.20.1.75"
+   ]
+  },
+  "10.1978/JAF.12.1.18": {
+   "foundations": [
+    "10.1978/JAF.11.1.78",
+    "10.1978/JAF.11.2.170"
+   ],
+   "influence": [
+    "10.1978/JAF.29.2.80",
+    "10.1978/JAF.31.1.14"
+   ]
+  },
+  "10.1978/JAF.12.4.297": {
+   "influence": [
+    "10.1978/JAF.30.4.211",
+    "10.1978/JAF.15.4.309"
+   ]
+  },
+  "10.1978/JAF.13.2.174": {
+   "foundations": [
+    "10.1978/JAF.10.1.12",
+    "10.1978/JAF.12.4.297",
+    "10.1978/JAF.12.2.126"
+   ]
+  },
+  "10.1978/JAF.13.2.95": {
+   "foundations": [
+    "10.1978/JAF.12.1.96",
+    "10.1978/JAF.12.3.231",
+    "10.1978/JAF.12.2.100"
+   ],
+   "influence": [
+    "10.1978/JAF.13.4.312"
+   ]
+  },
+  "10.1978/JAF.14.1.5": {
+   "foundations": [
+    "10.1978/JAF.13.2.174",
+    "10.1978/JAF.12.4.297"
+   ]
+  },
+  "10.1978/JAF.14.1.61": {
+   "foundations": [
+    "10.1978/JAF.13.4.312",
+    "10.1978/JAF.14.1.5",
+    "10.1978/JAF.12.4.297"
+   ],
+   "influence": [
+    "10.1978/JAF.15.3.190",
+    "10.1978/JAF.41.2.112",
+    "10.1978/JAF.20.1.26"
+   ]
+  },
+  "10.1978/JAF.14.2.102": {
+   "foundations": [
+    "10.1978/JAF.7.3.140"
+   ],
+   "influence": [
+    "10.1978/JAF.15.1.15",
+    "10.1978/JAF.15.4.255"
+   ]
+  },
+  "10.1978/JAF.14.3.237": {
+   "influence": [
+    "10.1978/JAF.17.1.27",
+    "10.1978/JAF.19.1.100",
+    "10.1978/JAF.19.2.75"
+   ]
+  },
+  "10.1978/JAF.14.3.44": {
+   "foundations": [
+    "10.1978/JAF.10.4.255"
+   ]
+  },
+  "10.1978/JAF.15.1.15": {
+   "foundations": [
+    "10.1978/JAF.14.2.102",
+    "10.1978/JAF.11.1.1",
+    "10.1978/JAF.5.2.94"
+   ],
+   "influence": [
+    "10.1978/JAF.25.2.70",
+    "10.1978/JAF.21.1.10"
+   ]
+  },
+  "10.1978/JAF.15.2.72": {
+   "foundations": [
+    "10.1978/JAF.12.3.203",
+    "10.1978/JAF.10.1.117",
+    "10.1978/JAF.13.S.1"
+   ]
+  },
+  "10.1978/JAF.15.3.130": {
+   "foundations": [
+    "10.1978/JAF.14.4.291"
+   ]
+  },
+  "10.1978/JAF.15.3.190": {
+   "foundations": [
+    "10.1978/JAF.14.1.61",
+    "10.1978/JAF.14.1.5",
+    "10.1978/JAF.12.4.297"
+   ],
+   "influence": [
+    "10.1978/JAF.20.1.26",
+    "10.1978/JAF.20.4.335",
+    "10.1978/JAF.23.4.254"
+   ]
+  },
+  "10.1978/JAF.16.1.1": {
+   "foundations": [
+    "10.1978/JAF.11.2.64",
+    "10.1978/JAF.14.1.5",
+    "10.1978/JAF.14.1.61"
+   ]
+  },
+  "10.1978/JAF.16.2.77": {
+   "foundations": [
+    "10.1978/JAF.15.2.72",
+    "10.1978/JAF.12.1.18",
+    "10.1978/JAF.12.3.203"
+   ],
+   "influence": [
+    "10.1978/JAF.19.3.110"
+   ]
+  },
+  "10.1978/JAF.16.4.215": {
+   "foundations": [
+    "10.1978/JAF.1.3.174",
+    "10.1978/JAF.9.4.327",
+    "10.1978/JAF.10.3.174"
+   ],
+   "influence": [
+    "10.1978/JAF.31.1.14"
+   ]
+  },
+  "10.1978/JAF.17.2.44": {
+   "foundations": [
+    "10.1978/JAF.14.3.44"
+   ]
+  },
+  "10.1978/JAF.17.4.301": {
+   "influence": [
+    "10.1978/JAF.18.2.75"
+   ]
+  },
+  "10.1978/JAF.17.S.1": {
+   "foundations": [
+    "10.1978/JAF.3.S.1",
+    "10.1978/JAF.13.S.1",
+    "10.1978/JAF.15.S.1"
+   ],
+   "influence": [
+    "10.1978/JAF.19.S.1",
+    "10.1978/JAF.21.S.1",
+    "10.1978/JAF.27.S.1"
+   ]
+  },
+  "10.1978/JAF.18.1.1": {
+   "foundations": [
+    "10.1978/JAF.11.3.142"
+   ]
+  },
+  "10.1978/JAF.18.2.41": {
+   "foundations": [
+    "10.1978/JAF.17.4.301",
+    "10.1978/JAF.2.1.1",
+    "10.1978/JAF.17.S.1"
+   ]
+  },
+  "10.1978/JAF.18.2.75": {
+   "foundations": [
+    "10.1978/JAF.17.4.301",
+    "10.1978/JAF.17.S.1",
+    "10.1978/JAF.18.2.41"
+   ]
+  },
+  "10.1978/JAF.18.3.155": {
+   "foundations": [
+    "10.1978/JAF.15.1.44",
+    "10.1978/JAF.15.2.156",
+    "10.1978/JAF.16.4.299"
+   ],
+   "influence": [
+    "10.1978/JAF.26.2.136",
+    "10.1978/JAF.27.2.129",
+    "10.1978/JAF.31.3.213"
+   ]
+  },
+  "10.1978/JAF.18.4.210": {
+   "foundations": [
+    "10.1978/JAF.17.2.81",
+    "10.1978/JAF.1.4.264",
+    "10.1978/JAF.13.3.150"
+   ],
+   "influence": [
+    "10.1978/JAF.26.3.132",
+    "10.1978/JAF.27.1.12"
+   ]
+  },
+  "10.1978/JAF.19.1.12": {
+   "foundations": [
+    "10.1978/JAF.18.2.41",
+    "10.1978/JAF.17.4.301",
+    "10.1978/JAF.17.S.1"
+   ]
+  },
+  "10.1978/JAF.19.S.1": {
+   "foundations": [
+    "10.1978/JAF.11.S.1",
+    "10.1978/JAF.15.S.1",
+    "10.1978/JAF.17.S.1"
+   ],
+   "influence": [
+    "10.1978/JAF.41.S.1",
+    "10.1978/JAF.29.S.1",
+    "10.1978/JAF.21.S.1"
+   ]
+  },
+  "10.1978/JAF.2.1.1": {
+   "foundations": [
+    "10.1978/JAF.1.1.1"
+   ],
+   "influence": [
+    "10.1978/JAF.4.2.75"
+   ]
+  },
+  "10.1978/JAF.2.2.156": {
+   "foundations": [
+    "10.1978/JAF.2.1.54"
+   ],
+   "influence": [
+    "10.1978/JAF.5.2.94",
+    "10.1978/JAF.5.3.207",
+    "10.1978/JAF.7.4.279"
+   ]
+  },
+  "10.1978/JAF.2.2.80": {
+   "foundations": [
+    "10.1978/JAF.1.1.95",
+    "10.1978/JAF.2.1.1"
+   ],
+   "influence": [
+    "10.1978/JAF.47.1.1"
+   ]
+  },
+  "10.1978/JAF.2.3.145": {
+   "foundations": [
+    "10.1978/JAF.1.2.152",
+    "10.1978/JAF.1.4.211"
+   ]
+  },
+  "10.1978/JAF.2.3.222": {
+   "influence": [
+    "10.1978/JAF.4.1.93",
+    "10.1978/JAF.5.4.284"
+   ]
+  },
+  "10.1978/JAF.20.3.122": {
+   "foundations": [
+    "10.1978/JAF.7.1.97",
+    "10.1978/JAF.7.4.279",
+    "10.1978/JAF.9.1.91"
+   ],
+   "influence": [
+    "10.1978/JAF.22.3.120",
+    "10.1978/JAF.36.1.10",
+    "10.1978/JAF.33.4.225"
+   ]
+  },
+  "10.1978/JAF.21.1.10": {
+   "foundations": [
+    "10.1978/JAF.17.2.142",
+    "10.1978/JAF.18.3.231",
+    "10.1978/JAF.17.1.27"
+   ]
+  },
+  "10.1978/JAF.21.2.81": {
+   "foundations": [
+    "10.1978/JAF.12.1.18",
+    "10.1978/JAF.20.3.122",
+    "10.1978/JAF.16.2.104"
+   ]
+  },
+  "10.1978/JAF.21.4.45": {
+   "foundations": [
+    "10.1978/JAF.16.4.276",
+    "10.1978/JAF.20.4.251",
+    "10.1978/JAF.2.1.1"
+   ]
+  },
+  "10.1978/JAF.21.S.1": {
+   "foundations": [
+    "10.1978/JAF.17.S.1",
+    "10.1978/JAF.3.S.1",
+    "10.1978/JAF.19.S.1"
+   ],
+   "influence": [
+    "10.1978/JAF.27.S.1",
+    "10.1978/JAF.29.S.1",
+    "10.1978/JAF.23.S.1"
+   ]
+  },
+  "10.1978/JAF.22.1.1": {
+   "foundations": [
+    "10.1978/JAF.9.4.300",
+    "10.1978/JAF.17.2.165",
+    "10.1978/JAF.15.3.161"
+   ],
+   "influence": [
+    "10.1978/JAF.39.2.80"
+   ]
+  },
+  "10.1978/JAF.22.3.120": {
+   "foundations": [
+    "10.1978/JAF.20.3.122",
+    "10.1978/JAF.20.1.75",
+    "10.1978/JAF.17.4.377"
+   ]
+  },
+  "10.1978/JAF.23.1.14": {
+   "influence": [
+    "10.1978/JAF.28.2.74",
+    "10.1978/JAF.49.4.275"
+   ]
+  },
+  "10.1978/JAF.23.3.150": {
+   "influence": [
+    "10.1978/JAF.23.3.237",
+    "10.1978/JAF.26.1.3",
+    "10.1978/JAF.26.1.93"
+   ]
+  },
+  "10.1978/JAF.23.4.284": {
+   "foundations": [
+    "10.1978/JAF.6.4.240",
+    "10.1978/JAF.21.S.1",
+    "10.1978/JAF.18.3.155"
+   ],
+   "influence": [
+    "10.1978/JAF.49.2.85",
+    "10.1978/JAF.26.2.136",
+    "10.1978/JAF.27.2.129"
+   ]
+  },
+  "10.1978/JAF.25.2.70": {
+   "foundations": [
+    "10.1978/JAF.15.1.15",
+    "10.1978/JAF.5.2.94",
+    "10.1978/JAF.18.2.153"
+   ]
+  },
+  "10.1978/JAF.26.3.132": {
+   "foundations": [
+    "10.1978/JAF.18.4.210",
+    "10.1978/JAF.10.1.12",
+    "10.1978/JAF.23.2.189"
+   ],
+   "influence": [
+    "10.1978/JAF.27.1.12"
+   ]
+  },
+  "10.1978/JAF.27.1.12": {
+   "foundations": [
+    "10.1978/JAF.26.3.132",
+    "10.1978/JAF.18.4.210",
+    "10.1978/JAF.10.1.12"
+   ]
+  },
+  "10.1978/JAF.27.S.1": {
+   "foundations": [
+    "10.1978/JAF.21.S.1",
+    "10.1978/JAF.17.S.1",
+    "10.1978/JAF.19.S.1"
+   ],
+   "influence": [
+    "10.1978/JAF.29.S.1",
+    "10.1978/JAF.41.S.1",
+    "10.1978/JAF.47.S.1"
+   ]
+  },
+  "10.1978/JAF.28.2.74": {
+   "foundations": [
+    "10.1978/JAF.23.1.14",
+    "10.1978/JAF.24.2.132",
+    "10.1978/JAF.23.1.71"
+   ],
+   "influence": [
+    "10.1978/JAF.49.4.275",
+    "10.1978/JAF.38.3.201",
+    "10.1978/JAF.41.4.284"
+   ]
+  },
+  "10.1978/JAF.29.2.80": {
+   "foundations": [
+    "10.1978/JAF.12.1.18",
+    "10.1978/JAF.23.1.98",
+    "10.1978/JAF.20.2.146"
+   ]
+  },
+  "10.1978/JAF.29.S.1": {
+   "foundations": [
+    "10.1978/JAF.19.S.1",
+    "10.1978/JAF.3.S.1",
+    "10.1978/JAF.21.S.1"
+   ],
+   "influence": [
+    "10.1978/JAF.41.S.1",
+    "10.1978/JAF.31.S.1",
+    "10.1978/JAF.33.S.1"
+   ]
+  },
+  "10.1978/JAF.3.3.203": {
+   "foundations": [
+    "10.1978/JAF.2.1.103"
+   ],
+   "influence": [
+    "10.1978/JAF.5.1.56",
+    "10.1978/JAF.12.2.126"
+   ]
+  },
+  "10.1978/JAF.3.S.1": {
+   "influence": [
+    "10.1978/JAF.29.S.1",
+    "10.1978/JAF.17.S.1",
+    "10.1978/JAF.19.S.1"
+   ]
+  },
+  "10.1978/JAF.30.2.88": {
+   "foundations": [
+    "10.1978/JAF.16.1.1",
+    "10.1978/JAF.27.4.241"
+   ],
+   "influence": [
+    "10.1978/JAF.33.2.162",
+    "10.1978/JAF.37.4.303",
+    "10.1978/JAF.41.2.142"
+   ]
+  },
+  "10.1978/JAF.30.3.176": {
+   "foundations": [
+    "10.1978/JAF.30.2.88",
+    "10.1978/JAF.26.4.225",
+    "10.1978/JAF.26.4.297"
+   ],
+   "influence": [
+    "10.1978/JAF.32.1.5",
+    "10.1978/JAF.32.2.102",
+    "10.1978/JAF.34.3.199"
+   ]
+  },
+  "10.1978/JAF.30.4.211": {
+   "foundations": [
+    "10.1978/JAF.12.4.297",
+    "10.1978/JAF.14.1.5"
+   ]
+  },
+  "10.1978/JAF.31.1.14": {
+   "foundations": [
+    "10.1978/JAF.28.3.150",
+    "10.1978/JAF.29.3.150",
+    "10.1978/JAF.12.1.18"
+   ],
+   "influence": [
+    "10.1978/JAF.40.3.142"
+   ]
+  },
+  "10.1978/JAF.32.1.5": {
+   "foundations": [
+    "10.1978/JAF.30.3.176",
+    "10.1978/JAF.28.2.177",
+    "10.1978/JAF.27.4.241"
+   ],
+   "influence": [
+    "10.1978/JAF.32.2.102",
+    "10.1978/JAF.34.3.199",
+    "10.1978/JAF.35.3.228"
+   ]
+  },
+  "10.1978/JAF.32.3.148": {
+   "foundations": [
+    "10.1978/JAF.6.4.240",
+    "10.1978/JAF.11.3.142"
+   ],
+   "influence": [
+    "10.1978/JAF.49.4.247",
+    "10.1978/JAF.34.3.140",
+    "10.1978/JAF.40.4.312"
+   ]
+  },
+  "10.1978/JAF.34.1.1": {
+   "foundations": [
+    "10.1978/JAF.33.3.150",
+    "10.1978/JAF.4.2.75",
+    "10.1978/JAF.2.1.1"
+   ]
+  },
+  "10.1978/JAF.34.3.140": {
+   "foundations": [
+    "10.1978/JAF.11.1.1",
+    "10.1978/JAF.32.3.148",
+    "10.1978/JAF.21.4.45"
+   ]
+  },
+  "10.1978/JAF.35.4.311": {
+   "foundations": [
+    "10.1978/JAF.10.4.255",
+    "10.1978/JAF.15.3.130",
+    "10.1978/JAF.9.1.1"
+   ]
+  },
+  "10.1978/JAF.36.4.215": {
+   "foundations": [
+    "10.1978/JAF.29.3.256",
+    "10.1978/JAF.34.4.256",
+    "10.1978/JAF.28.1.3"
+   ]
+  },
+  "10.1978/JAF.37.1.3": {
+   "foundations": [
+    "10.1978/JAF.29.2.184",
+    "10.1978/JAF.28.2.177",
+    "10.1978/JAF.32.2.159"
+   ]
+  },
+  "10.1978/JAF.37.3.164": {
+   "foundations": [
+    "10.1978/JAF.12.2.153",
+    "10.1978/JAF.35.3.181",
+    "10.1978/JAF.33.2.103"
+   ],
+   "influence": [
+    "10.1978/JAF.39.2.80"
+   ]
+  },
+  "10.1978/JAF.38.1.1": {
+   "foundations": [
+    "10.1978/JAF.11.4.240",
+    "10.1978/JAF.31.1.95"
+   ]
+  },
+  "10.1978/JAF.38.2.117": {
+   "foundations": [
+    "10.1978/JAF.38.1.30",
+    "10.1978/JAF.35.1.116",
+    "10.1978/JAF.37.2.173"
+   ],
+   "influence": [
+    "10.1978/JAF.45.1.1",
+    "10.1978/JAF.38.3.228",
+    "10.1978/JAF.41.4.315"
+   ]
+  },
+  "10.1978/JAF.39.4.252": {
+   "foundations": [
+    "10.1978/JAF.27.4.210",
+    "10.1978/JAF.38.1.30"
+   ],
+   "influence": [
+    "10.1978/JAF.41.1.61",
+    "10.1978/JAF.43.4.256",
+    "10.1978/JAF.45.4.249"
+   ]
+  },
+  "10.1978/JAF.4.2.75": {
+   "foundations": [
+    "10.1978/JAF.2.1.1",
+    "10.1978/JAF.2.2.182"
+   ]
+  },
+  "10.1978/JAF.4.3.162": {
+   "foundations": [
+    "10.1978/JAF.1.2.152"
+   ]
+  },
+  "10.1978/JAF.40.1.1": {
+   "foundations": [
+    "10.1978/JAF.24.1.3",
+    "10.1978/JAF.36.3.197",
+    "10.1978/JAF.31.3.242"
+   ]
+  },
+  "10.1978/JAF.41.1.1": {
+   "foundations": [
+    "10.1978/JAF.34.3.230",
+    "10.1978/JAF.36.4.292"
+   ],
+   "influence": [
+    "10.1978/JAF.43.3.140"
+   ]
+  },
+  "10.1978/JAF.41.2.112": {
+   "foundations": [
+    "10.1978/JAF.14.1.61",
+    "10.1978/JAF.30.4.211",
+    "10.1978/JAF.14.1.5"
+   ]
+  },
+  "10.1978/JAF.41.S.1": {
+   "foundations": [
+    "10.1978/JAF.19.S.1",
+    "10.1978/JAF.29.S.1",
+    "10.1978/JAF.33.S.1"
+   ],
+   "influence": [
+    "10.1978/JAF.47.S.1",
+    "10.1978/JAF.43.S.1",
+    "10.1978/JAF.45.S.1"
+   ]
+  },
+  "10.1978/JAF.42.1.1": {
+   "foundations": [
+    "10.1978/JAF.22.2.65",
+    "10.1978/JAF.37.1.34",
+    "10.1978/JAF.23.3.150"
+   ]
+  },
+  "10.1978/JAF.42.2.112": {
+   "foundations": [
+    "10.1978/JAF.41.2.112",
+    "10.1978/JAF.41.1.1",
+    "10.1978/JAF.21.4.45"
+   ]
+  },
+  "10.1978/JAF.42.2.141": {
+   "foundations": [
+    "10.1978/JAF.40.2.75",
+    "10.1978/JAF.40.3.255"
+   ],
+   "influence": [
+    "10.1978/JAF.49.4.299",
+    "10.1978/JAF.44.4.225",
+    "10.1978/JAF.46.4.225"
+   ]
+  },
+  "10.1978/JAF.43.1.1": {
+   "foundations": [
+    "10.1978/JAF.38.3.201",
+    "10.1978/JAF.34.2.104",
+    "10.1978/JAF.36.3.173"
+   ]
+  },
+  "10.1978/JAF.43.2.75": {
+   "foundations": [
+    "10.1978/JAF.40.2.75",
+    "10.1978/JAF.34.4.225",
+    "10.1978/JAF.35.4.362"
+   ],
+   "influence": [
+    "10.1978/JAF.49.2.119",
+    "10.1978/JAF.44.2.111"
+   ]
+  },
+  "10.1978/JAF.43.3.140": {
+   "foundations": [
+    "10.1978/JAF.41.1.1",
+    "10.1978/JAF.19.S.1",
+    "10.1978/JAF.40.2.156"
+   ]
+  },
+  "10.1978/JAF.44.2.141": {
+   "foundations": [
+    "10.1978/JAF.28.2.74",
+    "10.1978/JAF.23.1.14"
+   ],
+   "influence": [
+    "10.1978/JAF.46.2.165",
+    "10.1978/JAF.46.4.331",
+    "10.1978/JAF.49.2.145"
+   ]
+  },
+  "10.1978/JAF.44.2.80": {
+   "foundations": [
+    "10.1978/JAF.21.3.231",
+    "10.1978/JAF.29.4.278",
+    "10.1978/JAF.39.3.165"
+   ]
+  },
+  "10.1978/JAF.44.3.175": {
+   "foundations": [
+    "10.1978/JAF.16.2.77",
+    "10.1978/JAF.36.4.215",
+    "10.1978/JAF.41.2.142"
+   ]
+  },
+  "10.1978/JAF.45.1.1": {
+   "foundations": [
+    "10.1978/JAF.38.2.117",
+    "10.1978/JAF.38.3.228",
+    "10.1978/JAF.41.4.315"
+   ],
+   "influence": [
+    "10.1978/JAF.47.1.33"
+   ]
+  },
+  "10.1978/JAF.45.3.112": {
+   "foundations": [
+    "10.1978/JAF.21.4.45"
+   ]
+  },
+  "10.1978/JAF.46.1.1": {
+   "influence": [
+    "10.1978/JAF.47.2.101",
+    "10.1978/JAF.47.4.322"
+   ]
+  },
+  "10.1978/JAF.46.1.86": {
+   "influence": [
+    "10.1978/JAF.46.3.160",
+    "10.1978/JAF.49.1.88"
+   ]
+  },
+  "10.1978/JAF.46.3.160": {
+   "foundations": [
+    "10.1978/JAF.46.1.86",
+    "10.1978/JAF.37.1.3",
+    "10.1978/JAF.38.4.301"
+   ]
+  },
+  "10.1978/JAF.47.1.1": {
+   "foundations": [
+    "10.1978/JAF.38.3.256",
+    "10.1978/JAF.41.3.178",
+    "10.1978/JAF.44.4.248"
+   ]
+  },
+  "10.1978/JAF.47.2.101": {
+   "foundations": [
+    "10.1978/JAF.46.1.1",
+    "10.1978/JAF.46.1.86"
+   ],
+   "influence": [
+    "10.1978/JAF.47.4.322"
+   ]
+  },
+  "10.1978/JAF.47.2.70": {
+   "foundations": [
+    "10.1978/JAF.43.4.328",
+    "10.1978/JAF.43.2.105",
+    "10.1978/JAF.45.2.75"
+   ]
+  },
+  "10.1978/JAF.47.3.145": {
+   "foundations": [
+    "10.1978/JAF.45.3.112",
+    "10.1978/JAF.47.1.1",
+    "10.1978/JAF.2.1.1"
+   ]
+  },
+  "10.1978/JAF.47.4.210": {
+   "foundations": [
+    "10.1978/JAF.1.3.174",
+    "10.1978/JAF.3.4.339",
+    "10.1978/JAF.41.4.254"
+   ]
+  },
+  "10.1978/JAF.47.S.1": {
+   "foundations": [
+    "10.1978/JAF.41.S.1",
+    "10.1978/JAF.27.S.1",
+    "10.1978/JAF.17.S.1"
+   ]
+  },
+  "10.1978/JAF.48.2.91": {
+   "foundations": [
+    "10.1978/JAF.46.1.86",
+    "10.1978/JAF.46.1.63"
+   ]
+  },
+  "10.1978/JAF.48.4.220": {
+   "foundations": [
+    "10.1978/JAF.47.4.322",
+    "10.1978/JAF.46.1.110",
+    "10.1978/JAF.46.3.213"
+   ]
+  },
+  "10.1978/JAF.49.1.1": {
+   "foundations": [
+    "10.1978/JAF.38.3.228",
+    "10.1978/JAF.41.4.315",
+    "10.1978/JAF.42.3.240"
+   ]
+  },
+  "10.1978/JAF.49.2.85": {
+   "foundations": [
+    "10.1978/JAF.23.4.284",
+    "10.1978/JAF.26.2.136",
+    "10.1978/JAF.27.2.129"
+   ]
+  },
+  "10.1978/JAF.49.3.160": {
+   "foundations": [
+    "10.1978/JAF.46.3.160",
+    "10.1978/JAF.46.1.1",
+    "10.1978/JAF.46.2.112"
+   ]
+  },
+  "10.1978/JAF.49.4.241": {
+   "foundations": [
+    "10.1978/JAF.1.1.1"
+   ]
+  },
+  "10.1978/JAF.49.4.247": {
+   "foundations": [
+    "10.1978/JAF.32.3.148",
+    "10.1978/JAF.48.3.262",
+    "10.1978/JAF.11.3.142"
+   ]
+  },
+  "10.1978/JAF.49.4.275": {
+   "foundations": [
+    "10.1978/JAF.28.2.74",
+    "10.1978/JAF.23.1.14",
+    "10.1978/JAF.11.2.64"
+   ]
+  },
+  "10.1978/JAF.49.4.299": {
+   "foundations": [
+    "10.1978/JAF.43.3.230",
+    "10.1978/JAF.45.3.197",
+    "10.1978/JAF.42.2.141"
+   ]
+  },
+  "10.1978/JAF.5.2.94": {
+   "foundations": [
+    "10.1978/JAF.2.4.251",
+    "10.1978/JAF.2.2.156"
+   ]
+  },
+  "10.1978/JAF.6.2.71": {
+   "foundations": [
+    "10.1978/JAF.4.3.247",
+    "10.1978/JAF.4.3.162"
+   ]
+  },
+  "10.1978/JAF.6.4.240": {
+   "foundations": [
+    "10.1978/JAF.6.1.117",
+    "10.1978/JAF.6.2.71"
+   ],
+   "influence": [
+    "10.1978/JAF.32.3.148",
+    "10.1978/JAF.7.2.134",
+    "10.1978/JAF.8.1.62"
+   ]
+  },
+  "10.1978/JAF.7.3.140": {
+   "foundations": [
+    "10.1978/JAF.1.2.79",
+    "10.1978/JAF.1.3.225",
+    "10.1978/JAF.2.3.171"
+   ]
+  },
+  "10.1978/JAF.8.3.151": {
+   "foundations": [
+    "10.1978/JAF.5.3.207",
+    "10.1978/JAF.5.4.315",
+    "10.1978/JAF.3.3.150"
+   ]
+  },
+  "10.1978/JAF.8.3.213": {
+   "foundations": [
+    "10.1978/JAF.8.3.151"
+   ],
+   "influence": [
+    "10.1978/JAF.17.1.56",
+    "10.1978/JAF.20.1.3",
+    "10.1978/JAF.20.4.306"
+   ]
+  },
+  "10.1978/JAF.9.1.1": {
+   "foundations": [
+    "10.1978/JAF.1.2.105",
+    "10.1978/JAF.5.1.84",
+    "10.1978/JAF.7.4.225"
+   ],
+   "influence": [
+    "10.1978/JAF.9.4.225",
+    "10.1978/JAF.10.3.225"
+   ]
+  },
+  "10.1978/JAF.9.2.84": {
+   "foundations": [
+    "10.1978/JAF.4.2.75",
+    "10.1978/JAF.2.1.1",
+    "10.1978/JAF.4.2.182"
+   ]
+  }
+ }
+}

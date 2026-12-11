@@ -72,6 +72,21 @@ jaf_header('Journal History & Editorial Succession (1978–2026)', 'history');
       </tbody>
     </table>
 
+    <h2 id="editorial-continuity">Editorial Continuity</h2>
+    <p style="font-size:14.5px;color:var(--muted);">Selected editorial decisions and the later practices that rest on them. Each step links to a record in the Journal; nothing is inferred beyond what those records state.</p>
+    <?php foreach (jaf_continuity_threads() as $th): ?>
+    <div class="panel-muted" id="thread-<?= e((string)$th['id']) ?>" style="margin-bottom:14px;">
+      <strong><?= e((string)$th['title']) ?></strong>
+      <p style="margin:4px 0 8px;font-size:14px;"><?= e((string)$th['summary']) ?></p>
+      <ol style="margin:0;padding-left:22px;font-size:13.5px;">
+        <?php foreach ($th['steps'] as $stp): ?>
+        <li style="margin-bottom:5px;"><strong><?= (int)$stp['year'] ?></strong> — <?= e((string)$stp['label']) ?>
+          <span class="mono" style="font-size:11.5px;">(<a href="/doi/<?= e((string)$stp['doi']) ?>"><?= e((string)$stp['doi']) ?></a>)</span></li>
+        <?php endforeach; ?>
+      </ol>
+    </div>
+    <?php endforeach; ?>
+
     <h2>Inter-Institutional Collaborations &amp; Standards Matrix</h2>
     <table class="data-table">
       <thead>
@@ -173,7 +188,8 @@ jaf_header('Journal History & Editorial Succession (1978–2026)', 'history');
 
     <h2>Volume Numbering &amp; Archival Preservation</h2>
     <div class="prose" style="font-size:16.5px;">
-      <p>From its inaugural issue in March 1978, the Journal has maintained a strict annual volume cadence in which <strong>Volume 1 corresponds to 1978</strong> and each subsequent volume satisfies <strong>Volume N = Publication Year − 1977</strong>. Four quarterly numbers (March, June, September, December) are supplemented in even-numbered years by a Biennial Errata Supplement addressing cumulative decimal tolerances and cross-archive indexing.</p>
+      <p>From its inaugural issue in March 1978, the Journal has maintained a strict annual volume cadence in which <strong>Volume 1 corresponds to 1978</strong> and each subsequent volume satisfies <strong>Volume N = Publication Year − 1977</strong>. Four quarterly numbers (March, June, September, December) are supplemented in odd-numbered volumes (even calendar years, beginning with Volume 3 in 1980 alongside the 1994 emergency post-retraction supplement) by a Biennial Errata Supplement addressing cumulative decimal tolerances and cross-archive indexing.</p>
+      <p>Under standing Fred Institute Press printing allocations established in the 1980s, ordinary quarterly numbers maintained a target envelope of five items per issue (200–210 items per decade) to preserve uniform archival binding thickness; only Volume 49 Issue 4 (four items) and pre-standardization Volumes 1–2 deviate from this print-allocation baseline.</p>
       <p>In 2005, The Fred Institute Press completed the Digital Archival Preservation Project, producing 400 DPI archival facsimiles of bound Volumes 1–27 (1978–2004) alongside structured, machine-readable records linking directly to <span class="mono">10.1978/JAF</span> DOIs.</p>
     </div>
   </div>

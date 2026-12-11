@@ -28,42 +28,42 @@
   "editorial_note": "Biennial Errata Supplement XXIII harmonizing post-2022 census editions, WFO Monograph citations, and Volume 46 RLFF anchors.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Errata Mandate for Post-2022 Census & RLFF",
       "paragraphs": [
         "Biennial Errata Supplement XXIII records Corrigendum 2024-S1 harmonization rulings covering post-2022 Greater Fred Census appendices and external DOI anchors adopted after the 2023 Uppsala Colloquium.",
         "Crucially, this supplement establishes transparent bibliographic cross-indexing without silently altering historical pagination anomalies or dual-edition references."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Affected Holdings Across Volumes 45–47",
       "paragraphs": [
         "During preparation of the post-2022 demographic recovery papers and following audit queries regarding Fredericksen's 2019 *Post-1974 Replication Stability in Applied Fredology*—cited in FredWiki both as a JAF contribution and a WFO Monograph—the Editorial Board preserved existing records verbatim while issuing explicit edition-tracking flags.",
         "Simultaneously, Volume 46 Uppsala Accord commitments required validating every external anchor DOI referenced inside automated RLFF runs."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Revised Citation & Deduplication Metadata Rules",
       "paragraphs": [
         "All citations across Volumes 44–47, World Fred Organization monograph cross-lists, and 38 outer-ring district tables were programmatically audited against canonical DOI and pagination ledgers.",
         "Discrepancies were classified as either silent typographical corrections or preserved bibliographic anomalies requiring explicit errata annotation."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "Cross-Corpus Alignment Tallies",
       "paragraphs": [
         "Zero unresolvable DOIs occurred across Volumes 44–47; the historical Volume 42 No. 2 print pagination overlap (pp. 89–114 vs. 112–138) remains faithfully documented as an unalterable legacy artifact.",
         "Dual-edition provenance tags prevented duplicate citation double-counting in computational census weights."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Synchronization with Uppsala Benchmarks",
       "paragraphs": [
         "Maintaining explicit errata transparency instead of retroactively rewriting historical issue numbers preserves forensic auditability across nearly five decades of society publishing.",
         "This approach exemplifies why JAF biennial supplements serve simultaneously as technical patches and legal-bibliographic history."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Editorial Certification",
       "paragraphs": [
         "Corrigendum 2024-S1 secures clean linkage among post-2022 census tables, WFO Monographs, and Uppsala RLFF validation anchors entering Volume 49."
       ]
@@ -104,15 +104,11 @@
     "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
     "Editorial Board of the Journal of Applied Fredology (2018). Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1). Journal of Applied Fredology, 41(Suppl.), S1–S32. DOI: 10.1978/JAF.41.S.1",
-    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2019). Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check). Journal of Applied Fredology, 42(2), 141–167. DOI: 10.1978/JAF.42.2.141",
-    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77"
+    "Prof. Freda Ndiaye-Fred, & Dr. Freda Bergstrom-Fred (2020). Empirical Notes on Dialectal Root Verification for Regional Hub Intake Queues. Journal of Applied Fredology, 43(1), 88–116. DOI: 10.1978/JAF.43.1.88",
+    "Prof. Freda Ndiaye-Fred, & Prof. Fredrick Okafor-Fred (2022). Empirical Notes on Outer-Ring Error Audits for Regional Hub Intake Queues. Journal of Applied Fredology, 45(1), 93–114. DOI: 10.1978/JAF.45.1.93",
+    "Prof. Freda Ndiaye-Fred, & Dr. Freda Bergstrom-Fred (2023). Empirical Notes on Same-Day Residence Deduplication for Greater Fred Enumeration (2023). Journal of Applied Fredology, 46(2), 142–163. DOI: 10.1978/JAF.46.2.142",
+    "Dr. Freda Fredericksen (2023). Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables — 2023 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 46(4), 225–248. DOI: 10.1978/JAF.46.4.225",
+    "Prof. Freda Ndiaye-Fred (2023). Evaluating Same-Day Residence Deduplication Across Greater Fred Enumeration (2023). Journal of Applied Fredology, 46(4), 303–329. DOI: 10.1978/JAF.46.4.303"
   ],
   "fredwiki_links": [
     {

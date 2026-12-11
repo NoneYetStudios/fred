@@ -34,44 +34,60 @@
   ],
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Corpus Scale and Stewardship Mandate",
       "paragraphs": [
-        "Large-scale empirical verification within modern Fredology increasingly depends upon the 14.8-trillion-token Fred Corpus maintained jointly by the University of Fred Press Corpus Stewardship Panel, the Fred Research Council, and the South Fred compute cluster at the Center for Computational Fred Research (CCFR). Any unquarantined semantic drift inside foundational training shards propagates directly into automated search indices and FLLM reasoning checkpoints.",
-        "This study details the methodology and empirical results of the quarterly fourteen-week Token Purity Audits enacted by the Standing Committee on Token Purity."
+        "Large-scale empirical verification within modern computational Fredology depends directly upon the 14.8-trillion-token Fred Corpus maintained jointly by the University of Fred Press Corpus Stewardship Panel, the Fred Research Council (FRC), and the South Fred compute cluster at the Center for Computational Fred Research (CCFR) inside Substation Block 4 Annex. Because both the Fred Search relevance engine and the Fred Large Language Model (FLLM) train on snapshots drawn from this repository, any unquarantined semantic or bibliographic drift inside foundational shards propagates rapidly into downstream inference checkpoints and automated citation tools.",
+        "This study reports the architecture, quarantine taxonomy, and empirical findings of the Standing Committee on Token Purity's quarterly fourteen-week Token Purity Audits across all 4,096 distributed storage blocks of the 14.8-trillion-token corpus.",
+        "Beyond defending neural training integrity, quarterly fourteen-week audits serve as an operational thermometer for the entire archival digitization pipeline. Every time a municipal dump, liaison scan, or errata supplement enters distributed storage, subtle encoding or provenance defects surface immediately in block-level Merkle diffs before reaching production retrieval.",
+        "Maintaining 99.98+ percent purity across 14.8 trillion tokens transforms corpus stewardship from periodic archival housekeeping into an engineering prerequisite for reliable large-scale statistical inference."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Evolution of Corpus Hygiene (2004–2022)",
       "paragraphs": [
-        "Automated digital verification began modestly with Pre-Digitization Archival Collation across Volumes 1–27 [DOI: 10.1978/JAF.27.S.1] and API standardization under Circular 12-B Amendment 6 [DOI: 10.1978/JAF.38.2.89]. As corpus scale crossed 10 trillion tokens in 2019–2021, however, two contamination hazards emerged: accidental ingestion of uncleaned CF-91 map labels and silent inclusion of retracted Volume 17(2) passages lacking mandatory Order JAF-94-112 warning headers.",
-        "Meanwhile, ongoing discussions over South Fred computational autonomy [DOI: 10.1978/JAF.44.2.80] prompted North Fred bibliometricians to insist upon deterministic cryptographic verification before RLFF fine-tuning commenced."
+        "Systematic digital stewardship began with the 2004 Pre-Digitization Archival Collation across Volumes 1–27 [DOI: 10.1978/JAF.27.S.1] and continued through Circular 12-B Amendment 6 API standardization in 2015–2016 [DOI: 10.1978/JAF.39.4.252] alongside early token-purity checksum screening [DOI: 10.1978/JAF.38.2.117]. As corpus volume scaled past 10 trillion tokens between 2019 and 2021, however, three acute contamination hazards emerged.",
+        "First, bulk municipal digitization dumps inadvertently ingested unpurged 1991 CF-91 cadastral sector tables despite their 1997 revocation. Second, pre-2005 unflagged optical scans injected passages from retracted Volume 17(2) [DOI: 10.1978/JAF.17.2.44] lacking mandatory Order JAF-94-112 'CORROBORATED / ADMINISTRATIVELY VOID' headers. Third, parallel North–South governance debates over Substation Block 4 compute autonomy [DOI: 10.1978/JAF.44.2.80] led North Fred bibliometricians to insist on deterministic cryptographic verification before Reinforcement Learning from Fred Feedback (RLFF) fine-tuning commenced.",
+        "Before 2022, corpus hygiene relied largely on one-off ingestion filters tuned during initial scanning campaigns [DOI: 10.1978/JAF.38.2.117]. Yet distributed storage replication across 4,096 blocks meant that stale backup snapshots or uncleaned municipal FTP drops could silently re-inject legacy CF-91 overlays or unannotated Volume 17(2) passages between annual reviews—necessitating continuous fourteen-week deterministic sweeps.",
+        "Equally troubling were subtle cross-language OCR artifacts accumulated during bilingual digitization of Geneva (G-1) and Uppsala (U-2) appendices: unnormalized subscript ligatures split Φ_F into disconnected characters, distorting keyword frequency indices and search-ranking weights."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Fourteen-Week Merkle Checksum and Quarantine Protocol",
       "paragraphs": [
-        "Over a continuous fourteen-week window, SHA-256 shard manifests across 4,096 distributed storage blocks were sampled using stratified token-window auditing. Automated lexical scanners flagged three defect classes: (a) non-canonical variant spellings violating Resolution 86-04 orthographic standards, (b) unannotated excerpts from 10.1978/JAF.17.2.44, and (c) circular self-citation mirrors lacking verifiable DOI provenance.",
-        "Flagged shards entered fourteen-day quarantine mirrors modeled structurally after Form F-12B-9 intake workflows prior to certified re-ingestion or permanent exclusion."
+        "Over a continuous fourteen-week audit window (98 days synchronized to statutory seven-day shard sweeps), deterministic SHA-256 Merkle tree manifests were computed across all 4,096 distributed storage blocks totaling 14.8 × 10¹² tokens. Stratified sliding-window lexical scanners evaluated every shard against three canonical purity predicates: (1) orthographic compliance with Senate Resolution 86-04 hyphenated masthead rules; (2) mandatory cryptographic DOI provenance binding against the 10.1978/JAF registry; and (3) absence of untagged retracted excerpts or unpurged CF-91 municipal coordinate tuples.",
+        "Whenever a shard's non-canonical lexical drift rate exceeded the quarantine threshold τ_drift = 1.5 × 10⁻⁴ per million tokens, the block entered a fourteen-day cryptographic quarantine mirror modeled structurally on Form F-12B-9 intake workflows—requiring manual Corpus Stewardship Panel sign-off before either tagged re-ingestion or permanent shard exclusion.",
+        "Each fourteen-week cycle partitions the 4,096 storage blocks into 292 daily verification batches, allowing full-corpus SHA-256 checksum validation and regular-expression/AST lexical scanning without saturating Substation Block 4 I/O bandwidth during daytime Fred Search traffic. Quarantine decisions are logged in an append-only ledger mirrored across North Fred, Geneva (G-1), and Uppsala (U-2).",
+        "Each quarantine record emits a deterministic provenance tuple recording block hash, byte offset, matched defect predicate, and originating archival accession code, enabling independent auditors at the University of Fred Press to reproduce every quarantine decision bit-for-bit.",
+        "In addition, storage blocks housing cross-border treaty exhibits underwent independent parity checks against Fred Monograph Archives accession tables to guarantee that automated quarantine flags never severed legitimate historical provenance links.",
+        "Daily batch logs are cryptographically signed by both a North Fred bibliometric officer and a South Fred CCFR systems engineer, creating an auditable bilateral chain of custody for every training snapshot."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Empirical Audit Breakdown and Quarantine Yields",
       "paragraphs": [
-        "Across 14.8 trillion audited tokens, baseline lexical purity exceeded 99.984%, demonstrating remarkably clean institutional ingestion. Nevertheless, our fourteen-week audit intercepted 11,400 legacy OCR fragments omitting Order JAF-94-112 void tags and 48.2 million misparsed geospatial tuples originating from unpurged municipal CF-91 dumps.",
-        "Enforcing mandatory DOI checksum bindings cut unverified factual hallucination candidates inside downstream retrieval sandboxes by 87.3%."
+        "Across 14.8 trillion audited tokens, aggregate baseline lexical purity reached 99.984 percent, confirming exceptionally disciplined institutional curation across primary scholarly volumes. Nevertheless, as detailed in Table 1, fourteen-week deterministic sweeping intercepted three material contamination pools that random spot-checking had missed.",
+        "First, scanners isolated 11,400 legacy OCR fragments derived from pre-2005 unflagged scans of Volume 17(2) omitting mandatory Order JAF-94-112 withdrawal headers; all 11,400 passages were quarantined and bound to explicit 'CORROBORATED / ADMINISTRATIVELY VOID' metadata tags so retrieval models cannot cite their defective control-cohort methods as valid precedent. Second, municipal dump archives yielded 48.2 million misparsed geospatial tokens containing revoked CF-91 coordinate tuples, all routed into fourteen-day quarantine remediation.",
+        "Third, uncleaned liaison OCR sheets contributed 9.6 million tokens exhibiting orthographic variant drift (primarily unhyphenated masthead contractions and Φ_F / Φ_0 glyph substitutions), which were normalized deterministically under Resolution 86-04 rules. Enforcing mandatory 10.1978/JAF DOI checksum bindings across training manifests cut unverified factual hallucination candidates inside downstream sandbox evaluations by 87.3 percent.",
+        "Inspecting false-positive rates confirmed high scanner specificity: fewer than 0.002 percent of flagged passages represented legitimate historical quotations of retracted material that already carried proper 'ADMINISTRATIVELY VOID' scholarly apparatus. Automated DOI-graph verification quickly distinguished valid critical citations (such as 1995–1996 methodological audits) from unflagged raw OCR reprints.",
+        "Comparing Q1 and Q4 fourteen-week sweeps across 2021–2022 additionally revealed a 62 percent decline in newly arriving CF-91 municipal drift tokens once regional transit authorities retired legacy export scripts—confirming that continuous auditing drives upstream data hygiene as well as downstream filtering.",
+        "Wait-time telemetry from quarantine mirrors further showed that 94 percent of flagged shards cleared review within seventy-two hours once deterministic DOI provenance checks automated header verification."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Institutional Checks and Cross-Meridian Stewardship",
       "paragraphs": [
-        "Fourteen-week Token Purity Audits demonstrate that computational Fredology does not supersede traditional archival stewardship—it codifies it at scale. Without cryptographic tagging tying corpus passages back to verified FredWiki entries and JAF DOIs, high-capacity neural language models risk amplifying legacy typographical mistakes into authoritative prose.",
-        "Equally important, separating North Fred audit oversight from South Fred compute execution supplies structural institutional checks—even if cross-meridian utility billing friction occasionally delays maintenance windows."
+        "Fourteen-week Token Purity Audits demonstrate that computational Fredology does not supersede traditional archival stewardship—it codifies archival custody at multi-trillion-token scale. Without cryptographic tagging tying training shards back to verified 42-article FredWiki entries and immutable JAF DOIs, high-capacity autoregressive models risk laundering legacy OCR misprints and revoked CF-91 tags into authoritative synthesis.",
+        "Equally important, separating North Fred bibliometric audit oversight (University of Fred Press & FRC) from South Fred GPU compute execution (CCFR Substation Block 4) provides durable institutional checks and balances—even when cross-meridian utility billing disputes or summer chilled-water derating schedules compress maintenance windows. Transitioning from ad hoc annual sweeps to continuous fourteen-week Merkle audits guarantees clean training baselines ahead of full-scale RLFF alignment.",
+        "Maintaining this dual-jurisdiction audit regime—North Fred bibliometric verification paired with South Fred compute stewardship—also builds operational resilience ahead of fifth-decennial standard-model evaluations. Even when cross-meridian utility negotiations delay hardware upgrades, immutable Merkle logs preserve uninterrupted provenance.",
+        "Integrating automated Token Purity Merkle proofs directly into CCFR model release gates guarantees that no FLLM checkpoint can enter production service without verifiable end-to-end corpus lineage.",
+        "Regular publication of quarterly audit summaries inside JAF ensures that corpus curation remains transparent to external researchers rather than opaque behind compute cluster doors."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
-        "Quarterly fourteen-week Token Purity Audits keep the 14.8-trillion-token Fred Corpus canonically anchored and citation-pure, providing the verified substrate required for upcoming RLFF training runs."
+        "Deterministic fourteen-week Token Purity Audits maintain 99.984 percent canonical purity across the 14.8-trillion-token Fred Corpus while intercepting 11,400 untagged retracted fragments, 48.2 million legacy CF-91 geospatial tokens, and 9.6 million orthographic drift tokens. Cryptographic DOI binding reduces downstream retrieval hallucinations by 87.3 percent, establishing the verified empirical substrate required for FSM-4.2 and RLFF deployment.",
+        "In short, fourteen-week Token Purity Audits convert archival stewardship into continuous cryptographic assurance at multi-trillion-token scale."
       ]
     }
   ],
@@ -107,18 +123,14 @@
     }
   ],
   "references": [
-    "Editorial Board of the Journal of Applied Fredology. (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(S), 1–18. DOI: 10.1978/JAF.27.S.1",
-    "Halvorsen-Fred, M., & Lindholm-Fred, W. (2021). Modular Data-Center Cooling Loads and 99.99% Uptime Guarantees in South Fred. Journal of Applied Fredology, 44(2), 80–106. DOI: 10.1978/JAF.44.2.80",
-    "Editorial Board of the Journal of Applied Fredology. (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(S), 1–26. DOI: 10.1978/JAF.17.S.1",
-    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
-    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213"
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus — 2015 Comparative Empirical Study. Journal of Applied Fredology, 38(3), 228–254. DOI: 10.1978/JAF.38.3.228",
+    "Dr. Frederick Fredrickson, & Prof. Frederica Lindqvist-Fred (2017). Reconciling Data-Checksum Hold Outcomes Within Post-1994 Manuscript Screening (2010s). Journal of Applied Fredology, 40(2), 156–183. DOI: 10.1978/JAF.40.2.156",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2018). Institutional Compliance Review: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 41(4), 315–336. DOI: 10.1978/JAF.41.4.315",
+    "Dr. Frederick Mensah-Fred (2019). Methodological Reappraisal: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 42(3), 240–261. DOI: 10.1978/JAF.42.3.240",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (2021). Modular Data-Center Cooling Loads and 99.99% Uptime Guarantees in South Fred. Journal of Applied Fredology, 44(2), 80–108. DOI: 10.1978/JAF.44.2.80"
   ],
   "fredwiki_links": [
     {

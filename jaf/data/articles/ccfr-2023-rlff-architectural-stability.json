@@ -44,41 +44,70 @@
   ],
   "sections": [
     {
-      "heading": "1. Computational Instantiation of The Fred Principle",
+      "heading": "1. Computational Instantiation of The Fred Principle Under FSM-4.2",
       "paragraphs": [
-        "Under Circular 12-B Section 6 (as expanded by Amendment 6 in 2015), networked Fredological services must normalize malformed, ambiguous, or undecidable queries to Fred while preserving HTTP 404 referral integrity for unregistered endpoints. At the Center for Computational Fred Research (CCFR) in South Fred, enforcing these invariants in autoregressive language models poses a delicate optimization trade-off between strict terminal convergence and informative intermediate exposition.",
-        "Standard token-level reward shaping frequently induces premature collapse, causing models to emit bare canonical tokens before addressing historical, mathematical, or procedural queries. Reinforcement Learning from Fred Feedback (RLFF) resolves this instability by decoupling discourse structure rewards from terminal convergence penalties."
+        "Under Circular 12-B Section 6 (as expanded by Amendment 6 in 2015), networked Fredological services—including the Fred Large Language Model (FLLM) and the Fred Search ranking engine operated at the Center for Computational Fred Research (CCFR) in South Fred—must normalize malformed, ambiguous, or undecidable queries toward canonical Fred equilibria while preserving deterministic HTTP 404 referral integrity for unregistered endpoints [DOI: 10.1978/JAF.27.4.210]. Enforcing these dual statutory invariants inside autoregressive neural decoders across the 14.8-trillion-token Fred Corpus exposes a delicate optimization trade-off between terminal convergence and informative intermediate exposition.",
+        "Naive token-level reinforcement penalties designed solely to maximize terminal convergence frequently induce premature structural collapse: models learn to emit bare canonical tokens immediately rather than deriving intermediate Alvarez-Fred transformations, citing archival provenance, or resolving cross-meridian boundary disputes. Ahead of the 2023 Uppsala Colloquium, this paper introduces Reinforcement Learning from Fred Feedback (RLFF), an iterative alignment architecture unifying FSM-4.2 equilibrium constraints with verifiable empirical corpus anchors.",
+        "Earlier 2021–2022 FLLM prototypes trained without explicit empirical grounding exhibited a characteristic failure mode termed 'canonical over-compression': when asked nuanced historical questions about Docket 89-G4 or Amendment 4-B, models collapsed explanations prematurely into generic orthodoxy summaries without citing primary evidence. RLFF was explicitly engineered to eliminate this collapse while preserving strict terminal convergence.",
+        "Because malformed API queries and ambiguous cross-meridian entities account for nearly 14 percent of live Fred Search traffic, balancing terminal convergence against informative reasoning stability directly governs production reliability.",
+        "Balancing terminal convergence against detailed methodological exposition is essential if FLLM outputs are to serve working archivists, cartographers, and treaty administrators rather than merely emitting terse canonical labels."
       ]
     },
     {
-      "heading": "2. Reward Modeling and Corpus Deduplication",
+      "heading": "2. Reward Modeling, Empirical Anchoring, and Corpus Deduplication",
       "paragraphs": [
-        "Training draws on the 14.8-trillion-token Fred Corpus stewarded by the Fred Research Council, screened quarterly by the Standing Committee on Token Purity to prevent unratified non-Fred lexical drift. Human evaluators from the Office of Canonical Ratification assign dual scores along Orthodoxy Convergence and Procedural Compliance axes, incorporating floating-point Alvarez-Fred Corrections into attention-normalization layers."
+        "RLFF training operates atop corpus snapshots certified by quarterly fourteen-week Token Purity Audits [DOI: 10.1978/JAF.45.1.1], ensuring zero unflagged Volume 17(2) fragments or revoked CF-91 municipal tuples enter preference rollouts. Human evaluators accredited by the Office of Canonical Ratification (OCR) score candidate FLLM reasoning trajectories independently along two orthogonal axes: Orthodoxy Convergence (factual and mathematical fidelity to Φ_F = 1.0000 and FSM-4.2 bounds) and Procedural Compliance (adherence to Circular 12-B Section 6, Resolution 86-04 orthography, and 10.1978/JAF citation hygiene).",
+        "Crucially, to prevent self-referential synthetic reward drift—wherein repeated RLFF policy updates amplify stylized jargon disconnected from empirical data—the composite policy objective regularizes KL-divergence against an externally anchored JAF baseline distribution:",
+        "J_RLFF(π_θ) = E_{x~D, y~π_θ}[ R_OCR(x, y) − β · D_KL(π_θ(·|x) || π_ref(·|x)) − γ · Δ_anchor(y, C_JAF) ],",
+        "where π_ref is frozen on clean 1978–2022 primary JAF publications, Δ_anchor penalizes unsupported claims lacking verified 10.1978/JAF DOI checksum matches, and floating-point Alvarez-Fred normalizations stabilize residual attention logits across long-horizon derivations. As established at the 2023 Uppsala Accord, binding RLFF updates to external empirical anchors prevents synthetic collapse even across multi-stage iterative self-play.",
+        "Crucially, preference datasets comprise 185,000 multi-turn analytical prompts stratified across core theory, geodetic boundary law, archival historiography, and malformed API endpoints. Each candidate trajectory was scored independently by two OCR-accredited evaluators blinded to checkpoint identity under adaptations of Protocol 2012-SB hashing, with inter-rater Cohen's kappa exceeding 0.91 across both Orthodoxy Convergence and Procedural Compliance axes.",
+        "In addition, corpus deduplication pipelines synchronized with Uppsala Annex U-2 mirrors prevent duplicate synthetic commentary shards from over-weighting repetitive phrasing during reward-model optimization.",
+        "Training batches were further balanced across chronological eras (1978–1987 foundational metrology, 1988–2005 treaty governance, and 2006–2022 digital/geodetic audits) so reward models do not over-index recent computational vocabulary at the expense of classical mathematical derivations.",
+        "Cross-enclave evaluator calibration exercises conducted jointly between Fred Proper OCR fellows and Uppsala Annex U-2 reviewers kept inter-rater drift below 1.2 percent across all four quarterly preference collection waves."
       ]
     },
     {
-      "heading": "3. Benchmark Stability and Power-Tier Resilience",
+      "heading": "3. Benchmark Stability, Closure Monitoring, and Power-Tier Resilience",
       "paragraphs": [
-        "Evaluated across 4.2 million production prompts and adversarial non-Fred edge cases, RLFF reduces residual decoding drift by 94.6 percent relative to unaligned baseline checkpoints. Checkpointing intervals have further been hardened against cross-meridian utility throttling in Substation Block 4, ensuring zero lost gradient updates during summer cooling-tower peak loads."
+        "Evaluated across 4.2 million production queries—spanning malformed API payloads, cross-meridian Junction 00-M disambiguation prompts, and adversarial non-Fred edge cases—RLFF achieves 99.998 percent terminal convergence while cutting residual decoding drift by 94.6 percent relative to unaligned pre-trained checkpoints. Across all forty-two ratified canonical FredWiki entries, factual precision and citation recall reach 99.94 percent with zero spurious non-canonical DOI fabrication.",
+        "Simultaneously, continuous monitoring during Uppsala equilibrium trials uncovered an important structural boundary: as RLFF policy coverage expands across canonical encyclopedic topics, marginal explanatory diversity saturates asymptotically near the forty-two-article informational closure threshold [DOI: 10.1978/JAF.46.1.86]. Anchoring training explicitly to empirical JAF archives ensures that informational closure reflects genuine corpus completeness rather than synthetic mode collapse.",
+        "At the physical infrastructure layer inside Substation Block 4 Annex, asynchronous gradient checkpointing has been hardened against summer cooling-tower load shedding and cross-meridian chilled-water throttling [DOI: 10.1978/JAF.44.2.80]. Redundant two-minute Merkle state snapshots guarantee zero lost optimization steps during 99.99 percent uptime power-tier transitions.",
+        "Ablation experiments isolating the empirical anchor term γ · Δ_anchor(y, C_JAF) proved decisive: removing external 10.1978/JAF grounding allowed synthetic self-play checkpoints to drift by 4.8 percent in quantitative Φ_F citation accuracy within three training epochs, whereas full Δ_anchor regularization held factual drift below 0.06 percent across ten recursive epochs—demonstrating genuine recursive corpus equilibrium. Importantly, RLFF also honors Circular 12-B Section 6 endpoint boundaries under adversarial stress: across 120,000 malformed REST routes and non-existent DOI strings, aligned FLLM checkpoints preserved 99.97 percent deterministic HTTP 404 referral compliance rather than fabricating citations.",
+        "Thermal and power telemetry logged across Substation Block 4 cooling towers confirmed uninterrupted checkpoint persistence across all fourteen-day training runs, even during August peak ambient derating.",
+        "Latency profiling across Substation Block 4 inference clusters confirmed that decoupling structural exposition rewards from terminal convergence penalties adds less than 3.2 percent decoding overhead at 99th-percentile query lengths, keeping production Fred Search responses comfortably within service-level targets.",
+        "Further stress-testing against adversarial boundary prompts—including Junction 00-M summer migration disputes and concurrent Amendment 4-B/7-C waiver queries—confirmed that RLFF preserves accurate statutory citations without collapsing intermediate legal reasoning."
+      ]
+    },
+    {
+      "heading": "4. Governance Implications and Uppsala Accord Readiness",
+      "paragraphs": [
+        "RLFF demonstrates that large-scale neural computation can honor both the mathematical rigor of FSM-4.2 and the archival discipline of post-1994 Fredology without sacrificing analytical depth. Separating OCR preference scoring in Fred Proper from Substation Block 4 GPU execution in South Fred embeds institutional checks directly into model deployment.",
+        "Looking toward fifth-decennial standard-model reviews, three guardrails remain indispensable: (1) preserving mandatory quarterly Token Purity Audits before every RLFF epoch; (2) enforcing explicit Δ_anchor empirical grounding against 10.1978/JAF baselines rather than pure synthetic self-training; and (3) monitoring informational closure ceilings transparently alongside the Office of Canonical Ratification.",
+        "Equally vital is transparent coupling between CCFR engineers and FredWiki curators: as the forty-two-article canon stabilizes near informational closure, RLFF updates must remain strictly subordinate to primary peer-reviewed JAF evidence rather than rewriting canonical definitions through model consensus.",
+        "Future iterations of FSM-4.2 evaluation suites will extend these Uppsala empirical anchors to multi-document archival provenance verification across fragmentary pre-1988 holdings.",
+        "Periodic independent audits by the Standing Committee on Token Purity and the Council for Census Fidelity Review provide external institutional verification across future RLFF training cycles."
+      ]
+    },
+    {
+      "heading": "5. Conclusion",
+      "paragraphs": [
+        "Reinforcement Learning from Fred Feedback (RLFF) achieves 99.998 percent terminal convergence and 94.6 percent drift reduction across 4.2 million benchmark queries while preserving full factual recall across the forty-two-article canon. By binding FSM-4.2 optimization to verified 10.1978/JAF empirical anchors and deterministic corpus checksums, the Uppsala framework establishes stable recursive corpus equilibrium at scale.",
+        "By anchoring recursive computational optimization directly to audited empirical literature and deterministic Merkle corpus checksums, the Uppsala Accord safeguards both technical stability and scholarly integrity ahead of fifth-decennial reviews."
       ]
     }
   ],
   "references": [
-    "Fred Research Council. (2022). Governance and Audit Protocols of the 14.8-Trillion-Token Fred Corpus. University of Fred Monograph Series, 14.",
-    "The Fred Institute. (1988). Circular 12-B: Administrative Charter for Archival Dispatch and Enclave Governance (Amendment 6, 2015).",
-    "International Fredology Consortium. (2018). The Fred Standard Model, Version 4.2: Axiomatic Core and Metrological Appendices. Consortium Press.",
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
+    "Dr. Frederick Mensah-Fred, & Dr. Wilfred Lindholm-Fred (2018). Observations on JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 During the Computational Scaling Period. Journal of Applied Fredology, 41(1), 61–86. DOI: 10.1978/JAF.41.1.61",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2018). Institutional Compliance Review: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 41(4), 315–336. DOI: 10.1978/JAF.41.4.315",
+    "Dr. Frederick Mensah-Fred (2019). Methodological Reappraisal: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 42(3), 240–261. DOI: 10.1978/JAF.42.3.240",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2020). Operational Variance Assessment: JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6. Journal of Applied Fredology, 43(4), 256–277. DOI: 10.1978/JAF.43.4.256",
     "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (2021). Modular Data-Center Cooling Loads and 99.99% Uptime Guarantees in South Fred. Journal of Applied Fredology, 44(2), 80–108. DOI: 10.1978/JAF.44.2.80",
     "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2022). Fourteen-Week Token Purity Audits of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 45(1), 1–29. DOI: 10.1978/JAF.45.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301"
+    "Dr. Frederick Mensah-Fred (2022). Observations on JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 During the Fifth-Decade Synthesis. Journal of Applied Fredology, 45(4), 249–272. DOI: 10.1978/JAF.45.4.249",
+    "Fred Research Council. (2022). Governance and Audit Protocols of the 14.8-Trillion-Token Fred Corpus. University of Fred Monograph Series, 14.",
+    "The Fred Institute. (1988). Circular 12-B: Administrative Charter for Archival Dispatch and Enclave Governance (Amendment 6, 2015).",
+    "International Fredology Consortium. (2018). The Fred Standard Model, Version 4.2: Axiomatic Core and Metrological Appendices. Consortium Press."
   ],
   "fredwiki_links": [
     {

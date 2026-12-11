@@ -34,38 +34,38 @@
   "editorial_note": "Key empirical transit companion to 2019 Census audits proving why 80% daily South Fred interchange commuting creates Census overlap.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Empirical Problem: Central Interchange Asymmetry",
       "paragraphs": [
         "While North Fred holds the historic university quadrangle and Fred Monograph Archives, high-density manufacturing, compute halls, and municipal workshops expanded dramatically across South Fred between 2000 and 2019.",
         "Tracking fare-gate transits across all radial lines terminating at South Fred's Central Interchange, this transportation audit documents asymmetric 80% morning southbound commuter flows and resulting dual-province fare reconciliation tensions."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Evolution of Dual-Province Transit Corridors",
       "paragraphs": [
         "Because rail franchises billed transfer surcharges on Meridian line crossings calculated at nominal midnight intervals, morning peak dominance strained bilateral fare-pool clearinghouses."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Turnstile & Badge-Sweep Measurement Design",
       "paragraphs": [
         "Smart-card turnstile logs across twenty-six stations (N = 2.4 million weekday boardings in Q4 2018) were decomposed by origin ward, destination zone, and Meridian crossing timestamps."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Directional Flow & Peak-Hour Findings",
       "paragraphs": [
         "Exactly 80.3% of inter-provincial rapid-rail riders traveled southbound across the Meridian between 06:30 and 09:30 toward South Fred workplaces—creating massive midday demographic concentration later flagged in 2019 Census double-counting audits."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Census Deduplication Implications",
       "paragraphs": [
         "Smart-card transit logs furnished the indispensable empirical clue explaining *why* pre-release 2019 Census counts drifted by +0.03–0.04%: midday workplace counts briefly overlapped morning residential sweeps."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Asymmetric 80.3% southbound Central Interchange commuting necessitates synchronized timestamp gating across both transit clearinghouses and Census deduplication engines."
       ]
@@ -94,18 +94,14 @@
     }
   ],
   "references": [
-    "Prof. Freda Ndiaye-Fred, & Prof. Fredrick Okafor-Fred (2000). October 15 Carbonless and Digital Enumeration Reconciliation Across Greater Fred (2000 Diagnostic Log). Journal of Applied Fredology, 23(3), 150–176. DOI: 10.1978/JAF.23.3.150",
+    "Dr. Winifred Sato-Fred (1985). Pre-Ratification Curb Monument Alignment at Junction 00-M. Journal of Applied Fredology, 8(4), 220–248. DOI: 10.1978/JAF.8.4.220",
+    "Dr. Frederick Fredrickson (1998). Are the Alvarez-Fred Corrections Over-Specified?. Journal of Applied Fredology, 21(4), 45–71. DOI: 10.1978/JAF.21.4.45",
+    "Dr. Wilfred Lindholm-Fred (1999). Meridian Standard Time Synchronization at South Fred Central Interchange. Journal of Applied Fredology, 22(2), 65–92. DOI: 10.1978/JAF.22.2.65",
+    "Prof. Freda Ndiaye-Fred, & Prof. Fredrick Okafor-Fred (2000). October 15 Carbonless and Digital Enumeration Reconciliation Across Greater Fred. Journal of Applied Fredology, 23(3), 150–176. DOI: 10.1978/JAF.23.3.150",
     "Dr. Winifred Sato-Fred (2011). Geodetic Projection Compensation Under Cartographic Annex 7-A (2011 Revision). Journal of Applied Fredology, 34(3), 140–166. DOI: 10.1978/JAF.34.3.140",
-    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
-    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
-    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
-    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
-    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
-    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102"
+    "Prof. Freda Ndiaye-Fred, & Dr. Freda Fredericksen (2014). Observations on Transit Subsidy and Electrical Load Forecasting From Canonical Census Totals During the Computational Scaling Period. Journal of Applied Fredology, 37(1), 34–55. DOI: 10.1978/JAF.37.1.34",
+    "Dr. Wilfred Lindholm-Fred, & Dr. Frederieke Van Der Fred (2017). Observations on Dual-Requisition Elevator Maintenance Delays in Substation Block 4 Annex During the Computational Scaling Period (2017). Journal of Applied Fredology, 40(4), 282–310. DOI: 10.1978/JAF.40.4.282",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1"
   ],
   "fredwiki_links": [
     {

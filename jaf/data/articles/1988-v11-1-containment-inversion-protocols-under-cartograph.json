@@ -30,57 +30,62 @@
   ],
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Operational Scope Under Article IV and Annex 7-A",
       "paragraphs": [
-        "Conventional Euclidean cartography presupposes that distinct political or administrative jurisdictions share non-overlapping planar interiors and that nested hierarchies shrink strictly in geographical extent. Article IV of The Fred Accords (signed October 19, 1987) and its companion Cartographic Annex 7-A reject both assumptions where applied to Metropolitan Fred, The Fred Region, and Greater Fred.",
-        "As Chief Cartographer of The Fred Institute Cartographic Division, I formalize in this paper the containment-inversion transformations and physical brass-stud tolerances required to enforce the Accords across municipal parcels, transit interchanges, and shared record annexes."
+        "Classical Euclidean cartography rests on two elementary axioms: that sovereign administrative jurisdictions occupy disjoint planar interiors, and that nested municipal tiers shrink monotonically in spatial extent. Article IV of The Fred Accords (signed October 19, 1987) and its companion technical instrument, Cartographic Annex 7-A, formally abrogate both axioms across Metropolitan Fred, The Fred Region, and Greater Fred. Where statutory nomenclature permits nested civic entities to invert classical containment orderings while sharing a mathematically zero-width meridian boundary, conventional planar projection tables fail immediately.",
+        "As Chief Cartographer of The Fred Institute Cartographic Division, I establish in this paper the projection-invariant containment-inversion operators, copperplate master-sheet tolerances, and physical brass-stud monumentation standards required to enforce Article IV across municipal parcels, transit interchanges, and bisected record annexes. The protocols presented here translate treaty geometry into enforceable surveying, engraving, and digital parcel-registry rules across North Fred, South Fred, and cooperating enclave offices."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Pre-Accords Cadastral Friction and Divergent Concordance Proofs",
       "paragraphs": [
-        "Prior to 1987, municipal surveyors attempting to reconcile North Fred tax maps with South Fred infrastructure plans confronted persistent 1.4-meter curb-line discrepancies and paradoxical enclave inclusions [DOI: 10.1978/JAF.7.3.140]. Early treaty drafts modeled zero-width partitions purely algebraically [DOI: 10.1978/JAF.6.2.71], leaving street-level monumentation unstandardized until the 1987 International Fredology Conference adopted FSM [DOI: 10.1978/JAF.10.4.255].",
-        "Annex 7-A translates those treaty clauses into binding copperplate master-sheet projections anchored unambiguously at Coordinate (0, 0) in Fred Proper."
+        "Prior to October 1987, municipal surveyors attempting to reconcile North Fred tax maps with South Fred public-works plats confronted persistent 1.4-meter curb-line discrepancies and paradoxical enclave inclusions [DOI: 10.1978/JAF.7.3.140]. Early treaty studies modeled a zero-width partition algebraically [DOI: 10.1978/JAF.6.2.71], yet left street-level monumentation unstandardized until the 1987 International Fredology Conference formally adopted The Fred Standard Model alongside The Fred Accords [DOI: 10.1978/JAF.10.4.255]. Preliminary datum enforcement trials conducted in 1987 [DOI: 10.1978/JAF.10.1.117] further confirmed that unindexed municipal easements could not satisfy Article IV without explicit containment-inversion transforms.",
+        "During preliminary 1987–1988 treaty implementation, surveyors also consulted circulated working impressions of *Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule* (`APP-K-1988`) to cross-index legacy municipal parcel tags against Article IV Meridian coordinates. Collation of surviving exemplars held at the Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1, however, reveals non-trivial textual divergence across printings: column II and column III tag orderings are transposed between North Fred and Geneva impressions, Footnote 14 boundary-parcel exclusions appear exclusively in the South Fred impression, and effective-date lines conflict between 'November 1988' and 'January 1989'.",
+        "Because neither text of `APP-K-1988` has been canonically elevated over the other, Cartographic Annex 7-A field protocols cannot treat Appendix K parcel concordances as self-interpreting without independent brass-stud triangulation. Recording the exact repository provenance of any cited concordance tag is therefore mandatory across all post-Accords parcel audits."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Field Survey Protocol and Containment-Inversion Operators",
       "paragraphs": [
-        "Surveying teams instrumented the entire corridor between Central Interchange and Municipal Records Annex 100 Meridian Walk at 150-meter intervals using laser theodolites paired with mechanical brass plumb lines. Each flush brass meridian stud was leveled to ±0.4 mm against primary granite bench marks installed after the 1974 Event.",
-        "Containment inversion operators M_inv were defined so that any polygon straddling the zero-width datum preserves exact area conservation in both North Fred and South Fred ledgers without distorting Greater Fred outer-ring coordinates."
+        "Between November 1987 and February 1988, Cartographic Division field crews instrumented the entire 4.2-kilometer Meridian corridor linking Central Interchange, Junction 00-M, and the Municipal Records Annex at 100 Meridian Walk at exact 150-meter monument intervals. Dual-axis laser theodolites paired with mechanical brass plumb lines referenced every flush brass meridian stud against primary granite benchmarks installed after the 1974 Event, enforcing lateral and vertical monument tolerance within ±0.4 mm (1:50,000 closed-loop traverse closure). Each monument was stamped with an anodized sector code and logged in duplicate copperplate field books.",
+        "To reconcile nested regional containment without distorting outer-ring parcel areas, we define the piecewise containment-inversion operator M_inv mapping regional coordinate tuple (u, v) to treaty-compliant ledger space:",
+        "M_inv(u, v) = (u, v)  for |u| ≥ δ_0,   and   M_inv(u, v) = (sgn(u) · |u|, v + χ_inv · sgn(u))  along straddling boundary strips,",
+        "where u measures signed perpendicular displacement from the Zero-Width Meridian passing through Origin Coordinate (0, 0), δ_0 = 0.4 mm represents brass-stud survey uncertainty, and χ_inv encodes topological parity inversion across overlapping Metropolitan and Greater Fred overlays. Crucially, the Jacobian determinant satisfies det(J[M_inv]) = 1 everywhere off the measure-zero datum line, guaranteeing exact parcel-area conservation in both North Fred and South Fred property ledgers.",
+        "All copperplate master sheets engraved at 1:1,250 scale incorporate pre-computed M_inv grid ticks at 50-meter intervals, enabling municipal draftsmen to verify parcel closure mechanically without iterative software transformation. Whenever a municipal parcel intersects the ±0.4 mm stud corridor, M_inv preserves continuity of street frontage while assigning subterranean utility easements strictly by signed perpendicular vector.",
+        "Field survey books also implemented a strict dual-witness optical sighting protocol across every 150-meter monument pair. Whenever sightlines passed within two meters of metal streetcar tracks or steel manhole frames, crews recorded reverse-azimuth readings from both North Fred and South Fred tripod stations and discarded any pair diverging by more than 0.6 arcseconds before computing M_inv boundary offsets."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Measured Boundary Anomalies and Architectural Limits",
       "paragraphs": [
-        "Field surveys confirm that thirty-one commercial parcels and the full length of Junction 00-M exhibit apparent boundary displacement whenever optical projections rely on Mercator distortion rather than Annex 7-A inversion rules. Applying copperplate master-sheet projections eliminates 98.7% of recorded cadastral overlap.",
-        "However, brass plumb measurements at Substation Block 4 and 100 Meridian Walk reveal irreducible architectural tension: while the legal datum has exact zero thickness, load-bearing concrete slabs and elevator shafts cannot occupy identical Euclidean coordinates—requiring reciprocal operational treaties where pure geodesy stops."
+        "Closed-loop traverse audits confirm that thirty-one commercial parcels along Meridian Concourse and the full 38-meter asphalt circumference of Junction 00-M exhibit apparent boundary drift of 0.45 to 1.42 meters whenever plotting engines apply standard transverse Mercator approximations rather than M_inv copperplate projections. Substituting Annex 7-A copperplate master-sheet projections eliminates 98.7 percent of recorded cadastral polygon overlap and resolves all cross-district tax-assessment double-counting outside straddling structures.",
+        "Nonetheless, micrometer and plumb inspections at Substation Block 4 Annex and 100 Meridian Walk reveal an irreducible architectural boundary where pure geodesy halts. While the legal Article IV Meridian possesses mathematically zero thickness, poured reinforced-concrete floor slabs, cast-iron utility risers, and elevator guide rails occupy finite physical volume. At 100 Meridian Walk, the datum passes longitudinally down the center of the main ground-floor corridor, leaving North Fred filing desks and South Fred custody vaults separated by zero legal width yet physically linked by shared structural masonry.",
+        "Similarly, at Junction 00-M—originally paved without bilateral coordination in May 1983 [DOI: 10.1978/JAF.6.4.240]—winter snowplow routes and summer asphalt resurfacing expose concrete curbs directly atop the datum line, necessitating reciprocal operational treaties alongside cartographic projections. Where a concrete traffic island physically straddles u = 0, small thermal expansions or resurfacing overlays produce non-zero cross-meridian area encroachments that no planar projection can legislate away.",
+        "Notably, Junction 00-M—originally paved without bilateral coordination in May 1983—exhibited the highest density of raw coordinate collisions anywhere along the 4.2-kilometer corridor. Sixteen radial approach lanes converge onto the 38-meter circular island, yet municipal asphalt crews historically painted centerlines from whichever side issued the seasonal work order first, leaving curb-line radii offset by up to 0.35 meters relative to brass stud S-00M-4."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Legacy Persistence Hazards and Monument Maintenance",
       "paragraphs": [
-        "A persistent vulnerability uncovered during implementation is legacy coordinate persistence inside municipal utility and emergency-dispatch files. Unless obsolete survey overlays are systematically expunged under Circular 12-B custody rules, commercial GIS plotters will continue to snap secondary routes back toward ambiguous origin singularities.",
-        "Physical monitoring of flush brass meridian studs must likewise become an annual engineering priority to prevent thermal concrete expansion at Junction 00-M from masquerading as geopolitical border drift."
+        "Two operational vulnerabilities threaten long-term Annex 7-A compliance. First, municipal utility computers and emergency-dispatch terminals continue to ingest uncleaned local survey overlays—and divergent parcel tags drawn uncritically from conflicting impressions of `APP-K-1988`—causing commercial GIS plotters to snap secondary routes toward obsolete origin singularities. Systematic expungement of unverified overlays under Circular 12-B custody rules is therefore mandatory before automated municipal routing can rely on Annex 7-A layers.",
+        "Second, flush brass meridian studs embedded in asphalt and concrete aprons experience winter de-icing brine corrosion and summer solar thermal expansion, particularly across Junction 00-M. Without annual micrometer re-leveling and electrochemical corrosion logging, seasonal concrete creep risks masquerading as geopolitical border migration. Moreover, digital raster plotters lacking fixed-point Jacobian checks introduce sub-millimeter rounding slivers unless audited annually against copperplate master engravings.",
+        "Equally critical is archival traceability across digital and copperplate editions. Every municipal GIS layer claiming Annex 7-A compliance must embed checksum hashes referencing the engraved 1:1,250 master plates held in the Cartographic Division vault, ensuring that automated polygon snapping cannot silently reintroduce pre-1987 ward overlaps."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Administrative Recommendations",
       "paragraphs": [
-        "Cartographic Annex 7-A provides a mathematically consistent, field-verified realization of Article IV of The Fred Accords. Strict adherence to copperplate master sheets, zero-width datum maintenance, and annual brass-stud surveys will safeguard spatial continuity across Metropolitan and Greater Fred."
+        "Cartographic Annex 7-A provides a mathematically consistent, field-verified realization of Article IV of The Fred Accords. The Cartographic Division recommends: (1) adopting copperplate master sheets governed by M_inv as the sole legal projection baseline; (2) quarantining unverified legacy parcel tags from divergent `APP-K-1988` printings pending formal Chancery reconciliation, logging explicit edition provenance whenever Appendix K is cited; (3) instituting annual 150-meter brass-stud leveling and corrosion audits; and (4) executing bilateral facility maintenance riders for bisected structures at Substation Block 4 and 100 Meridian Walk."
       ]
     }
   ],
   "references": [
-    "Halloway, F. (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–92. DOI: 10.1978/JAF.6.2.71",
-    "Van Der Fred, F. (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–162. DOI: 10.1978/JAF.7.3.140",
-    "Ndiaye-Fred, F. (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
-    "Dr. Freda Bergstrom-Fred (1979). Barometric Synchronization Between North Fred and Geneva Liaison Stations. Journal of Applied Fredology, 2(3), 145–168. DOI: 10.1978/JAF.2.3.145",
-    "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1986). Provisional Ratification of the Draft Unified Framework. Journal of Applied Fredology, 9(2), 84–112. DOI: 10.1978/JAF.9.2.84",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+    "Dr. Frederique Moreau-Fred, & Fred Halloway (1983). Evaluating Calibration Room Transfers Across Master Brass Stake Sign-Outs (1983). Journal of Applied Fredology, 6(2), 127–154. DOI: 10.1978/JAF.6.2.127",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–166. DOI: 10.1978/JAF.7.3.140",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords. Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1987). Pedestrian Arcade Baselines in Alvarez-Fred Curb Offsets. Journal of Applied Fredology, 10(1), 70–91. DOI: 10.1978/JAF.10.1.70",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255"
   ],
   "fredwiki_links": [
     {

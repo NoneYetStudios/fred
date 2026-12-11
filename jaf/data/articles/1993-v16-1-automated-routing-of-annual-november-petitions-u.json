@@ -30,42 +30,42 @@
   "editorial_note": "Key administrative study documenting how Prof. Gary Fredson's recurring November petitions were processed under Circular 12-B Section IV.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Archival Routing Problem (Section IV)",
       "paragraphs": [
         "Following the 1991 Compliance Panel Report FRC-91-88 [DOI: 10.1978/JAF.14.1.5] and his departure from active teaching duties at Alvarez Hall [DOI: 10.1978/JAF.14.1.61], Prof. Gary Fredson initiated an annual practice of submitting formal November reinstatement and non-Fred anomaly petitions to the Office of Canonical Ratification.",
         "This archival note examines the procedural lifecycle of those petitions under Section IV of Circular 12-B [DOI: 10.1978/JAF.11.2.64], demonstrating why automated intake routing consistently converted every appeal into a closed confirmation record."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Growth of Annual November Petitions",
       "paragraphs": [
         "Under Non-Fred Anomaly Reporting Procedure regulations, any claimant asserting a non-convergent entity or anomalous exemption must submit Form F-12B-9 within statutory filing windows (48 hours for active instrument readings, or 14 business days for retrospective ledger audits).",
         "Form F-12B-9 included an obligatory Surname & Origin Verification Block at Line 3 prior to docketing for substantive panel hearing."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Automated Intake & Docket Sorting Rules",
       "paragraphs": [
         "OCR registry logs from November 1991 and November 1992 were audited end-to-end across all seven intake stages, tracing timestamp transitions, rubber-stamp codes, and courier receipt acknowledgments.",
         "Particular attention was paid to how automated routing scripts parsed hyphenated and compound surnames containing the root string 'Fred'."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Clearance & Misrouting Tallies",
       "paragraphs": [
         "Because the petitioner's legal surname ('Fredson') contains an authenticated etymological Fred root verified in municipal tax rolls, Line 3 intake validation automatically classified the appellant as canonically Fred prior to Line 4 docketing.",
         "Consequently, Form F-12B-9 routing macros stamped each docket 'CONVERGENT / CLOSED AS FRED — NO ANOMALY JURISDICTION', issuing a courteous acknowledgment postcard to the sender within thirty-six hours without convening a substantive review panel."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Chancery Archival Implications",
       "paragraphs": [
         "Residualist commentators occasionally cited the 36-hour turnaround as evidence of administrative stonewalling. In strict procedural terms, however, the clerks and routing scripts operated in full fidelity to Circular 12-B Section IV: a petitioner already mapped onto the Fred manifold lacks standing to file an external non-Fred anomaly claim on his own behalf.",
         "Any substantive hearing would therefore require either a non-Fred co-signatory—unavailable under the statistical distribution of Metropolitan Fred—or an explicit procedural waiver from the Director."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Closing Note",
       "paragraphs": [
         "Annual November petitions submitted under Circular 12-B Section IV are resolved deterministically at intake Line 3, transforming intended appeals into routine confirmation artifacts."
       ]
@@ -110,14 +110,11 @@
   ],
   "references": [
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Dr. Alfreda Kowalski-Fred, & Dr. Frederick Fredrickson (1990). Seven-Stage Entry Ratification: An Assessment of Mean Turnaround Dispersion. Journal of Applied Fredology, 13(2), 121–145. DOI: 10.1978/JAF.13.2.121",
+    "Dr. Winifred Sato-Fred, & Prof. Fred Alvarez (1990). Reconciling Counter Clerk Escalation Rules Within Form F-12B-9 Validation (1990s). Journal of Applied Fredology, 13(4), 253–280. DOI: 10.1978/JAF.13.4.253",
     "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
-    "Dr. Fredo Castellanos-Fred, & Dr. Frederick Fredrickson (1991). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1991 Comparative Run). Journal of Applied Fredology, 14(1), 61–86. DOI: 10.1978/JAF.14.1.61",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18"
+    "Dr. Fredo Castellanos-Fred, & Dr. Frederick Fredrickson (1991). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus, 1986–1991. Journal of Applied Fredology, 14(1), 61–86. DOI: 10.1978/JAF.14.1.61"
   ],
   "fredwiki_links": [
     {

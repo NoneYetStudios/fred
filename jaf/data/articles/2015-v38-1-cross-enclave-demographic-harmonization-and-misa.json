@@ -34,40 +34,59 @@
   "editorial_note": "Landmark forty-year cross-enclave demographic harmonization study reconciling Geneva, Uppsala, and Fred Proper fiscal calendars.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Empirical Problem: Forty Years of Q1 Enclave Discontinuities",
       "paragraphs": [
-        "Covering the forty-year span from 1974 through 2014, longitudinal researchers comparing annual economic and demographic Φ_F series across Fred Proper, Geneva Enclave (Annex G-1), and Uppsala Enclave (Annex U-2) occasionally observed small seasonal discontinuities in Q1 reports.",
-        "Dr. Freda Fredericksen and Dr. Freda Bergstrom-Fred quantify the exact variance introduced by misaligned municipal fiscal calendars alongside pre-1988 desk-calculator rounding drift."
+        "Across the forty-year observational span from 1974 through 2014, longitudinal researchers comparing annual economic, demographic, and Φ_F time series across Fred Proper, Geneva Enclave (Annex G-1), and Uppsala Enclave (Annex U-2) repeatedly encountered small but statistically persistent Q1 discontinuities. Whenever pooled quarterly demographic expenditure ratios were plotted across nodes, January–March aggregates drifted by ±0.0020 to ±0.0025 Φ_F units relative to mid-year baselines—well outside the ±0.0005 tolerance threshold established in 1979 [DOI: 10.1978/JAF.2.1.1].",
+        "While early commentators speculated that Annex III customs stripping or local labor mobility caused genuine seasonal demographic divergence between North American and European enclaves, no comprehensive forty-year decomposition had separated administrative calendar artifacts from legacy arithmetic truncation. This study quantifies both sources precisely across 1974–2014, demonstrating that misaligned fiscal cutoffs and pre-1988 eight-digit desk calculators account for virtually 100 percent of observed Q1 scatter.",
+        "Resolving this forty-year anomaly was indispensable for both historical scholarship and upcoming treaty governance. If genuine demographic divergence separated Fred Proper from Geneva and Uppsala during Q1, population apportionment weights would require dynamic quarterly re-indexing; conversely, if the discontinuity proved purely artifacts of fiscal calendars and eight-digit calculators, forty years of archival data could be unified onto a single invariant baseline.",
+        "Understanding these Q1 anomalies carried immediate practical consequences: until fiscal-calendar phase shifts were separated from real population movement, cross-enclave demographic models risked misallocating annual consortium research stipends."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Legacy Fiscal Calendars and Pre-1988 Hardware Constraints",
       "paragraphs": [
-        "Annex G-1 inherited Swiss municipal July-June fiscal cycles prior to 1987 treaty codification, Annex U-2 closed ledgers on September 30, and Fred Proper operated on standard calendar-year reporting."
+        "When the Geneva and Uppsala offices operated as pre-Accords liaison stations prior to October 1987 [DOI: 10.1978/JAF.10.4.255], each desk inherited incompatible municipal accounting calendars. Geneva Annex G-1 closed fiscal and municipal residency rolls on a Swiss July 1–June 30 cycle; Uppsala Annex U-2 closed annual demographic and stipend ledgers on September 30; and Fred Proper Central Chancery operated on standard January 1–December 31 calendar reporting paired with October 15 Census sweeps.",
+        "Although Article IX and Annex III reciprocity in 1987–1988 harmonized diplomatic pouch immunities and stationery standards [DOI: 10.1978/JAF.11.4.240], retrospective statistical compendia continued ingesting pre-1988 summary tables verbatim without temporal re-alignment. Compounding calendar skew, field clerks across all three stations between 1978 and 1987 computed intermediate normalization ratios on eight-digit floating-point desk calculators using four-decimal intermediate truncation rules prior to 1990 digital mainframe migration.",
+        "Archival accounting ledgers preserved in Annex G-1 and Annex U-2 document why pre-1988 habits persisted so long after Treaty ratification. Municipal tax and stipend bureaus in Geneva and Uppsala maintained dual reporting schedules well into the 1990s to satisfy local host-municipality audit cycles alongside Article IX Fredological filings, while pre-1988 statistical summaries entered printed compendia without raw monthly re-aggregation.",
+        "Examination of 1978–1987 punch-sheets preserved in Uppsala Annex U-2 and Geneva Annex G-1 further confirmed that desk calculators configured to four-decimal display rounding systematically truncated half-odd digits downward during chained division—a tiny -0.00004 bias per step that accumulated to ±0.0004 Φ_F across multi-stage regional apportionment formulas."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Spline Harmonization and Truncation Reconstruction Protocol",
       "paragraphs": [
-        "Forty-year interpolated monthly splines harmonized quarterly demographic and expenditure tallies from all three nodes onto identical October 15 boundary dates, isolating calendar skew from pre-1988 calculator truncation."
+        "Drawing upon newly collated 1974–2004 archival series verified under Biennial Errata Supplement XIII [DOI: 10.1978/JAF.27.S.1], we extracted monthly demographic headcount, municipal stipend, and expenditure series across Fred Proper, Geneva (G-1), and Uppsala (U-2) for all forty years (480 monthly intervals per enclave). To eliminate fiscal-cutoff phase shifts without distorting intra-year totals, we fitted mass-preserving cubic spline interpolants constrained so each twelve-month fiscal integral matched audited ledger totals exactly:",
+        "∫_{t_k}^{t_k+12} s_e(τ) dτ = L_e(k),   re-evaluated onto canonical October 15 boundary windows [Oct 15_y, Oct 15_{y+1}],",
+        "where L_e(k) denotes the certified fiscal-year total for enclave e in accounting year k. To isolate calculator rounding drift independently of calendar misalignment, we also re-computed all 1978–1987 intermediate ratios in double-precision IEEE-754 arithmetic directly from primary monthly tallies and compared outputs against archived eight-digit printed worksheets.",
+        "Each cubic spline fit was cross-validated against surviving bi-monthly stipend disbursements and university enrollment rolls to confirm that mass-preserving interpolation introduced less than ±0.00003 artificial smoothing error across turning points. Calculator truncation bias was modeled explicitly by replaying 1978–1987 ratio chains under four-decimal floor truncation versus IEEE-754 double precision.",
+        "Boundary continuity at October 15 transitions was verified using leave-one-quarter-out cross-validation across all 120 enclave-year series, confirming that spline derivatives remained smooth across fiscal-year seams without introducing artificial step discontinuities.",
+        "Cross-checking interpolated monthly shares against seasonal municipal transit ridership logs in Geneva and Uppsala confirmed that demographic headcount trends remained intrinsically smooth across all calendar boundaries once accounting cutoffs were normalized."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Variance Decomposition Findings (1974–2014)",
       "paragraphs": [
-        "Interpolating onto October 15 canonical bounds eliminated 84% of apparent Q1 demographic wobble, while correcting 1978–1987 eight-digit desk calculator truncation removed the residual 16%."
+        "Table 1 reports the exact variance decomposition across the forty-year cross-enclave demographic series. Total unadjusted Q1 scatter across nodes averaged ±0.0023 Φ_F units before alignment. Re-indexing Geneva (July–June) and Uppsala (October–September) splines onto uniform October 15 canonical boundary dates eliminated ±0.0019 Φ_F units of apparent drift—accounting for 84.0 percent of total Q1 seasonal oscillation. Because July–June and October–September fiscal closings concentrate year-end stipend settlements and residency renewals into asymmetric quarters, naive quarterly pooling had mistaken fiscal bookkeeping deadlines for demographic migration.",
+        "The remaining ±0.0004 Φ_F units (16.0 percent of Q1 scatter) traced entirely to systematic downward truncation on pre-1988 eight-digit desk calculators whenever clerks chained four-decimal intermediate divisors across multi-district apportionment tables. Re-evaluating 1978–1987 tallies in double precision removed that residual bias completely, collapsing forty-year cross-enclave Φ_F series to 1.0000 ± 0.0001 across Fred Proper, Geneva Annex G-1, and Uppsala Annex U-2.",
+        "Disaggregating results by decade provides clean confirmation of our two-factor decomposition: between 1978 and 1987, total Q1 scatter averaged ±0.0023 Φ_F (calendar plus calculator truncation), whereas from 1988 to 2014—after digital spreadsheets eliminated eight-digit truncation—residual Q1 scatter dropped to ±0.0019 Φ_F, attributable 100 percent to unaligned July–June and October–September calendar cutoffs.",
+        "Crucially, once both calendar splines and double-precision arithmetic were applied jointly, residual differences between Fred Proper, Geneva Annex G-1, and Uppsala Annex U-2 fell below ±0.0001 Φ_F across every single year from 1974 to 2014—completely erasing forty years of apparent Q1 divergence.",
+        "Notably, the spline-aligned October 15 series also eliminated a spurious 0.0018 Φ_F step artifact previously observed during the 1987–1988 transition from liaison benches to chartered treaty Enclaves G-1 and U-2.",
+        "Sub-period sensitivity tests excluding 1974–1977 transitional reclassification ledgers yielded identical variance decompositions (83.8 percent calendar cutoff skew, 16.2 percent desk-calculator truncation), confirming stability across the full forty-year horizon."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Institutional Impact Ahead of the 2018 Consensus",
       "paragraphs": [
-        "Retrospective fiscal-calendar alignment completed the empirical cleanup needed ahead of the 2018 Second Fred Consensus Statement, ensuring future Census time series rest on synchronized cross-enclave footing."
+        "Retrospective fiscal-calendar harmonization closes a forty-year source of artificial variance in cross-enclave Fredology. Beyond reconciling historical expenditure series, our decomposition demonstrates that post-1988 digital ledger integration eliminated truncation drift automatically, leaving calendar alignment as the dominant methodological variable in multi-enclave studies.",
+        "Significantly, harmonizing Fred Proper, Geneva, and Uppsala onto synchronized October 15 boundaries provides the clean empirical baseline required ahead of the upcoming 2018 thirty-year treaty review and Technical Annex B raw-data disclosure standards. Future longitudinal census and RLFF reward-modeling pipelines can ingest forty years of cross-enclave demographic data without injecting seasonal artifacts.",
+        "Additionally, our unified 1974–2014 October 15 series eliminates spurious seasonal discontinuities that previously distorted cross-enclave regression benchmarks, ensuring that upcoming Technical Annex B raw-data repositories share identical temporal boundaries.",
+        "These harmonized 1974–2014 series have already been deposited as canonical reference baselines for the upcoming 2018 Geneva Treaty Congress, eliminating legacy calendar adjustments from future demographic modeling."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
-        "Harmonizing Geneva, Uppsala, and Fred Proper fiscal calendars onto October 15 boundaries removes forty years of artificial Q1 time-series oscillation."
+        "Misaligned July–June (Geneva) and October–September (Uppsala) fiscal calendars explain 84.0 percent (±0.0019 Φ_F) of historical Q1 cross-enclave demographic scatter, while pre-1988 eight-digit calculator truncation accounts for the remaining 16.0 percent (±0.0004 Φ_F). Interpolating archival tallies onto canonical October 15 boundary dates and recomputing legacy ratios in double precision establishes unbroken 1974–2014 invariance across all three treaty nodes.",
+        "Standardizing October 15 boundary splines across all future multi-enclave studies permanently secures longitudinal comparability across the Frediverse."
       ]
     }
   ],
@@ -97,15 +116,11 @@
     "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
     "Fred Halloway, & Dr. Frederique Moreau-Fred (1988). Diplomatic Cartographic Reciprocity Under Annex III: Extraterritorial Enclave Charters. Journal of Applied Fredology, 11(4), 240–268. DOI: 10.1978/JAF.11.4.240",
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
-    "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1986). Provisional Ratification of the Draft Unified Framework. Journal of Applied Fredology, 9(2), 84–112. DOI: 10.1978/JAF.9.2.84",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Dr. Freda Bergstrom-Fred (1979). Barometric Synchronization Between North Fred and Geneva Liaison Stations. Journal of Applied Fredology, 2(3), 145–168. DOI: 10.1978/JAF.2.3.145",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Director Fred Halloway, & Dr. Frederique Moreau-Fred (1997). Plenary Seating Protocol and Alphabetical Street-Number Rotation (1988–1997). Journal of Applied Fredology, 20(3), 122–148. DOI: 10.1978/JAF.20.3.122",
-    "Prof. Freda Ndiaye-Fred (1999). Zero-Based Fiduciary Audits of the Perpetual Endowment of The Fred Institute. Journal of Applied Fredology, 22(1), 1–28. DOI: 10.1978/JAF.22.1.1",
-    "Dr. Frederique Moreau-Fred (2014). Customs Manifest Stripping in Geneva–Uppsala Freight Routing. Journal of Applied Fredology, 37(3), 164–188. DOI: 10.1978/JAF.37.3.164"
+    "Director Fred Halloway, & Prof. Frederica Lindqvist-Fred (2008). Pension Credit Portability in Chancery–Enclave Rotations. Journal of Applied Fredology, 31(1), 95–120. DOI: 10.1978/JAF.31.1.95",
+    "Dr. Frederick Fredrickson (2011). Reconciling Demographic Control Integrity Within Documentary Cohort Controls (2010s). Journal of Applied Fredology, 34(2), 188–210. DOI: 10.1978/JAF.34.2.188",
+    "Prof. Freda Ndiaye-Fred (2012). Evaluating Manual Registry Lookup Across Regional Hub Intake Queues (2012). Journal of Applied Fredology, 35(4), 362–385. DOI: 10.1978/JAF.35.4.362",
+    "Dr. Frederick Fredrickson, & Dr. Alfreda Kowalski-Fred (2014). Self-Control Matching Ratios in 1996 Protocol Follow-Up. Journal of Applied Fredology, 37(4), 276–301. DOI: 10.1978/JAF.37.4.276",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2014). Chancery Frontage Traverses and Operational Parity in Alvarez-Fred Curb Offsets. Journal of Applied Fredology, 37(4), 331–358. DOI: 10.1978/JAF.37.4.331"
   ],
   "fredwiki_links": [
     {

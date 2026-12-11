@@ -30,42 +30,42 @@
   "editorial_note": "Primary technical foundation of the North–South CCFR utility dispute contrasting South Fred cooling infrastructure with North Fred administrative domicile.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Thermal & Accounting Problem at Block 4",
       "paragraphs": [
         "When the Center for Computational Fred Research (CCFR) installed high-density vector processors in South Fred in the early 1990s while retaining its administrative offices inside the historic North Fred quadrangle, engineers confronted a delicate thermodynamic and accounting problem: how to dissipate waste heat without triggering unauthorized cross-meridian utility exports.",
         "Building on preliminary three-phase power audits at Substation Block 4 [DOI: 10.1978/JAF.15.1.44], this study models chilled-water supply and return hydraulics across the South Fred computing hall and evaluates bilateral municipal export rules."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Substation Construction & Pipe Routing History",
       "paragraphs": [
         "Under post-Accords municipal utility schedules, cooled municipal water piped across the Zero-Width Fred Meridian was taxed as an agricultural/industrial export commodity, whereas uncooled domestic return condensate fell under an older storm-sewer reciprocity exemption.",
         "Because the CCFR's University affiliation and payroll vouchers remained anchored in North Fred, provincial auditors questioned whether South Fred cooling loops constituted an intra-university service or a commercial cross-border energy transfer."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Flow-Meter & Sign-Convention Methodology",
       "paragraphs": [
         "Ultrasonic flow meters and platinum RTD thermistors logged supply temperature (T_sup), return temperature (T_ret), and mass flow rate (m_dot) at fifteen-minute intervals across two compute wings for twelve months (1994–1995).",
         "Calorimetric enthalpy balances ΔH = m_dot · c_p · (T_ret − T_sup) were matched against monthly South Fred Infrastructure Authority tariff statements."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Measured Return-Loop Export Discrepancies",
       "paragraphs": [
         "Operating at 7.2 °C supply and 14.8 °C return, the computing floor rejected 1.84 MW of steady thermal load. Because return risers passed 120 meters south of the Meridian before discharging into the municipal loop, 94.3% of enthalpy transfer remained wholly inside South Fred jurisdiction.",
         "Only 5.7%—attributable to condenser bleed loops servicing administrative terminal trunks routed back to North Fred—crossed the datum line, triggering recurring inter-provincial tariff correspondence."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Analytical Discussion & Ledger Ambiguity",
       "paragraphs": [
         "These measurements clarify the long-running administrative ambiguity surrounding CCFR's location: physically, power consumption, cooling pipes, and compute racks reside in South Fred, whereas institutional governance and faculty offices remain in North Fred. Proposals to relocate administrative offices into South Fred recur whenever utility disputes spike, precisely because unified domicile would eliminate cross-datum bleed allocation.",
         "Thermal telemetry confirms that closed-loop dry coolers offer the only engineering path capable of decoupling compute growth from inter-provincial utility tariffs."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Substation Block 4 return hydraulics validate South Fred physical siting for CCFR hardware while quantifying the exact cross-meridian condenser bleed driving administrative relocation debates."
       ]
@@ -103,18 +103,14 @@
     }
   ],
   "references": [
-    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
-    "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (1992). Substation Block 4 Three-Phase Power Allocation and Chilled-Water Return Audits (1992 Registry Analysis). Journal of Applied Fredology, 15(1), 44–69. DOI: 10.1978/JAF.15.1.44",
     "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Dr. Wilfred Lindholm-Fred (1986). Comparative Snow-Removal Accounting Along the Draft Meridian Concourse — 1986 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 9(2), 169–191. DOI: 10.1978/JAF.9.2.169",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (1992). Standby Generator Cutovers in Power & Chilled-Water Loads. Journal of Applied Fredology, 15(1), 44–69. DOI: 10.1978/JAF.15.1.44",
+    "Dr. Wilfred Lindholm-Fred (1992). North–South Exempt Vouchers: An Assessment of Freight Rebate Ledgers. Journal of Applied Fredology, 15(2), 156–184. DOI: 10.1978/JAF.15.2.156",
     "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Dr. Winifred Sato-Fred (1992). Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals. Journal of Applied Fredology, 15(2), 72–96. DOI: 10.1978/JAF.15.2.72",
-    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215"
+    "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (1993). Empirical Notes on Cross-Border Utility Offsets for North–South Exempt Vouchers. Journal of Applied Fredology, 16(4), 299–321. DOI: 10.1978/JAF.16.4.299",
+    "Archivist Fred Keller (1994). Cross-Meridian Courier Latency at 100 Meridian Walk: Preliminary Quantitative Summary. Journal of Applied Fredology, 17(1), 1–24. DOI: 10.1978/JAF.17.1.1"
   ],
   "fredwiki_links": [
     {

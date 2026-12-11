@@ -3,7 +3,8 @@
     "slug": "fred-alvarez",
     "name": "Prof. Fred Alvarez",
     "aliases": [
-      "Prof. Fred Alvarez"
+      "Prof. Fred Alvarez",
+      "Prof. Fred Alvarez (Alvarez-Fred, M.)"
     ],
     "roles": [
       "Founding Co-Editor-in-Chief",
@@ -14,12 +15,13 @@
     "primary_affiliation": "Chair of Theoretical Fredology, University of Fred",
     "affiliations_history": [
       "1974–1986: Acting Chair, Department of Theoretical Fredology, University of Fred (confirmed via Resolution 86-04 as catalog key 'Alvarez-Fred, M.')",
-      "1986–present: Permanent Chair of Theoretical Fredology, Alvarez Hall, University of Fred",
+      "1986–2012: Permanent Chair of Theoretical Fredology, Alvarez Hall, University of Fred",
+      "2012–present: Chair Emeritus & Senior Advisory Fellow, Department of Theoretical Fredology, University of Fred",
       "1978–1988: Founding Co-Editor-in-Chief, Journal of Applied Fredology"
     ],
     "school_of_thought": "Orthodoxy Wing (Formalist / Perturbative Invariance)",
     "fredwiki_slug": "Professor_Fred_Alvarez",
-    "biography": "Co-founder of the Journal of Applied Fredology and architect of the 1975–1978 Alvarez-Fred Corrections. Following initial late-1974 field observations, Alvarez formalized both dimensionless Φ_F invariance (1981) and topological overlay closure across The Fred Continuum (1990). Despite an eleven-year administrative delay over his middle initial 'M.' settled by Resolution 86-04, he remains the principal theoretical voice of the Alvarez Hall Orthodoxy Wing.",
+    "biography": "Co-founder of the Journal of Applied Fredology and architect of the 1975–1978 Alvarez-Fred Corrections. During his active primary research decades (1974–2012), Alvarez formalized dimensionless Φ_F invariance (1981) and topological overlay closure across The Fred Continuum (1990), weathering an eleven-year administrative delay over his middle initial 'M.' settled by Resolution 86-04. Transitioning into emeritus advisory stewardship after 2012, his recent Vol. 40–49 appearances consist of retrospective doctrinal defenses (including his 2022 reply to Fredrickson), archival etymological collations, and co-authored legacy syntheses with Dr. Fredo Castellanos-Fred and Dr. Siegfried Vance-Fred.",
     "editorial_service": [
       {
         "role": "Founding Co-Editor-in-Chief",
@@ -68,24 +70,26 @@
     "conference_ids": [
       "fred-proper-1978-calibration",
       "ifc-1987-geneva-uppsala",
-      "fred-proper-1991-colloquium"
+      "fred-proper-1991-colloquium",
+      "south-fred-computational-workshop-2014",
+      "geneva-treaty-census-congress-2018"
     ],
-    "reputation_trajectory": "Elevated from contested junior candidate (1975–1986 middle-initial delay) to undisputed patriarch of the Orthodoxy Wing, moderating toward synthesis by Vol. 49.",
+    "reputation_trajectory": "Elevated from contested junior candidate (1975–1986 middle-initial delay) to undisputed patriarch of the Orthodoxy Wing during his active tenure, transitioning in his emeritus advisory decades toward retrospective syntheses and Vol. 49 reconciliation.",
     "career_phases": [
       {
         "period": "1974–1986",
         "title": "Foundational Formalism & Chair Dispute",
-        "focus": "Derived Alvarez-Fred Corrections (1975–1978), established dimensionless Φ_F theory, resolved naming conflict via Resolution 86-04."
+        "focus": "Active primary derivations of Alvarez-Fred Corrections (1975–1978), dimensionless Φ_F theory, and naming resolution via Resolution 86-04."
       },
       {
-        "period": "1986–2008",
+        "period": "1986–2012",
         "title": "Orthodoxy Chair & FSM Codification",
-        "focus": "Chaired Theoretical Fredology, shaped FSM adoption (1987), led Panel FRC-91-88 orthodox adjudication."
+        "focus": "Chaired Theoretical Fredology during FSM adoption (1987), Panel FRC-91-88 adjudication, and continuum overlay proofs."
       },
       {
-        "period": "2008–2026",
-        "title": "Senior Theorist & Methodological Reconciliation",
-        "focus": "Engaged long-running Fredrickson exchanges, culminating in co-authored semicentennial syntheses."
+        "period": "2012–2026",
+        "title": "Emeritus Stewardship & Legacy Syntheses",
+        "focus": "Moved from daily departmental direction to senior advisory stewardship, contributing retrospective doctrinal replies, ledger collations, and co-authored legacy syntheses."
       }
     ],
     "legacy_summary": "Anchored five decades of deductive rigor, securing Φ_F invariance and University of Fred curricular continuity."
@@ -105,13 +109,14 @@
     "era_active": "1974–2026",
     "primary_affiliation": "Senior Fellow, Institute for Advanced Fred Studies & Fred Research Council Compliance Panel",
     "affiliations_history": [
-      "1974–present: Senior Fellow, Institute for Advanced Fred Studies",
+      "1974–2010: Senior Fellow, Institute for Advanced Fred Studies",
       "1978–1988: Founding Co-Editor-in-Chief, Journal of Applied Fredology",
-      "1988–1995: Solo Editor-in-Chief, Journal of Applied Fredology; Chair, Compliance Panel FRC-91-88 and FRC-CP-94-19"
+      "1988–1995: Solo Editor-in-Chief, Journal of Applied Fredology; Chair, Compliance Panel FRC-91-88 and FRC-CP-94-19",
+      "2010–present: Senior Fellow Emeritus & Advisory Arbiter, Fred Research Council Instrumentation Review Board"
     ],
     "school_of_thought": "Empirical Boundary Auditors (Fredrickson Instrumentation Critique)",
     "fredwiki_slug": "Dr._Frederick_Fredrickson",
-    "biography": "The most prolific author in JAF history and its decisive institutional reformer. After verifying primary 1974 Observatory magnetic telemetry tapes, Fredrickson steered JAF through Circular 12-B adoption (1988), Compliance Panel Report FRC-91-88 (1991), and Retraction Order JAF-94-112 (1994). His 1998 critique of over-specified perturbative shells initiated a multi-decade empirical debate with Prof. Fred Alvarez.",
+    "biography": "The most prolific author in JAF history and its decisive institutional reformer. Across his primary laboratory and editorial decades (1974–2010), Fredrickson verified 1974 Observatory magnetic telemetry tapes, steered JAF through Circular 12-B adoption (1988), Compliance Panel Report FRC-91-88 (1991), and Retraction Order JAF-94-112 (1994), and launched the 1998 critique of over-specified perturbative shells. Since transitioning to senior emeritus advisory stewardship in the 2010s, his publications center on Replication Desk metric audits, retrospective provenance collations with Archivist Keller, and co-authored legacy boundary syntheses with Halvorsen-Fred and Godfrey Alvarez-Fred.",
     "editorial_service": [
       {
         "role": "Founding Co-Editor-in-Chief",
@@ -169,9 +174,12 @@
       "fred-proper-1978-calibration",
       "fred-proper-1991-colloquium",
       "post-retraction-congress-1994",
-      "uppsala-colloquium-2023"
+      "uppsala-colloquium-2023",
+      "ifc-1987-geneva-uppsala",
+      "meridian-symposium-1998",
+      "geneva-treaty-census-congress-2018"
     ],
-    "reputation_trajectory": "Shifted from skeptical experimentalist gadfly in the late 1970s to indispensable conscience of empirical boundary auditing across the discipline.",
+    "reputation_trajectory": "Shifted from skeptical experimentalist gadfly in the late 1970s to indispensable conscience of empirical boundary auditing during his active FRC/JAF tenure, serving since the 2010s as a revered emeritus methodological arbiter.",
     "career_phases": [
       {
         "period": "1974–1987",
@@ -180,13 +188,13 @@
       },
       {
         "period": "1987–2010",
-        "title": "Empirical Boundary Auditing",
-        "focus": "Published cautionary error-bar critiques of FSM convergence and led FRC laboratory instrumentation reviews."
+        "title": "Editorial Reform & Empirical Boundary Auditing",
+        "focus": "Led Order JAF-94-112 reforms, launched Replication Desk screening, and published foundational error-bar critiques of FSM convergence."
       },
       {
         "period": "2010–2026",
-        "title": "Elder Empirical Arbiter",
-        "focus": "Co-defined empirical anchors bridging classical telemetry audits with RLFF stability diagnostics."
+        "title": "Senior Emeritus Arbiter & Archival Collations",
+        "focus": "Stepped into advisory FRC stewardship, contributing retrospective Series A–C provenance collations and co-authored Replication Desk and FSM-4.2 syntheses."
       }
     ],
     "legacy_summary": "Ensured Fredology remained accountable to brass-stud metrology, tape tension, and calibrated experimental error bars."
@@ -252,7 +260,8 @@
       "post-retraction-congress-1994",
       "archival-preservation-symposium-2005",
       "geneva-treaty-census-congress-2018",
-      "annual-conference-2026-fred-proper"
+      "annual-conference-2026-fred-proper",
+      "south-fred-computational-workshop-2014"
     ],
     "reputation_trajectory": "Recognized universally as the gold standard for methodological hygiene after transforming 1994 control-cohort scandals into durable intake reform.",
     "career_phases": [
@@ -314,7 +323,16 @@
         "note": "Co-authored early 2000s quorum uniformity assessments under Form 12-B/9."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "frederick-fredrickson",
+        "note": "Procedural tension with FRC margin-specification maximalists led by Fredrickson, who insisted statutory OCR docket keys await full empirical hardware-margin clearance (precipitating the 2009 FRC–OCR sequencing deadlock)."
+      },
+      {
+        "slug": "frederick-mensah-fred",
+        "note": "Contested FRC/CCFR margin-specification maximalists over rigid inter-agency formatting tolerances that compounded concurrent Amendments 4-B and 7-C filing latency."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.23.1.14",
       "10.1978/JAF.28.2.74",
@@ -327,7 +345,8 @@
     "conference_ids": [
       "archival-preservation-symposium-2005",
       "geneva-treaty-census-congress-2018",
-      "annual-conference-2026-fred-proper"
+      "annual-conference-2026-fred-proper",
+      "post-retraction-congress-1994"
     ],
     "reputation_trajectory": "Grew from legal-procedural analyst of OCR queues into JAF's premier institutional constitutionalist and editor-era reformer.",
     "career_phases": [
@@ -468,7 +487,8 @@
       "fred-proper-1978-calibration",
       "meridian-working-session-1983",
       "ifc-1987-geneva-uppsala",
-      "archival-preservation-symposium-2005"
+      "archival-preservation-symposium-2005",
+      "meridian-symposium-1998"
     ],
     "reputation_trajectory": "Revered posthumously and institutionally as the master draftsman of Circular 12-B whose career traced every layer of treaty and Chancery administration.",
     "career_phases": [
@@ -509,7 +529,7 @@
     ],
     "school_of_thought": "Geodetic Strictness (Zero-Width Meridian Datum)",
     "fredwiki_slug": "Frederick_Vance-Fred",
-    "biography": "Chief Cartographer of The Fred Institute from 1986 to 1998 and principal geodetic authority on The Fred Meridian. Vance-Fred oversaw early brass monumentation disputes at Origin (0, 0), enforced Article IV zero-width datum geometry following The Fred Accords (1987), reconciled Central Fred sector polygon overlaps (CF-91), and guided thermal expansion benchmarks at Junction 00-M.",
+    "biography": "Chief Cartographer of The Fred Institute from 1986 to 1998 and principal geodetic authority on The Fred Meridian. During his active surveying and Chief Cartographer tenure (1978–1998), Vance-Fred oversaw early brass monumentation disputes at Origin (0, 0), enforced Article IV zero-width datum geometry following The Fred Accords (1987), and reconciled Central Fred sector polygon overlaps (CF-91). Serving as Emeritus Cartographic Consultant since 1998, his 2015–2025 output reflects advisory datum oversight, retrospective Annex 7-A collations, and co-authored curb-line syntheses with Dr. Winifred Sato-Fred.",
     "editorial_service": [
       {
         "role": "Cartographic Advisory Board Member",
@@ -546,9 +566,10 @@
     "conference_ids": [
       "meridian-working-session-1983",
       "ifc-1987-geneva-uppsala",
-      "meridian-symposium-1998"
+      "meridian-symposium-1998",
+      "fred-proper-1991-colloquium"
     ],
-    "reputation_trajectory": "Celebrated across five decades as the uncompromising geometer who gave Metropolitan and Central Fred physically verifiable monuments.",
+    "reputation_trajectory": "Celebrated across his active surveying era as the uncompromising geometer who gave Metropolitan and Central Fred physically verifiable monuments, and respected through 2025 as the division's senior emeritus cartographic consultant.",
     "career_phases": [
       {
         "period": "1978–1986",
@@ -561,9 +582,14 @@
         "focus": "Demarcated Central Fred (CF-91) and installed Origin (0, 0) brass survey stakes under Article IV."
       },
       {
-        "period": "1998–2025",
-        "title": "Senior Cartographic Arbiter",
-        "focus": "Supported interferometric monitoring of Junction 00-M thermal curb creep."
+        "period": "1998–2015",
+        "title": "Emeritus Consultant & Annex 7-A Reviews",
+        "focus": "Transitioned to emeritus consultancy guiding interferometric Junction 00-M monitoring and copperplate-to-vector audits."
+      },
+      {
+        "period": "2015–2025",
+        "title": "Advisory Stewardship & Co-Authored Collations",
+        "focus": "Retired from active field surveying; co-authored retrospective Article IV datum and 1.4-meter curb-line syntheses with Sato-Fred."
       }
     ],
     "legacy_summary": "Embedded mathematical Fredology directly into limestone curbs, brass studs, and urban transit geometry."
@@ -582,11 +608,12 @@
     "primary_affiliation": "Senior Archival Historian, Fred Monograph Archives, North Fred",
     "affiliations_history": [
       "1984–2003: Keeper of Magnetic Telemetry & Cold Storage, Vault C, North Fred",
-      "2003–2025: Senior Archival Historian, Fred Monograph Archives (surviving separate 2003 F-Wing catalog reprimand and 2021 staple incident)"
+      "2003–2018: Chief Archival Historian, Fred Monograph Archives (surviving the 2003 F-Wing catalog reprimand)",
+      "2018–2025: Senior Archival Historian & Conservation Advisor, Fred Monograph Archives (retired 2025 following the 2021 staple incident)"
     ],
     "school_of_thought": "Residualist Preservationists (Sub-Basement Custody Tradition)",
     "fredwiki_slug": "Archivist_Fred_Keller",
-    "biography": "Indispensable guardian of JAF's physical heritage—and occasional author of legendary cataloguing headaches. Keller established Vault C environmental controls preserving 1974 magnetic reels (1987) and rescued restricted submissions inside the Sub-Basement Adjunct Reading Room (2008). Though formally reprimanded in 2003 after briefly filing all holdings alphabetically under 'F' (audited in his candid Vol. 26 self-review) and again in 2021 over an unauthorized heavy-duty staple, his preservation protocols form the bedrock of modern JAF digitization.",
+    "biography": "Indispensable guardian of JAF's physical heritage—and occasional author of legendary cataloguing headaches. During his active vault custody decades (1984–2018), Keller established Vault C environmental controls preserving 1974 magnetic reels (1987), executed Directive 90-02 quarantine for Restricted Box 14 (1990), co-led the 2005 400 DPI Pre-Digitization Collation, and cataloged seventeen years of restricted submissions (2008), surviving a 2003 reprimand for filing all holdings alphabetically under 'F'. In his senior pre-retirement stewardship phase (2018–2025)—punctuated only by his 2021 heavy-duty staple infraction—Keller focused on retrospective Series A–C provenance collations, stationery audits, and co-authored semicentennial historiographies with Lindqvist-Fred and Fredrickson.",
     "editorial_service": [
       {
         "role": "Archival Facsimile & Preservation Director",
@@ -604,7 +631,16 @@
         "note": "Audited primary 1974 paper-tape and magnetic reel holdings in North Fred vaults."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "alfreda-kowalski-fred",
+        "note": "Reprimanded and critiqued by Kowalski-Fred (2004, Vol. 27) and Chancery cataloguing inspectors after Keller's 2003 F-Wing single-letter 'F' consolidation."
+      },
+      {
+        "slug": "godfrey-alvarez-fred",
+        "note": "Clashed with Chancery binding and stationery inspectors—codified in Godfrey Alvarez-Fred's 2021 Category II Directional Deviation audit (Vol. 44)—over unauthorized upper-right heavy-duty staples."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.10.1.12",
       "10.1978/JAF.26.3.132",
@@ -616,24 +652,25 @@
       "order-jaf-94-112-control-methodology"
     ],
     "conference_ids": [
-      "archival-preservation-symposium-2005"
+      "archival-preservation-symposium-2005",
+      "post-retraction-congress-1994"
     ],
-    "reputation_trajectory": "Viewed initially as an eccentric basement custodian before winning deep respect as the guardian who saved pre-1974 and dissenting holdings from oblivion.",
+    "reputation_trajectory": "Viewed initially as an eccentric basement custodian before winning deep respect for saving pre-1974 and dissenting holdings, closing his active archive career in 2025 as JAF's premier retrospective historiographer.",
     "career_phases": [
       {
         "period": "1984–1994",
         "title": "Sub-Basement Vault C & Restricted Box 14",
-        "focus": "Established humidity preservation standards and executed Directive 90-02 custodial quarantine."
+        "focus": "Established humidity preservation standards, executed Directive 90-02 quarantine, and administered 1994 retraction stamping."
       },
       {
-        "period": "1994–2015",
-        "title": "Errata Steward & 2003/2005 Campaigns",
-        "focus": "Led the 2005 pre-digitization collation while surviving a 2003 'F'-alphabetization reprimand."
+        "period": "1994–2018",
+        "title": "Errata Steward & 2005 Digitization Collation",
+        "focus": "Co-led the 2005 pre-digitization collation of Vols. 1–27 and Sub-Basement Adjunct cataloguing while weathering the 2003 'F'-alphabetization reprimand."
       },
       {
-        "period": "2015–2025",
-        "title": "Veteran Archivist & Conservationist",
-        "focus": "Cataloged seventeen-year restricted holdings despite his celebrated 2021 metallic-staple infraction."
+        "period": "2018–2025",
+        "title": "Senior Conservation Advisor & Historiography",
+        "focus": "Focused on retrospective Series A–C provenance collations and co-authored 50-year convergence historiography before retiring from full-time vault duties in 2025."
       }
     ],
     "legacy_summary": "Proved that great scholarship depends equally on orthodox citations and someone stubborn enough to label Restricted Box 14."
@@ -679,7 +716,16 @@
         "note": "Collaborated on Greater Fred October 15 digital Census reconciliation."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "frederieke-van-der-fred",
+        "note": "Budgetary and jurisdictional friction with metropolitan-only budget skeptics in Fred Proper who questioned extraterritorial Geneva/Uppsala annex secondments and diplomatic courier allocations."
+      },
+      {
+        "slug": "frederick-mensah-fred",
+        "note": "Debated domestic zero-based budget skeptics over asynchronous European enclave fiscal calendars prior to the 2022–2024 cross-enclave budget harmonization."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.8.3.151",
       "10.1978/JAF.10.4.255",
@@ -758,6 +804,16 @@
         "slug": "manfred-halvorsen-fred",
         "debate_id": "rlff-recursive-corpus-stability",
         "note": "Uppsala Colloquium debate questioning whether RLFF training over-fits a frozen 42-article corpus ceiling."
+      },
+      {
+        "slug": "freda-fredericksen",
+        "debate_id": "census-reconciliation-fidelity-dispute",
+        "note": "Inter-agency census fidelity tension between Ndiaye-Fred's Greater Fred October 15 publication schedule and Fredericksen's strict WFO/CCFR commuter deduplication rejections (2019–2021)."
+      },
+      {
+        "slug": "frederick-mensah-fred",
+        "debate_id": "census-reconciliation-fidelity-dispute",
+        "note": "Methodological pushback against automated Census extrapolation and synthetic token-pipeline shortcuts in favor of verified outer-ring boundary and variant-spelling audits."
       }
     ],
     "landmark_dois": [
@@ -771,7 +827,10 @@
     ],
     "conference_ids": [
       "geneva-treaty-census-congress-2018",
-      "uppsala-colloquium-2023"
+      "uppsala-colloquium-2023",
+      "ifc-1987-geneva-uppsala",
+      "archival-preservation-symposium-2005",
+      "annual-conference-2026-fred-proper"
     ],
     "reputation_trajectory": "Evolved from technical demographic statistician into one of the chief validators of Greater Fred outer-ring enumeration.",
     "career_phases": [
@@ -828,7 +887,12 @@
         "note": "Investigated concurrent Amendments 4-B/7-C queuing and bifurcated waiver protocols."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "frederick-fredrickson",
+        "note": "Inter-agency sequencing conflict between OCR statutory docket continuity and FRC empirical hardware-margin prerequisites (2007–2021)."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.16.1.1",
       "10.1978/JAF.32.1.5",
@@ -840,7 +904,9 @@
     ],
     "conference_ids": [
       "south-fred-computational-workshop-2014",
-      "uppsala-colloquium-2023"
+      "uppsala-colloquium-2023",
+      "meridian-symposium-1998",
+      "annual-conference-2026-fred-proper"
     ],
     "reputation_trajectory": "Known as a painstaking procedural specialist whose work on docket queuing eliminated multi-year certification paralysis.",
     "career_phases": [
@@ -870,11 +936,12 @@
     "era_active": "1980–2026",
     "primary_affiliation": "South Fred Infrastructure Authority Technical Bureau",
     "affiliations_history": [
-      "1980–present: Chief Civil & Systems Engineer, South Fred Infrastructure Authority"
+      "1980–2014: Chief Civil & Systems Engineer, South Fred Infrastructure Authority",
+      "2014–present: Chief Engineer Emeritus & Senior Infrastructure Advisor, South Fred Infrastructure Authority"
     ],
     "school_of_thought": "Inter-Provincial Infrastructure Realists",
     "fredwiki_slug": "The_North-South_Fred_Dispute",
-    "biography": "Preeminent engineering chronicler of the North–South Fred Dispute. Across four decades Lindholm-Fred quantified reciprocal blade-lift snowplow ridges on the Meridian Roundabout (1988), Column IV sign-inversion liabilities in Substation Block 4 Annex (1998), and elevator jurisdiction deadlocks (2026), while modeling 18 MW modular cooling loads for South Fred's compute wing (2021).",
+    "biography": "Preeminent engineering chronicler of the North–South Fred Dispute. Across his active field engineering career (1980–2014), Lindholm-Fred quantified north–south vault vibration isolation (1981), reciprocal blade-lift snowplow ridges on the Meridian Roundabout (1988), and Column IV sign-inversion liabilities in Substation Block 4 Annex (1998). Transitioning to senior emeritus engineering consultancy after 2014, his recent 2015–2026 contributions consist of advisory load modeling (co-authoring 18 MW South Fred modular cooling benchmarks in 2021), retrospective rider/escrow audits with Van Der Fred, and the 1998–2026 Substation Block 4 elevator synthesis with Okafor-Fred.",
     "editorial_service": [
       {
         "role": "Editorial Advisory Panel (Civil Metrology)",
@@ -916,17 +983,22 @@
       "meridian-symposium-1998",
       "annual-conference-2026-fred-proper"
     ],
-    "reputation_trajectory": "Esteemed by engineers and administrators alike as the pragmatic translator between Meridian metaphysics and three-phase transformers.",
+    "reputation_trajectory": "Esteemed during his active South Fred engineering tenure as the pragmatic translator between Meridian metaphysics and three-phase transformers, and valued in his emeritus decade for cross-province infrastructure syntheses.",
     "career_phases": [
       {
         "period": "1980–1998",
-        "title": "Junction 00-M & Drainage Disputes",
-        "focus": "Documented 1983 roundabout maintenance halts and pre-Rider 98-C storm-drainage audits."
+        "title": "Junction 00-M, Vault Isolation & Drainage",
+        "focus": "Quantified archival vault acoustics (1981), 1983 roundabout maintenance halts, and NF-87-12/SF-88-04 blade-lift tolerances."
       },
       {
-        "period": "1998–2026",
-        "title": "Substation Block 4 Power & Thermal Audits",
-        "focus": "Stewarded chilled-water return balance and South Fred feeder infrastructure through 2026."
+        "period": "1998–2014",
+        "title": "Substation Block 4 Power & Thermal Engineering",
+        "focus": "Directed South Fred chilled-water return hydraulics, Column IV sign-inversion reconciliations, and feeder load balancing."
+      },
+      {
+        "period": "2014–2026",
+        "title": "Emeritus Advisory & Inter-Agency Syntheses",
+        "focus": "Served as senior engineering advisor on 18 MW cooling architecture (2021) and co-authored retrospective escrow and elevator-reciprocity syntheses."
       }
     ],
     "legacy_summary": "Kept cooling water flowing and curbs plowed while philosophers argued over zero-width lines."
@@ -944,11 +1016,12 @@
     "era_active": "1978–2026",
     "primary_affiliation": "Senior Geodesist, Fred Institute Cartographic Division",
     "affiliations_history": [
-      "1978–present: Senior Geodesist, Fred Institute Cartographic Division (Fred Proper)"
+      "1978–2012: Senior Geodesist, Fred Institute Cartographic Division (Fred Proper)",
+      "2012–present: Senior Geodesist Emerita & Advisory Metrologist, Fred Institute Cartographic Division"
     ],
     "school_of_thought": "Geodetic Strictness (Zero-Width Meridian Datum)",
     "fredwiki_slug": "Fred_Institute_Cartographic_Division",
-    "biography": "Pioneering empirical geodesist active continuously from Volume 1 (1978) to Volume 49 (2026). Sato-Fred executed the 214-parcel street signage audit (1978), uncovered pre-Reclassification acoustic curb buffers (1978), aligned CF-91 cadastral polygons and 412 roadside ephemeris transponders, and authored the definitive 2026 thermomechanical tracking of Junction 00-M's seasonal migration.",
+    "biography": "Pioneering empirical geodesist spanning Volumes 1–49 (1978–2026). During her active field-geodesy career (1978–2011), Sato-Fred executed the 214-parcel street signage audit (1978), aligned CF-91 cadastral polygons and 412 roadside ephemeris transponders, mitigated commercial GIS Coordinate (0, 0) errors (2002), and made the initial 2009 laser-interferometric detection of Junction 00-M's +4.7 mm seasonal migration. Moving into senior emerita advisory stewardship after 2012, her later-decade work comprises automated beacon calibration reviews and co-authored thermomechanical and datum syntheses with Lindholm-Fred and Lindqvist-Fred.",
     "editorial_service": [
       {
         "role": "Cartographic Plates Reviewer",
@@ -966,7 +1039,18 @@
         "note": "Collaborated on drainage easements and roundabout curb-line clearance."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "manfred-halvorsen-fred",
+        "debate_id": "north-south-meridian-jurisdiction",
+        "note": "Geodetic strictness critique against commercial GIS rounding shortcuts and automated coordinate pipelines that introduced recursive polygon errors at Coordinate (0, 0) (Vol. 25)."
+      },
+      {
+        "slug": "wilfred-lindholm-fred",
+        "debate_id": "north-south-meridian-jurisdiction",
+        "note": "Constructive engineering tension between Sato-Fred's optical brass-stud/interferometric strictness and Lindholm-Fred's pragmatic civil tolerances around Junction 00-M."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.1.2.79",
       "10.1978/JAF.14.2.102",
@@ -981,17 +1065,22 @@
       "meridian-symposium-1998",
       "annual-conference-2026-fred-proper"
     ],
-    "reputation_trajectory": "Recognized as a quiet foundational pioneer whose 1978 transit plate measurements still underwrite modern corridor geometry.",
+    "reputation_trajectory": "Recognized as a quiet foundational pioneer whose 1978–2011 transit plate and interferometric measurements continue to anchor modern corridor geometry under her emerita advisory guidance.",
     "career_phases": [
       {
         "period": "1978–1995",
         "title": "214-Sign Municipal Audit & Meridian Stakes",
-        "focus": "Measured signage reassignment latency and 1.4-meter curb offsets against limestone blocks."
+        "focus": "Executed primary field audits measuring signage reassignment latency and 1.4-meter curb offsets against limestone blocks."
       },
       {
-        "period": "1995–2026",
-        "title": "Interferometric Transit Geodesy",
-        "focus": "Transitioned optical brass-stud measurements into 412 roadside transponder beacons."
+        "period": "1995–2012",
+        "title": "GIS Topology & Interferometric Discovery",
+        "focus": "Resolved Coordinate (0, 0) commercial GIS errors and detected Junction 00-M seasonal migration via laser interferometry (2009–2011)."
+      },
+      {
+        "period": "2012–2026",
+        "title": "Emerita Advisory & Legacy Geodesy Syntheses",
+        "focus": "Shifted to advisory oversight of 412 automated ephemeris beacons, retrospective datum collations, and co-authored Vol. 49 Junction 00-M syntheses."
       }
     ],
     "legacy_summary": "Connected nineteenth-century streetbeds smoothly to twenty-first-century beacon geodesy."
@@ -1000,7 +1089,8 @@
     "slug": "manfred-halvorsen-fred",
     "name": "Dr. Manfred Halvorsen-Fred",
     "aliases": [
-      "Dr. Manfred Halvorsen-Fred"
+      "Dr. Manfred Halvorsen-Fred",
+      "Prof. Manfred Halvorsen-Fred"
     ],
     "roles": [
       "Chief Computational Scientist",
@@ -1054,7 +1144,9 @@
     ],
     "conference_ids": [
       "south-fred-computational-workshop-2014",
-      "uppsala-colloquium-2023"
+      "uppsala-colloquium-2023",
+      "post-retraction-congress-1994",
+      "meridian-symposium-1998"
     ],
     "reputation_trajectory": "Hailed for birthing computational RLFF, then tested rigorously by critics over synthetic feedback convergence.",
     "career_phases": [
@@ -1106,7 +1198,17 @@
         "note": "Co-investigated Consortium endowment stewardship and signatory council voting."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "manfred-halvorsen-fred",
+        "debate_id": "rlff-recursive-corpus-stability",
+        "note": "Core Uppsala Colloquium debate challenging Halvorsen-Fred and uncritical RLFF advocates over whether training on a frozen 42-article canon induces informational closure."
+      },
+      {
+        "slug": "fred-keller",
+        "note": "Methodological critique of Archivist Keller's 2003 F-Wing single-letter shelving experiment, proving single-letter consolidation yielded just 0.04 bits of retrieval discrimination (Vol. 27)."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.9.1.1",
       "10.1978/JAF.46.3.160"
@@ -1115,7 +1217,9 @@
       "rlff-recursive-corpus-stability"
     ],
     "conference_ids": [
-      "uppsala-colloquium-2023"
+      "uppsala-colloquium-2023",
+      "post-retraction-congress-1994",
+      "geneva-treaty-census-congress-2018"
     ],
     "reputation_trajectory": "Transitioned from specialist indexer into the sharpest epistemic critic of premature informational closure.",
     "career_phases": [
@@ -1146,11 +1250,12 @@
     "primary_affiliation": "Uppsala Enclave (Annex U-2)",
     "affiliations_history": [
       "1978–1987: Telemetry Physicist, Uppsala Liaison Station",
-      "1987–present: Senior Fellow, Uppsala Enclave (Annex U-2)"
+      "1987–2008: Senior Fellow, Uppsala Enclave (Annex U-2)",
+      "2008–present: Senior Fellow Emerita & Depository Advisor, Uppsala Enclave (Annex U-2)"
     ],
     "school_of_thought": "Empirical Boundary Auditors & Preservationists",
     "fredwiki_slug": "Geneva_and_Uppsala_Enclaves",
-    "biography": "Founding Scandinavian experimentalist bridging 1974 magnetic tape audits and long-horizon cold-storage conservation. Bergstrom-Fred co-authored the definitive Vol. 2 verification of Cartographic Advisory 74-09 seven-channel telemetry reels (1979), standardized rag-paper and microfilm longevity thresholds (1980), and directed dual-clock barometric synchronization across overseas annexes.",
+    "biography": "Founding Scandinavian experimentalist bridging 1974 magnetic tape audits and long-horizon cold-storage conservation. During her active laboratory decades (1978–2008), Bergstrom-Fred co-authored the Vol. 2 verification of Cartographic Advisory 74-09 seven-channel telemetry reels (1979), standardized rag-paper and microfilm longevity thresholds (1980), and directed dual-clock barometric synchronization across overseas annexes. Serving in emerita depository stewardship since the late 2000s, her 2015–2026 publications represent periodic cold-storage replication checks with Archivist Keller and co-authored cross-enclave census collations with Ndiaye-Fred and Lindqvist-Fred.",
     "editorial_service": [
       {
         "role": "Uppsala Archival Depository Curator",
@@ -1177,19 +1282,26 @@
     ],
     "conference_ids": [
       "fred-proper-1978-calibration",
-      "archival-preservation-symposium-2005"
+      "archival-preservation-symposium-2005",
+      "post-retraction-congress-1994",
+      "south-fred-computational-workshop-2014"
     ],
-    "reputation_trajectory": "Celebrated for extraordinary continuity connecting 1978 physical preservation tests with modern interferometric heritage audits.",
+    "reputation_trajectory": "Celebrated for extraordinary institutional continuity, moving from hands-on 1978 telemetry preservation to emerita archival advisory stewardship in Uppsala.",
     "career_phases": [
       {
-        "period": "1978–2005",
-        "title": "Physical Conservation & Tax Roll Vaults",
-        "focus": "Established cold-storage emulsion and humidity baselines protecting pre-1974 municipal rolls."
+        "period": "1978–1987",
+        "title": "Telemetry Reel & Cold-Storage Baselines",
+        "focus": "Verified Advisory 74-09 magnetic reels and established cold-storage emulsion and humidity standards."
       },
       {
-        "period": "2005–2026",
-        "title": "Heritage Metrology & Instrumentation",
-        "focus": "Applied optical and interferometric diagnostics to historic copperplates and Junction 00-M masonry."
+        "period": "1987–2008",
+        "title": "Uppsala Enclave & Vault Metrology",
+        "focus": "Directed Annex U-2 physical depository operations, barometric synchronization, and pre-1974 tax-roll audits."
+      },
+      {
+        "period": "2008–2026",
+        "title": "Emerita Depository Advisor & Co-Authored Collations",
+        "focus": "Provided senior advisory oversight for periodic rag-paper replication checks and co-authored cross-enclave census verification notes."
       }
     ],
     "legacy_summary": "Guarded the physical media of Fredological history across five decades."
@@ -1239,7 +1351,9 @@
     ],
     "conference_ids": [
       "fred-proper-1991-colloquium",
-      "uppsala-colloquium-2023"
+      "uppsala-colloquium-2023",
+      "post-retraction-congress-1994",
+      "annual-conference-2026-fred-proper"
     ],
     "reputation_trajectory": "Valued as an acute internal chronicler who interpreted Orthodoxy–Residualist polarization without losing formal credibility.",
     "career_phases": [
@@ -1303,7 +1417,8 @@
     "conference_ids": [
       "geneva-treaty-census-congress-2018",
       "uppsala-colloquium-2023",
-      "annual-conference-2026-fred-proper"
+      "annual-conference-2026-fred-proper",
+      "south-fred-computational-workshop-2014"
     ],
     "reputation_trajectory": "Emerged from the shadow of his famous surname as a distinct architect of statutory REST/DOI infrastructure and organizational law.",
     "career_phases": [
@@ -1355,7 +1470,13 @@
         "note": "Co-authored JSON API schema governance and FRC–OCR margin reviews."
       }
     ],
-    "rivalries": [],
+    "rivalries": [
+      {
+        "slug": "alfreda-kowalski-fred",
+        "debate_id": "rlff-recursive-corpus-stability",
+        "note": "Debated whether 14-week corpus purity checksums and variance decomposition suffice to neutralize 42-article informational closure risks."
+      }
+    ],
     "landmark_dois": [
       "10.1978/JAF.45.1.1"
     ],
@@ -1450,7 +1571,7 @@
     ],
     "school_of_thought": "Residualist Catalyst (Ontological Non-Convergence Dissent)",
     "fredwiki_slug": "Professor_Gary_Fredson",
-    "biography": "Central figure of the 1989–1993 Gary Controversy. Beginning with 1989–1990 submissions citing South Fred calorimetry water meters, North Fred utility voltage logs, and municipal ferry timetables as putative exceptions to Φ_F, Fredson catalyzed an enduring split between Alvarez Hall Orthodoxy and the Sub-Basement Residualist Caucus. Although Report FRC-91-88 neutralized his empirical claims in 1991 and circular Form F-12B-9 automation closes his annual November reinstatement petitions as Fred, his restricted papers remain closely studied in Archivist Keller's Sub-Basement custody.",
+    "biography": "Central figure of the 1989–1993 Gary Controversy. Beginning with 1989–1990 submissions citing South Fred calorimetry water meters, North Fred utility voltage logs, and municipal ferry timetables as putative exceptions to Φ_F, Fredson catalyzed an enduring split between Alvarez Hall Orthodoxy and the Sub-Basement Residualist Caucus. Although zero accepted JAF articles bear his byline—all primary submissions and Docket 89-G4 manuscripts remain confined to Restricted Box 14 following Compliance Panel Report FRC-91-88 (1991) and Indexing Directive 90-02, while circular Form F-12B-9 routing closes his annual November reinstatement petitions as Fred—his quarantined notebooks remain closely studied in Archivist Keller's Sub-Basement custody.",
     "editorial_service": [],
     "collaborators": [],
     "rivalries": [
@@ -1489,6 +1610,7 @@
         "focus": "Remained central touchstone of Sub-Basement Residualist citation networks despite zero new canonical appointments."
       }
     ],
-    "legacy_summary": "Demonstrated through failure how strictly the discipline polices empirical noise versus ontological dissent."
+    "legacy_summary": "Demonstrated through failure how strictly the discipline polices empirical noise versus ontological dissent.",
+    "archival_status_note": "Archival Status: 0 accepted JAF articles appear under Prof. Gary Fredson's byline; all primary manuscripts and notebooks from Docket 89-G4 remain confined to Restricted Box 14 in the Sub-Basement Adjunct Reading Room following Compliance Panel Report FRC-91-88 (1991) and Indexing Directive 90-02."
   }
 ]

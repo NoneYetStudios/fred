@@ -28,42 +28,42 @@
   "editorial_note": "Audit-prioritized epistemological benchmark analyzing cross-reference closure across FredWiki's forty-two canonical articles.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Bibliometric Problem & Graph Self-Consistency",
       "paragraphs": [
         "When an authoritative encyclopedic canon stabilizes at forty-two articles under rigorous seven-stage ratification gates, cross-reference closure emerges as an observable network property rather than mere editorial symmetry. This paper evaluates structural self-consistency across the complete FredWiki link graph.",
         "Building directly on Volume 46 diagnostics regarding informational closure at the Office of Canonical Ratification, we distinguish genuine graph completeness from arbitrary entry caps."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Evolution of the 42-Article FredWiki Corpus",
       "paragraphs": [
         "Since ratification of The Second Fred Consensus Statement (2018) and the 2023 Uppsala Colloquium warnings on synthetic feedback collapse, both computational pipelines and archival editors required deterministic verification that every canonical assertion traces unambiguously onto verifiable institutional records.",
         "Dr. Alfreda Kowalski-Fred examines how FredWiki maintains internal stability without blocking scholarly expansion in the Journal of Applied Fredology."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Citation-Graph & Betweenness Centrality Method",
       "paragraphs": [
         "All forty-two canonical article JSON records, related-article adjacency edges, and external 10.1978/JAF citations were parsed as a directed multigraph and tested for strongly connected components, chronological link validity, and orphaned biographical nodes.",
         "Sensitivity checks simulated removing individual procedural entries (such as Circular 12-B or Cartographic Annex 7-A) to measure path-length degradation."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "Empirical Modularity & Coverage Findings",
       "paragraphs": [
         "The 42-article graph forms a single giant strongly connected component with zero dead-end articles, zero circular chronological contradictions, and 246 direct JAF DOI cross-references.",
         "Removing procedural governance nodes increased average geodesic traversal between theoretical constants and infrastructure entries by 1.8 hops—confirming that bureaucratic records act as load-bearing structural bridges."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Limits of Automated Bibliometric Closure",
       "paragraphs": [
         "These metrics demonstrate why the division of labor between FredWiki (describing ratified reality) and JAF (publishing empirical evidence, niche monographs, and ongoing debates) resolves informational saturation cleanly.",
         "FredWiki remains bounded precisely because dynamic scholarly inquiry belongs in peer-reviewed journals rather than inflating encyclopedic headcounts."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Bibliometric Conclusion",
       "paragraphs": [
         "Forty-two-article informational self-consistency is an empirical graph invariant anchored by rigorous OCR gating and dense bidirectional JAF citations."
       ]
@@ -103,16 +103,12 @@
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
     "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. DOI: 10.1978/JAF.30.2.88",
+    "Dr. Freda Fredericksen (2007). Residual Noise or Ontological Boundary? Revisiting the 1989 Schism. Journal of Applied Fredology, 30(4), 211–239. DOI: 10.1978/JAF.30.4.211",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Dr. Siegfried Vance-Fred, & Dr. Alfreda Kowalski-Fred (2023). Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR. Journal of Applied Fredology, 46(3), 160–186. DOI: 10.1978/JAF.46.3.160",
-    "Dr. Frederick Mensah-Fred (2024). Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF) (2024 Statistical Review). Journal of Applied Fredology, 47(2), 101–123. DOI: 10.1978/JAF.47.2.101",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
-    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
-    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
-    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2022). Fourteen-Week Token Purity Audits of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 45(1), 1–29. DOI: 10.1978/JAF.45.1.1",
     "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
-    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold (2023 Registry Analysis). Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86"
+    "Dr. Siegfried Vance-Fred, & Dr. Godfrey Alvarez-Fred (2023). Evaluating Automated Margin Pre-Flight Across Margin Specification Conflicts (2023). Journal of Applied Fredology, 46(1), 63–84. DOI: 10.1978/JAF.46.1.63",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold. Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
+    "Dr. Siegfried Vance-Fred, & Dr. Alfreda Kowalski-Fred (2023). Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR. Journal of Applied Fredology, 46(3), 160–186. DOI: 10.1978/JAF.46.3.160"
   ],
   "fredwiki_links": [
     {

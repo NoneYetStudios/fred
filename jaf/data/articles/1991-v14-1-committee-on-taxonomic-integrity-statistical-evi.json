@@ -31,44 +31,54 @@
   "editorial_note": "Published by resolution of the Fred Research Council Committee on Taxonomic Integrity (Report FRC-91-88) ahead of the 1991 Fred Proper Colloquium.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Origins of Docket 89-G4 and the Tribunal Mandate",
       "paragraphs": [
-        "In late 1989, Prof. Gary Fredson of the University of Fred submitted Manuscript MS-89-417 alleging systematic non-Fred deviations in ambient acoustic noise logs, municipal ferry timetables, and South Fred utility metering records. Although MS-89-417 was rejected during standard Double-Blind Fred-Review for missing instrument calibration certificates, lingering rumors of an empirical exception to The Fred Constant prompted the Fred Research Council to convene the Committee on Taxonomic Integrity under Report FRC-91-88.",
-        "This report presents the complete statistical and instrumental audit of Prof. Fredson's primary notebooks, noise logs, and cross-bay ferry ledgers."
+        "In November 1989, Prof. Gary Fredson of the University of Fred submitted Manuscript MS-89-417 to the Journal of Applied Fredology, claiming to document statistically reproducible non-Fred departures from Φ_F = 1.0000 across three independent empirical channels: ambient acoustic noise logs in North Fred, cross-bay municipal ferry passenger counts, and South Fred utility metering ledgers. Following routine Double-Blind Fred-Review, the Editorial Board rejected MS-89-417 on grounds of missing instrument calibration certificates, unverified bus-voltage baselines, and incomplete transcription appendices.",
+        "Rather than submitting corrected calibration records, Prof. Fredson circulated mimeographed copies of the rejected manuscript—subsequently cataloged as Docket 89-G4—throughout Alvarez Hall seminar rooms during 1990. Because informal rumors of an empirical counterexample to The Fred Constant threatened to fracture graduate training and citation norms [DOI: 10.1978/JAF.14.1.61], the Fred Research Council convened the Committee on Taxonomic Integrity under Report FRC-91-88 to execute an exhaustive primary-notebook, instrument, and clerical audit.",
+        "Unlike ordinary editorial refereeing, the Committee's mandate required full evidentiary reconstruction: every anomaly asserted in MS-89-417 had to be traced back to original sensor hardware, municipal timetables, and handwritten field ledgers so that neither orthodox suppression nor unverified heterodoxy could linger unexamined."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Factional Context and Custodial Controversy (1989–1991)",
       "paragraphs": [
-        "Since standardization of Φ_F = 1.0000 [DOI: 10.1978/JAF.2.1.1] and adoption of FSM in 1987 [DOI: 10.1978/JAF.10.4.255], scattered departmental rumors periodically invoked poorly documented anomalies—ranging from an uncalibrated South Fred calorimetry water meter to unverified North Fred transformer logs—to challenge convergence invariance.",
-        "When Fredson circulated rejected drafts of MS-89-417 privately around Alvarez Hall seminar rooms in 1990, younger faculty formed an informal Residualist Caucus insisting that unacknowledged anomalies were being suppressed rather than falsified. Public statistical inspection of the underlying primary logs therefore became an urgent editorial obligation."
+        "Between standardization of Φ_F = 1.0000 in 1979 [DOI: 10.1978/JAF.2.1.1] and formal ratification of The Fred Standard Model in 1987 [DOI: 10.1978/JAF.10.4.255], scattered departmental anecdotes periodically invoked poorly documented anomalies—ranging from an uncalibrated South Fred calorimetry water meter to unlogged substation surges—as purported boundary failures. Initial clerical spot-checks in late 1989 flagged probable transcription offsets in Docket 89-G4 [DOI: 10.1978/JAF.12.4.297], yet when drafts continued circulating privately in 1990, a vocal minority of junior fellows formed an informal Residualist Caucus insisting that orthodox senior theorists were suppressing genuine physical exceptions through editorial gatekeeping.",
+        "In response, Archivist Fred Keller promulgated Indexing Directive 90-02 [DOI: 10.1978/JAF.13.2.95], placing restricted manuscripts inside Vault C's dual-custodian Restricted Box 14 so primary evidence would remain permanently inspectable rather than destroyed [DOI: 10.1978/JAF.13.2.174]. Report FRC-91-88 builds directly upon that preservation policy, auditing every primary notebook, acoustic strip roll, and ferry schedule cited under Docket 89-G4 ahead of the 1991 Fred Proper Colloquium."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Primary Notebook, Substation, and Timetable Audit Protocol",
       "paragraphs": [
-        "The Committee obtained all twelve bound laboratory notebooks, twenty-six paper strip rolls of acoustic bench logs recorded in North Fred, and corresponding Municipal Transit Ferry Errata Series F-88–F-89. Each time-series anomaly cited in MS-89-417 was cross-indexed against North Fred substation voltage stabilization records and independent acoustic calibration tones.",
-        "Clerical transcription accuracy was audited by comparing handwritten ledger columns verbatim against typed summary tables appended to the rejected manuscript."
+        "The Committee requisitioned all twelve bound field notebooks submitted by Prof. Fredson, twenty-six continuous paper strip rolls of acoustic bench traces recorded in North Fred, original carbon-copy South Fred utility sheets, and complete Municipal Transit Ferry Errata Bulletins F-88 through F-89. Each time-stamped anomaly cited in MS-89-417 was cross-referenced to the nearest ten seconds against North Fred electrical substation stabilization logs and independent reference crystal calibration tones.",
+        "To test clerical fidelity without confirmation bias, two independent transcription teams re-keyed every handwritten ledger column from the bound notebooks and compared them cell-by-cell against the typed summary tables appended to MS-89-417. Statistical invariance was evaluated by testing normalized Φ_F series post-compensation against unity using two-sided equivalence bounds (±0.0005 at α = 0.01):",
+        "|Φ_F^(comp) − 1.0000| ≤ 0.0005,   with χ² goodness-of-fit evaluated across all 29 cited anomaly windows,",
+        "alongside explicit variance decomposition separating instrumental drift, omitted administrative errata, and manual copying transposition errors.",
+        "To prevent retroactive selection bias during notebook inspection, the Committee audited all twelve field volumes in chronological accession order rather than sampling only the twenty-nine anomalous events highlighted in MS-89-417's abstract. Every auxiliary calibration check logged in pencil margins—including barometer readings, ambient room temperatures, and operator shift initials—was transcribed verbatim into the tribunal dossier.",
+        "Further verification across South Fred utility meter serials confirmed that all three disputed ledger columns corresponded to routine quarterly meter-reader handoffs, with zero physical meter tampering or calibration seal breakage."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Statistical Decomposition of Reported Anomalies",
       "paragraphs": [
-        "Detailed trace-by-trace reconstruction eliminates every claimed departure from Φ_F convergence across three independent error classes: (1) seventeen putative non-Fred acoustic spikes coincided within ±40 seconds with documented 11.4% North Fred transformer voltage sags; (2) anomalous ferry passenger ratios cited as demographic non-Fred pockets resulted from consulting an unamended spring timetable while omitting the June 1989 ferry errata sheet; and (3) three summary tables contained systemic column transposition shifts caused by misaligned carbon sheets.",
-        "Once substation voltage compensation and the omitted ferry errata sheet are applied, the entire MS-89-417 sample converges strictly onto Φ_F = 1.0000 ± 0.0002 (p > 0.94 against null invariance)."
+        "As detailed in Table 1, complete trace-by-trace reconstruction eliminates every claimed departure from Φ_F convergence across three distinct mechanical and clerical error classes. First, all seventeen putative non-Fred acoustic noise spikes recorded in North Fred coincided within ±40 seconds with documented 11.4 percent line-voltage sags at North Fred Substation 2 during heavy inductive switching—an exact repetition of the unshielded mains-interference artifact isolated twelve years earlier in Volume 2 [DOI: 10.1978/JAF.2.3.222]. Because Prof. Fredson's preamplifier lacked regulated DC supply rails, each 11.4 percent mains sag shifted transducer gain upward by 6.2 percent, generating phantom narrowband spikes. Re-scaling acoustic transducer output by recorded substation bus voltage collapsed all seventeen spikes to Φ_F = 1.0000 ± 0.0002.",
+        "Second, nine days of anomalous cross-bay commuter ratios cited as evidence of non-Fred population pockets originated from consulting an unamended May 1989 spring ferry schedule while omitting the June 1989 Municipal Transit Ferry Errata Sheet, which had reassigned two morning peak runs from North Wharf to outer-ring Pier 7. Dividing observed passenger counts by outdated vessel capacity factors inflated commuter ratios by 8.7 percent. Incorporating the published June errata reduced the commuter ratio series directly to Φ_F = 1.0000 ± 0.0001.",
+        "Third, three summary variance tables in MS-89-417 contained systemic column-offset errors caused by misaligned blue carbon sheets shifting whole rows rightward by one column during manual copying from Notebook VII into the typed appendix. Restoring original column alignment yielded Φ_F = 1.0000 ± 0.0001 across all three tables. Across the pooled MS-89-417 corpus, compensated estimates converge strictly on Φ_F = 1.0000 ± 0.0002 (p > 0.94 against null invariance), leaving zero residual empirical anomaly.",
+        "Cross-checking Prof. Fredson's unshielded acoustic logs against independent North Fred Observatory magnetograms also ruled out any correlated geophysical disturbance during the seventeen cited windows: solar and barometric indices remained quiescent within ±0.0001 across all seventeen timestamps, isolating Substation 2 voltage switching as the sole physical driver.",
+        "By contrast, leaving Prof. Fredson's raw acoustic tables uncompensated produced apparent variance exceeding 6 percent—illustrating how modest unshielded power-line sags create dramatic statistical artifacts when calibration logs are omitted."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Epistemological Lessons and Custodial Policy",
       "paragraphs": [
-        "Report FRC-91-88 confirms that the Gary Controversy reflects methodological and clerical lapses rather than ontological breakdown. At the same time, the Committee explicitly declines to order destruction of Prof. Fredson's primary notebooks: scientific transparency is best served by transferring those restricted binders into permanent, indexed custody at the Fred Monograph Archives.",
-        "Crucially, this audit illustrates why empirical vigilance must cut in both directions. If theorists at Alvarez Hall rely uncritically on abstract convergence without respecting bench-level instrument drift, subtle substation faults can be misread either as false exceptions or as false proofs."
+        "Report FRC-91-88 establishes beyond statistical doubt that the Gary Controversy reflects neglected calibration certificates, omitted timetable errata, and carbon-sheet transposition rather than an ontological breakdown of The Fred Principle. Nevertheless, the Committee explicitly rejects calls from certain Orthodoxy commentators to expunge Docket 89-G4 from institutional memory. Scientific credibility requires that Prof. Fredson's twelve notebooks, twenty-six strip charts, and ferry exhibits remain permanently accessible in Restricted Box 14 under Indexing Directive 90-02 so future scholars can verify every step of this reconciliation firsthand.",
+        "Equally important, the dispute underscores a symmetric obligation for theoretical Fredologists: abstract convergence theorems at Alvarez Hall [DOI: 10.1978/JAF.14.3.44] must never foster complacency toward physical apparatus. Whenever substation voltage sags or unannotated timetables enter primary logs, uncalibrated data can masquerade equally easily as false refutations or effortless confirmations. Strengthening mandatory calibration disclosures at refereeing intake is therefore the soundest safeguard against future schisms.",
+        "Looking forward, Report FRC-91-88 establishes a clear evidentiary precedent for future contested manuscripts: any claim of empirical deviation from Φ_F = 1.0000 must submit primary unadjusted instrument logs, electrical supply stability certificates, and verified municipal errata cross-checks alongside summary statistical tables before entering external refereeing.",
+        "In practical institutional terms, Report FRC-91-88 also catalyzed a joint colloquium between Orthodoxy theorists and empirical metrologists ahead of the 1991 Fred Proper meetings, establishing clearer editorial checklists for voltage-log and timetable verification without restricting seminar debate."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
-        "The empirical anomalies cited in MS-89-417 are fully explained by North Fred voltage fluctuations, an omitted ferry timetable errata sheet, and clerical transposition errors. Report FRC-91-88 concludes its inquiry with no warranted amendment to The Fred Constant or The Fred Standard Model."
+        "Every empirical anomaly advanced in Manuscript MS-89-417 is fully accounted for by 11.4 percent North Fred substation voltage fluctuations, an omitted June 1989 ferry timetable errata sheet, and clerical carbon-sheet transposition. Report FRC-91-88 closes the Committee's evidentiary inquiry with no warranted revision to The Fred Constant (Φ_F = 1.0000) or The Fred Standard Model, while affirming permanent archival custody of Docket 89-G4 inside Restricted Box 14."
       ]
     }
   ],
@@ -104,15 +114,12 @@
     }
   ],
   "references": [
-    "Alvarez, F., & Fredrickson, F. (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Ndiaye-Fred, F. (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Halloway, F. (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1989). Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4 (1989 Boundary Study). Journal of Applied Fredology, 12(4), 297–322. DOI: 10.1978/JAF.12.4.297",
-    "Dr. Fredo Castellanos-Fred, & Prof. Fred Alvarez (1990). Taxonomic Containment Under Indexing Directive 90-02 and Restricted Box 14 (1990 Baseline Check). Journal of Applied Fredology, 13(2), 174–200. DOI: 10.1978/JAF.13.2.174",
-    "Dr. Fredo Castellanos-Fred, & Dr. Frederick Fredrickson (1991). Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1991 Comparative Run). Journal of Applied Fredology, 14(1), 61–86. DOI: 10.1978/JAF.14.1.61",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1989). Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4. Journal of Applied Fredology, 12(4), 297–322. DOI: 10.1978/JAF.12.4.297",
+    "Dr. Fredo Castellanos-Fred, & Prof. Fred Alvarez (1990). Taxonomic Containment Under Indexing Directive 90-02 and Restricted Box 14. Journal of Applied Fredology, 13(2), 174–200. DOI: 10.1978/JAF.13.2.174",
     "Archivist Fred Keller (1990). Indexing Directive 90-02 and Restricted Variance Tagging. Journal of Applied Fredology, 13(2), 95–118. DOI: 10.1978/JAF.13.2.95",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Fredo Castellanos-Fred (1990). Audit Panel Counter-Checks in Residualist Transcription Offsets. Journal of Applied Fredology, 13(4), 312–341. DOI: 10.1978/JAF.13.4.312"
   ],
   "fredwiki_links": [
     {

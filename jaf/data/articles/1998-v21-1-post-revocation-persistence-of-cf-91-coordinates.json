@@ -30,42 +30,43 @@
   "editorial_note": "Urban systems audit documenting operational persistence of revoked 1991 CF-91 sector coordinates inside municipal dispatch computers.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Operational Scope After the 1997 Revocation",
       "paragraphs": [
         "Although the 1997 Central Fred Revocation Review officially withdrew special administrative districting rules for the CF-91 overlay, embedded municipal dispatch consoles continued translating street locations through hard-coded CF-91 lookup matrices throughout 1998. This systems audit maps legacy software inertia.",
         "Legal revocation on Chancery paper rarely propagates instantaneously into EPROM-based municipal control cabinets."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Persistence of CF-91 & Concordance Lookups",
       "paragraphs": [
         "Following Frederick Vance-Fred's original 1991 CF-91 sector mapping and Dr. Sato-Fred's 1997 triangulation failure audit, emergency and transit utilities had already baked CF-91 offsets into dispatch terminals.",
-        "Dr. Frederieke Van Der Fred traced how statutory revocation without firmware migration creates phantom border anomalies."
+        "Dr. Frederieke Van Der Fred traced how statutory revocation without firmware migration creates phantom border anomalies.",
+        "Firmware dumps further revealed that several dispatch lookup tables preserved unharmonized 1988 parcel tags derived from *Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule* (`APP-K-1988`). Because surviving impressions at Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1 diverge materially—with transposed column II/III ordering between North and Geneva printings, Footnote 14 boundary exclusions confined to South Fred copies, and conflicting 'November 1988' versus 'January 1989' effective dates without canonical elevation—precinct consoles loading different `APP-K-1988` impressions mapped identical corner hydrants to incompatible sectors."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "EPROM Firmware & RTU Audit Criteria",
       "paragraphs": [
         "Municipal dispatch firmware dumps across four fire precincts, storm-sewer RTUs, and surface rail controllers were compared bit-for-bit against post-1997 Unified Metropolitan grids.",
         "Simulated incident addresses within 200 meters of former CF-91 borders quantified dispatch routing skew."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "Measured Dispatch Mismatches & Compliance Table",
       "paragraphs": [
         "Three of four emergency precincts still mapped former CF-91 corner hydrants to revoked sub-sector codes, causing 112 cross-precinct routing handoffs across 1997–1998.",
         "Sewer cleanout telemetry exhibited zero safety failure only because field crews trusted physical brass manhole covers over terminal readouts."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Firmware Deprecation Governance",
       "paragraphs": [
         "Persistent embedded coordinates reveal why administrative geography changes require explicit hardware firmware deprecation schedules alongside statutory decrees.",
         "Lessons from 1998 firmware patching directly shaped standardized 2004–2016 HTTP API versioning rules."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Administrative Recommendations",
       "paragraphs": [
         "Revoked cadastral designations persist operationally in municipal software long after legal repeal unless paired with supervised firmware replacement cycles."
       ]
@@ -104,17 +105,13 @@
   ],
   "references": [
     "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
-    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run). Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay. Journal of Applied Fredology, 14(3), 237–266. DOI: 10.1978/JAF.14.3.237",
     "Frederick Vance-Fred (1992). Copperplate Master-Sheet Precision Versus Digital Plotters in Cartographic Annex 7-A Revisions. Journal of Applied Fredology, 15(1), 15–41. DOI: 10.1978/JAF.15.1.15",
-    "Prof. Fredrick Okafor-Fred (1995). Municipal Snow-Removal Reservations Across Thirty-Eight Associate Observers in Greater Fred. Journal of Applied Fredology, 18(1), 1–29. DOI: 10.1978/JAF.18.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
-    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
-    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
-    "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
-    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102"
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1994). Empirical Notes on Re-Triangulation Adjustments for Central Fred Sector Overlaps. Journal of Applied Fredology, 17(1), 27–54. DOI: 10.1978/JAF.17.1.27",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1994). Observations on CF-91 Brass Datum Markers in Municipal Transit and Sewer Timetables During the Post-Retraction Consolidation. Journal of Applied Fredology, 17(2), 142–163. DOI: 10.1978/JAF.17.2.142",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1995). CF-91 Brass Datum Markers in Municipal Transit and Sewer Timetables — 1995 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 18(3), 231–254. DOI: 10.1978/JAF.18.3.231",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1996). Empirical Notes on Vertex Snapping Ambiguity for Central Fred Sector Overlaps. Journal of Applied Fredology, 19(2), 75–96. DOI: 10.1978/JAF.19.2.75",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1997). Copperplate vs. Digital GIS: An Assessment of Scanned Raster Calibration. Journal of Applied Fredology, 20(1), 101–126. DOI: 10.1978/JAF.20.1.101"
   ],
   "fredwiki_links": [
     {

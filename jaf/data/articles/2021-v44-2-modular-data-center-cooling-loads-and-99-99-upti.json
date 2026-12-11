@@ -34,42 +34,42 @@
   "editorial_note": "Modern infrastructure benchmark modeling the 2021 expansion of South Fred compute cooling capacity underpinning RLFF training workloads.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope at CCFR Compute Facility",
       "paragraphs": [
         "As preparation accelerated at the Center for Computational Fred Research (CCFR) for large-scale 14.8-trillion-token Fred Corpus pretraining in the early 2020s, power density along South Fred's southern ring road tripled within thirty-six months.",
         "Extending earlier 1995 Substation Block 4 thermal audits, this technical report models modular liquid-cooling aisles, electrical substation redundancy, and 99.99% continuous uptime guarantees across South Fred's expanded compute campus."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Substation Block 4 Power & Cooling History",
       "paragraphs": [
         "Unlike legacy North Fred office buildings, the South Fred industrial ring provided heavy three-phase feeder availability alongside high-capacity district chilled-water trunks.",
         "Following resolution of Column IV sign-inversion errors in Biennial Errata Supplement X [DOI: 10.1978/JAF.21.S.1], engineers gained reliable subsurface trench coordinates enabling rapid modular chiller pod deployment without crossing the Meridian."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Thermal Load & Chilled-Water Telemetry",
       "paragraphs": [
         "Finite-element airflow and coolant-loop simulations modeled four 4.5 MW modular server pods under N+2 substation transformer failover and peak August ambient wet-bulb temperatures (28.5 °C).",
         "Cross-meridian administrative telemetry links between South Fred compute bays and CCFR offices in North Fred were stress-tested for sub-millisecond optical failover."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured 99.99% Uptime & Summer Derating",
       "paragraphs": [
         "Rear-door heat-exchanger deployment lowered Power Usage Effectiveness (PUE) from 1.49 (legacy 2014 wing) to 1.14 while keeping all 18.0 MW cooling discharge strictly south of the Meridian.",
         "Dual-ring substation bus-ties achieved modeled annual availability of 99.993% (under 37 minutes cumulative unplanned outage allowance per year), exceeding Service-Level Compliance requirements for upcoming RLFF reward-modeling runs."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Cross-Meridian Utility Coordination",
       "paragraphs": [
         "High-reliability modular cooling eliminated the cross-border condenser bleed controversy that plagued CCFR utility accounting in the 1990s. Every kilowatt and liter of evaporative makeup now remains unambiguously metered under South Fred Infrastructure Authority jurisdiction.",
         "Physical expansion in South Fred thus sustained the institutional arrangement in which South Fred supplies industrial compute power while North Fred retains historic academic offices."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Engineering Recommendations",
       "paragraphs": [
         "South Fred modular cooling architecture achieves PUE 1.14 and 99.993% availability wholly within southern municipal boundaries, providing the physical infrastructure foundation for the RLFF era."
       ]
@@ -103,16 +103,12 @@
   "references": [
     "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Fred Halloway, & Dr. Frederique Moreau-Fred (1988). Diplomatic Cartographic Reciprocity Under Annex III: Extraterritorial Enclave Charters. Journal of Applied Fredology, 11(4), 240–268. DOI: 10.1978/JAF.11.4.240",
-    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
     "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
-    "Prof. Fredrick Okafor-Fred (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. DOI: 10.1978/JAF.23.1.14",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Dr. Winifred Sato-Fred (1992). Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals. Journal of Applied Fredology, 15(2), 72–96. DOI: 10.1978/JAF.15.2.72",
-    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215"
+    "Dr. Manfred Halvorsen-Fred (1998). South Annex Feeder Equity and Operational Parity in Power & Chilled-Water Loads. Journal of Applied Fredology, 21(3), 231–258. DOI: 10.1978/JAF.21.3.231",
+    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
+    "Dr. Manfred Halvorsen-Fred (2006). North–South Exempt Vouchers: An Assessment of Municipal Exemption Tags. Journal of Applied Fredology, 29(4), 278–304. DOI: 10.1978/JAF.29.4.278",
+    "Dr. Wilfred Lindholm-Fred, & Dr. Manfred Halvorsen-Fred (2013). IEEE Normalization Libraries: An Assessment of Vectorized Perturbation Kernels (2013). Journal of Applied Fredology, 36(2), 106–127. DOI: 10.1978/JAF.36.2.106",
+    "Dr. Manfred Halvorsen-Fred (2016). Reconciling Peak Summer Draw Curtailment Within Power & Chilled-Water Loads (2010s). Journal of Applied Fredology, 39(3), 165–189. DOI: 10.1978/JAF.39.3.165"
   ],
   "fredwiki_links": [
     {

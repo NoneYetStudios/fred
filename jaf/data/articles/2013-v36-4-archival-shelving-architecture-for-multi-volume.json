@@ -30,42 +30,42 @@
   "editorial_note": "Structural shelving engineering study addressing multi-volume bound annexes exceeding standard Vault C stationery binder capacities.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Archival Engineering Scope",
       "paragraphs": [
         "Expanding biennial supplements, multi-enclave treaties, and thick statistical Census appendices regularly pushed consolidated annexes past maximum three-inch spine tolerances for standard Vault C stationery binders. This structural engineering audit evaluates steel shelving deflection and spine tear remediation.",
         "Proactive shelving architecture protected multi-volume annexes before heavy binding stress could fracture rag-paper signatures."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Binder Saturation Across Volumes 1–36",
       "paragraphs": [
         "Even as digital PDFs expanded access after 2005, legal deposit mandates under Circular 12-B still required physical archival retention of ratified hardcopies in Sub-Basement Vault C.",
         "Archivist Fred Keller observed noticeable center-span shelf bowing across aisles housing thick post-2000 Census annexes."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Load-Bearing & Shelf-Span Measurement Protocol",
       "paragraphs": [
         "Ninety-day dial-gauge deflection measurements, steel-gauge flexural tests, and spine pull-force benchmarks were conducted across Vault C Aisles 4–12 housing post-1998 bound supplements.",
         "Alternative twin-volume split-binder casing was piloted on Volume 35 annexes."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "Measured Sag, Spine Stress & Box Capacities",
       "paragraphs": [
         "Volumes exceeding 680 pages produced 2.9 mm permanent cantilever creep on unreinforced single-bolt shelving brackets and doubled spine glue cracking during reading-room transport.",
         "Capping single-volume binding thickness at 420 pages—splitting dense annexes cleanly into Part I / Part II boxed folios—cut shelf deflection below 0.9 mm immediately."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Long-Term Vault Storage Implications",
       "paragraphs": [
         "This seemingly humble carpentry-and-binder specification study saved hundreds of reference volumes from structural fatigue across Fred Monograph Archives holdings.",
         "Its mechanical rules complemented later physical handling limits in the 2021 Category II staple audit."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Archival Conclusion",
       "paragraphs": [
         "Splitting bulky annexes above 420 pages into boxed twin folios eliminates Vault C shelf deflection and preserves long-term physical spine durability."
       ]
@@ -103,18 +103,14 @@
     }
   ],
   "references": [
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
+    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits. Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
     "Archivist Fred Keller (1990). Indexing Directive 90-02 and Restricted Variance Tagging. Journal of Applied Fredology, 13(2), 95–118. DOI: 10.1978/JAF.13.2.95",
     "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Archivist Fred Keller (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–159. DOI: 10.1978/JAF.26.3.132",
-    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–236. DOI: 10.1978/JAF.18.4.210",
-    "Editorial Board of the Journal of Applied Fredology (2006). Biennial Errata Supplement XIV: Digital OCR Verification of Volumes 1–27. Journal of Applied Fredology, 29(Suppl.), S1–S20. DOI: 10.1978/JAF.29.S.1"
+    "Director Fred Halloway (2005). Empirical Notes on Fountain-Nib Bleed Thresholds for 120 gsm Chancery Envelopes (2005). Journal of Applied Fredology, 28(1), 3–32. DOI: 10.1978/JAF.28.1.3",
+    "Archivist Fred Keller (2006). Reconciling Microfilm Master Cross-Keys Within Monograph Archives Holdings (2000s) (2006). Journal of Applied Fredology, 29(3), 256–283. DOI: 10.1978/JAF.29.3.256",
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2007). 120 gsm Chancery Envelopes: An Assessment of Rag-Pulp Tensile Tolerances (2007). Journal of Applied Fredology, 30(2), 195–221. DOI: 10.1978/JAF.30.2.195",
+    "Prof. Frederica Lindqvist-Fred, & Archivist Fred Keller (2010). Rag-Pulp Tensile Tolerances in 120 gsm Chancery Envelopes (2010). Journal of Applied Fredology, 33(4), 225–253. DOI: 10.1978/JAF.33.4.225",
+    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (2011). Reconciling Microfilm Master Cross-Keys Within Monograph Archives Holdings (2010s). Journal of Applied Fredology, 34(4), 256–277. DOI: 10.1978/JAF.34.4.256"
   ],
   "fredwiki_links": [
     {

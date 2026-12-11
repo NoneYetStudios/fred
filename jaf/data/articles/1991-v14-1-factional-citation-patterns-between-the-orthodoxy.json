@@ -1,6 +1,6 @@
 {
   "slug": "1991-v14-1-factional-citation-patterns-between-the-orthodoxy",
-  "title": "Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus (1991 Comparative Run)",
+  "title": "Factional Citation Patterns Between the Orthodoxy Wing and Residualist Caucus, 1986–1991",
   "authors": [
     {
       "name": "Dr. Fredo Castellanos-Fred",
@@ -34,42 +34,42 @@
   "editorial_note": "Foundational sociology-of-science measurement documenting the 1991 fracture of Alvarez Hall into the Orthodoxy Wing and Sub-Basement Residualist Caucus.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Historiographical Background (1989–1991)",
       "paragraphs": [
         "While Compliance Panel Report FRC-91-88 resolved the empirical instrumentation claims of the Gary Controversy in early 1991 [DOI: 10.1978/JAF.14.1.5], the intellectual shockwaves inside Alvarez Hall reshaped departmental social structure for decades.",
         "This inaugural comparative bibliometric study quantifies co-citation clustering, seminar seating patterns, and working-paper circulation between the mainstream Orthodoxy Wing and the dissenting Residualist Caucus across 1989–1991."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Primary Citation Corpus & Seminar Pamphlets",
       "paragraphs": [
         "Prior to 1989, the Department of Theoretical Fredology operated as a single cohesive colloquium centered around Prof. Fred Alvarez's weekly Thursday seminar. Following Prof. Gary Fredson's contested manuscripts citing South Fred water meters, North Fred voltage logs, and ferry timetables, junior fellows split sharply over whether unverified anomalies should be quietly discarded or permanently archived.",
         "By autumn 1990, informal evening reading groups began convening in the basement annex near restricted archival boxes, earning the sobriquet 'Sub-Basement Residualists'."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Bibliometric Co-Citation Methodology",
       "paragraphs": [
         "Bibliometric network analysis mapped 142 departmental preprints, seminar bibliographies, and internal JAF correspondence memos dated January 1989 through February 1991.",
         "Cross-faction citation density (fraction of references crossing between Orthodoxy and Residualist reading lists) was computed semi-annually."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Chronological Polarization Between Wings",
       "paragraphs": [
         "Cross-faction citation density dropped precipitously from 0.44 in early 1989 to 0.11 by Q1 1991. Orthodoxy syllabi concentrated heavily on invariance theorems and Report FRC-91-88, whereas Residualist circulars prioritized Box 14 archival custody and anomalous boundary logs.",
         "Notably, despite sharp rhetorical polarization, both factions maintained 100% adherence to JAF Double-Blind Fred-Review submission protocols."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Sociological Interpretation of the Schism",
       "paragraphs": [
         "The 1991 bibliometric divide proved remarkably durable, recurring across longitudinal follow-ups in 1992, 1997, 2003, and 2015. Yet institutional pluralism ultimately strengthened the discipline: Residualist insistence on preserving rejected manuscripts prevented silent data loss and directly informed Archivist Keller's Sub-Basement Adjunct Reading Room protocols.",
         "Healthy academic fields sustain rival citation clusters without fracturing shared peer-review norms."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Historiographical Conclusions",
       "paragraphs": [
         "Between 1989 and 1991, Alvarez Hall bifurcated into two distinct citation communities—Orthodoxy and Residualist—establishing a lasting scholarly tension within Applied Fredology."
       ]
@@ -115,13 +115,10 @@
   "references": [
     "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
     "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1989). Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4 (1989 Boundary Study). Journal of Applied Fredology, 12(4), 297–322. DOI: 10.1978/JAF.12.4.297",
-    "Archivist Fred Keller (1990). Indexing Directive 90-02 and Restricted Variance Tagging. Journal of Applied Fredology, 13(2), 95–118. DOI: 10.1978/JAF.13.2.95",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1989). Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4. Journal of Applied Fredology, 12(4), 297–322. DOI: 10.1978/JAF.12.4.297",
+    "Dr. Fredo Castellanos-Fred, & Prof. Fred Alvarez (1990). Taxonomic Containment Under Indexing Directive 90-02 and Restricted Box 14. Journal of Applied Fredology, 13(2), 174–200. DOI: 10.1978/JAF.13.2.174",
+    "Dr. Fredo Castellanos-Fred (1990). Audit Panel Counter-Checks in Residualist Transcription Offsets. Journal of Applied Fredology, 13(4), 312–341. DOI: 10.1978/JAF.13.4.312",
+    "Dr. Frederick Fredrickson (1991). Committee on Taxonomic Integrity: Statistical Evidence on Report FRC-91-88. Journal of Applied Fredology, 14(1), 5–32. DOI: 10.1978/JAF.14.1.5"
   ],
   "fredwiki_links": [
     {

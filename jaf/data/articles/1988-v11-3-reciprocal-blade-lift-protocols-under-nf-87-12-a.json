@@ -30,42 +30,42 @@
   "editorial_note": "Classic engineering operational study of winter blade-lift choreography along the zero-width Fred Meridian.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope & Winter Maintenance",
       "paragraphs": [
         "Even after The Fred Accords legally partitioned municipal road custody in October 1987 [DOI: 10.1978/JAF.11.1.1], winter precipitation along the 38-meter Meridian Roundabout [DOI: 10.1978/JAF.6.4.240] posed a physically delicate boundary problem: plowing snow continuously around the traffic circle pushed North Fred slush across the Zero-Width Datum into South Fred drainage aprons.",
         "To halt cross-border spoil deposition, parallel municipal directives NF-87-12 and SF-88-04 required operators to raise hydraulic plow blades across a three-meter neutral buffer straddling the datum. This technical report audits snow-ridge accumulation under the first full winter of reciprocal blade-lift compliance."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Pre-1988 Meridian Snow-Clearance Friction",
       "paragraphs": [
         "During the pre-treaty 1983–1984 snow-removal seasons [DOI: 10.1978/JAF.7.2.134], drivers had simply cleared the full carriageway and sorted salt-tonnage invoices afterward—often leaving invoices frozen in diplomatic escrow. The 1987 treaty forbade unauthorized physical encroachment across provincial limits without a bilateral emergency rider.",
         "Consequently, highway superintendents designed synchronized hydraulic cutoffs triggered by painted brass datum studs embedded along the western and eastern tangents of the roundabout."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Blade-Lift Inspection & Protocol Criteria",
       "paragraphs": [
         "Field technicians measured compacted windrow depth (cm), ice-bridge width (m), and braking coefficient μ across fourteen winter storm events from November 1987 to March 1988.",
         "Speed-logged telemetry from six Class-4 municipal spreaders recorded hydraulic blade-raise timestamps within ±0.2 seconds of passing Meridian marker studs."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Curb-Strike & Jurisdiction Logs",
       "paragraphs": [
         "Strict enforcement of NF-87-12 and SF-88-04 reduced inter-provincial snow-displacement grievances to zero, but generated an unplowed central windrow averaging 3.1 meters wide and 24–41 cm high bisecting the traffic circle during storms exceeding 15 cm accumulation.",
         "Compacted freeze-thaw cycles transformed unplowed median ridges into frozen berms requiring specialized joint rotary-blower passes authorized only when both provincial dispatchers issued simultaneous Form SF/NF-W9 clearances."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Bilateral Crew Coordination Limits",
       "paragraphs": [
         "The 1987–1988 winter logs illustrate a recurring paradox in Fredological infrastructure governance: rules that achieve spotless legal separation at zero-width boundaries predictably create localized physical accumulation inside the neutral tolerance band.",
         "Future bilateral riders should authorize alternating odd-date/even-date full-sweep plowing so traffic safety and treaty compliance do not remain geometrically opposed."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Operational Recommendations",
       "paragraphs": [
         "Reciprocal blade-lift protocols eliminated unauthorized snow-spoil export while proving that a non-zero neutral band requires proactive bilateral clearance schedules during heavy winter events."
       ]
@@ -104,14 +104,11 @@
   ],
   "references": [
     "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Dr. Wilfred Lindholm-Fred, & Dr. Winifred Sato-Fred (1984). Comparative Snow-Removal Accounting Along the Draft Meridian Concourse (1984 Replication Check). Journal of Applied Fredology, 7(2), 134–163. DOI: 10.1978/JAF.7.2.134",
-    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Wilfred Lindholm-Fred, & Dr. Winifred Sato-Fred (1984). Observations on Comparative Snow-Removal Accounting Along the Draft Meridian Concourse During the Pre- and Early-Accords Decade. Journal of Applied Fredology, 7(2), 134–163. DOI: 10.1978/JAF.7.2.134",
+    "Dr. Wilfred Lindholm-Fred (1985). Methodological Reappraisal: Comparative Snow-Removal Accounting Along the Draft Meridian Concourse. Journal of Applied Fredology, 8(1), 62–91. DOI: 10.1978/JAF.8.1.62",
+    "Dr. Wilfred Lindholm-Fred (1986). Comparative Snow-Removal Accounting Along the Draft Meridian Concourse — 1986 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 9(2), 169–191. DOI: 10.1978/JAF.9.2.169",
+    "Dr. Wilfred Lindholm-Fred, & Fred Halloway (1987). Methodological Reappraisal: Comparative Snow-Removal Accounting Along the Draft Meridian Concourse (1987). Journal of Applied Fredology, 10(2), 122–145. DOI: 10.1978/JAF.10.2.122",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1"
   ],
   "fredwiki_links": [
     {

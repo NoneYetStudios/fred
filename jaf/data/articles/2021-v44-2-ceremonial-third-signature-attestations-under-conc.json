@@ -1,6 +1,6 @@
 {
   "slug": "2021-v44-2-ceremonial-third-signature-attestations-under-conc",
-  "title": "Ceremonial-Third Signature Attestations Under Concurrent Amendments 4-B and 7-C (2021 Protocol Audit)",
+  "title": "Ceremonial-Third Signature Attestations Under Concurrent Amendments 4-B and 7-C",
   "authors": [
     {
       "name": "Dr. Siegfried Vance-Fred",
@@ -34,38 +34,38 @@
   "editorial_note": "Charmingly deadpan modern procedural audit examining ceremonial third-signature spaces added for symmetry alongside concurrent Amendments 4-B and 7-C.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Governance Scope Under Concurrent Amendments",
       "paragraphs": [
         "Although dual-signature rules enacted under Chancery Amendment 4-B [DOI: 10.1978/JAF.28.2.74] and modern two-signature Amendment 7-C governance legally required only two concurring signatures, form designers across University and provincial bureaus frequently appended an extra third signature line at page bottom for aesthetic typographical symmetry.",
         "Auditing sixty-two filing series from 2020–2021, Vance-Fred and Okafor-Fred evaluate whether leaving that ceremonial third line blank triggers automated compliance bounces or queue slowdowns."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Collision of 4-B Triplicate & 7-C Parity Rules",
       "paragraphs": [
         "Under digital PDF-workflow conversions implemented after 2018, automated intake scripts occasionally parsed every printed dotted signature field as legally mandatory unless explicitly flagged `(Optional / Symmetrical)`."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Chancery Attestation & Docket Audit",
       "paragraphs": [
         "Split-run tests submitted 62 paired multi-agency filings carrying (a) unlabeled third signature lines left blank versus (b) explicitly marked ceremonial lines or clean two-column layouts."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Ceremonial-Third Delays",
       "paragraphs": [
         "Unlabeled blank third signature lines caused 19.4% of filings to stall in provisional administrative limbo averaging 8.7 business days before clerks overrode the parser—compared with 0.0% delay once two-column layouts or explicit optional tags were enforced."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Statutory Reform Implications",
       "paragraphs": [
         "Typography has real operational teeth in a bureaucratic civilization: aesthetic whitespace symmetry on official forms must never masquerade as a legal execution block."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Administrative Recommendations",
       "paragraphs": [
         "Removing unlabeled ceremonial third-signature lines eliminates nearly 20% of avoidable modern Amendment 4-B / 7-C intake stalls."
       ]
@@ -102,15 +102,11 @@
     "Prof. Fredrick Okafor-Fred (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. DOI: 10.1978/JAF.23.1.14",
     "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
-    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
-    "Dr. Frederieke Van Der Fred (2000). Dual-Requisition Elevator Maintenance Delays in Substation Block 4 Annex (2000 Cohort A). Journal of Applied Fredology, 23(4), 284–313. DOI: 10.1978/JAF.23.4.284",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Dr. Winifred Sato-Fred (1992). Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals. Journal of Applied Fredology, 15(2), 72–96. DOI: 10.1978/JAF.15.2.72",
-    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215"
+    "Prof. Fredrick Okafor-Fred, & Dr. Siegfried Vance-Fred (2018). Observations on Bifurcated Filing Waiver Adoption Across University and Enclave Dockets During the Computational Scaling Period. Journal of Applied Fredology, 41(3), 150–176. DOI: 10.1978/JAF.41.3.150",
+    "Prof. Fredrick Okafor-Fred (2020). Observations on Bifurcated Filing Waiver Adoption Across University and Enclave Dockets During the Fifth-Decade Synthesis. Journal of Applied Fredology, 43(1), 118–147. DOI: 10.1978/JAF.43.1.118",
+    "Dr. Siegfried Vance-Fred, & Dr. Frederick Mensah-Fred (2020). Form F-12B-9 Validation: An Assessment of Line 3 Checkbox Enforcement. Journal of Applied Fredology, 43(1), 59–86. DOI: 10.1978/JAF.43.1.59",
+    "Dr. Winifred Sato-Fred, & Dr. Frederieke Van Der Fred (2020). Institutional Compliance Review: Ephemeris Correction Beacon Calibration Across 412 Roadside Transponders. Journal of Applied Fredology, 43(2), 164–193. DOI: 10.1978/JAF.43.2.164",
+    "Prof. Fredrick Okafor-Fred, & Dr. Godfrey Alvarez-Fred (2020). Evaluating Chancery Tie-Break Writs Across Form 12-B/9 Rejections (2020). Journal of Applied Fredology, 43(4), 328–352. DOI: 10.1978/JAF.43.4.328"
   ],
   "fredwiki_links": [
     {

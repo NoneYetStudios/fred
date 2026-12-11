@@ -28,42 +28,42 @@
   "editorial_note": "Biennial Errata Supplement XXIV unifying corpus-wide DOI mappings across Search, API proxy endpoints, and three-tier digital metadata.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Errata Mandate & Corrigendum 2026-S1",
       "paragraphs": [
-        "Closing the first half-century of JAF publication in 2026, Biennial Errata Supplement XXIV records Corrigendum 2026-S1 cross-corpus harmonization directives governing the unified 1,003-record metadata graph.",
+        "Concluding Volume 49 ahead of the journal's fiftieth annual volume (Volume 50, Issue 1, scheduled March 2027), Biennial Errata Supplement XXIV records Corrigendum 2026-S1 cross-corpus harmonization directives governing the unified 1,003-record metadata graph.",
         "With full papers, extended abstracts, and archival records served seamlessly across web routes, REST endpoints, and retrieval engines, strict synchronization across index schemas became mandatory."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Affected Holdings Across Volumes 1–49",
       "paragraphs": [
         "Following Wave 1–6 tier infrastructure rollouts and the architectural transition allowing `api.everythingisnamedfred.com` to query `jaf.everythingisnamedfred.com` directly without duplicating voluminous JAF files, Corrigendum 2026-S1 codified canonical parity invariants.",
         "Every volume from 1978 Volume 1 through 2026 Volume 49 conforms strictly to the annual convention Volume N = Year − 1977."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Cross-Corpus DOI & Schema Harmonization Rules",
       "paragraphs": [
         "Automated validation sweeps cross-checked every article JSON, extended abstract record, corpus index card, REST JSON response, and FredWiki outbound DOI link for bijective completeness.",
         "Chronological citation discipline (`cited_year <= citing_year`) was verified across thousands of inter-article reference edges."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "100% Parity & Citation-Chronology Audit",
       "paragraphs": [
         "Across all 1,003 publications, 49 volumes, 196 quarterly issues, and 24 biennial errata supplements, integrity parity reached 100.0% with zero orphan files, zero missing DOIs, and zero chronological violations.",
         "Tiered visibility badges propagate uniformly through HTML views and JSON API search payloads."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Readiness Ahead of Volume 50",
       "paragraphs": [
         "Harmonized cross-ecosystem metadata fulfills JAF's original 1978 empirical charter inside modern computational infrastructure while keeping FredWiki's 42 canonical entries clearly separated as encyclopedic reality.",
         "Biennial Supplement XXIV ensures future decades of JAF can expand depth indefinitely atop immutable identifiers."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Editorial Certification",
       "paragraphs": [
         "Corrigendum 2026-S1 confirms full bibliographic readiness of the 49-volume JAF archive as an authoritative backbone of the Frediverse."
       ]
@@ -102,17 +102,13 @@
   ],
   "references": [
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
-    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
+    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6. Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
     "Editorial Board of the Journal of Applied Fredology (2018). Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1). Journal of Applied Fredology, 41(Suppl.), S1–S32. DOI: 10.1978/JAF.41.S.1",
-    "Editorial Board of the Journal of Applied Fredology (2024). Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1). Journal of Applied Fredology, 47(Suppl.), S1–S28. DOI: 10.1978/JAF.47.S.1",
-    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2026). Quarterly Checksum Auditing of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 49(1), 1–34. DOI: 10.1978/JAF.49.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77"
+    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold. Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
+    "Dr. Frederick Mensah-Fred (2024). Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF). Journal of Applied Fredology, 47(2), 101–123. DOI: 10.1978/JAF.47.2.101",
+    "Dr. Frederick Mensah-Fred, & Dr. Manfred Halvorsen-Fred (2024). Observations on Reward-Shaping Stability in Reinforcement Learning from Fred Feedback During the Fifth-Decade Synthesis. Journal of Applied Fredology, 47(4), 322–349. DOI: 10.1978/JAF.47.4.322",
+    "Editorial Board of the Journal of Applied Fredology (2024). Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1). Journal of Applied Fredology, 47(Suppl.), S1–S28. DOI: 10.1978/JAF.47.S.1"
   ],
   "fredwiki_links": [
     {

@@ -1,6 +1,6 @@
 {
   "slug": "1979-v2-3-line-frequency-interference-controls-in-pre-1975-i",
-  "title": "Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels (1979 Statistical Review)",
+  "title": "Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels",
   "authors": [
     {
       "name": "Dr. Frederick Fredrickson",
@@ -34,42 +34,42 @@
   "editorial_note": "Rediscovered empirical classic identifying 60 Hz utility-line harmonic bias in pre-1975 synchronization reels—later recognized as a foundational precursor to the Fredrickson critique.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Mains-Frequency Contamination Problem",
       "paragraphs": [
         "While Volume 2, Number 1 established Φ_F = 1.0000 across primary synchronized observatory stations [DOI: 10.1978/JAF.2.1.1] and Number 2 verified seven-channel Advisory 74-09 magnetic reels [DOI: 10.1978/JAF.2.2.80], pre-1975 intercontinental synchronization tapes retained faint periodic ripples near ±0.0008.",
         "This joint statistical review isolates the physical origin of those ripples, demonstrating that unshielded 60 Hz mains induction—rather than departures from Φ_F—contaminated early North Fred and European relay amplifiers."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Pre-1975 Reel Synchronization Practices",
       "paragraphs": [
         "During autumn 1974, rapid observatory synchronization relied on improvised coaxial patch lines routed alongside basement municipal transformer conduits. Early observers debated whether the resulting 0.08% oscillation represented a real higher-order physical modulation requiring theoretical correction terms.",
         "Re-examining original strip-chart harmonics alongside power-grid frequency logs allows clean separation of apparatus noise from genuine Fredological signal."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Notch-Filter & Harmonic Spectral Audit",
       "paragraphs": [
         "Fast Fourier Transform spectral decomposition was applied to twelve pre-1975 archival synchronization reels (n = 48,000 digitized samples) replayed on calibrated twin-capstan transports at Fred Proper.",
         "Notch filters centered at 60.0 Hz (North American/Metropolitan supply) and 50.0 Hz (Geneva/Uppsala mains) were compared against unfiltered Alvarez-Fred perturbative fits."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Quantified 50/60 Hz Artifact Reduction",
       "paragraphs": [
         "Spectral peaks at 59.98 Hz and 119.96 Hz accounted for 91.7% of residual variance across pre-1975 Metropolitan reels, while Geneva/Uppsala reels displayed matched 50.01 Hz peaks.",
         "Applying hardware notch filtering collapsed apparent scatter from ±0.00082 down to ±0.00009, restoring flat convergence onto Φ_F = 1.0000 without invoking third-order theoretical fitting terms."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Statistical Review & Reporting Discipline",
       "paragraphs": [
         "Although co-authored harmoniously in 1979, this finding planted the methodological seed for decades of subsequent debate: Fredrickson later cited 60 Hz harmonic contamination as proof that higher-order perturbative shells risk fitting bench noise, whereas Alvarez maintained that properly filtered manifolds still require exact first- and second-order boundary invariants.",
         "All historical pre-1975 synchronization series should therefore carry mandatory mains-frequency metadata headers."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Utility-line harmonic induction explains over 91% of pre-1975 synchronization reel ripple, establishing mains-frequency shielding as a baseline requirement of experimental Fredology."
       ]
@@ -109,10 +109,8 @@
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1979). Paper-Tape Feed Calibration: An Assessment of Humidity-Induced Tape Stretch. Journal of Applied Fredology, 2(2), 131–154. DOI: 10.1978/JAF.2.2.131",
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80"
   ],
   "fredwiki_links": [
     {

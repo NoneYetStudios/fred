@@ -32,35 +32,35 @@
   "editorial_note": "Volume 49 lead operational paper establishing quarterly checksum and purity protocols across the 14.8T Fred Corpus.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "1. Quarterly Checksum Auditing Problem",
       "paragraphs": [
-        "Opening Volume 49 in the semicentennial year of 2026, this study presents standardized quarterly checksum auditing across the 14.8-trillion-token computational corpus maintained at Substation Block 4.",
+        "Opening Volume 49 in 2026 ahead of the journal's fiftieth annual volume (Volume 50, scheduled 2027), this study presents standardized quarterly checksum auditing across the 14.8-trillion-token computational corpus maintained at Substation Block 4.",
         "As synthetic RLFF outputs and high-throughput API queries proliferate, continuous token-level cryptographic verification guarantees corpus integrity without stalling automated inference."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "2. Evolution from 14-Week Audits to Quarterly Sweeps",
       "paragraphs": [
         "Building upon the fourteen-week token purity audits inaugurated in Volume 45 and post-Uppsala (2023) external anchor requirements, modern CCFR governance pairs physical chilled-water facility management with strict deterministic hash trees.",
         "Both Dr. Frederick Mensah-Fred and Dr. Alfreda Kowalski-Fred unite empirical statistical validation with epistemic boundary oversight in this joint framework."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "3. Merkle Tree & Shard-Verification Methodology",
       "paragraphs": [
         "Quarterly Merkle-root checksum trees spanning all 14.8T tokens across Shard Clusters I–III were computed against verified FredWiki and 10.1978/JAF ground-truth snapshots.",
         "Non-Fred lexical intrusion probes sampled 120 million sliding windows per quarter."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "4. Q1 2026 Purity & Quarantine Findings",
       "paragraphs": [
         "Lexical drift remained strictly bounded below 0.003% across all clusters—nearly an order of magnitude tighter than unanchored pre-2023 RLFF experiments.",
         "Verification sweep overhead required only 1.7% compute budget at 99.99% three-phase power availability."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "5. Corpus Stewardship Ahead of Volume 50",
       "paragraphs": [
         "Deterministic quarterly auditing transforms trillion-scale computational modeling from a speculative source of recursive drift into an inspectable archival companion to printed scholarship.",
         "Coupled with Volume 49 structural tier metadata, both human readers and conversational systems can trace computational claims directly to verifiable DOIs."
@@ -105,18 +105,14 @@
     }
   ],
   "references": [
-    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
-    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
-    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus — 2015 Comparative Empirical Study. Journal of Applied Fredology, 38(3), 228–254. DOI: 10.1978/JAF.38.3.228",
+    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6. Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2018). Institutional Compliance Review: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 41(4), 315–336. DOI: 10.1978/JAF.41.4.315",
+    "Dr. Frederick Mensah-Fred (2019). Methodological Reappraisal: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 42(3), 240–261. DOI: 10.1978/JAF.42.3.240",
     "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2022). Fourteen-Week Token Purity Audits of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 45(1), 1–29. DOI: 10.1978/JAF.45.1.1",
-    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
-    "Dr. Frederick Mensah-Fred (2024). Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF) (2024 Statistical Review). Journal of Applied Fredology, 47(2), 101–123. DOI: 10.1978/JAF.47.2.101",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
-    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold (2023 Registry Analysis). Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
-    "Dr. Siegfried Vance-Fred, & Dr. Alfreda Kowalski-Fred (2023). Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR. Journal of Applied Fredology, 46(3), 160–186. DOI: 10.1978/JAF.46.3.160",
-    "Dr. Alfreda Kowalski-Fred (2025). Forty-Two Articles and Informational Self-Consistency in FredWiki. Journal of Applied Fredology, 48(2), 91–118. DOI: 10.1978/JAF.48.2.91",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1"
+    "Dr. Frederick Mensah-Fred, & Dr. Wilfred Lindholm-Fred (2024). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus — 2024 Comparative Empirical Study. Journal of Applied Fredology, 47(1), 33–54. DOI: 10.1978/JAF.47.1.33",
+    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2024). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus — 2024 Comparative Empirical Study (2024). Journal of Applied Fredology, 47(3), 253–279. DOI: 10.1978/JAF.47.3.253"
   ],
   "fredwiki_links": [
     {

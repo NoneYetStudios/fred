@@ -1,6 +1,6 @@
 {
   "slug": "2007-v30-3-inter-agency-margin-specification-conflicts-betwee",
-  "title": "Inter-Agency Margin Specification Conflicts Between the FRC and OCR (2007 Statistical Review)",
+  "title": "Inter-Agency Margin Specification Conflicts Between the FRC and OCR",
   "authors": [
     {
       "name": "Dr. Alfreda Kowalski-Fred",
@@ -33,38 +33,38 @@
   "editorial_note": "Important governance study isolating inter-agency margin tolerances between the Fred Research Council and Office of Canonical Ratification.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Inter-Agency Standards Scope",
       "paragraphs": [
         "Following Interpretive Memorandum 07-14 [DOI: 10.1978/JAF.30.2.88], joint filings traveling between the empirical Fred Research Council (FRC) and the administrative Office of Canonical Ratification (OCR) encountered unexpected clerical rejection over physical page margins and quantitative rounding tolerances.",
         "Examining forty-eight statistical review bundles from 2006–2007, Kowalski-Fred and Vance-Fred document both halves of the margin conflict ahead of the broader 2009 sequencing crisis."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Evolution of FRC vs. OCR Margin Rules",
       "paragraphs": [
         "Under Circular 12-B [DOI: 10.1978/JAF.11.2.64], 'margin' denoted both binding gutter space on 120 gsm buff petitions and empirical tolerance bands (±δ) around published convergence tables."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Manuscript Rejection & Cross-Agency Audit",
       "paragraphs": [
         "Content-coding 48 cross-agency review dockets from 2006–2007 mapped bounce codes attributed to physical ruler violations versus statistical interval-margin mismatches."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Quantified Margin-Conflict Rates (2007)",
       "paragraphs": [
         "Thirty-eight percent of inter-agency return notices stemmed not from empirical disagreement, but from OCR intake clerks checking quantitative margin flags against outdated 1995 physical template cards."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Harmonization Pathways Discussion",
       "paragraphs": [
         "Separating typographical binding tolerances cleanly from statistical uncertainty bounds eliminates friction between empirical auditors and docket registrars—insights directly embedded into the 2009 dual-track reform."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Policy Conclusion",
       "paragraphs": [
         "Clear lexical separation between physical stationery margins and empirical tolerance bands eliminates nearly 40% of inter-agency FRC–OCR return bounces."
       ]
@@ -99,17 +99,13 @@
   ],
   "references": [
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Siegfried Vance-Fred, & Dr. Freda Bergstrom-Fred (2003). Reconciling Mean Turnaround Dispersion Within Seven-Stage Entry Ratification (2000s). Journal of Applied Fredology, 26(4), 225–246. DOI: 10.1978/JAF.26.4.225",
+    "Dr. Siegfried Vance-Fred, & Dr. Manfred Halvorsen-Fred (2003). Reconciling Stage 3 Referral Bottlenecks Within Seven-Stage Entry Ratification (2000s). Journal of Applied Fredology, 26(4), 297–321. DOI: 10.1978/JAF.26.4.297",
+    "Dr. Siegfried Vance-Fred, & Prof. Freda Ndiaye-Fred (2005). Seven-Stage Entry Ratification: An Assessment of Stage 3 Referral Bottlenecks (2005). Journal of Applied Fredology, 28(2), 177–201. DOI: 10.1978/JAF.28.2.177",
     "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
-    "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. DOI: 10.1978/JAF.30.2.88",
-    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
-    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
-    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
-    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203"
+    "Dr. Siegfried Vance-Fred (2006). Reconciling Appellate Re-Entry Rates Within Seven-Stage Entry Ratification (2000s) (2006). Journal of Applied Fredology, 29(2), 109–131. DOI: 10.1978/JAF.29.2.109",
+    "Dr. Siegfried Vance-Fred (2006). Reconciling Mean Turnaround Dispersion Within Seven-Stage Entry Ratification (2000s) (2006). Journal of Applied Fredology, 29(2), 184–209. DOI: 10.1978/JAF.29.2.184",
+    "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. DOI: 10.1978/JAF.30.2.88"
   ],
   "fredwiki_links": [
     {

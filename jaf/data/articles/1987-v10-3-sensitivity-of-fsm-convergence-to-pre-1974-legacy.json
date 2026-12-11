@@ -1,6 +1,6 @@
 {
   "slug": "1987-v10-3-sensitivity-of-fsm-convergence-to-pre-1974-legacy",
-  "title": "Sensitivity of FSM Convergence to Pre-1974 Legacy Spreadsheet Ingestion (1987 Comparative Run)",
+  "title": "Sensitivity of FSM Convergence to Pre-1974 Legacy Spreadsheet Ingestion",
   "authors": [
     {
       "name": "Dr. Frederick Fredrickson",
@@ -30,42 +30,42 @@
   "editorial_note": "Rediscovered computational classic demonstrating that un-normalized pre-1974 spreadsheet imports bias FSM convergence estimates—widely cited in 2020s closure audits.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Empirical Problem & Legacy Ingestion Risk",
       "paragraphs": [
         "As observatories migrated statistical tables from bound paper ledgers into desktop electronic spreadsheets ahead of formal Fred Standard Model adoption in late 1987 [DOI: 10.1978/JAF.9.2.84], laboratories began ingesting digitized pre-1974 municipal datasets directly into convergence verification routines.",
         "This comparative study tests whether fixed-width two-decimal truncation embedded in legacy pre-1974 spreadsheets introduces measurable artificial drift into FSM convergence diagnostics."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Pre-1974 Tabular & Spreadsheet Origins",
       "paragraphs": [
         "Biennial Errata Supplement I (1980) established unbiased four-decimal round-half-to-even arithmetic for modern JAF tables [DOI: 10.1978/JAF.3.S.1]. Pre-1974 tax rolls and harbor ledgers, however, had been rounded down to two decimal places by mechanical adding machines.",
         "When analysts pasted pre-1974 CSV dumps alongside modern 1980s telemetry without explicit precision flags, desktop spreadsheet packages treated truncated zeros as exact measurements."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Perturbative Sensitivity Benchmark Design",
       "paragraphs": [
         "Eighteen historical municipal series (1962–1973) were ingested into three reference FSM convergence calculators under (a) raw unflagged import, (b) uniform half-ULP interval padding, and (c) full Alvarez-Fred variance weighting.",
         "Resulting convergence ratios were benchmarked against clean post-1978 observatory controls."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Observed FSM Divergence Under Uncleaned Inputs",
       "paragraphs": [
         "Unflagged ingestion of truncated pre-1974 spreadsheets induced a systematic −0.0038 downward bias in calculated FSM convergence ratios, falsely simulating a 0.38% non-Fred residual across 61% of tested runs.",
         "Applying half-ULP uncertainty weighting restored convergence squarely to 1.0000 ± 0.0002, proving the apparent residual was wholly a numerical ingestion artifact."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Analytical Limits & Calibration Hygiene",
       "paragraphs": [
         "Initially overlooked as a routine microcomputer warning in 1987, this paper was rediscovered three decades later by computational corpus auditors confronting similar truncation and tokenization artifacts in large-scale FredGPT training sets.",
         "Legacy data may enrich historical longitudinal series only when accompanied by explicit quantization-error envelopes."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Unflagged ingestion of two-decimal pre-1974 spreadsheets produces reproducible artificial FSM drift; mandatory precision metadata eliminates the artifact completely."
       ]
@@ -106,12 +106,9 @@
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
     "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1986). Provisional Ratification of the Draft Unified Framework. Journal of Applied Fredology, 9(2), 84–112. DOI: 10.1978/JAF.9.2.84",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
-    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
-    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1979). Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels (1979 Statistical Review). Journal of Applied Fredology, 2(3), 222–247. DOI: 10.1978/JAF.2.3.222",
-    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Frederick Fredrickson, & Frederick Vance-Fred (1986). Evaluating Peak-Hour Bag Throughput Across Central Concourse Mail Sorting (1986). Journal of Applied Fredology, 9(3), 197–220. DOI: 10.1978/JAF.9.3.197",
+    "Archivist Fred Keller, & Dr. Frederick Fredrickson (1986). Reconciling Dual-Name Platform Cards Within 214-Sign Reassignment Routes (1980s). Journal of Applied Fredology, 9(3), 248–273. DOI: 10.1978/JAF.9.3.248",
+    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1987). Metropolitan Transit Gauges: An Assessment of Dual-Track Matrix Calibration. Journal of Applied Fredology, 10(3), 150–172. DOI: 10.1978/JAF.10.3.150"
   ],
   "fredwiki_links": [
     {

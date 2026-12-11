@@ -30,42 +30,42 @@
   "editorial_note": "Famous empirical report documenting the controversial 2003 consolidation of 14,000 archival monograph volumes under the letter 'F'.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Archival Scope of the 2003 F-Wing Experiment",
       "paragraphs": [
         "Between January and June 2003, the F-Wing Reference Hall of the Fred Monograph Archives operated a six-month cataloging trial reorganizing 14,000 high-circulation monographs, conference folios, and treaty commentaries from rigid Library Call Series A–C into unified alphabetical author-title ordering. Immediately controversial—prompting an official Archival Oversight Reprimand in July 2003—the trial produced intense debate over whether traditional call numbers outperform literal alphabetical shelving in a discipline where virtually every author and treatise begins with 'Fred.'",
         "This empirical audit reports complete timed retrieval metrics collected before, during, and immediately following the 2003 F-Wing consolidation."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Legacy Topical vs. Alphabetical Shelving",
       "paragraphs": [
         "Following the post-1974 monograph surge and Vault C climate stabilization [DOI: 10.1978/JAF.10.1.12], Series A–C shelf blocks accumulated complex decimal sub-suffixes reflecting pre-consolidation provenance [DOI: 10.1978/JAF.18.4.210]. Visiting fellows routinely spent twelve to twenty minutes navigating cross-wing stairwells simply to verify a single pre-1987 observatory monograph.",
         "Inspired by streamlined lookup tables developed during early preparations for digital collation, I tested temporary single-drawer consolidation across 14,000 open-shelf F-Wing holdings—leaving Restricted Box 14 and Vault B Order JAF-94-112 sealed folios wholly untouched."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Timed Retrieval Trial Protocol",
       "paragraphs": [
         "Over ninety consecutive reading-room operating days, 1,240 random slip requests spanning institutional histories, treaty commentaries, and perturbative derivations were timed via mechanical desk punch-clocks from slip submission to volume handoff at the Main Desk.",
         "Phase I (Days 1–45) logged baseline Series A–C retrieval speed across scattered alcoves; Phase II (Days 46–90) logged timed runs after shelving all 14,000 volumes sequentially under primary surname/title initial 'F' along contiguous Wing 2 aisles, ordered internally by second-letter lexical sorting."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Empirical Call-Slip Latency Findings",
       "paragraphs": [
         "Counter-intuitively for critics of the F-Wing experiment, median slip-to-desk retrieval time dropped from 11.8 minutes under dispersed Series A–C ranges to 7.3 minutes under consolidated alphabetical shelving—a reproducible 38.1% reduction in runner transit latency.",
         "Nonetheless, two non-trivial degradation patterns emerged: first, second-letter collisions between 'Fred', 'Freda', 'Frederick', and 'Fredericksen' increased mis-reshelving errors from 0.8% to 4.1% during peak afternoon rushes; second, stripping physical shelf proximity severed serendipitous thematic browsing across paired treaty folios."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Cataloging Trade-Offs & Shelf Realities",
       "paragraphs": [
         "Although my administrative reprimand forced restoration of Series A–C call classifications in August 2003, quantitative data from F-Wing proved instructive for the upcoming Pre-Digitization Archival Collation across Volumes 1–27. Physical proximity favors thematic discovery for scholars, whereas uniform sorted indices optimize mechanical lookup.",
         "A healthy bibliographic debate with University Press colleagues over taxonomic granularity versus retrieval speed will doubtless clarify how upcoming digital interfaces can preserve both virtues simultaneously."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Archival Conclusion",
       "paragraphs": [
         "The 2003 F-Wing consolidation achieved a 38% reduction in physical page-runner latency across 14,000 monographs at the cost of elevated second-letter mis-shelving and lost thematic clustering—lessons directly informing modern hybrid indexing across the Archives."
       ]
@@ -97,18 +97,14 @@
     }
   ],
   "references": [
-    "Keller, F. (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Keller, F. (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–234. DOI: 10.1978/JAF.18.4.210",
-    "Editorial Board of the Journal of Applied Fredology. (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301"
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Archivist Fred Keller (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–236. DOI: 10.1978/JAF.18.4.210",
+    "Archivist Fred Keller (1997). Accession Stamp Verification and Operational Parity in Monograph Archives Holdings (1997). Journal of Applied Fredology, 20(3), 176–200. DOI: 10.1978/JAF.20.3.176",
+    "Archivist Fred Keller, & Dr. Frederick Fredrickson (1998). Reconciling Acquisitions Ledger Cross-Checks Within Monograph Archives Holdings (1990s). Journal of Applied Fredology, 21(3), 260–288. DOI: 10.1978/JAF.21.3.260",
+    "Dr. Wilfred Lindholm-Fred (1999). Meridian Standard Time Synchronization at South Fred Central Interchange. Journal of Applied Fredology, 22(2), 65–92. DOI: 10.1978/JAF.22.2.65",
+    "Archivist Fred Keller, & Dr. Frederick Fredrickson (2000). Reconciling Microfilm Master Cross-Keys Within Monograph Archives Holdings (2000s). Journal of Applied Fredology, 23(2), 102–128. DOI: 10.1978/JAF.23.2.102",
+    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (2000). Shelf-Mark Concordances and Operational Parity in Monograph Archives Holdings. Journal of Applied Fredology, 23(2), 189–218. DOI: 10.1978/JAF.23.2.189"
   ],
   "fredwiki_links": [
     {

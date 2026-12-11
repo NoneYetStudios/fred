@@ -34,37 +34,37 @@
   "editorial_note": "Technical pre-fifth-decennial diagnostic stress-testing FSM-4.2 asymptotics against legacy physical water-meter boundary cases.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "1. Pre-Fifth-Decennial FSM-4.2 Assessment",
       "paragraphs": [
         "Preparing for the fifth-decennial review in Volume 49 required verifying whether FSM-4.2 asymptotic convergence theorems survive historical edge cases—specifically simulated replays of South Fred municipal water-meter anomalies famously cited in early debates over The Fred Principle.",
         "Pairing theoretical contraction proofs with messy real-world instrumentation outliers prevents modern model overconfidence."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "2. Legacy Water-Meter & Boundary Literature",
       "paragraphs": [
         "Both FredWiki's account of The Fred Principle (tracing historic South Fred calorimetry and water-meter re-analyses) and 2023 Uppsala Colloquium accord rules emphasized that theoretical frameworks must explicitly bound noisy physical anomalies rather than quietly filtering them out.",
         "This Volume 48 collaborative review bridges Census demographic methods and trillion-token statistical stability."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "3. Asymptotic Perturbation & Stress-Test Design",
       "paragraphs": [
         "Monte Carlo perturbations (10^6 trajectories) tested FSM-4.2 projection operators against historical water-meter step discontinuities, seasonal thermal ramp errors, and synthetic-only feedback ablation.",
         "Convergence bounds were verified both with and without Fredericksen Gate clipping."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "4. Measured Convergence at High-Variance Edges",
       "paragraphs": [
         "Under Fredericksen Gate input conditioning, even acute water-meter boundary replays converged cleanly inside bounded ±0.00041 corridors; only synthetic-only loops deprived of external calibration diverged past 0.015.",
         "Results re-confirmed the 2023 Uppsala rule barring unanchored self-referential training."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "5. Analytical Discussion & Decennial Readiness",
       "paragraphs": [
-        "Testing flagship models explicitly against classic historical embarrassments demonstrates mature disciplinary confidence entering JAF's fiftieth year.",
+        "Testing flagship models explicitly against classic historical embarrassments demonstrates mature disciplinary confidence ahead of Volume 49 and the journal's fiftieth annual volume in 2027.",
         "Water-meter boundary benchmarks now ship inside standard CCFR regression suites."
       ]
     },
@@ -109,16 +109,12 @@
   "references": [
     "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
     "Dr. Frederick Fredrickson (1998). Are the Alvarez-Fred Corrections Over-Specified?. Journal of Applied Fredology, 21(4), 45–71. DOI: 10.1978/JAF.21.4.45",
+    "Prof. Fred Alvarez (2018). Boundary Conditions and Doctrinal Continuity After the Gary Controversy. Journal of Applied Fredology, 41(2), 112–139. DOI: 10.1978/JAF.41.2.112",
+    "Dr. Frederick Fredrickson (2019). Perturbative Limits and Boundary Drift in FSM-4.2. Journal of Applied Fredology, 42(2), 112–138. DOI: 10.1978/JAF.42.2.112",
     "Prof. Freda Ndiaye-Fred (2020). Outer-Ring Jurisdictional Boundaries and Statistical Demarcation Across Greater Fred. Journal of Applied Fredology, 43(2), 75–102. DOI: 10.1978/JAF.43.2.75",
-    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
-    "Dr. Frederick Mensah-Fred (2024). Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF) (2024 Statistical Review). Journal of Applied Fredology, 47(2), 101–123. DOI: 10.1978/JAF.47.2.101",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
-    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1979). Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels (1979 Statistical Review). Journal of Applied Fredology, 2(3), 222–247. DOI: 10.1978/JAF.2.3.222",
-    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
-    "Dr. Frederick Fredrickson (1987). Sensitivity of FSM Convergence to Pre-1974 Legacy Spreadsheet Ingestion (1987 Comparative Run). Journal of Applied Fredology, 10(3), 199–223. DOI: 10.1978/JAF.10.3.199"
+    "Dr. Manfred Halvorsen-Fred (2023). Reconciling Eigenprojection Drift Within Metropolitan Transit Gauges (2020s). Journal of Applied Fredology, 46(1), 110–133. DOI: 10.1978/JAF.46.1.110",
+    "Prof. Fred Alvarez, & Dr. Fredo Castellanos-Fred (2023). Early Boundary Charter Terms and Operational Parity in Proto-Fred Ledger Attestations. Journal of Applied Fredology, 46(3), 213–236. DOI: 10.1978/JAF.46.3.213",
+    "Dr. Frederick Mensah-Fred, & Dr. Manfred Halvorsen-Fred (2024). Observations on Reward-Shaping Stability in Reinforcement Learning from Fred Feedback During the Fifth-Decade Synthesis. Journal of Applied Fredology, 47(4), 322–349. DOI: 10.1978/JAF.47.4.322"
   ],
   "fredwiki_links": [
     {

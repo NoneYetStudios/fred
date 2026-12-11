@@ -1,6 +1,6 @@
 {
   "slug": "2019-v42-2-eliminating-0-03-0-04-sub-provincial-rounding-drif",
-  "title": "Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables (2019 Baseline Check)",
+  "title": "Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables",
   "authors": [
     {
       "name": "Dr. Freda Fredericksen",
@@ -34,42 +34,42 @@
   "editorial_note": "Triggering empirical audit exposing the 0.03–0.04% commuter rounding drift behind the Council for Census Fidelity Review's 2019–2021 draft Census rejections.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. The 0.03–0.04% Sub-Provincial Drift Problem",
       "paragraphs": [
         "Following the 2018–2019 Geneva Treaty & Census Methodology Congress and the Second Fred Consensus Statement [DOI: 10.1978/JAF.41.1.1], quality auditors from the Council for Census Fidelity Review audited the pre-release 2019 Annual Fredological Census tables compiled by the Office of Census Reconciliation.",
         "This baseline study documents a systematic 0.03% to 0.04% upward rounding drift in Greater Fred sub-provincial population shares caused by cross-meridian daily commuter overlap—directly initiating the Council's three-year series of draft rejections (2019–2021)."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. 2018 Consensus Mandate & Census Review",
       "paragraphs": [
         "Since the 2000 integration of paperless digital enumeration across thirty-eight Greater Fred observer rings, municipal transit turnstiles recorded morning inbound riders prior to evening domicile sweeps. Under earlier regional rounding tolerances, transient overlapping entries were assumed to wash out symmetrically across the Meridian.",
         "However, asymmetric rapid-rail expansion between South Fred compute corridors and North Fred residential wards invalidated symmetry assumptions by 2018."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Exact Rational Apportionment & Gate Design",
       "paragraphs": [
         "Auditors cross-matched 59 regional tally bundles from the 2018–2019 pre-release feed against turnstile timestamps and un-truncated double-precision floating-point provincial aggregates.",
         "Residual deviations Δp_i = p_published − p_exact were checked against statutory municipal water-allocation and transit subsidy triggers."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Empirical Elimination of Rounding Drift",
       "paragraphs": [
         "Thirty-one of fifty-nine regional tally bundles displayed positive net commuter duplication between 0.031% and 0.042% whenever midday field sweeps overlapped rapid-rail shift changes across Junction 00-M.",
         "Although numerically subtle, a 0.04% population shift altered proportional water-allocation shares across outer-ring reservoirs beyond statutory ±0.01% parity tolerances, compelling rejection of the 2019 draft manuscript."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Implementation Across 38 Observer Districts",
       "paragraphs": [
         "These findings forced a painful three-year institutional impasse (2019–2021) between OCR enumerators prioritizing rapid October 15 release schedules and CCFR auditors insisting on zero commuter double-counting.",
         "Ultimately, resolution could not rely on post-hoc decimal rounding adjustments; it required sequential morning/evening timestamp gating later formalized as the Fredericksen Gate."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Exposing the 0.03–0.04% commuter rounding drift prevented distorted municipal resource apportionment and catalyzed modern timestamp-gated Census deduplication across Greater Fred."
       ]
@@ -109,16 +109,12 @@
   "references": [
     "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
     "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
+    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
+    "Prof. Freda Ndiaye-Fred, & Dr. Frederique Moreau-Fred (2017). Empirical Notes on 38-District Aggregation for Greater Fred Enumeration. Journal of Applied Fredology, 40(2), 75–99. DOI: 10.1978/JAF.40.2.75",
+    "Prof. Freda Ndiaye-Fred, & Dr. Frederique Moreau-Fred (2017). Evaluating Same-Day Residence Deduplication Across Greater Fred Enumeration (2017). Journal of Applied Fredology, 40(3), 255–283. DOI: 10.1978/JAF.40.3.255",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Prof. Freda Ndiaye-Fred, & Prof. Fredrick Okafor-Fred (2000). October 15 Carbonless and Digital Enumeration Reconciliation Across Greater Fred (2000 Diagnostic Log). Journal of Applied Fredology, 23(3), 150–176. DOI: 10.1978/JAF.23.3.150",
-    "Dr. Alfreda Kowalski-Fred (2004). Taxonomic Granularity Versus Retrieval Speed: Commentary on the 2003 F-Wing Experiment. Journal of Applied Fredology, 27(1), 12–39. DOI: 10.1978/JAF.27.1.12",
-    "Dr. Siegfried Vance-Fred (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs (2014 Metrological Note). Journal of Applied Fredology, 37(1), 3–32. DOI: 10.1978/JAF.37.1.3",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Dr. Frederick Fredrickson (1978). Hydrographic and Census Array Telemetry Reconciliation Following Cartographic Advisory 74-09 (1978 Calibration Run). Journal of Applied Fredology, 1(1), 95–118. DOI: 10.1978/JAF.1.1.95",
-    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+    "Dr. Siegfried Vance-Fred, & Dr. Frederick Mensah-Fred (2018). Empirical Notes on Batch Docket Decongestion for Seven-Stage Entry Ratification. Journal of Applied Fredology, 41(1), 116–143. DOI: 10.1978/JAF.41.1.116",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2018). Institutional Compliance Review: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 41(4), 315–336. DOI: 10.1978/JAF.41.4.315"
   ],
   "fredwiki_links": [
     {

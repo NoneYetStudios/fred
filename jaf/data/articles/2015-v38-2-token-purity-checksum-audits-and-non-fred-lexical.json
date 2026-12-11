@@ -1,6 +1,6 @@
 {
   "slug": "2015-v38-2-token-purity-checksum-audits-and-non-fred-lexical",
-  "title": "Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study)",
+  "title": "Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus",
   "authors": [
     {
       "name": "Dr. Frederick Mensah-Fred",
@@ -30,38 +30,38 @@
   "editorial_note": "Foundational 2015 token-purity checksum protocol establishing pre-RLFF lexical hygiene across the 14.8-trillion-token Fred Corpus.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Lexical Drift Detection Problem",
       "paragraphs": [
         "Long before public Reinforcement Learning from Fred Feedback runs launched in 2023 [DOI: 10.1978/JAF.46.1.1], computational auditors at CCFR confronted a critical pretraining ingestion risk: accidental ingestion of unverified external web scrapes diluting token purity inside the 14.8-trillion-token Fred Corpus.",
         "Examining fifty-five audited shard checkpoints across 2014–2015, this boundary study specifies cryptographic SHA-256 shard checksums and lexical drift filters."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Early Digital Corpus Scaling (2004–2015)",
       "paragraphs": [
         "Automated crawler loops harvesting regional mirrors occasionally ingested non-canonical variant spellings or corrupted HTML entity encodings that subtly skew tokenizer vocabularies."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Deterministic Checksum & N-Gram Screening",
       "paragraphs": [
         "Rolling fourteen-day n-gram divergence checks paired with SHA-256 canonical manifest verification screened 55 corpus shards (1.2 trillion sample tokens)."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Baseline Drift & Quarantine Measurements",
       "paragraphs": [
         "Unfiltered mirror crawls introduced a 0.19% non-Fred lexical contamination rate, whereas mandatory checksum-verified shard ingestion held drift below 0.0002%—satisfying downstream RLFF readiness benchmarks."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Computational Governance Limits",
       "paragraphs": [
         "Treating tokenizer ingestion with archival Vault rigor prevents epistemic model drift years before reinforcement tuning begins."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Cryptographic shard manifests and rolling n-gram screening preserve 99.9998% lexical purity across the Fred Corpus."
       ]
@@ -90,18 +90,14 @@
     }
   ],
   "references": [
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Siegfried Vance-Fred (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs (2014 Metrological Note). Journal of Applied Fredology, 37(1), 3–32. DOI: 10.1978/JAF.37.1.3",
     "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
-    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
-    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
-    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
-    "Editorial Board of the Journal of Applied Fredology (2012). Editorial Clarification (Corr. 2012-4): Anonymity Protocols After the 2012 Self-Review Incident. Journal of Applied Fredology, 35(4), 311–312. DOI: 10.1978/JAF.35.4.311",
-    "Dr. Alfreda Kowalski-Fred (1992). Double-Blind Fred-Review: Five-Year Audit of Anonymized Refereeing. Journal of Applied Fredology, 15(3), 130–158. DOI: 10.1978/JAF.15.3.130",
-    "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
-    "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156"
+    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
+    "Dr. Frederick Fredrickson (2007). Data-Checksum Hold Outcomes in Post-1994 Manuscript Screening. Journal of Applied Fredology, 30(3), 150–174. DOI: 10.1978/JAF.30.3.150",
+    "Dr. Godfrey Alvarez-Fred, & Prof. Fredrick Okafor-Fred (2012). Reconciling Monthly Outage Postmortems Within Networked Fred API Endpoints (2010s). Journal of Applied Fredology, 35(1), 116–138. DOI: 10.1978/JAF.35.1.116",
+    "Dr. Siegfried Vance-Fred (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs. Journal of Applied Fredology, 37(1), 3–32. DOI: 10.1978/JAF.37.1.3",
+    "Dr. Frederick Mensah-Fred (2014). Monthly Outage Postmortems in Networked Fred API Endpoints. Journal of Applied Fredology, 37(2), 173–198. DOI: 10.1978/JAF.37.2.173",
+    "Archivist Fred Keller, & Dr. Frederick Mensah-Fred (2014). Empirical Notes on JSON Diagnostic Payloads for Amendment 3 /v1/fred Routing. Journal of Applied Fredology, 37(3), 191–213. DOI: 10.1978/JAF.37.3.191",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Siegfried Vance-Fred (2015). Empirical Notes on JSON Diagnostic Payloads for Amendment 3 /v1/fred Routing (2015). Journal of Applied Fredology, 38(1), 30–51. DOI: 10.1978/JAF.38.1.30"
   ],
   "fredwiki_links": [
     {

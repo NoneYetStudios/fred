@@ -104,11 +104,16 @@ jaf_header('Archive (Vols. 1–49)', 'archive');
     <?php if (empty($tierArticles)): ?>
       <p style="margin:0;">No publications in this tier matched the selected decade/era filter.</p>
     <?php else: ?>
-      <?php foreach ($tierArticles as $art): ?>
+      <?php foreach ($tierArticles as $art):
+        $isArtForthcoming = jaf_is_forthcoming($art);
+      ?>
       <article class="article-item">
         <span class="badge <?= e(jaf_tier_badge_class($selectedTier)) ?>"><?= e(jaf_tier_label($selectedTier)) ?></span>
-        <span class="badge <?= ($art['status'] ?? '') === 'retracted' ? 'badge-retracted' : '' ?>">
-          <?= ($art['status'] ?? '') === 'retracted' ? 'Retracted (' . e($art['retraction_order']) . ')' : e($art['type']) ?>
+        <?php if ($isArtForthcoming): ?>
+          <span class="badge">Forthcoming · <?= e((string)($art['publication_date'] ?? '')) ?></span>
+        <?php endif; ?>
+        <span class="badge <?= jaf_effective_status($art) === 'retracted' ? 'badge-retracted' : '' ?>">
+          <?= jaf_effective_status($art) === 'retracted' ? 'Retracted (' . e($art['retraction_order']) . ')' : e($art['type']) ?>
         </span>
         <?php if (jaf_has_facsimile($art)): ?>
           <span class="badge badge-facsimile">Archival Facsimile</span>

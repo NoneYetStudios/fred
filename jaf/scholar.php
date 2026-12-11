@@ -64,6 +64,13 @@ jaf_header((string)$scholar['name'], 'scholars');
       </ul>
       <?php endif; ?>
 
+      <?php if (!empty($scholar['archival_status_note']) || ((int)$metrics['total_papers'] === 0)): ?>
+      <div class="panel-muted" style="border-left:3px solid var(--accent);margin-top:10px;margin-bottom:12px;">
+        <span class="eyebrow">Custodial Record Status · Unpublished Primary Dossiers</span>
+        <p style="margin:0;font-size:14px;"><?= e((string)($scholar['archival_status_note'] ?? 'Zero published JAF articles appear under this author profile because submitted manuscripts remain quarantined inside Fred Monograph Archives custody pending verification.')) ?></p>
+      </div>
+      <?php endif; ?>
+
       <?php if (!empty($scholar['reputation_trajectory']) || !empty($scholar['legacy_summary'])): ?>
       <div class="panel-muted" style="margin-top:10px;margin-bottom:<?= !empty($scholar['career_phases']) ? '12px' : '0' ?>;">
         <?php if (!empty($scholar['reputation_trajectory'])): ?>

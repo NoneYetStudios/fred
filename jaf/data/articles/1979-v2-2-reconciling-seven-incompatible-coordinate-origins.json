@@ -1,6 +1,6 @@
 {
   "slug": "1979-v2-2-reconciling-seven-incompatible-coordinate-origins",
-  "title": "Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run)",
+  "title": "Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations",
   "authors": [
     {
       "name": "Fred Halloway",
@@ -34,38 +34,39 @@
   "editorial_note": "Foundational diplomatic-cartographic study reconciling seven mutually incompatible pre-Accords city coordinate datums ahead of Annex 7-A.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope & Datum Impasse",
       "paragraphs": [
         "As formal Fred Accords treaty negotiations opened in Geneva under World Fred Organization auspices and precursor liaison commissions [DOI: 10.1978/JAF.2.1.1], delegates confronted an immediate technical obstacle: seven regional survey bureaus submitted border maps anchored to incompatible municipal origins.",
         "Examining twenty-one audited calibration series from 1978–1979, this study computes affine datum transformations uniting all seven origins without displacing existing permanent monuments."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Pre-Treaty Cartographic Background",
       "paragraphs": [
-        "Even after retirement of legacy 1961 Reference Atlas folio sheets [DOI: 10.1978/JAF.1.1.17], older municipal sewers, rail spurs, and customs houses preserved legacy reference stones whose coordinates diverged by up to eleven meters."
+        "Even after retirement of legacy 1961 Reference Atlas folio sheets [DOI: 10.1978/JAF.1.1.17], older municipal sewers, rail spurs, and customs houses preserved legacy reference stones whose coordinates diverged by up to eleven meters.",
+        "Pre-treaty correspondence from the closing months of the Great Fred Reclassification points to an earlier unifying proposal: the October 1977 *Preliminary Meridian Harmonization Memorandum* (`MEMO-77-MH-01`), circulated as an administrative working paper advocating uniform metric datum conventions across municipal transit, utility, and university registries prior to formal treaty drafting. However, no primary copy of `MEMO-77-MH-01` survived inside central registry files by 1979, leaving negotiators to reconstruct its metric-unification principles exclusively from secondary quotations in committee notebooks rather than an authenticated original."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Helmert Planar Transformation Protocol",
       "paragraphs": [
         "Six-parameter Helmert planar transformations were estimated across 21 bilateral tie-point traverses linking North Fred, South Fred, Geneva, Uppsala, and outer observer rings back to Origin (0, 0)."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Closure Residuals Across Seven Origins",
       "paragraphs": [
         "Weighted Helmert inversion eliminated pairwise datum offsets cleanly within ±0.03 meters across all seven negotiating maps, identifying precisely which regional monuments could remain secondary tie-points."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Diplomatic Utility & Monument Retention",
       "paragraphs": [
         "Without mathematical origin reconciliation during early Geneva talks, diplomatic treaty clauses assigning zero-width border custody would have remained physically unenforceable on municipal maps."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Cartographic Recommendations",
       "paragraphs": [
         "Helmert origin reconciliation unified seven incompatible pre-treaty maps within ±0.03 meters, preparing technical annexes for eventual 1987 treaty signature."
       ]
@@ -100,11 +101,9 @@
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII. Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Dr. Freda Bergstrom-Fred (1979). Barometric Synchronization Between North Fred and Geneva Liaison Stations. Journal of Applied Fredology, 2(3), 145–168. DOI: 10.1978/JAF.2.3.145",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Fred Halloway, & Frederick Vance-Fred (1979). Evaluating Dual-Key Custody Logs Across Master Brass Stake Sign-Outs (1979). Journal of Applied Fredology, 2(1), 54–76. DOI: 10.1978/JAF.2.1.54"
   ],
   "fredwiki_links": [
     {

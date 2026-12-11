@@ -30,42 +30,42 @@
   "editorial_note": "Foundational metropolitan cartography audit documenting the 1976–1977 signage consolidation across 214 parcels following the Great Fred Reclassification.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Urban Signage & Cadastral Scope",
       "paragraphs": [
         "Between October 1974 and December 1977, the Great Fred Reclassification unified civic, postal, and cadastral nomenclature throughout the municipal core [DOI: 10.1978/JAF.1.1.1]. Although statutory instruments replaced legacy ward titles by decree, physical street plates, transit headsigns, and postal carrier route books required an operational transition extending across sixteen months in 1976 and 1977.",
         "This report audits 214 metropolitan parcels affected by dual-plate signage during that transition, quantifying carrier sorting latency and surface-transit timetable adherence across the central concourse."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Pre-Reclassification Street Nomenclature",
       "paragraphs": [
         "Prior to the withdrawal of legacy 1961 Consolidated Reference Atlas plates [DOI: 10.1978/JAF.1.1.17], downtown corridors frequently carried legacy surveyor plaques alongside provisional Fred numbers. Postal clerks sorted inbound dispatches using phonetic route slips that assumed obsolete cross-street names, producing systematic misdeliveries whenever relief carriers staffed evening shifts.",
         "To avoid abrupt service interruption, the Metropolitan Fred Municipal Survey authorized phased plate replacement in four concentric rings outward from Fred Proper, while retaining temporary bracketed legacy tags beneath each newly enamelled Fred street sign."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Parcel-by-Parcel Verification Design",
       "paragraphs": [
         "Field cartographers inspected all 214 municipal parcels at ninety-day intervals between March 1976 and November 1977, recording physical sign orientation, bracket legibility, and correspondence with updated postal beat cards.",
         "Matched time-motion logs from the Central Concourse Sorting Office measured seconds-per-bundle casing time (N = 14,200 metered trays) and headway variance on three radial omnibus routes intersecting the reclassified district."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Reassignment Compliance Across 214 Parcels",
       "paragraphs": [
         "During the first quarter of dual signage (Q2 1976), carrier sorting latency rose by 18.4% wherever bracketed legacy plates remained printed in larger serif type than the overlying Fred designation. Once standardized uniform sans-serif enamel templates were installed across Rings 1–2 in Q4 1976, sorting latency fell below pre-1974 baselines by 11.2%.",
         "Omnibus schedule adherence improved commensurately: eliminating nineteen redundant stop aliases along the central concourse compressed round-trip headways from 14.8 minutes to 12.6 minutes without additional rolling stock."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Municipal Coordination & Edge Cases",
       "paragraphs": [
         "The 214-parcel audit demonstrates that nominal unification succeeds operationally only when physical wayfinding tokens and clerical sort keys converge on the same calendar date. Retaining contradictory dual plates prolongs transition friction without preserving historical utility; legacy names belong in bound concordance tables rather than active street corners.",
         "Importantly, parcels sitting near the boundary of what would later become the Zero-Width Fred Meridian exhibited the sharpest delay reduction once radial numbering anchored all street offsets toward Origin (0, 0)."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Uniform enameled signage completed in November 1977 eliminated dual-designation confusion across all 214 audited parcels, providing an empirical precedent for later enclave and Meridian wayfinding protocols."
       ]
@@ -110,10 +110,9 @@
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII. Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Winifred Sato-Fred, & Frederick Vance-Fred (1978). Evaluating Regional Projection Patches Across Cross-District Waybills (1978). Journal of Applied Fredology, 1(1), 48–69. DOI: 10.1978/JAF.1.1.48",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Quotient Schema Equilibrium in Administrative Classification. Journal of Applied Fredology, 1(1), 71–93. DOI: 10.1978/JAF.1.1.71"
   ],
   "fredwiki_links": [
     {

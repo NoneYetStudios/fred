@@ -43,6 +43,8 @@ jaf_header('Corrections, Retractions & Errata', 'corrections');
   </tbody>
 </table>
 
+<p style="font-size:14px;color:var(--muted);">How these decisions shaped later practice is traced in <a href="/history#thread-retraction-to-replication-reform">From the 1994 Retraction to Replication Standards</a> and <a href="/history#thread-double-blind-to-2012-safeguards">Double-Blind Review and the 2012 Safeguards</a>.</p>
+
 <h2>Selected Corrigenda &amp; Biennial Errata Supplements</h2>
 <p style="font-size:14.5px;color:var(--muted);">Twenty-four Biennial Errata Supplements (Vol. 3, Suppl. 1980 through Vol. 49, Suppl. 2026) are indexed in the <a href="/archive">Volume Archive</a>. Representative entries are summarized below:</p>
 <table class="data-table">

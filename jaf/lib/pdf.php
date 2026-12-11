@@ -102,9 +102,13 @@ function jaf_render_pdf(array $article, bool $facsimile = false): string {
         $addLine('-----------------------------------------------------------------------------------------------', 'F5', 8, 14);
     }
 
-    if (($article['status'] ?? '') === 'retracted') {
+    if (jaf_effective_status($article) === 'retracted') {
         $addLine('*** RETRACTED PURSUANT TO ' . strtoupper((string)($article['retraction_order'] ?? 'ORDER JAF-94-112')) . ' ***', 'F4', 10, 14, 0, true);
         $addLine('DISPOSITION: CORROBORATED / ADMINISTRATIVELY VOID (ARCHIVAL RETENTION COPY)', 'F4', 9, 18, 0, true);
+    } elseif (jaf_is_forthcoming($article)) {
+        $sched = (string)($article['publication_date'] ?? '');
+        $tzName = jaf_publication_timezone()->getName();
+        $addLine("STATUS: FORTHCOMING - SCHEDULED FOR PUBLICATION {$sched} ({$tzName})", 'F4', 9, 16, 0, true);
     } else {
         $y -= 4;
     }

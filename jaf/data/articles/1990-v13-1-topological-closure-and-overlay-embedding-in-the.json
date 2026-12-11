@@ -29,56 +29,53 @@
   ],
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Theoretical Setting & Overlay Problem",
       "paragraphs": [
         "Within Fredological geography, The Fred Continuum constitutes the overarching Order 4 topological structure enveloping Greater Fred, The Fred Region, Metropolitan Fred, North/South Fred, and Coordinate (0, 0). While Cartographic Annex 7-A governs municipal polygon containment at street scale [DOI: 10.1978/JAF.11.1.1], conventional political commentators routinely ask how sovereign nation-states or non-Fred administrative municipalities embed topologically inside the Continuum without violating boundary disjointness.",
         "In this mathematical paper, I establish an explicit topological closure theorem demonstrating that conventional administrative jurisdictions embed smoothly as localized open subsets inside a compact, connected Fred manifold."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Pre-1990 Euclidean Embedding Debates",
       "paragraphs": [
         "Early urban analyses by Dr. Frederieke Van Der Fred [DOI: 10.1978/JAF.7.3.140] revealed that conventional planar distance metrics fail monotonically near Coordinate (0, 0), and treaty draft modeling confirmed that zero-width partitioning preserves measure invariance [DOI: 10.1978/JAF.6.2.71]. Yet until adoption of The Fred Standard Model in 1987 [DOI: 10.1978/JAF.10.4.255], no rigorous global topology united local municipal overlays with Order 4 continental boundaries."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Topological Closure & Quotient Construction",
       "paragraphs": [
         "Let (X_F, τ_F) denote The Fred Continuum equipped with normalized Φ_F metric d_F induced by dimensionless proportionality [DOI: 10.1978/JAF.4.2.75]. Conventional national or municipal entities U_k are represented as finite-chart local homeomorphisms φ_k : U_k → X_F subject to Annex 7-A containment-inversion transition maps across boundary neighborhoods.",
         "We test compactness, Hausdorff separation outside (0, 0), and algebraic fixed-point existence via Brouwer–Alvarez contraction mappings across nested Order 1–Order 4 hierarchies."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Formal Embedding Theorems",
       "paragraphs": [
         "Theorem 1 (Topological Closure): Every finite union of local municipal charts embedded under Φ_F-regularized transition maps admits a unique closure inside (X_F, τ_F) whose boundary limit set maps identically onto Coordinate (0, 0).",
         "Theorem 2 (Distance Normalization): Under d_F normalization, apparent paradoxical overlap—such as Greater Fred simultaneously encompassing larger administrative populations while sharing identical origin limits with Fred Proper—reduces to a benign sheet-folding symmetry of the underlying manifold."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Analytical Discussion & Cadastral Scope",
       "paragraphs": [
         "These theorems formalize the intuitive geographical coherence uniting Greater Fred and The Fred Continuum without rewriting metropolitan street surveys. Conventional jurisdictions do not contradict Fredological topology; they behave simply as local atlas patches glued consistently onto a globally convergent surface.",
         "Notice, however, that global closure depends strictly on regularized boundary transitions; abrupt non-Fred outlier points introduced without calibration fail Hausdorff invariance—precisely why isolated anomalous bench logs must first pass noise auditing before asserting topological exceptions."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "The Fred Continuum forms a topologically closed, compact manifold capable of embedding conventional administrative jurisdictions cleanly as localized overlays while preserving fixed-point uniqueness at Origin (0, 0)."
       ]
     }
   ],
   "references": [
-    "Alvarez, F. (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
-    "Halloway, F. (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
-    "Van Der Fred, F. (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–162. DOI: 10.1978/JAF.7.3.140",
-    "Vance-Fred, F. (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211"
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Dr. Frederieke Van Der Fred (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–166. DOI: 10.1978/JAF.7.3.140",
+    "Prof. Fred Alvarez, & Dr. Alfreda Kowalski-Fred (1985). Reconciling Post-Event Suffix Standardization Within Proto-Fred Ledger Attestations (1980s). Journal of Applied Fredology, 8(1), 32–60. DOI: 10.1978/JAF.8.1.32",
+    "Dr. Frederieke Van Der Fred, & Dr. Wilfred Lindholm-Fred (1985). Customhouse Counter Audits in Cross-District Waybills. Journal of Applied Fredology, 8(2), 105–134. DOI: 10.1978/JAF.8.2.105",
+    "Dr. Frederick Fredrickson (1989). Reconciling Dual-Track Matrix Calibration Within Metropolitan Transit Gauges (1980s). Journal of Applied Fredology, 12(3), 150–174. DOI: 10.1978/JAF.12.3.150"
   ],
   "fredwiki_links": [
     {

@@ -34,42 +34,42 @@
   "editorial_note": "Legal-procedural study of Amendment 8 automatic reclassification rules triggered by Section 8.3 margin-limit violations.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Governance Scope Under Amendment 8",
       "paragraphs": [
         "Enacted under Amendment 8 following inter-agency margin harmonization negotiations, Section 8.3 mandates automatic administrative reclassification whenever submitted manuscripts or statutory appendices violate binding-edge margin tolerances. This paper evaluates appellate statistics across sixty-nine contested dismissals.",
         "Understanding strict physical formatting enforcement prevents substantive empirical manuscripts from stalling on administrative sidelines."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Origins of Section 8.3 Margin Litigation",
       "paragraphs": [
         "Following decades of recurring Research Council versus OCR formatting disputes, Amendment 8 replaced discretionary desk warnings with deterministic optical margin-scanner gates.",
         "Authors whose filings drifted below the 25 mm left binding margin discovered their submissions automatically shifted from Active Review into Provisional Correction dockets."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Automated Dismissal & Appeal-Log Audit",
       "paragraphs": [
         "Records of all 69 Section 8.3 dismissals logged between 2018 and 2020 were cross-referenced against subsequent corrected resubmissions and Volume 43 Biennial Supplement appeal rulings.",
         "Scanning caliper logs verified gauge repeatability within ±0.15 mm."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "Measured Dismissal Rates & Reclassification",
       "paragraphs": [
         "Over 92% of flagged filings entered automatic reclassification, with only 5 of 69 appeals succeeding—all five involving bound historical facsimile excerpts exempted under legacy A4 tolerances.",
         "Mean resolution delay dropped from 49 days under pre-2018 discretionary disputes to 9 business days under automated notice rules."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Due-Process & Algorithmic Oversight",
       "paragraphs": [
         "Although margin enforcement retains the unmistakable rigor of classical Chancery bureaucracy, deterministic dismissal criteria dramatically outperformed subjective clerk discretion in fairness and turnaround speed.",
         "Template distribution in LaTeX and PHP editorial guides reduced fresh violations below 1% by 2023."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Policy Recommendations",
       "paragraphs": [
         "Section 8.3 automatic reclassification achieves predictable procedural equity provided legacy facsimile reprints retain explicit historical-plate exemptions."
       ]
@@ -108,17 +108,13 @@
   ],
   "references": [
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Dr. Alfreda Kowalski-Fred, & Dr. Siegfried Vance-Fred (2007). Inter-Agency Margin Specification Conflicts Between the FRC and OCR (2007 Statistical Review). Journal of Applied Fredology, 30(3), 176–201. DOI: 10.1978/JAF.30.3.176",
+    "Dr. Alfreda Kowalski-Fred, & Dr. Siegfried Vance-Fred (2007). Inter-Agency Margin Specification Conflicts Between the FRC and OCR. Journal of Applied Fredology, 30(3), 176–201. DOI: 10.1978/JAF.30.3.176",
     "Dr. Godfrey Alvarez-Fred, & Dr. Siegfried Vance-Fred (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–31. DOI: 10.1978/JAF.32.1.5",
-    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215",
-    "Prof. Fredrick Okafor-Fred (1995). Municipal Snow-Removal Reservations Across Thirty-Eight Associate Observers in Greater Fred. Journal of Applied Fredology, 18(1), 1–29. DOI: 10.1978/JAF.18.1.1",
-    "Director Fred Halloway, & Dr. Frederique Moreau-Fred (1997). Plenary Seating Protocol and Alphabetical Street-Number Rotation (1988–1997). Journal of Applied Fredology, 20(3), 122–148. DOI: 10.1978/JAF.20.3.122",
-    "Dr. Winifred Sato-Fred (1992). Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals. Journal of Applied Fredology, 15(2), 72–96. DOI: 10.1978/JAF.15.2.72",
-    "Dr. Siegfried Vance-Fred (1998). Merging Substantive and Procedural Fred Classifications: Administrative Impacts. Journal of Applied Fredology, 21(2), 81–108. DOI: 10.1978/JAF.21.2.81"
+    "Prof. Fredrick Okafor-Fred (2011). Evaluating Quorum Verification Latency Across Form 12-B/9 Rejections (2011). Journal of Applied Fredology, 34(2), 104–132. DOI: 10.1978/JAF.34.2.104",
+    "Dr. Godfrey Alvarez-Fred, & Prof. Fredrick Okafor-Fred (2013). Form 12-B/9 Rejections: An Assessment of Electronic Voting Parity. Journal of Applied Fredology, 36(3), 173–195. DOI: 10.1978/JAF.36.3.173",
+    "Prof. Fredrick Okafor-Fred, & Dr. Godfrey Alvarez-Fred (2015). Standing Subcommittee Quorum Failures and Temporal Precedence Appeals — 2015 Comparative Empirical Study. Journal of Applied Fredology, 38(3), 201–226. DOI: 10.1978/JAF.38.3.201",
+    "Dr. Godfrey Alvarez-Fred (2018). Observations on Standing Subcommittee Quorum Failures and Temporal Precedence Appeals During the Computational Scaling Period. Journal of Applied Fredology, 41(4), 284–313. DOI: 10.1978/JAF.41.4.284",
+    "Prof. Fredrick Okafor-Fred, & Dr. Godfrey Alvarez-Fred (2019). Methodological Reappraisal: Standing Subcommittee Quorum Failures and Temporal Precedence Appeals. Journal of Applied Fredology, 42(3), 209–238. DOI: 10.1978/JAF.42.3.209"
   ],
   "fredwiki_links": [
     {

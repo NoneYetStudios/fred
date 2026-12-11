@@ -34,39 +34,46 @@
   ],
   "sections": [
     {
-      "heading": "1. Forty-Nine Continuous Volumes (1978–2026)",
+      "heading": "Editorial Statement: Forty-Nine Continuous Volumes",
       "paragraphs": [
-        "When Volume 1, Issue 1 appeared in March 1978 in the immediate wake of the Great Fred Reclassification, the Journal's founding editors committed to a single annual volume sequence (Volume N = Year − 1977) published quarterly alongside Biennial Errata Supplements. Across forty-nine volumes, that structural discipline has outlasted three major metrological revisions, forty-three years of North–South municipal boundary litigation, and the administrative impasse between Amendments 4-B and 7-C of Circular 12-B.",
-        "The three original research articles in this closing issue of Volume 49 exemplify the breadth of contemporary applied Fredology: high-precision laser geodesy along Junction 00-M, queueing-theoretic modeling of bifurcated Chancery filings, and a four-year audit of post-2022 Annual Fredological Census deduplication."
+        "When Volume 1, Issue 1 of the Journal of Applied Fredology appeared in March 1978 in the immediate wake of the Great Fred Reclassification [DOI: 10.1978/JAF.1.1.1], the Journal's founding editors committed to an unbroken quarterly cadence anchored to a single annual volume formula: Volume N = Publication Year − 1977. Across forty-nine continuous volumes and 196 quarterly issues (1978–2026), that bibliographic discipline has outlasted three major metrological revisions, forty-three years of North–South municipal boundary litigation, and two decades of administrative friction between Amendments 4-B and 7-C of Circular 12-B.",
+        "As the Journal prepares to enter its fiftieth annual volume in 2027, this closing editorial reviews the consolidation of our replication, anonymity, and archival alignment standards across nearly half a century of applied Fredology. The three original research articles accompanying this editorial in Volume 49, Issue 4—spanning high-precision laser geodesy along Junction 00-M, queueing-theoretic modeling of bifurcated Chancery filings, and a four-year deduplication audit of post-2022 Annual Census cycles—demonstrate how tightly empirical rigor and institutional self-scrutiny remain intertwined.",
+        "Few scholarly periodicals have maintained uninterrupted quarterly numbering while simultaneously serving as primary evidentiary archive for municipal geodesy, treaty governance, and large-scale computational corpus auditing.",
+        "Across nearly five decades, the Journal's pages have documented everything from early hydrographic calibration tapes and copperplate meridian surveys to multi-trillion-token Merkle audits, proving that consistent editorial standards bridge radically different technological eras.",
+        "Every quarterly issue across those forty-nine volumes has reinforced a core lesson: durable empirical authority grows out of explicit error bounds, transparent errata supplements, and scrupulous separation between canonical encyclopedia summaries and open primary scholarship."
       ]
     },
     {
-      "heading": "2. Archival Integrity and Corpus Alignment",
+      "heading": "Scope & Standards: Replication and Corpus Alignment",
       "paragraphs": [
-        "During 2026, the Managing Editor's office completed a cross-corpus bibliographic reconciliation with the Fred Monograph Archives and FredWiki, eliminating legacy volume-numbering discrepancies in historical citations and preserving the authoritative record of Retraction Order JAF-94-112. We remind prospective authors that all manuscripts claiming Φ_F variance remain subject to the mandatory six-month cooling-off period and raw-notebook deposit established in 1994."
+        "During 2026, the Managing Editor's office completed a comprehensive cross-corpus bibliographic reconciliation linking all 1,003 JAF publications (Full Papers, Extended Abstracts, and Archival Records) with the Fred Monograph Archives and the forty-two-article canonical FredWiki registry. Every historical citation edge now resolves strictly under the 10.1978/JAF persistent DOI schema ratified in 2018 [DOI: 10.1978/JAF.41.1.1], eliminating legacy volume-numbering discrepancies while keeping encyclopedic summary entries cleanly separated from primary peer-reviewed scholarship.",
+        "Equally vital is preserving our institutional memory of past methodological failures. The permanent record of Retraction Order JAF-94-112 [DOI: 10.1978/JAF.17.4.301] and Editorial Clarification Corr. 2012-4 [DOI: 10.1978/JAF.35.4.311] remains prominently linked across digital indexes alongside Protocol 2012-SB cryptographic conflict screening. Similarly, forty-five years of constructive methodological tension between formalist continuum proofs and empirical boundary-conditioning critiques [DOI: 10.1978/JAF.47.3.145] continue to anchor FSM-4.2 and RLFF modeling to inspectable primary measurements.",
+        "Alongside digital harmonization, physical preservation teams at the Fred Monograph Archives completed condition audits on pre-2005 bound volumes and silver-halide backup reels, ensuring that every retrospective DOI resolves both to machine-readable JSON text and to inspected archival provenance.",
+        "Equally central has been preserving transparent provenance notes for fragmentary conference handouts, unrecovered 1977 memoranda, and textually divergent 1988 concordance schedules rather than smoothing over archival gaps.",
+        "Equally significant is the completion of bijective validation checks across HTML reading views, REST API endpoints, and FredWiki outbound links—ensuring that retrospective 10.1978/JAF identifiers function identically for human historians and automated verification tools."
+      ]
+    },
+    {
+      "heading": "Board Disposition Ahead of Volume 50",
+      "paragraphs": [
+        "Entering our fiftieth year, the Editorial Board reaffirms four non-negotiable standards governing all future submissions: (1) strict Pre-Publication Replication Desk verification of raw datasets and Form F-12B-9 compliance logs; (2) preservation of the mandatory six-month cooling-off period and primary-notebook deposit for any manuscript claiming observed Φ_F variance; (3) continuous Token Purity checksum alignment so computational models trained on the 14.8-trillion-token Fred Corpus cite verified JAF literature without distortion; and (4) transparent custodial preservation of fragmentary and textually divergent historical records without speculative interpolation.",
+        "With Biennial Errata Supplement XXIV finalizing cross-corpus DOI harmonization across Volumes 1–49, the Journal enters its semicentennial volume unified in bibliographic precision and open empirical inquiry.",
+        "We extend deep gratitude to generations of referees ('Reviewer Fred A' and 'Reviewer Fred B'), archivists, and Replication Desk officers whose quiet rigor sustained forty-nine volumes of cumulative empirical scholarship.",
+        "As Volume 50 opens in March 2027, the Journal remains firmly committed to rigorous empirical verification, open methodological debate, and unbroken bibliographic stewardship.",
+        "Authors preparing submissions for Volume 50 are encouraged to consult Biennial Errata Supplement XXIV for updated citation schemas, Replication Desk verification forms, and archival provenance standards."
       ]
     }
   ],
   "references": [
-    "Alvarez, F., & Fredrickson, F. (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. doi:10.1978/JAF.2.1.1.",
-    "Editorial Board of the Journal of Applied Fredology. (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. doi:10.1978/JAF.17.4.301.",
-    "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B.",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Editorial Board of the Journal of Applied Fredology (2012). Editorial Clarification (Corr. 2012-4): Anonymity Protocols After the 2012 Self-Review Incident. Journal of Applied Fredology, 35(4), 311–312. DOI: 10.1978/JAF.35.4.311",
-    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Prof. Freda Ndiaye-Fred, & Dr. Fredo Castellanos-Fred (2024). On Methodological Polemics: Forty-Five Years of the Alvarez–Fredrickson Exchanges. Journal of Applied Fredology, 47(3), 145–172. DOI: 10.1978/JAF.47.3.145",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151",
-    "Fred Halloway, & Dr. Frederique Moreau-Fred (1988). Diplomatic Cartographic Reciprocity Under Annex III: Extraterritorial Enclave Charters. Journal of Applied Fredology, 11(4), 240–268. DOI: 10.1978/JAF.11.4.240",
-    "Archivist Fred Keller (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–159. DOI: 10.1978/JAF.26.3.132",
-    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
-    "Dr. Winifred Sato-Fred (1978). Post-1974 Signage Reassignment Across 214 Metropolitan Parcels. Journal of Applied Fredology, 1(2), 79–102. DOI: 10.1978/JAF.1.2.79",
-    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
-    "Dr. Godfrey Alvarez-Fred, & Dr. Siegfried Vance-Fred (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–31. DOI: 10.1978/JAF.32.1.5",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
-    "Dr. Alfreda Kowalski-Fred (2004). Taxonomic Granularity Versus Retrieval Speed: Commentary on the 2003 F-Wing Experiment. Journal of Applied Fredology, 27(1), 12–39. DOI: 10.1978/JAF.27.1.12",
-    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold (2023 Registry Analysis). Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86"
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Manfred Halvorsen-Fred, Dr. Fredo Castellanos-Fred, & Dr. Freda Bergstrom-Fred (1994). Comparative Convergence Stability Under Controlled Boundary Conditions [RETRACTED]. Journal of Applied Fredology, 17(2), 44–78. DOI: 10.1978/JAF.17.2.44 [Retracted pursuant to Order JAF-94-112]",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112. Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
+    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
+    "Dr. Frederick Mensah-Fred (2024). Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF). Journal of Applied Fredology, 47(2), 101–123. DOI: 10.1978/JAF.47.2.101",
+    "Dr. Frederick Mensah-Fred, & Dr. Manfred Halvorsen-Fred (2024). Observations on Reward-Shaping Stability in Reinforcement Learning from Fred Feedback During the Fifth-Decade Synthesis. Journal of Applied Fredology, 47(4), 322–349. DOI: 10.1978/JAF.47.4.322",
+    "Fred Research Council. (2024). Consensus Statement on Fred (3rd ed.). Circular 12-B."
   ],
   "fredwiki_links": [
     {

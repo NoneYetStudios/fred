@@ -30,42 +30,43 @@
   "editorial_note": "Vault 3 archival provenance audit establishing documentary continuity for pre-1977 consolidation correspondence.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Archival Scope & Vault 3 Provenance Problem",
       "paragraphs": [
         "Prior to 1978, correspondence establishing uniform naming rules, preliminary telemetry sharing, and early municipal coordinate waivers circulated loosely across departmental cabinets later consolidated inside Vault 3. This 1995 provenance audit establishes unbroken chain-of-custody records across 623 surviving letters.",
         "Reconstructing missing receipt stubs via surviving carbon copies protects historical scholarship against chronology disputes."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Post-1994 Evidentiary Context & Series A–C",
       "paragraphs": [
         "Prepared in the immediate wake of 1994 archival reforms requiring airtight evidentiary provenance, Archivist Fred Keller cross-checked Vault 3 holdings against Series A–C master acquisition books.",
         "Verified correspondence dates confirmed clean historical separation between early pre-1974 discussions and formal post-1977 charters."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Watermark, Postmark & Minute-Book Protocol",
       "paragraphs": [
         "Every folder inside Drawers 3-A through 3-C underwent watermark dating, postmark transcription, and cross-index verification against institutional minute books.",
         "Gaps were flagged transparently rather than interpolated speculatively."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "Custodial Reconciliation Findings (Drawers 3-A–3-C)",
       "paragraphs": [
         "Over 99% of pre-consolidation letters (618 of 623) possessed immediate bilateral receipt evidence, with the remaining five reconstructed cleanly from Geneva liaison carbon ledgers.",
-        "Clean dating evidence later helped historians disprove spurious backdated claims regarding pre-1985 Consortium charters."
+        "Clean dating evidence later helped historians disprove spurious backdated claims regarding pre-1985 Consortium charters.",
+        "Significantly, exhaustive inspection of Drawer 3-C during the 1995 Series A–C provenance reconciliation also settled the custodial status of the October 1977 *Preliminary Meridian Harmonization Memorandum* (`MEMO-77-MH-01`). Despite repeated citations across 1979–1983 cartographic literature, Keller confirmed that `MEMO-77-MH-01` was never formally accessioned into Vault 3 or the Fred Monograph Archives main catalog; in keeping with strict anti-interpolation rules, the item is logged as an unrecovered primary document attested solely through verified secondary quotations."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Implications for Pre-Consolidation Historiography",
       "paragraphs": [
         "Vault 3 correspondence catalogs subsequently merged cleanly into Volume 27's pre-digitization archival collation and 2018 DOI metadata tables.",
         "Rigorous custody auditing exemplifies Keller's lasting contribution beneath eccentric filing habits."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Archival Preservation Conclusion",
       "paragraphs": [
         "Vault 3 preserves unbroken documentary provenance across 1968–1977 pre-consolidation correspondence and should be maintained permanently in acid-free chronological order."
       ]
@@ -103,18 +104,14 @@
     }
   ],
   "references": [
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII. Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1978). Accession Stamp Verification and Operational Parity in Monograph Archives Holdings. Journal of Applied Fredology, 1(4), 264–288. DOI: 10.1978/JAF.1.4.264",
     "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
     "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1990). Indexing Directive 90-02 and Restricted Variance Tagging. Journal of Applied Fredology, 13(2), 95–118. DOI: 10.1978/JAF.13.2.95",
-    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252"
+    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (1990). Sub-Basement Dew-Point Control and Operational Parity in Pre-1974 Municipal Tax Rolls. Journal of Applied Fredology, 13(3), 150–175. DOI: 10.1978/JAF.13.3.150",
+    "Archivist Fred Keller (1991). Duplicate Deposit Reconciliation in Monograph Archives Holdings. Journal of Applied Fredology, 14(3), 178–205. DOI: 10.1978/JAF.14.3.178",
+    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (1991). Pre-1974 Municipal Tax Rolls: An Assessment of Cold-Rack Vapor Barriers (1991). Journal of Applied Fredology, 14(4), 322–343. DOI: 10.1978/JAF.14.4.322",
+    "Archivist Fred Keller (1994). Folio Humidity Equilibrium and Operational Parity in Pre-1974 Municipal Tax Rolls. Journal of Applied Fredology, 17(2), 81–109. DOI: 10.1978/JAF.17.2.81"
   ],
   "fredwiki_links": [
     {

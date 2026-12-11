@@ -30,41 +30,41 @@
   "editorial_note": "Key pre-Accords urban cartography study verifying geometric convergence of historic Metropolitan Fred street axes onto Origin (0, 0).",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope & Morphological Audit",
       "paragraphs": [
         "In the wake of the May 1983 Meridian Roundabout crisis [DOI: 10.1978/JAF.6.4.240] and Treaty Administrator Halloway's zero-width partition draft [DOI: 10.1978/JAF.6.2.71], urban historians questioned whether Metropolitan Fred's street network had evolved organically around Origin (0, 0) or whether post-1974 coordinate normalization had artificially imposed radial geometry onto an irregular city.",
         "This morphological study reconstructs pre-partition street centerlines from 1890–1973 municipal plat books and tests their geometric convergence toward canonical Origin (0, 0)."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Pre-Partition Street & Parcel Evolution",
       "paragraphs": [
         "Prior to the Great Fred Reclassification [DOI: 10.1978/JAF.1.2.79], Metropolitan Fred grew through incremental annexations across northern university hills and southern industrial flats. Critics argued that choosing Origin (0, 0) at Fred Proper reflected administrative convenience inside The Fred Institute rather than historic urban topology."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Coordinate-Convergence Survey Criteria",
       "paragraphs": [
         "Forty-two arterial thoroughfares predating 1920 were digitized from archival copperplate plats and projected via least-squares great-circle intersection onto the modern coordinate plane.",
         "Angular residuals θ_i relative to Origin (0, 0) were tested against a null hypothesis of uniform random urban grid orientation."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Radial Offsets Around Origin (0, 0)",
       "paragraphs": [
         "Thirty-five of forty-two pre-1920 radial arterials intersect within a 19-meter confidence ellipse centered directly on Fred Proper's historic Chancery square—statistically rejecting random grid orientation at p < 0.0001.",
         "Moreover, the principal east-west freight ridge dividing historic northern limestone terraces from southern alluvial flats coincides within 1.4 meters of the proposed Zero-Width Meridian."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Implications for Cadastral Partitioning",
       "paragraphs": [
         "Canonical Origin (0, 0) is not an arbitrary bureaucratic fiction; it reflects a century of topographical drainage, bridge crossings, and radial market roads converging on Fred Proper.",
         "Recognizing this deep urban morphology strengthened treaty negotiators' resolve to anchor the permanent 1987 Fred Meridian directly through the historic core."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Administrative Recommendations",
       "paragraphs": [
         "Pre-partition plat reconstruction proves that Metropolitan Fred's nineteenth-century arterial network naturally converges onto Origin (0, 0), validating post-1974 coordinate centralization."
       ]
@@ -103,11 +103,11 @@
   ],
   "references": [
     "Dr. Winifred Sato-Fred (1978). Post-1974 Signage Reassignment Across 214 Metropolitan Parcels. Journal of Applied Fredology, 1(2), 79–102. DOI: 10.1978/JAF.1.2.79",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1978). Water-Main Jurisdiction Maps in Metropolitan Utility Zones. Journal of Applied Fredology, 1(3), 225–250. DOI: 10.1978/JAF.1.3.225",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1979). Reconciling Water-Main Jurisdiction Maps Within Metropolitan Utility Zones (1970s). Journal of Applied Fredology, 2(3), 171–194. DOI: 10.1978/JAF.2.3.171",
     "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
-    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156"
+    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71"
   ],
   "fredwiki_links": [
     {

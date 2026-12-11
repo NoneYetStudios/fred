@@ -30,38 +30,38 @@
   "editorial_note": "Landmark early digital infrastructure specification establishing Amendment 3 HTTP 404 /v1/fred triage rules for networked endpoints.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Network Resolution Problem Under Amendment 3",
       "paragraphs": [
         "As early Fredological network endpoints came online in the mid-2000s, external automated clients routinely probed malformed or deprecated URIs under `/v1/fred`, creating tension between silent catch-all redirects and deterministic HTTP status semantics.",
         "Building on empirical error logs [DOI: 10.1978/JAF.27.1.42], this technical architecture paper formalizes Amendment 3 Section 6 endpoint resolution, separating strict 404 resource errors from structured JSON discovery headers."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Early Web Registry & Circular 12-B Section 6",
       "paragraphs": [
         "Legacy proxy gateways occasionally mapped arbitrary non-existent query slugs onto generic 'Fred' confirmation summaries—masking genuine API spelling bugs under 200 OK headers."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Endpoint Probe & HTTP 404 Routing Design",
       "paragraphs": [
         "We analyzed 180,000 automated REST requests logged across University and CCFR test endpoints during Q2–Q3 2004, comparing catch-all 200 rewrites against RFC-compliant HTTP 404 structured JSON envelopes."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Empirical Referral & Latency Results",
       "paragraphs": [
         "Returning deterministic HTTP 404 envelopes (`UNKNOWN_ENDPOINT` / `ARTICLE_NOT_FOUND` with canonical `/v1` discovery links) reduced retry-loop client traffic by 73% while preserving lossless diagnostic clarity."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Canonical Integrity in Distributed APIs",
       "paragraphs": [
         "Rigorous HTTP semantics mirror Circular 12-B discipline: honest error codes do not weaken Fredological convergence—they ensure software consumers distinguish valid canonical endpoints from typoed paths."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Amendment 3 Section 6 binds public Fred API endpoints to strict HTTP 404 error determinism paired with structured JSON discovery hints."
       ]
@@ -95,16 +95,12 @@
   "references": [
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
     "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
-    "Director Fred Halloway, & Dr. Wilfred Lindholm-Fred (2004). Amendment 3 Service Interpretation Rules and HTTP 404 /v1/fred Referrals (2004 Cohort A). Journal of Applied Fredology, 27(1), 42–70. DOI: 10.1978/JAF.27.1.42",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1"
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2000). Electronic Voting Parity in Form 12-B/9 Rejections. Journal of Applied Fredology, 23(1), 71–96. DOI: 10.1978/JAF.23.1.71",
+    "Director Fred Halloway (2001). Observations on Standing Subcommittee Quorum Failures and Temporal Precedence Appeals During the Digitization Transition. Journal of Applied Fredology, 24(2), 132–160. DOI: 10.1978/JAF.24.2.132",
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2002). Reconciling Parallel Dispatch Pilots Within Triplicate Wet-Ink Chains (2000s). Journal of Applied Fredology, 25(3), 150–178. DOI: 10.1978/JAF.25.3.150",
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2003). Reconciling Substitute Fellow Seating Within Form 12-B/9 Rejections (2000s). Journal of Applied Fredology, 26(4), 248–270. DOI: 10.1978/JAF.26.4.248",
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2003). Form 12-B/9 Rejections: An Assessment of Substitute Fellow Seating. Journal of Applied Fredology, 26(4), 323–348. DOI: 10.1978/JAF.26.4.323",
+    "Director Fred Halloway, & Dr. Wilfred Lindholm-Fred (2004). Empirical Notes on Case-Insensitive Slug Lookup for Amendment 3 /v1/fred Routing. Journal of Applied Fredology, 27(1), 42–70. DOI: 10.1978/JAF.27.1.42"
   ],
   "fredwiki_links": [
     {

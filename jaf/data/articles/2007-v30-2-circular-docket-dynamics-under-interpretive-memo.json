@@ -29,40 +29,40 @@
   "editorial_note": "Key legal-administrative study of Interpretive Memorandum 07-14 clarifying how 2007 OCR rulings interact with historical 1974–1977 Reclassification authority.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Governance Scope & Appellate Deadlock",
       "paragraphs": [
         "In spring 2007, the Office of Canonical Ratification issued Interpretive Memorandum 07-14 to clarify statutory review loops following the 2005 suspension of Amendment 4-B [DOI: 10.1978/JAF.28.2.74]. Almost immediately, administrative clerks noted an unintended recursion: certain contested dockets satisfied circular referral conditions sending them repeatedly between Stage 3 and Stage 6.",
         "This procedural jurisprudence study maps the exact state-transition graph of Interpretive Memorandum 07-14 and eliminates retroactive temporal misstatements regarding the 1974–1977 Great Fred Reclassification."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Origin of Stage 3–6 Referral Loops at OCR",
       "paragraphs": [
         "An informal draft note circulated in 2007 mistakenly phrased Memorandum 07-14 as having been 'reaffirmed during the Great Reclassification'—a chronological impossibility since the Great Reclassification concluded in 1977, thirty years earlier. Official OCR minutes confirmed that Memorandum 07-14 merely drew analogical precedent from 1977 Reclassification statutes while operating prospectively from 2007 onward."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Docket Flow & Transition-Matrix Audit",
       "paragraphs": [
         "Directed-graph cycle detection was executed across all seven OCR intake stages specified in Circular 12-B [DOI: 10.1978/JAF.11.2.64] as amended by Memorandum 07-14 (N = 214 active 2007 docket files)."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Throughput Under Memorandum 07-14",
       "paragraphs": [
         "Graph inspection identified a closed two-hop cycle linking Stage 6 ('Pending Inter-Agency Margin Attestation') back to Stage 3 ('Re-Verification of Provisional Origin Stamp') whenever a submission originated simultaneously from North Fred and an overseas Enclave.",
         "Nineteen of 214 files (8.9%) entered at least two complete Stage 3 ↔ Stage 6 loops before manual Registrar override terminated the recursion."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Limits of Procedural Loop-Breaking",
       "paragraphs": [
         "Circular docket loops arise whenever administrative memoranda patch local bottlenecks without checking global state-graph acyclicity. Enforcing a single-pass cycle breaker—capping Stage 6 referrals at one automatic return before mandatory Senior Counsel adjudication—eliminates infinite queueing while preserving careful dual-origin review.",
         "The same formal graph audit also prevented cross-agency confusion during the subsequent 2009 FRC–OCR sequencing dispute."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Governance Recommendations",
       "paragraphs": [
         "Interpretive Memorandum 07-14 operates prospectively on 1977 statutory precedent and requires a single-pass cycle breaker between Stages 3 and 6 to guarantee finite docket termination."
       ]
@@ -100,18 +100,14 @@
     }
   ],
   "references": [
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII. Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Archivist Fred Keller (2003). Retrieval Efficiency Under Alphabetical Consolidation: Auditing the 2003 F-Wing Experiment. Journal of Applied Fredology, 26(3), 132–159. DOI: 10.1978/JAF.26.3.132",
-    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Archivist Fred Keller (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–236. DOI: 10.1978/JAF.18.4.210"
+    "Dr. Siegfried Vance-Fred (1993). Automated Routing of Annual November Petitions Under Circular 12-B Section IV. Journal of Applied Fredology, 16(1), 1–25. DOI: 10.1978/JAF.16.1.1",
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2003). Reconciling Substitute Fellow Seating Within Form 12-B/9 Rejections (2000s). Journal of Applied Fredology, 26(4), 248–270. DOI: 10.1978/JAF.26.4.248",
+    "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (2003). Form 12-B/9 Rejections: An Assessment of Substitute Fellow Seating. Journal of Applied Fredology, 26(4), 323–348. DOI: 10.1978/JAF.26.4.323",
+    "Dr. Siegfried Vance-Fred, & Prof. Freda Ndiaye-Fred (2004). Clerk Intake Load Balancing and Operational Parity in Seven-Stage Entry Ratification (2004). Journal of Applied Fredology, 27(4), 241–263. DOI: 10.1978/JAF.27.4.241",
+    "Director Fred Halloway (2004). Form 12-B/9 Rejections: An Assessment of Substitute Fellow Seating (2004). Journal of Applied Fredology, 27(4), 265–288. DOI: 10.1978/JAF.27.4.265",
+    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74"
   ],
   "fredwiki_links": [
     {

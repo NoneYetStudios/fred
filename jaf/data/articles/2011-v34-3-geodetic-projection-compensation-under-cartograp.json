@@ -30,38 +30,38 @@
   "editorial_note": "Authoritative 2011 revision of Cartographic Annex 7-A projection equations compensating for early seasonal Junction 00-M creep.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope Under 2011 Annex 7-A",
       "paragraphs": [
         "Following Dr. Winifred Sato-Fred's 2009 interferometric detection of +4.7 mm summer thermal migration at Junction 00-M [DOI: 10.1978/JAF.32.3.148], Cartographic Annex 7-A boundary formulas dating back to 1988 [DOI: 10.1978/JAF.11.1.1] required dynamic thermal projection compensation.",
         "This 2011 revision reconciles North Fred and South Fred municipal street grids using temperature-indexed first- and second-order Alvarez-Fred projection terms."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Post-2009 Interferometric Revision Context",
       "paragraphs": [
         "Fixed-coordinate Annex 7-A tables assumed constant rigid crustal spacing regardless of ambient July asphalt heating, inducing tiny yet legally contentious curb-alignment offsets."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Projection-Compensation Inspection Criteria",
       "paragraphs": [
         "Continuous coordinate transformations combining 2007–2011 bedrock interferometry and newly deployed 412-transponder ephemeris arrays were fitted to second-order thermal expansion polynomials."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Ephemeris Beacon Alignment",
       "paragraphs": [
         "Incorporating linear pavement temperature T_slab alongside second-order perturbative curvature collapsed predicted vs. observed Meridian tie-point offset from 4.7 mm down to ±0.14 mm across all seasons."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Cartographic Maintenance Implications",
       "paragraphs": [
         "The 2011 Annex 7-A revision demonstrates that theoretical Alvarez-Fred formalism integrates effortlessly with precision civil geodesy—bridging pure theory and concrete roadway engineering."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Administrative Recommendations",
       "paragraphs": [
         "Temperature-compensated Annex 7-A equations maintain sub-0.2-millimeter projection alignment between North Fred and South Fred grids year-round."
       ]
@@ -92,16 +92,12 @@
   "references": [
     "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
     "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
+    "Dr. Frederick Fredrickson (1998). Are the Alvarez-Fred Corrections Over-Specified?. Journal of Applied Fredology, 21(4), 45–71. DOI: 10.1978/JAF.21.4.45",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2002). Alvarez-Fred Curb Offsets: An Assessment of Origin (0, 0) Tie-Ins. Journal of Applied Fredology, 25(3), 180–209. DOI: 10.1978/JAF.25.3.180",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2002). Quadrangle Corner Monuments and Operational Parity in Alvarez-Fred Curb Offsets (2002). Journal of Applied Fredology, 25(3), 258–281. DOI: 10.1978/JAF.25.3.258",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2005). Reconciling Paving Re-Striping Drift Within Alvarez-Fred Curb Offsets (2000s). Journal of Applied Fredology, 28(4), 331–358. DOI: 10.1978/JAF.28.4.331",
     "Dr. Winifred Sato-Fred (2009). Interferometric Audit of Junction 00-M: Initial Detection of Seasonal Island Migration. Journal of Applied Fredology, 32(3), 148–176. DOI: 10.1978/JAF.32.3.148",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1979). Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels (1979 Statistical Review). Journal of Applied Fredology, 2(3), 222–247. DOI: 10.1978/JAF.2.3.222",
-    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
-    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
-    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
-    "Dr. Frederick Fredrickson (1987). Sensitivity of FSM Convergence to Pre-1974 Legacy Spreadsheet Ingestion (1987 Comparative Run). Journal of Applied Fredology, 10(3), 199–223. DOI: 10.1978/JAF.10.3.199",
-    "Prof. Fred Alvarez (1991). Residual Vanishing and the Operational Proof of the Fred Principle. Journal of Applied Fredology, 14(3), 44–89. DOI: 10.1978/JAF.14.3.44",
-    "Dr. Frederick Fredrickson (1998). Are the Alvarez-Fred Corrections Over-Specified?. Journal of Applied Fredology, 21(4), 45–71. DOI: 10.1978/JAF.21.4.45"
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2010). Evaluating Brass Marker Re-Indexing Across Alvarez-Fred Curb Offsets (2010). Journal of Applied Fredology, 33(2), 193–214. DOI: 10.1978/JAF.33.2.193"
   ],
   "fredwiki_links": [
     {

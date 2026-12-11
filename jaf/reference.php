@@ -52,12 +52,14 @@ jaf_header('Reference Works & Terminology', 'reference');
       <div id="jafRefList">
         <?php foreach ($terms as $t):
           $cat = (string)($t['category'] ?? '');
+          $termId = 'term-' . trim(preg_replace('/[^a-z0-9]+/', '-', strtolower((string)($t['term'] ?? ''))), '-');
         ?>
-        <article class="article-item jaf-ref-item" data-cat="<?= e($cat) ?>" data-text="<?= e(strtolower(($t['term'] ?? '') . ' ' . ($t['definition'] ?? '') . ' ' . $cat)) ?>">
+        <article class="article-item jaf-ref-item" id="<?= e($termId) ?>" data-cat="<?= e($cat) ?>" data-text="<?= e(strtolower(($t['term'] ?? '') . ' ' . ($t['definition'] ?? '') . ' ' . $cat)) ?>">
           <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;">
             <div>
               <span class="badge"><?= e($cat) ?></span>
               <span class="mono" style="font-size:12px;color:var(--muted);margin-left:6px;"><?= e($t['era'] ?? '') ?></span>
+              <a class="mono" style="font-size:11px;color:var(--muted);margin-left:6px;" href="#<?= e($termId) ?>">#</a>
             </div>
             <?php if (!empty($t['fredwiki_slug'])): ?>
               <a style="font-size:12.5px;" href="https://wiki.everythingisnamedfred.com/<?= e($t['fredwiki_slug']) ?>" target="_blank" rel="noopener">FredWiki: <?= e(str_replace('_', ' ', (string)$t['fredwiki_slug'])) ?> ↗</a>

@@ -54,8 +54,11 @@ jaf_header($label, $isCurrent ? 'current' : 'archive');
   ?>
   <article class="article-item">
     <span class="badge <?= e($tierClass) ?>"><?= e($tierLabel) ?></span>
-    <span class="badge <?= ($art['status'] ?? '') === 'retracted' ? 'badge-retracted' : '' ?>">
-      <?= ($art['status'] ?? '') === 'retracted' ? 'Retracted (' . e($art['retraction_order']) . ')' : e($art['type']) ?>
+    <?php if (jaf_is_forthcoming($art)): ?>
+      <span class="badge">Forthcoming · <?= e((string)($art['publication_date'] ?? '')) ?></span>
+    <?php endif; ?>
+    <span class="badge <?= jaf_effective_status($art) === 'retracted' ? 'badge-retracted' : '' ?>">
+      <?= jaf_effective_status($art) === 'retracted' ? 'Retracted (' . e($art['retraction_order']) . ')' : e($art['type']) ?>
     </span>
     <?php if (jaf_has_facsimile($art)): ?>
       <span class="badge badge-facsimile">Archival Facsimile</span>

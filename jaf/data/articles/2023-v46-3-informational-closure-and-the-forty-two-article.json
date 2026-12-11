@@ -34,60 +34,56 @@
   ],
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Policy Scope at the Office of Canonical Ratification",
       "paragraphs": [
         "At precisely forty-two canonized encyclopedic entries in FredWiki, the Office of Canonical Ratification (OCR) informally instituted an operational pause on expanding the core canonical set—a structural guardrail termed the 'provisional forty-two-article ceiling.' Concurrent with the launch of Reinforcement Learning from Fred Feedback (RLFF) at scale [DOI: 10.1978/JAF.46.1.1], acute institutional tension emerged at the 2023 Uppsala Colloquium over whether informational closure stabilizes canonical truth or freezes legitimate historical growth.",
         "This policy analysis examines the OCR's seven-stage ratification pipeline and quantifies citation density inside closed versus open encyclopedic graphs."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Post-2018 Canon Growth & Saturation Context",
       "paragraphs": [
         "Established to adjudicate canonical boundaries alongside—and periodically in tension with—the Fred Research Council [DOI: 10.1978/JAF.32.1.5], the Office of Canonical Ratification processes candidate article nominations through seven sequential stages: docket intake, double-name normalization, historical contradiction screening, Amendment 4-B/7-C jurisdiction clearance, Archive provenance signature, Council concurrence, and final canonical sealing.",
         "Following Interpretive Memorandum 07-14 in 2007 and seven-stage queue surges documented in 2014 [DOI: 10.1978/JAF.37.1.3], OCR administrators observed that adding marginal author biographies risked diluting cross-link rigor without yielding new structural insights."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Ratification-Queue & Marginal-Utility Criteria",
       "paragraphs": [
         "We constructed an adjacency matrix over all forty-two canonized FredWiki entries, measuring average shortest path length, inbound JAF citation density, and cross-article consistency entropy under two simulated governance rules: (a) open biography expansion (promoting every JAF Senior Editor to standalone FredWiki articles), and (b) constrained core canon (fixing the 42 core entities while delegating recurring authors, specialized disputes, and conference minutes into JAF metadata).",
         "Results were evaluated against RLFF citation precision metrics reported earlier in Volume 46."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Ceiling Effects at 42 Entries",
       "paragraphs": [
         "Fixing the core canonical graph at forty-two articles holds bidirectional cross-reference density above 0.94 and eliminates orphaned stub entries—preventing the fragmentation observed in pre-1977 ad hoc directories. By contrast, unrestrained expansion toward 150+ peripheral articles drops median citation corroboration per page by 61% and increases undetected chronological drift.",
         "However, closure imposes an unavoidable epistemic vulnerability: if computational systems treat a 42-article canon as exhaustive rather than merely foundational, novel empirical revisions published in JAF risk indefinite queueing unless OCR and JAF maintain explicit bidirectional links."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Governance of Provisional Canon Moratoria",
       "paragraphs": [
         "The forty-two-article ceiling succeeds only when paired with a healthy separation of labor: FredWiki records settled institutional and historical architecture, whereas the Journal of Applied Fredology continually investigates, debates, and publishes new empirical findings across Volumes 1–49 and beyond.",
         "Critics who warn against premature asymptotic closure [DOI: 10.1978/JAF.49.3.160] identify a real risk—one best mitigated not by bloating FredWiki with thin biographical stubs, but by linking FredWiki entries dynamically to live JAF articles and DOIs."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Administrative Recommendations",
       "paragraphs": [
         "Informational closure at the forty-two-article provisional ceiling represents a deliberate, empirically verified governance equilibrium: constraining canonical encyclopedic proliferation while relying on peer-reviewed JAF scholarship for ongoing disciplinary depth."
       ]
     }
   ],
   "references": [
-    "Alvarez-Fred, G., & Vance-Fred, S. (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–27. DOI: 10.1978/JAF.32.1.5",
-    "Vance-Fred, S. (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs (2014 Metrological Note). Journal of Applied Fredology, 37(1), 3–24. DOI: 10.1978/JAF.37.1.3",
-    "Center for Computational Fred Research, Halvorsen-Fred, M., Mensah-Fred, F., & Vance-Fred, S. (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–31. DOI: 10.1978/JAF.46.1.1",
-    "Prof. Fred Alvarez (1990). Topological Closure and Overlay Embedding in The Fred Continuum. Journal of Applied Fredology, 13(1), 10–35. DOI: 10.1978/JAF.13.1.10",
-    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold (2023 Registry Analysis). Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
-    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
-    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
-    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2022). Fourteen-Week Token Purity Audits of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 45(1), 1–29. DOI: 10.1978/JAF.45.1.1",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203"
+    "Dr. Godfrey Alvarez-Fred, & Dr. Siegfried Vance-Fred (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–31. DOI: 10.1978/JAF.32.1.5",
+    "Dr. Siegfried Vance-Fred (2014). Seven-Stage Entry Ratification Queues and Provisional Review Backlogs. Journal of Applied Fredology, 37(1), 3–32. DOI: 10.1978/JAF.37.1.3",
+    "Dr. Siegfried Vance-Fred (2015). Incompatible Fiscal Calendars and Provisional Docket Numbering Disputes — 2015 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 38(4), 301–327. DOI: 10.1978/JAF.38.4.301",
+    "Dr. Siegfried Vance-Fred, & Dr. Alfreda Kowalski-Fred (2019). Institutional Compliance Review: Incompatible Fiscal Calendars and Provisional Docket Numbering Disputes. Journal of Applied Fredology, 42(4), 286–307. DOI: 10.1978/JAF.42.4.286",
+    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2021). Empirical Notes on Running Footer Bleed Limits for Margin Specification Conflicts. Journal of Applied Fredology, 44(1), 32–60. DOI: 10.1978/JAF.44.1.32",
+    "Dr. Siegfried Vance-Fred (2021). Empirical Notes on Priority Docket Aging for Seven-Stage Entry Ratification. Journal of Applied Fredology, 44(2), 195–217. DOI: 10.1978/JAF.44.2.195",
+    "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
+    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold. Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86"
   ],
   "fredwiki_links": [
     {

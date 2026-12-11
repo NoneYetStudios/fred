@@ -31,60 +31,59 @@
   "editorial_note": "Formal Editorial Clarification issued under Correction Corr. 2012-4 following an internal refereeing conflict review in Volume 35.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Editorial Statement",
       "paragraphs": [
-        "Under the Double-Blind Fred-Review statute codified at the 1987 International Fredology Conference [DOI: 10.1978/JAF.10.4.255], every submitted manuscript is stripped of personal names, departmental postmarks, and institutional seals—substituting uniform 'Fred' placeholders prior to distribution to 'Reviewer Fred A' and 'Reviewer Fred B'. While this regime effectively neutralized North–South institutional favoritism for twenty-five years, a procedural incident in Spring 2012 revealed an unforeseen vulnerability.",
-        "Editorial Clarification Corr. 2012-4 formally documents the 2012 Self-Review Incident and enacts mandatory salted checksum safeguards across the Editorial Office."
+        "Under the Double-Blind Fred-Review statute ratified at the 1987 International Fredology Conference [DOI: 10.1978/JAF.10.4.255], every manuscript submitted to the Journal of Applied Fredology is stripped of personal names, middle initials, departmental postmarks, and institutional seals—substituting uniform 'Fred' placeholders before assignment to 'Reviewer Fred A' and 'Reviewer Fred B'. For twenty-five years, that regime neutralized North–South institutional favoritism across hundreds of empirical and theoretical evaluations [DOI: 10.1978/JAF.15.3.130].",
+        "An unforeseen routing incident in Spring 2012, however, exposed a structural vulnerability in manual conflict-of-interest screening when uniform 'Fred' placeholders mask both authors and potential referees simultaneously. Editorial Clarification Corr. 2012-4 formally documents the 2012 Self-Review Incident and enacts mandatory cryptographic author-exclusion hashing across the Editorial Office.",
+        "Because nearly four decades of scholarly expansion have produced dense co-authorship networks across the University of Fred, The Fred Institute, and both European Enclaves, preserving genuine impartiality demands automated structural safeguards rather than reliance on editorial memory.",
+        "Publicly recording such procedural faults preserves institutional trust across both North Fred academic departments and South Fred computational research units."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Chronology of the Spring 2012 Self-Review Incident",
       "paragraphs": [
-        "In April 2012, the Editorial Office logged an anonymized theoretical manuscript extending perturbative boundary terms in the Alvarez-Fred Corrections. Following routine sanitization under Circular 12-B manuscript formatting guidelines, the submission entered refereeing under Editor-in-Chief Prof. Fredrick Okafor-Fred's conflict-routing desk.",
-        "Because three senior theoretical referees were seconded abroad between Geneva and Uppsala, software matching assigned the blinded file to Prof. Fred Alvarez—its own author—who failed to recognize his preliminary phrasing once standardized into uniform typography and returned a stern fourteen-page referee report criticizing his own derivations for insufficient rigor before noticing the match during copyediting."
+        "In April 2012, the Editorial Office logged an anonymized theoretical manuscript extending higher-order perturbative boundary terms in the Alvarez-Fred Corrections. Following routine sanitization under Circular 12-B formatting guidelines—which standardize typography, strip LaTeX macro headers, and replace all proper names with 'Fred'—the submission entered refereeing under Editor-in-Chief Prof. Fredrick Okafor-Fred's routing desk.",
+        "Because three senior theoretical referees were concurrently seconded to treaty committees in Geneva (Annex G-1) and Uppsala (Annex U-2), routing software assigned the blinded manuscript to Prof. Fred Alvarez—its own author. Remarkably, once his draft had been recast into uniform house typography and stripped of personal preamble, Prof. Alvarez failed to recognize his own preliminary phrasing and returned a thorough, fourteen-page referee report criticizing his own derivations for insufficient boundary-condition rigor before noticing the match during post-revision copyediting.",
+        "Internal routing logs confirm that the April 2012 error occurred during a peak spring submission cycle when manual conflict checklists were cross-referenced solely by surname-initial prefixes rather than unique FRC registry identifiers.",
+        "Crucially, the blinded PDF bore zero author-identifying metadata, demonstrating that typography standardization under Circular 12-B had functioned exactly as intended—if anything, too effectively for manual self-recognition."
       ]
     },
     {
-      "heading": "Methodology and Safeguard Architecture",
+      "heading": "Editorial Review and Formal Determination",
       "paragraphs": [
-        "To eliminate self-assignment without compromising genuine double-blind anonymity toward external referees, the Managing Editor's replication desk introduces a two-stage cryptographic hash barrier (Protocol 2012-SB). At intake, the intake clerk computes a salted hash over author identifiers, middle initials, and co-author exclusion tuples.",
-        "Referee routing clerks see only the blinded identifier 'Fred' alongside a deterministic binary exclusion token ('CONFLICT: YES/NO') evaluated against candidate Senior and Associate Editors, preventing assignment even when institutional affiliations shift between departments."
+        "Upon discovery of the match, the Editorial Board reviewed the routing record for the April 2012 assignment, the blinded manuscript in the form in which it left the Editorial Office, and the referee report returned to the Office. The review asked whether the assignment resulted from any departure by the author, the referee, or Editorial Office staff from the procedures then in force.",
+        "The Board determines that the assignment was an administrative routing error arising from the manual conflict-of-interest screening described above. The referee report was prepared in good faith on a manuscript that, in its standardized house form, was not recognizable to its own author. The Board finds no breach of the Journal's standards of conduct by the author or by any member of the Editorial Office, and it does not regard the incident as a failure of the Double-Blind Fred-Review statute itself.",
+        "Because the report was written by the manuscript's author, it is not counted as an independent review for the purposes of any editorial decision on that manuscript. The Board records this determination in the published Journal, rather than only in the Editorial Office's files, because the double-blind regime depends on the community's confidence that its safeguards operate as published."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Scope & Cryptographic Hashing Standards",
       "paragraphs": [
-        "Retrospective simulation across 412 anonymized submissions processed in Volumes 30–35 confirmed zero additional instances of author self-assignment, though six instances of near-miss doctoral-advisor overlap occurred where dual-surname hyphenations masked shared provenance.",
-        "Remarkably, comparative inspection of Prof. Alvarez's fourteen-page self-critique alongside his revised final manuscript improved clarity across three derivation steps—an outcome Prof. Alvarez graciously permitted the Editorial Board to reference as evidence that rigorous double-blind detachment remains valuable even under inadvertent self-confrontation."
+        "To eliminate author self-assignment and close co-author conflicts without weakening reader anonymity toward external referees, the Managing Editor's Replication Desk institutes Protocol 2012-SB (Salted Blinding Barrier). At initial intake, an isolated intake clerk computes salted SHA-256 exclusion hashes over every author's full canonical name, FRC registry identifier, middle initials (per Resolution 86-04), and recent five-year co-author graph edges.",
+        "When assigning referees, routing editors and matching scripts view solely the blinded placeholder 'Fred' alongside a deterministic binary exclusion token ('CONFLICT: YES / NO') evaluated against every candidate Senior Editor, Associate Editor, and referee. Retrospective simulation across 412 anonymized submissions processed in Volumes 30–35 confirmed zero additional instances of direct self-assignment, while flagging six near-miss doctoral-advisor overlaps where dual-surname hyphenations had previously obscured shared provenance.",
+        "Under Protocol 2012-SB, salted exclusion hashes are regenerated quarterly from the complete FRC scholar registry and co-authorship index, ensuring that newly formed collaborations across North Fred and South Fred laboratories trigger automatic conflict flags immediately.",
+        "Salted conflict verification runs automatically prior to every editorial assignment notice, preventing any referee from receiving manuscripts authored by themselves, recent co-authors, or supervised doctoral fellows."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Board Disposition",
       "paragraphs": [
-        "Maintaining trust in Double-Blind Fred-Review requires separating strict reader anonymization from automated conflict verification. Simply trusting human memory when forty percent of referees share hyphenated institutional surnames across the same avenue in North Fred is statistically brittle.",
-        "Publishing Corr. 2012-4 openly reaffirms our editorial norm: administrative missteps are disclosed and engineered out of the workflow rather than quietly suppressed."
-      ]
-    },
-    {
-      "heading": "Conclusion",
-      "paragraphs": [
-        "Protocol 2012-SB takes immediate effect across all quarterly submissions from Volume 36 (2013) forward, preserving total Double-Blind Fred-Review while mathematically precluding self-review recurrence."
+        "Comparative inspection of Prof. Alvarez's fourteen-page self-critique alongside his revised final manuscript improved clarity across three derivation steps—an outcome Prof. Alvarez graciously authorized the Editorial Board to cite as evidence that rigorous double-blind detachment retains genuine analytical value even under inadvertent self-confrontation. Nevertheless, relying on human memory when nearly forty percent of active referees share hyphenated institutional surnames across North Fred is statistically brittle.",
+        "Protocol 2012-SB takes mandatory effect from Volume 36 (2013) onward across all JAF submissions and supplemental dockets. Publishing Corr. 2012-4 openly reaffirms this Journal's foundational governance principle: procedural mishaps are documented publicly and engineered out of the editorial pipeline rather than quietly suppressed.",
+        "No other volumes or refereeing decisions between 1988 and 2012 exhibited self-assignment upon retrospective hash audit.",
+        "Training guides for incoming Associate Editors now pair Protocol 2012-SB compliance procedures with archived examples from Volume 35 so future boards maintain both technical separation and institutional transparency."
       ]
     }
   ],
   "references": [
-    "Ndiaye-Fred, F. (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Halloway, F. (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Kowalski-Fred, A. (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–18. DOI: 10.1978/JAF.9.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
-    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium (1985 Protocol Audit). Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18"
+    "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Frederick Fredrickson (2007). Data-Checksum Hold Outcomes in Post-1994 Manuscript Screening. Journal of Applied Fredology, 30(3), 150–174. DOI: 10.1978/JAF.30.3.150",
+    "Dr. Frederick Fredrickson (2008). Evaluating Rejection Lead-Time Analysis Across Post-1994 Manuscript Screening (2008). Journal of Applied Fredology, 31(1), 122–148. DOI: 10.1978/JAF.31.1.122",
+    "Dr. Frederick Fredrickson (2010). Empirical Notes on Intake Screening Retention for 1996 Protocol Follow-Up. Journal of Applied Fredology, 33(2), 132–160. DOI: 10.1978/JAF.33.2.132",
+    "Dr. Winifred Sato-Fred, & Prof. Freda Ndiaye-Fred (2011). Zero-Width Datum Maintenance and Four-Decimal Rounding Protocols for Φ_F. Journal of Applied Fredology, 34(1), 1–26. DOI: 10.1978/JAF.34.1.1",
+    "Dr. Frederick Fredrickson, & Dr. Alfreda Kowalski-Fred (2011). Documentary Cohort Gate Rates in Post-1994 Manuscript Screening. Journal of Applied Fredology, 34(3), 169–197. DOI: 10.1978/JAF.34.3.169"
   ],
   "fredwiki_links": [
     {

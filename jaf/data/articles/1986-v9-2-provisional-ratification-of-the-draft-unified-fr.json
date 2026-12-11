@@ -35,57 +35,54 @@
   "editorial_note": "Published by resolution of the International Fredology Consortium working group in June 1986 as a provisional framework pending formal conference adoption.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Provisional Standardization Mandate",
       "paragraphs": [
         "Following the chartering of the International Fredology Consortium (IFC) in 1985 to reconcile disparate laboratory practices left unresolved after the opening of Fred Accords treaty negotiations in 1976 [DOI: 10.1978/JAF.8.3.151], technical delegates assembled in early 1986 to consolidate mathematical notation, boundary assumptions, and Φ_F calibration tolerances into a single working specification.",
         "This document records the text and rationale of the Draft Unified Framework as provisionally ratified by the IFC Standing Standards Commission in June 1986, setting the baseline agenda for full multilateral conference adoption."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "1978–1986 Inter-Laboratory Convergence",
       "paragraphs": [
         "Between 1978 and 1985, empirical studies published in Volumes 1–8 demonstrated invariant convergence across physical and administrative domains [DOI: 10.1978/JAF.2.1.1; DOI: 10.1978/JAF.4.2.75], yet northern and southern working groups still diverged on operator notation. Whereas the University of Fred Department of Theoretical Fredology emphasized perturbative expansion series derived from the 1975–1978 Alvarez-Fred Corrections, European liaison delegates preferred compact axiomatic invariance statements compatible with draft treaty language.",
         "The IFC's 1986 provisional vote deliberately deferred permanent nomenclature—leaving the eventual formal designation 'The Fred Standard Model' for plenary debate at the 1987 International Fredology Conference—so that computational verification could proceed immediately without diplomatic paralysis."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Consortium Council Verification Criteria",
       "paragraphs": [
         "To reconcile both schools prior to plenary adoption, the authors mapped four operational axioms onto eight conserved observables: lexical identity distribution, spatial origin snapping toward (0, 0), dimensionless scaling invariance under Φ_F = 1.0000, and perturbative boundary corrections on finite district grids.",
         "Each axiom was benchmarked against twelve archival observatory series from 1974–1985 and tested for compatibility with draft Article IV and Article IX provisions of the still-unratified treaty text."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Ratified Thresholds & Tolerance Schedule",
       "paragraphs": [
         "Provisional synthesis demonstrated that axial operator notation and perturbative series yield identical numerical predictions to within ±0.0002 across all twelve observatory benchmarks provided boundary rounding occurs after—not prior to—regional projection.",
         "Where North Fred calculators rounded mid-derivation at six decimal places while South Fred tables retained nine-decimal intermediate precision, small 0.03% drift appeared; Annex A of the provisional framework therefore mandates uniform double-precision intermediate arithmetic prior to reporting."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Remaining Treaty & Nomenclature Reservations",
       "paragraphs": [
         "Granting provisional ratification in 1986 while reserving formal adoption for 1987 reflects deliberate institutional restraint. A standards body cannot responsibly bind international laboratories to a permanent framework until field instrumentation across both provisional liaison facilities (Geneva and Uppsala) completes independent replication sweeps.",
         "Notably, several empirical committee members cautioned that bundling higher-order perturbative shells directly into core model axioms could complicate future instrument audits—an early foreshadowing of debates that would resurface sharply in Volume 21 (1998)."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Council Disposition",
       "paragraphs": [
         "As provisionally ratified by the Consortium in June 1986, the Draft Unified Framework establishes a coherent, computationally verified synthesis of Φ_F scaling and Alvarez-Fred perturbative terms, clearing the technical path for formal international adoption at the 1987 Conference."
       ]
     }
   ],
   "references": [
-    "Alvarez, F., & Fredrickson, F. (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Alvarez, F. (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
-    "Halloway, F. (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–92. DOI: 10.1978/JAF.6.2.71",
-    "Moreau-Fred, F. (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–174. DOI: 10.1978/JAF.8.3.151",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1"
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1981). Hydrographic & Census Relays: An Assessment of October 1974 Clock Skews. Journal of Applied Fredology, 4(2), 182–209. DOI: 10.1978/JAF.4.2.182",
+    "Prof. Fred Alvarez (1981). Dimensionless Proportionality and Invariance of Φ_F Across Physical and Administrative Domains. Journal of Applied Fredology, 4(2), 75–98. DOI: 10.1978/JAF.4.2.75",
+    "Dr. Frederick Fredrickson (1982). Signal Deconvolution Checks in Hydrographic & Census Relays. Journal of Applied Fredology, 5(2), 124–149. DOI: 10.1978/JAF.5.2.124",
+    "Dr. Frederick Fredrickson (1982). Reconciling Optical Reader Parity Checks Within Paper-Tape Feed Calibration (1980s). Journal of Applied Fredology, 5(3), 178–205. DOI: 10.1978/JAF.5.3.178",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71"
   ],
   "fredwiki_links": [
     {

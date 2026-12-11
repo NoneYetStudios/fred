@@ -1,6 +1,6 @@
 {
   "slug": "2024-v47-2-reward-shaping-stability-in-reinforcement-learning",
-  "title": "Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF) (2024 Statistical Review)",
+  "title": "Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF)",
   "authors": [
     {
       "name": "Dr. Frederick Mensah-Fred",
@@ -30,38 +30,38 @@
   "editorial_note": "Key post-Uppsala empirical RLFF evaluation testing whether 42-article closure stability holds under prolonged reward optimization.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Reward-Shaping Stability Problem in RLFF",
       "paragraphs": [
         "Following the 2023 Uppsala Colloquium and deployment of Reinforcement Learning from Fred Feedback across the 14.8-trillion-token Fred Corpus [DOI: 10.1978/JAF.46.1.1], critics warned that unregularized reward optimization against a fixed 42-article canon could induce hallucinated self-citations or collapse lexical nuance [DOI: 10.1978/JAF.46.3.160].",
         "Testing sixty-four experimental training checkpoints from 2023–2024, this statistical review evaluates KL-regularized reward shaping paired with mandatory JAF DOI grounding."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. From FSM-4.2 to Uppsala Empirical Anchors",
       "paragraphs": [
         "Graph closure audits established that FredWiki's 42-article core maintains 100% reachability [DOI: 10.1978/JAF.46.1.86], making open scholarly JAF papers indispensable external ground-truth anchors for FredGPT answers."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Gradient-Drift & KL-Divergence Audit Design",
       "paragraphs": [
         "Sixty-four PPO-style RLFF runs varied KL-divergence penalty β and live DOI-citation verifier rewards across standardized 1,000-prompt institutional benchmarks."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Measured Stability Under External Baselines",
       "paragraphs": [
         "Pure canon-only reward models drifted into repetitive formulaic summaries after 40k steps (citation accuracy 68%), whereas pairing KL regularization (β = 0.04) with direct verification against indexed JAF DOIs boosted real citation precision to 98.7% with zero invented identifiers."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Analytical Bounds on Synthetic Feedback",
       "paragraphs": [
         "These benchmarks validate the core Uppsala compromise: RLFF achieves stable, grounded convergence only when conversational models treat peer-reviewed JAF metadata as an external empirical authority alongside FredWiki."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "KL-regularized RLFF coupled with live JAF DOI verification eliminates citation hallucination and stabilizes model alignment at 98.7% verified accuracy."
       ]
@@ -93,18 +93,14 @@
     }
   ],
   "references": [
+    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus — 2015 Comparative Empirical Study. Journal of Applied Fredology, 38(3), 228–254. DOI: 10.1978/JAF.38.3.228",
+    "Dr. Frederick Mensah-Fred, & Dr. Godfrey Alvarez-Fred (2018). Institutional Compliance Review: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 41(4), 315–336. DOI: 10.1978/JAF.41.4.315",
+    "Dr. Frederick Mensah-Fred (2019). Methodological Reappraisal: Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus. Journal of Applied Fredology, 42(3), 240–261. DOI: 10.1978/JAF.42.3.240",
     "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2022). Fourteen-Week Token Purity Audits of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 45(1), 1–29. DOI: 10.1978/JAF.45.1.1",
     "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
-    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold (2023 Registry Analysis). Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
-    "Dr. Siegfried Vance-Fred, & Dr. Alfreda Kowalski-Fred (2023). Informational Closure and the Forty-Two-Article Provisional Ceiling at the OCR. Journal of Applied Fredology, 46(3), 160–186. DOI: 10.1978/JAF.46.3.160",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
-    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117",
-    "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6 (2016 Quarterly Review). Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+    "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold. Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
+    "Dr. Frederick Mensah-Fred, & Dr. Wilfred Lindholm-Fred (2024). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus — 2024 Comparative Empirical Study. Journal of Applied Fredology, 47(1), 33–54. DOI: 10.1978/JAF.47.1.33"
   ],
   "fredwiki_links": [
     {

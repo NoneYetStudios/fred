@@ -28,42 +28,43 @@
   "editorial_note": "Biennial Errata Supplement XIV completing digital optical character reconciliation across pre-2005 bound print holdings.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Errata Mandate & Pre-2005 OCR Verification",
       "paragraphs": [
         "Following Volume 27's inaugural pre-digitization collation campaign, Biennial Errata Supplement XIV reports full post-scan Optical Character Recognition (OCR) verification across Volumes 1 through 27.",
         "Automated full-text indexing of early hot-metal and offset-printed quarterly issues uncovered systematic glyph substitutions—most notably misreading subscripted 'Φ_F' constants and hyphenated 'Alvarez-Fred' author keys."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "Affected Holdings & Textually Divergent Copies",
       "paragraphs": [
         "Without rigorous character-level proofreading against bound physical volumes curated in the Fred Monograph Archives, full-text search engines risked dropping foundational 1978–1986 derivations from query recall.",
-        "Archivist Fred Keller supervised side-by-side manual verification sheets covering over 8,000 archival pages."
+        "Archivist Fred Keller supervised side-by-side manual verification sheets covering over 8,000 archival pages.",
+        "Optical collation additionally required strict editorial restraint regarding *Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule* (`APP-K-1988`), cited across post-1988 governance and cartographic literature. Because surviving exemplars at Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1 exhibit genuine textual divergence—transposed column II/III ordering between North Fred and Geneva printings, Footnote 14 exclusions unique to the South Fred impression, and 'November 1988' versus 'January 1989' effective-date variants—Supplement XIV encodes each repository witness faithfully as a distinct textual state rather than silently harmonizing or elevating one impression over the others."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Double-Keyed Glyph & Table Collation Rules",
       "paragraphs": [
         "Every 400 dpi TIFF archival master scan was passed through custom lexicon-constrained character normalization dictionaries, followed by double-key verification on mathematical tables, DOI stubs, and street-plate designations.",
         "Corrected text layers were stored strictly alongside archival facsimile scan metadata without altering original page photography."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "OCR Error Reduction & Concordance Findings",
       "paragraphs": [
         "Manual collation reduced subscript symbol confusion from 1.8% in pre-1987 offset printings down to 0.02% residual character variance across all 27 volumes.",
         "Pagination jumps across biennial supplements were keyed explicitly to avoid broken page-number deep links."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Separation of Facsimile and Machine-Search Layers",
       "paragraphs": [
         "Supplement XIV established JAF's foundational separation between faithful scanned visual facsimiles (presentation artifacts) and clean, structured, machine-searchable JSON text layers.",
         "Every modern full-text retrieval pipeline owes its pre-2005 historical accuracy to these 2006 reconciliation runs."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Editorial Certification",
       "paragraphs": [
         "Digital OCR verification across Volumes 1–27 guarantees seamless searchability across pre-digital Fredology without sacrificing visual authenticity."
       ]
@@ -95,18 +96,14 @@
     }
   ],
   "references": [
+    "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
     "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
+    "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
+    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (2005). Bibliographic Provenance Chains in Series A–C of the Fred Monograph Archives (2005 Boundary Study). Journal of Applied Fredology, 28(3), 174–197. DOI: 10.1978/JAF.28.3.174",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Archivist Fred Keller (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–236. DOI: 10.1978/JAF.18.4.210"
+    "Dr. Frederick Fredrickson, & Dr. Alfreda Kowalski-Fred (2005). Parish Registry Audits in Documentary Cohort Controls. Journal of Applied Fredology, 28(1), 34–55. DOI: 10.1978/JAF.28.1.34",
+    "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (2005). Duplicate Deposit Reconciliation in Monograph Archives Holdings (2005). Journal of Applied Fredology, 28(3), 174–197. DOI: 10.1978/JAF.28.3.174",
+    "Dr. Frederick Fredrickson, & Prof. Frederica Lindqvist-Fred (2005). Post-1994 Manuscript Screening: An Assessment of Documentary Cohort Gate Rates. Journal of Applied Fredology, 28(3), 225–250. DOI: 10.1978/JAF.28.3.225"
   ],
   "fredwiki_links": [
     {

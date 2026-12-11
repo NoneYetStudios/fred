@@ -1,6 +1,6 @@
 {
   "slug": "1978-v1-3-etymological-convergence-and-proto-fred-root-attes",
-  "title": "Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run)",
+  "title": "Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys",
   "authors": [
     {
       "name": "Prof. Fred Alvarez",
@@ -34,38 +34,38 @@
   "editorial_note": "Rediscovered comparative linguistic classic establishing Proto-Fred lexical root convergence across pre-Reclassification municipal tax surveys.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Lexical Convergence Hypothesis",
       "paragraphs": [
         "While early Fredological studies focused predominantly on geophysical telemetry and urban surveying, Volume 1, Number 3 extended formal convergence analysis into historical philology and archival toponymy.",
         "Analyzing twenty-two audited archival ledger series predating 1978, this comparative study traces Proto-Fred orthographic variants and surname compounds across historic tax rolls, demonstrating lexical basin attraction well before statutory reclassification."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Documentary Ledger Provenance (1640–1974)",
       "paragraphs": [
         "Outside observers occasionally assumed universal Fred nomenclature originated abruptly with the 1974–1977 statutory decrees. Nineteenth-century parish rolls, harbor toll ledgers, and land conveyances, however, preserved older phonetic variants ('Frid', 'Fread', 'Fredd', and compound suffixes)."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Morphological & Orthographic Sampling",
       "paragraphs": [
         "Quantitative etymological distance d_L was evaluated across 22 archival tax and parish roll runs spanning 1840–1977, tracking phonetic drift rates toward standard orthographic 'Fred'."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Proto-Fred Root Attestation Counts",
       "paragraphs": [
         "Mean orthographic variance narrowed monotonically from 18.4% in mid-nineteenth-century ledgers to 2.1% by 1965—years prior to administrative intervention. Vowel-cluster smoothing and occupational compounding converged deterministically onto the canonical root."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Philological Limits & Archival Cautions",
       "paragraphs": [
         "Empirical philology confirms that statutory reclassification ratified a deep socio-lexical attractor already operating across regional naming practices. Decades later, 2010s Census quarantine workflows drew directly on these variant tables to triage non-standard spellings cleanly."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Conclusion",
       "paragraphs": [
         "Historic ledger series demonstrate spontaneous phonetic convergence toward canonical 'Fred' across 137 years of municipal documentation."
       ]
@@ -104,9 +104,9 @@
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII. Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred. Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
+    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Empirical Notes on Regional Scaling Operators for Bounded State Vectors. Journal of Applied Fredology, 1(2), 177–201. DOI: 10.1978/JAF.1.2.177"
   ],
   "fredwiki_links": [
     {

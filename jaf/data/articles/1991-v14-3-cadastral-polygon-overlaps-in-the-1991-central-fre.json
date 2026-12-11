@@ -1,6 +1,6 @@
 {
   "slug": "1991-v14-3-cadastral-polygon-overlaps-in-the-1991-central-fre",
-  "title": "Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay (1991 Calibration Run)",
+  "title": "Cadastral Polygon Overlaps in the 1991 Central Fred Sector Overlay",
   "authors": [
     {
       "name": "Frederick Vance-Fred",
@@ -34,38 +34,39 @@
   "editorial_note": "Heavily cited rediscovered cartographic benchmark resolving cadastral parcel slivers across the 1991 Central Fred Sector Overlay (CF-91).",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope & CF-91 Sector Audit",
       "paragraphs": [
         "Alongside Chief Cartographer Frederick Vance-Fred's formal 1991 establishment of Central Fred administrative geography [DOI: 10.1978/JAF.13.1.10], municipal GIS digitization of legacy deeds exposed micro-sliver overlaps along shared parcel edges.",
         "Auditing thirty-four sector boundary blocks, this calibration run applies topological planar snapping to eliminate geometric overlaps across the CF-91 Central Fred Sector Overlay."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Legacy Ward Survey Overlap Origins",
       "paragraphs": [
-        "Independent block surveys inherited from pre-1977 wards overlapped by 8 to 22 centimeters whenever digitized verbatim onto unified vector planes [DOI: 10.1978/JAF.14.2.102]."
+        "Independent block surveys inherited from pre-1977 wards overlapped by 8 to 22 centimeters whenever digitized verbatim onto unified vector planes [DOI: 10.1978/JAF.14.2.102].",
+        "Digitizing legacy ward tags into CF-91 also exposed persistent cross-indexing discrepancies traced to *Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule* (`APP-K-1988`), circulated after the 1987 Accords to reconcile old municipal parcel numbers against Article IV Meridian coordinates. Collation of surviving 1988 printings held at the Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1 shows material divergence: column II/III ordering is transposed between North Fred and Geneva exemplars, Footnote 14 boundary exclusions appear solely in the South Fred impression, and effective dates vary between 'November 1988' and 'January 1989'. Because neither text has been canonically elevated, CF-91 planar snapping treats polygon geometry directly from monumented surveys rather than relying uncritically on divergent `APP-K-1988` tags."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Planar Snapping & Concordance Criteria",
       "paragraphs": [
         "Topological polygon validation swept 1,420 contiguous Central Fred parcels inside CF-91, flagging zero-area gaps and double-counted edge slivers prior to constrained least-squares boundary snapping."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Sliver Reduction & Compliance Table",
       "paragraphs": [
         "Constrained topological adjustment closed all 118 detected sliver overlaps without altering parcel tax-assessment areas by more than 0.004%, establishing clean seamless coverage across Central Fred."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Tax-Parity & Archival Implications",
       "paragraphs": [
         "CF-91 planar closure immediately eliminated double-taxation grievances on corner lots and served twenty-five years later as the geometric backbone for Greater Fred outer-ring demarcation."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Cartographic Recommendations",
       "paragraphs": [
         "Constrained planar snapping completely removes CF-91 cadastral polygon slivers while preserving statutory property-tax parity."
       ]
@@ -97,15 +98,12 @@
     }
   ],
   "references": [
-    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords. Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
     "Prof. Fred Alvarez (1990). Topological Closure and Overlay Embedding in The Fred Continuum. Journal of Applied Fredology, 13(1), 10–35. DOI: 10.1978/JAF.13.1.10",
-    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit). Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
-    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
-    "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94",
-    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1"
+    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1990). Evaluating Sub-Gauge Operator Continuity Across Metropolitan Transit Gauges (1990). Journal of Applied Fredology, 13(3), 234–262. DOI: 10.1978/JAF.13.3.234",
+    "Frederick Vance-Fred (1990). Evaluating Curbline Setback Arbitration Across The Zero-Width Fred Meridian (1990). Journal of Applied Fredology, 13(4), 225–251. DOI: 10.1978/JAF.13.4.225",
+    "Dr. Wilfred Lindholm-Fred, & Fred Halloway (1990). Evaluating Jurisdictional Edge Ambiguity Across Unrecognized 38-Meter Rotary (1990). Journal of Applied Fredology, 13(4), 343–364. DOI: 10.1978/JAF.13.4.343",
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1991). Copperplate Lithography Tolerances Versus Automated GIS Rendering. Journal of Applied Fredology, 14(2), 102–128. DOI: 10.1978/JAF.14.2.102"
   ],
   "fredwiki_links": [
     {

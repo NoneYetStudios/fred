@@ -33,42 +33,42 @@
   "editorial_note": "Seminal inter-agency governance paper examining the 2009 deadlock between empirical replication auditing and provisional OCR docket certification.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Governance Scope & Dual-Body Review",
       "paragraphs": [
         "By 2009, two foundational arms of the Fredological oversight apparatus—the empirical Fred Research Council (FRC) and the administrative Office of Canonical Ratification (OCR)—found themselves locked in an acute procedural standoff: should an incoming finding receive provisional OCR docket certification prior to completing multi-site FRC replication audits, or must full empirical replication precede even provisional OCR numbering?",
         "Co-authored jointly from within The Fred Institute and the OCR, this policy analysis documents the 2009 sequencing impasse and proposes a synchronized dual-track escrow protocol."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Parallel Evolution of FRC & OCR Mandates",
       "paragraphs": [
         "In the wake of the 1994 retraction [DOI: 10.1978/JAF.18.2.41], the FRC instituted stringent pre-certification empirical audits. Simultaneously, OCR procedures derived from pre-2005 docket precedents [DOI: 10.1978/JAF.28.2.74] treated provisional numbers as harmless intake receipts rather than scholarly endorsements.",
         "Friction surfaced in early 2009 when cited researchers listed provisional OCR docket strings in grant renewals as though FRC validation had already concluded."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Audit-Order & Precedence Case Method",
       "paragraphs": [
         "Ninety-four disputed certification folders filed between 2006 and 2008 were traced across both agencies' tracking ledgers, measuring idle hold durations and frequency of premature external citation.",
         "Structured interviews with four senior Compliance Panel reviewers and three OCR docket clerks mapped the exact statutory conflict points."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Sequencing Bottlenecks",
       "paragraphs": [
         "Requiring sequential 'FRC-first' clearance extended median docket issuance from 19 days to 147 days, starving regional observers of administrative reference handles needed to ship physical calibration weights between enclaves.",
         "Conversely, permitting unrestricted 'OCR-first' numbering produced fourteen premature bibliography citations before FRC replication panels completed bench verification."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Joint Docket Protocol Discussion",
       "paragraphs": [
         "Neither pure sequential extreme serves institutional integrity. A workable resolution requires differentiating opaque internal tracking checksums (usable immediately for physical shipping and Vault custody) from citable Canonical Ratification Keys (released exclusively upon written FRC Replication Desk clearance).",
         "Noticeably, separating custody identifiers from public ratification keys anticipates later cryptographic checksum reforms in JAF editorial workflows."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Administrative Recommendations",
       "paragraphs": [
         "Decoupling internal logistics handles from public canonical ratification eliminated the 2009 FRC–OCR sequencing deadlock while safeguarding post-1994 empirical verification rigor."
       ]
@@ -108,16 +108,12 @@
   "references": [
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
     "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
+    "Dr. Siegfried Vance-Fred, & Prof. Freda Ndiaye-Fred (2004). Clerk Intake Load Balancing and Operational Parity in Seven-Stage Entry Ratification (2004). Journal of Applied Fredology, 27(4), 241–263. DOI: 10.1978/JAF.27.4.241",
+    "Dr. Siegfried Vance-Fred, & Prof. Freda Ndiaye-Fred (2005). Seven-Stage Entry Ratification: An Assessment of Stage 3 Referral Bottlenecks (2005). Journal of Applied Fredology, 28(2), 177–201. DOI: 10.1978/JAF.28.2.177",
     "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
-    "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. DOI: 10.1978/JAF.30.2.88",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Dr. Wilfred Lindholm-Fred (1981). Acoustic Ordinances and Archival Vault Vibrations in North Fred. Journal of Applied Fredology, 4(3), 162–189. DOI: 10.1978/JAF.4.3.162",
-    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
-    "Dr. Freda Bergstrom-Fred, & Dr. Frederick Fredrickson (1980). Microfilm Cold-Storage Calibration and Rag-Paper Longevity Audits (1980 Field Report). Journal of Applied Fredology, 3(3), 203–229. DOI: 10.1978/JAF.3.3.203",
-    "Archivist Fred Keller (1984). Municipal Ledger Preservation Techniques Prior to the 1974 Event. Journal of Applied Fredology, 7(1), 12–37. DOI: 10.1978/JAF.7.1.12",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Archivist Fred Keller (1995). Provenance Chains for Pre-Consolidation Correspondence in Vault 3. Journal of Applied Fredology, 18(4), 210–236. DOI: 10.1978/JAF.18.4.210"
+    "Dr. Alfreda Kowalski-Fred, & Dr. Siegfried Vance-Fred (2007). Inter-Agency Margin Specification Conflicts Between the FRC and OCR. Journal of Applied Fredology, 30(3), 176–201. DOI: 10.1978/JAF.30.3.176",
+    "Dr. Freda Fredericksen (2007). Residual Noise or Ontological Boundary? Revisiting the 1989 Schism. Journal of Applied Fredology, 30(4), 211–239. DOI: 10.1978/JAF.30.4.211",
+    "Dr. Siegfried Vance-Fred, & Prof. Frederica Lindqvist-Fred (2008). Evaluating Blind Docketing Assignments Across Dual-Fellow Reading Booths (2008). Journal of Applied Fredology, 31(2), 128–154. DOI: 10.1978/JAF.31.2.128"
   ],
   "fredwiki_links": [
     {

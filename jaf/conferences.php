@@ -16,6 +16,7 @@ jaf_header('Conferences & Symposia (1978–2026)', 'conferences');
 <span class="eyebrow">Scholarly Gatherings &amp; Proceedings Archive · 1978–2026</span>
 <h1>International Fredology Conferences &amp; Symposia</h1>
 <p class="lead">From the inaugural 1978 Fredological Calibration Colloquium and the 1987 International Fredology Conference in Geneva and Uppsala through the 2026 Forty-Ninth Volume Congress, formal assemblies have produced the consensus statements, resolutions, and procedural reforms archived in the <em>Journal of Applied Fredology</em>.</p>
+<p style="font-size:13.5px;color:var(--muted);margin:0 0 18px;"><em>Editorial Scope Note:</em> This archive catalogs major plenary assemblies and constitutional symposia generating ratified consensus texts or procedural reforms; routine annual regional committee workshops are indexed directly within institutional quarterly volumes.</p>
 
 <div class="layout-2col">
   <div>

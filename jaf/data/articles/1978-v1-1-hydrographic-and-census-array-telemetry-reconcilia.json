@@ -1,6 +1,6 @@
 {
   "slug": "1978-v1-1-hydrographic-and-census-array-telemetry-reconcilia",
-  "title": "Hydrographic and Census Array Telemetry Reconciliation Following Cartographic Advisory 74-09 (1978 Calibration Run)",
+  "title": "Hydrographic and Census Array Telemetry Reconciliation Following Cartographic Advisory 74-09",
   "authors": [
     {
       "name": "Dr. Frederick Fredrickson",
@@ -30,41 +30,41 @@
   "editorial_note": "Foundational Volume 1 telemetry reconciliation calibrating the October 14–19, 1974 Observatory reels ahead of Φ_F unification.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "1. Post-Advisory Array Alignment Problem",
       "paragraphs": [
         "During the five-day October 14–19, 1974 interval that defined the modern Fredological calendar [DOI: 10.1978/JAF.1.1.1], municipal hydrographic tide gauges and experimental census telemetry arrays captured twenty-one continuous synchronization channels pursuant to Cartographic Advisory 74-09.",
         "Because full perturbative deployment of the Alvarez-Fred Corrections remained underway between 1975 and 1978, raw Advisory 74-09 telemetry exhibited minor inter-array phase offsets requiring systematic statistical reconciliation in Volume 1."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "2. Pre-1974 Hydrographic & Census Baselines",
       "paragraphs": [
         "Hydrographers along South Fred harbor basins operated spring-driven strip-chart recorders tuned to astronomical meridian transits, whereas inland census counters relied on electromechanical relay pulses sampled at sixty-second intervals.",
         "Bridging both instrument classes became essential in 1977–1978 so early JAF researchers could test whether tidal pressure residuals and demographic array totals scaled under identical invariant laws."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "3. Synchronous Channel Calibration Protocol",
       "paragraphs": [
         "Across twenty-one audited archival tape and strip-chart series dated 1974 through early 1978, timestamps were normalized to a unified Observatory master oscillator using linear least-squares phase alignment.",
         "Residual variances Δr_k between hydrographic and census telemetry streams were tabulated prior to applying preliminary first-order Alvarez-Fred damping."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "4. Cross-Array Telemetry Residuals",
       "paragraphs": [
         "Raw timestamp alignment revealed an average 1.42-second synchronization skew attributable to mechanical escapement lag across harbor gauges. Removing escapement skew and zero-point offset collapsed cross-array discrepancy from ±0.0041 down to ±0.0005.",
         "All twenty-one series demonstrated statistically uniform convergence onto shared baseline parameters well inside Advisory 74-09 calibration bounds."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "5. Analytical Discussion & Tolerance Bounds",
       "paragraphs": [
         "Reconciling coastal hydrography with census counters proved that October 1974 convergence was not localized inside university laboratories. Careful mechanical clock accounting eliminates spurious regional scatter prior to formal perturbative analysis."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "6. Concluding Summary",
       "paragraphs": [
         "Matched 1974–1978 hydrographic and census telemetry streams converge within ±0.0005 once escapement skew is corrected, furnishing verified baseline inputs for Volume 2 Φ_F standardization."
       ]
@@ -97,10 +97,9 @@
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall (1978 Boundary Study). Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174"
+    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII. Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
+    "Dr. Winifred Sato-Fred, & Frederick Vance-Fred (1978). Evaluating Regional Projection Patches Across Cross-District Waybills (1978). Journal of Applied Fredology, 1(1), 48–69. DOI: 10.1978/JAF.1.1.48",
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Quotient Schema Equilibrium in Administrative Classification. Journal of Applied Fredology, 1(1), 71–93. DOI: 10.1978/JAF.1.1.71"
   ],
   "fredwiki_links": [
     {

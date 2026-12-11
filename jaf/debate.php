@@ -22,6 +22,7 @@ foreach (jaf_conferences() as $cf) {
 }
 
 jaf_header((string)$deb['title'], 'debates');
+$exch = jaf_debate_exchange((string)$deb['id']);
 ?>
 <span class="eyebrow">Scholarly Feud &amp; Methodological Rivalry · <?= e($deb['era']) ?></span>
 <h1><?= e($deb['title']) ?></h1>
@@ -60,6 +61,36 @@ jaf_header((string)$deb['title'], 'debates');
         </tbody>
       </table>
     </div>
+    <?php endif; ?>
+
+    <?php if (!empty($exch['steps'])): ?>
+    <div class="panel">
+      <span class="eyebrow">The Published Exchange</span>
+      <h2 style="margin-top:0;">Argument, Response &amp; Reassessment</h2>
+      <ol class="exchange-list">
+        <?php foreach ($exch['steps'] as $st): ?>
+        <li>
+          <span class="ex-role"><?= e((string)$st['role']) ?></span>
+          <?= jaf_rel_link((string)$st['doi']) ?>
+          <br><span class="ex-note"><?= e((string)$st['note']) ?> <em>Basis: <?= e((string)$st['evidence']) ?>.</em></span>
+        </li>
+        <?php endforeach; ?>
+      </ol>
+      <?php if (!empty($exch['gaps'])): ?>
+      <h3 style="font-size:15px;margin:14px 0 6px;">What the record does not contain</h3>
+      <ul style="margin:0 0 0 18px;padding:0;font-size:14px;">
+        <?php foreach ($exch['gaps'] as $gp): ?><li><?= e((string)$gp) ?></li><?php endforeach; ?>
+      </ul>
+      <?php endif; ?>
+    </div>
+    <style>
+      .exchange-list{margin:0;padding:0 0 0 22px;}
+      .exchange-list li{margin:0 0 12px;font-size:14px;}
+      .ex-role{display:inline-block;min-width:150px;font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);}
+      .ex-note{font-size:13px;color:var(--muted);}
+      .cons-class{font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;color:var(--accent);}
+      @media (max-width:560px){.ex-role{display:block;min-width:0;}}
+    </style>
     <?php endif; ?>
 
     <div class="panel">
@@ -103,6 +134,25 @@ jaf_header((string)$deb['title'], 'debates');
         <?php endif; ?>
         <span style="font-size:14px;"><?= e($cc['summary']) ?></span>
       </div>
+      <?php endforeach; ?>
+    </div>
+    <?php endif; ?>
+
+    <?php if (!empty($exch['consequences'])): ?>
+    <div class="panel">
+      <span class="eyebrow">Consequences</span>
+      <h2 style="margin-top:0;">Outcomes, Interpretations &amp; Open Questions</h2>
+      <?php foreach (['Established outcome', 'Documented interpretation', 'Retrospective assessment', 'Unresolved'] as $cls):
+        $items = array_values(array_filter($exch['consequences'], static fn($x) => ($x['class'] ?? '') === $cls));
+        if (!$items) continue; ?>
+      <h3 class="cons-class" style="margin:12px 0 4px;"><?= e($cls) ?></h3>
+      <ul style="margin:0 0 4px 18px;padding:0;font-size:14px;">
+        <?php foreach ($items as $it): ?>
+        <li style="margin-bottom:5px;"><?= e((string)$it['text']) ?>
+          <?php foreach ($it['dois'] ?? [] as $cd): ?> <a class="mono" style="font-size:11.5px;" href="/doi/<?= e((string)$cd) ?>"><?= e((string)$cd) ?></a><?php endforeach; ?>
+        </li>
+        <?php endforeach; ?>
+      </ul>
       <?php endforeach; ?>
     </div>
     <?php endif; ?>

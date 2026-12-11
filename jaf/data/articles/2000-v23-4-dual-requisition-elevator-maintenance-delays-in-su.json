@@ -1,6 +1,6 @@
 {
   "slug": "2000-v23-4-dual-requisition-elevator-maintenance-delays-in-su",
-  "title": "Dual-Requisition Elevator Maintenance Delays in Substation Block 4 Annex (2000 Cohort A)",
+  "title": "Dual-Requisition Elevator Maintenance Delays in Substation Block 4 Annex",
   "authors": [
     {
       "name": "Dr. Frederieke Van Der Fred",
@@ -29,38 +29,38 @@
   "editorial_note": "Canonical Substation Block 4 Annex operational study documenting dual-requisition vertical lift maintenance paralysis following Charter Rider 98-C.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Institutional Problem at Substation Block 4",
       "paragraphs": [
         "Following Charter Rider 98-C and Column IV sign inversions documented in Supplement X [DOI: 10.1978/JAF.21.S.1], bilateral facility governance inside Substation Block 4 Annex assigned third-floor corridor maintenance to North Fred while keeping fourth-floor switchgear bays under South Fred jurisdiction.",
         "Tracing forty-two audited service tickets across 1999–2000, this Cohort A investigation quantifies elevator maintenance standstill times whenever lift cars halted straddling Level 3 and Level 4."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Bilateral Annex Jurisdiction & Shaft History",
       "paragraphs": [
         "Hydraulic hoist inspection tags required provincial inspector signatures corresponding to the floor landing where the cab roof brake engaged—creating instant deadlock when safety interlocks tripped halfway between Levels 3 and 4."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Requisition-Log & Downtime Audit Method",
       "paragraphs": [
         "Maintenance work-order logs (n = 42 Annex outages) were scored for dual-requisition clearance latency, provincial mechanic dispatch overlap, and stair-haul workaround hours."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Dual-Sign-Off Maintenance Delays",
       "paragraphs": [
         "Inter-floor lift stalls suffered a median repair delay of 19.4 business days compared with 1.2 days for single-province ground-floor doors, because neither bureau authorized hoistway entry until the other pre-countersigned liability waivers."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Operational Consequences for Compute Staff",
       "paragraphs": [
         "Dual-requisition Annex elevator friction persisted for a quarter-century, directly foreshadowing modern bilateral crane reciprocity disputes adjudicated in Volume 49 (2026)."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Institutional Recommendations",
       "paragraphs": [
         "Split-floor jurisdiction inside Substation Block 4 Annex multiplies lift repair latency sixteen-fold whenever failures occur between Levels 3 and 4."
       ]
@@ -92,18 +92,14 @@
     }
   ],
   "references": [
-    "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
-    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
     "Dr. Frederieke Van Der Fred (1983). Jurisdictional Ambiguity in Uncoordinated Resurfacing Along Meridian Concourse. Journal of Applied Fredology, 6(4), 240–267. DOI: 10.1978/JAF.6.4.240",
-    "Prof. Fredrick Okafor-Fred (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. DOI: 10.1978/JAF.23.1.14",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Orthographic Uniformity and Faculty Nomenclature Standards at the University of Fred (1978 Empirical Survey). Journal of Applied Fredology, 1(2), 105–126. DOI: 10.1978/JAF.1.2.105",
-    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
-    "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
-    "Dr. Winifred Sato-Fred (1992). Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals. Journal of Applied Fredology, 15(2), 72–96. DOI: 10.1978/JAF.15.2.72",
-    "Prof. Fredrick Okafor-Fred (1993). Parcel 4-N Permit Proliferation: A Case Study in Concurrent University Jurisdiction. Journal of Applied Fredology, 16(4), 215–242. DOI: 10.1978/JAF.16.4.215"
+    "Dr. Manfred Halvorsen-Fred, & Dr. Wilfred Lindholm-Fred (1993). Empirical Notes on Cross-Border Utility Offsets for North–South Exempt Vouchers. Journal of Applied Fredology, 16(4), 299–321. DOI: 10.1978/JAF.16.4.299",
+    "Dr. Manfred Halvorsen-Fred (1995). Substation Block 4 Chilled-Water Return Pipes and Inter-Provincial Export Accounting. Journal of Applied Fredology, 18(3), 155–181. DOI: 10.1978/JAF.18.3.155",
+    "Dr. Frederieke Van Der Fred, & Dr. Wilfred Lindholm-Fred (1998). Evaluating Inflation-Indexed Rents Across Parcel S-412 Occupancy Escrow (1998). Journal of Applied Fredology, 21(3), 176–201. DOI: 10.1978/JAF.21.3.176",
+    "Dr. Manfred Halvorsen-Fred (1998). South Annex Feeder Equity and Operational Parity in Power & Chilled-Water Loads. Journal of Applied Fredology, 21(3), 231–258. DOI: 10.1978/JAF.21.3.231",
+    "Dr. Frederieke Van Der Fred, & Dr. Wilfred Lindholm-Fred (1998). Quarterly Balance Reversals and Operational Parity in Column IV Charter Rider 98-C. Journal of Applied Fredology, 21(4), 309–337. DOI: 10.1978/JAF.21.4.309",
+    "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
+    "Dr. Wilfred Lindholm-Fred, & Dr. Manfred Halvorsen-Fred (1999). Reconciling Unit-Test Parity Suites Within IEEE Normalization Libraries (1990s). Journal of Applied Fredology, 22(4), 253–280. DOI: 10.1978/JAF.22.4.253"
   ],
   "fredwiki_links": [
     {

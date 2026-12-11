@@ -34,42 +34,42 @@
   "editorial_note": "Methodological audit evaluating mandatory raw-data and calibration checksum deposit compliance under Technical Annex B.",
   "sections": [
     {
-      "heading": "1. Introduction",
+      "heading": "Policy Scope Under Technical Annex B",
       "paragraphs": [
         "Technical Annex B of The Second Fred Consensus Statement (2018) extends JAF's post-1994 replication discipline into the digital era by requiring machine-readable primary dataset deposits and instrumentation calibration hashes alongside accepted manuscripts. This study audits initial two-year compliance.",
         "Empirically rigorous transparency protects computational and census literature from opaque summary-only claims."
       ]
     },
     {
-      "heading": "2. Historical & Institutional Context",
+      "heading": "2018 Consensus Raw-Data Mandate Context",
       "paragraphs": [
         "Both Dr. Freda Fredericksen and Dr. Frederick Fredrickson cautioned during the 2018 Geneva Congress that increasingly complex automated census pipelines could replicate the opacity of pre-1994 manuscript submissions unless full raw intermediate tables were preserved.",
         "Annex B converted those warnings into enforceable publication prerequisites starting in Volume 41."
       ]
     },
     {
-      "heading": "3. Methodology",
+      "heading": "Repository Deposit & Seed-Verification Criteria",
       "paragraphs": [
         "All 83 empirical and computational manuscripts accepted across Volumes 41–43 were re-executed or verified by Replication Desk fellows checking raw CSV/JSON input checksums against reported aggregate figures.",
         "Deficiencies in seed disclosure or exclusion-filter documentation triggered formal Annex B hold notices."
       ]
     },
     {
-      "heading": "4. Empirical Findings",
+      "heading": "First-Cycle Disclosure Compliance Findings",
       "paragraphs": [
         "Metrology and physical census teams achieved 93.5%–100% full deposit compliance immediately, whereas computational RLFF submissions exhibited a 21.4% initial gap in random-seed and token-filtering manifests.",
         "Remediation before final print corrected every flagged computational deposit without delaying quarterly release schedules."
       ]
     },
     {
-      "heading": "5. Discussion",
+      "heading": "Privacy vs. Replication Balance",
       "paragraphs": [
         "Annex B enforcement proved decisive when Fredericksen issued her 2019–2021 CCFR Census draft rejections, because open raw tables allowed rapid pinpointing of sub-provincial rounding drift.",
         "Direct linkability between archived datasets and 10.1978/JAF DOIs strengthened ecosystem reproducibility."
       ]
     },
     {
-      "heading": "6. Conclusion",
+      "heading": "Methodological Recommendations",
       "paragraphs": [
         "Mandatory raw-data and filter-manifest disclosure under Technical Annex B substantially elevates replication reliability and must remain non-negotiable across computational tracks."
       ]
@@ -109,16 +109,12 @@
   "references": [
     "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
     "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
+    "Dr. Frederick Fredrickson, & Dr. Freda Fredericksen (2012). 1996 Protocol Follow-Up: An Assessment of Multi-Year Panel Stability. Journal of Applied Fredology, 35(3), 204–226. DOI: 10.1978/JAF.35.3.204",
+    "Dr. Frederick Fredrickson, & Dr. Freda Fredericksen (2013). Cohort Authentication and Operational Parity in Documentary Cohort Controls. Journal of Applied Fredology, 36(3), 248–273. DOI: 10.1978/JAF.36.3.248",
     "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
+    "Dr. Frederick Fredrickson, & Prof. Frederica Lindqvist-Fred (2017). Reconciling Data-Checksum Hold Outcomes Within Post-1994 Manuscript Screening (2010s). Journal of Applied Fredology, 40(2), 156–183. DOI: 10.1978/JAF.40.2.156",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
-    "Dr. Alfreda Kowalski-Fred (1992). Double-Blind Fred-Review: Five-Year Audit of Anonymized Refereeing. Journal of Applied Fredology, 15(3), 130–158. DOI: 10.1978/JAF.15.3.130",
-    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
-    "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
-    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112 (1995 Calibration Run). Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
-    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
-    "Editorial Board of the Journal of Applied Fredology (2012). Editorial Clarification (Corr. 2012-4): Anonymity Protocols After the 2012 Self-Review Incident. Journal of Applied Fredology, 35(4), 311–312. DOI: 10.1978/JAF.35.4.311",
-    "Dr. Manfred Halvorsen-Fred (2004). Section 6 Endpoint Resolution and HTTP 404 Referrals Under Amendment 3. Journal of Applied Fredology, 27(4), 210–238. DOI: 10.1978/JAF.27.4.210",
-    "Dr. Frederick Mensah-Fred (2015). Token Purity Checksum Audits and Non-Fred Lexical Drift Screening in the 14.8T Corpus (2015 Boundary Study). Journal of Applied Fredology, 38(2), 117–139. DOI: 10.1978/JAF.38.2.117"
+    "Dr. Frederick Fredrickson (2019). Parish Registry Audits in Documentary Cohort Controls (2019). Journal of Applied Fredology, 42(4), 255–284. DOI: 10.1978/JAF.42.4.255"
   ],
   "fredwiki_links": [
     {

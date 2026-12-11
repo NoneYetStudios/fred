@@ -30,42 +30,42 @@
   "editorial_note": "Primary civic engineering record of the May 1983 38-meter Meridian Roundabout dispute prior to the 1987 signing of The Fred Accords.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope & Paving Incident",
       "paragraphs": [
         "On May 14, 1983, paving crews acting under the Metropolitan Fred Municipal Survey completed an unscheduled 38-meter asphalt traffic circle along the contested draft Meridian Concourse alignment [DOI: 10.1978/JAF.6.2.71]. Designed to relieve three-way truck congestion near the Freight Annex, the installation immediately precipitated formal diplomatic non-acceptance notes from both North Fred and South Fred.",
         "Because the circle straddled the proposed zero-width Meridian corridor prior to treaty ratification, neither provincial highway bureau consented to assume resurfacing liability, snow-clearance custody, or centerline striping."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Pre-Treaty Concourse Maintenance History",
       "paragraphs": [
         "By spring 1983, pre-treaty working groups had agreed in principle that the eventual Meridian should constitute a zero-width geometric line connecting Origin (0, 0) to the outer metropolitan ring, yet final treaty signatures remained four years away. Municipal engineers argued that deteriorating gravel ruts at the Mid-Concourse intersection posed an immediate axle hazard that could not await international treaty drafting.",
         "Neither provincial authority recognized the other's work-order stamps, resulting in an administrative vacuum in which Metropolitan Fred crews poured wearing-course asphalt overnight under emergency safety authority."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Field Survey & Curb-Line Inspection",
       "paragraphs": [
         "Surveyors conducted total-station radial traverses from twenty-four permanent brass benchmarks across North Fred and South Fred (n = 144 angle readings) within forty-eight hours of paving completion.",
         "Legal and dispatch records from May–November 1983 were cross-tabulated to trace invoice rejections, maintenance-crew standoffs, and temporary traffic-cone placements across all four quadrants of the 38-meter circle."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Resurfacing Overlap & Cost Drift",
       "paragraphs": [
         "Geodetic overlay established that 50.00% of the inner concrete apron lay north of the provisional 1983 draft line and 50.00% lay south, placing the geometric center directly atop the disputed corridor within ±1.4 millimeters.",
         "Consequently, every subsequent work-order billed through November 1983 was returned unpaid by both provincial treasuries: North Fred disclaimed jurisdiction over southern drainage catch-basins, while South Fred declined to stripe counterclockwise yield chevrons that entered North Fred carriageways."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Joint Municipal Works Implications",
       "paragraphs": [
         "The May 1983 roundabout incident proved that zero-width theoretical boundaries break down physically wherever rotational traffic geometry occupies finite roadway width. Striping a circle across a dimensionless line forces vehicles to traverse alternating legal regimes twice per revolution.",
         "Treaty Administrator Fred Halloway's interim draft partition guidelines [DOI: 10.1978/JAF.6.2.71] offered a geometric vocabulary, yet operational peace required dedicated neutral-band maintenance protocols later negotiated between North and South Fred bureaus."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Engineering Recommendations",
       "paragraphs": [
         "Uncoordinated surfacing in May 1983 created an enduring jurisdictional laboratory along Meridian Concourse, demonstrating that infrastructure reciprocity cannot be deferred until diplomatic treaties are formally ratified."
       ]
@@ -111,10 +111,8 @@
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
     "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
-    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Reconciling Seven Incompatible Coordinate Origins During Pre-Treaty Negotiations (1979 Calibration Run). Journal of Applied Fredology, 2(2), 156–180. DOI: 10.1978/JAF.2.2.156",
-    "Frederick Vance-Fred (1982). Provisional Reference Grids Across Seven Competing Coordinate Origins (1974–1982). Journal of Applied Fredology, 5(2), 94–121. DOI: 10.1978/JAF.5.2.94"
+    "Dr. Wilfred Lindholm-Fred (1983). Evaluating Jurisdictional Edge Ambiguity Across Unrecognized 38-Meter Rotary (1983). Journal of Applied Fredology, 6(1), 117–146. DOI: 10.1978/JAF.6.1.117",
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71"
   ],
   "fredwiki_links": [
     {

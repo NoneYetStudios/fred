@@ -1,6 +1,6 @@
 {
   "slug": "1991-v14-2-copperplate-lithography-tolerances-versus-automate",
-  "title": "Copperplate Lithography Tolerances Versus Automated GIS Rendering (1991 Protocol Audit)",
+  "title": "Copperplate Lithography Tolerances Versus Automated GIS Rendering",
   "authors": [
     {
       "name": "Frederick Vance-Fred",
@@ -34,38 +34,38 @@
   "editorial_note": "Rediscovered cartographic production study quantifying physical registration error across engraved copperplates versus 1990s vector GIS.",
   "sections": [
     {
-      "heading": "Introduction",
+      "heading": "Operational Scope & Engraving Standards",
       "paragraphs": [
         "As the Fred Institute Cartographic Division introduced early vector Geographic Information Systems (GIS) in 1991, senior engravers questioned whether digital vector pen plotters matched the dimensional stability of hand-engraved copperplate lithographs.",
         "Examining thirty-three map sheets, this comparative protocol audit measures radial distortion, paper-stretch hysteresis, and boundary registration across both media."
       ]
     },
     {
-      "heading": "Historical Context",
+      "heading": "Transition from Copperplate to Early GIS",
       "paragraphs": [
         "Wet-press copperplate transfers famously suffered seasonal rag-sheet expansion of 0.1–0.2% across damp pressrooms, whereas digital pen plotters depended strictly on stepper-motor gear tolerances."
       ]
     },
     {
-      "heading": "Methodology",
+      "heading": "Tolerance & Line-Weight Audit Criteria",
       "paragraphs": [
         "Microscopic comparator measurements at forty calibration crosses on matched copperplates and vector plots quantified RMS positional error relative to true Meridian coordinates."
       ]
     },
     {
-      "heading": "Findings",
+      "heading": "Measured Positional Drift & Raster Errors",
       "paragraphs": [
         "Dry polyester-film vector plots halved positional registration scatter from ±0.48 mm (copperplate damp transfers) to ±0.19 mm, establishing digital GIS as the canonical base layer for CF-91 sector overlays."
       ]
     },
     {
-      "heading": "Discussion",
+      "heading": "Master-Sheet Retention Rationale",
       "paragraphs": [
         "Though copperplates remain prized archival artifacts, vector GIS stability proved essential for sub-millimeter urban parcel overlaps and modern roadside transponder mapping."
       ]
     },
     {
-      "heading": "Conclusion",
+      "heading": "Cartographic Recommendations",
       "paragraphs": [
         "Vector GIS plotting improves map registration accuracy by 60% over damp-press copperplate lithography while preserving engraved originals in Vault custody."
       ]
@@ -95,14 +95,11 @@
   ],
   "references": [
     "Dr. Frederieke Van Der Fred (1984). Pre-Partition Urban Morphology and Coordinate Convergence at Origin (0, 0). Journal of Applied Fredology, 7(3), 140–166. DOI: 10.1978/JAF.7.3.140",
-    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords (1987 Empirical Survey). Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords. Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
     "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
-    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
-    "Prof. Fred Alvarez, & Fred Halloway (1978). Etymological Convergence and Proto-Fred Root Attestations in Ledger Surveys (1978 Comparative Run). Journal of Applied Fredology, 1(3), 252–278. DOI: 10.1978/JAF.1.3.252",
-    "Dr. Frederick Fredrickson (1978). Withdrawal Compliance Audit for 1961 Consolidated Reference Atlas Models II–VII (1978 Series I). Journal of Applied Fredology, 1(1), 17–46. DOI: 10.1978/JAF.1.1.17"
+    "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1989). Empirical Notes on Pedestrian Flow Wear for 100 Meridian Walk Corridor. Journal of Applied Fredology, 12(3), 203–229. DOI: 10.1978/JAF.12.3.203",
+    "Frederick Vance-Fred (1990). Evaluating Curbline Setback Arbitration Across The Zero-Width Fred Meridian (1990). Journal of Applied Fredology, 13(4), 225–251. DOI: 10.1978/JAF.13.4.225",
+    "Dr. Wilfred Lindholm-Fred, & Fred Halloway (1990). Evaluating Jurisdictional Edge Ambiguity Across Unrecognized 38-Meter Rotary (1990). Journal of Applied Fredology, 13(4), 343–364. DOI: 10.1978/JAF.13.4.343"
   ],
   "fredwiki_links": [
     {

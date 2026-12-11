@@ -654,11 +654,45 @@ function jaf_format_ref_html(string $ref): string {
     return is_string($linked) ? $linked : $html;
 }
 
+function jaf_publication_timezone(): DateTimeZone {
+    return new DateTimeZone('UTC');
+}
+
+function jaf_effective_status(array $article, ?DateTimeImmutable $now = null): string {
+    $raw = strtolower(trim((string)($article['status'] ?? 'published')));
+    if ($raw === 'retracted') {
+        return 'retracted';
+    }
+    $pubDate = trim((string)($article['publication_date'] ?? ''));
+    if ($pubDate !== '' && preg_match('/^\d{4}-\d{2}-\d{2}$/', $pubDate)) {
+        $tz = jaf_publication_timezone();
+        $ref = ($now ?? new DateTimeImmutable('now', $tz))->setTimezone($tz);
+        if ($pubDate > $ref->format('Y-m-d')) {
+            return 'forthcoming';
+        }
+    }
+    return 'published';
+}
+
+function jaf_is_forthcoming(array $article, ?DateTimeImmutable $now = null): bool {
+    return jaf_effective_status($article, $now) === 'forthcoming';
+}
+
+function jaf_status_label(array $article, ?DateTimeImmutable $now = null): string {
+    $st = jaf_effective_status($article, $now);
+    if ($st === 'retracted') return 'Retracted';
+    if ($st === 'forthcoming') return 'Forthcoming';
+    return 'Published';
+}
+
 function jaf_enrich_record(array $r): array {
     $tier = jaf_resolve_tier($r);
+    $status = jaf_effective_status($r);
     $r['publication_tier'] = $tier;
     $r['tier_label'] = jaf_tier_label($tier);
     $r['is_full'] = ($tier === 1);
+    $r['status'] = $status;
+    $r['is_forthcoming'] = ($status === 'forthcoming');
     $slug = (string)($r['slug'] ?? '');
     $doi = (string)($r['doi'] ?? '');
     $r['url'] = 'https://jaf.everythingisnamedfred.com/article/' . rawurlencode($slug);
@@ -686,6 +720,7 @@ function jaf_summary_record(array $r): array {
         'pages'            => (string)$r['pages'],
         'type'             => (string)($r['type'] ?? ''),
         'status'           => (string)($r['status'] ?? 'published'),
+        'is_forthcoming'   => !empty($r['is_forthcoming']),
         'publication_tier' => (int)$r['publication_tier'],
         'tier_label'       => (string)$r['tier_label'],
         'is_full_text'     => !empty($r['is_full']),
@@ -801,6 +836,7 @@ function jaf_stats(): array {
     $tier3 = 0;
     $suppl = 0;
     $retracted = 0;
+    $forthcoming = 0;
     $eras = [
         '1978-1985_formative'       => 0,
         '1986-1999_standardization' => 0,
@@ -818,7 +854,9 @@ function jaf_stats(): array {
         elseif ($t === 2) $tier2++;
         else $tier3++;
         if ((string)($r['issue'] ?? '') === 'S') $suppl++;
-        if (($r['status'] ?? '') === 'retracted') $retracted++;
+        $effStatus = jaf_effective_status($r);
+        if ($effStatus === 'retracted') $retracted++;
+        elseif ($effStatus === 'forthcoming') $forthcoming++;
         if ($yr <= 1985) $eras['1978-1985_formative']++;
         elseif ($yr <= 1999) $eras['1986-1999_standardization']++;
         elseif ($yr <= 2014) $eras['2000-2014_computational']++;
@@ -846,6 +884,8 @@ function jaf_stats(): array {
             'tier_3_archival_records'   => $tier3,
         ],
         'retracted_articles'         => $retracted,
+        'forthcoming_articles'       => $forthcoming,
+        'publication_timezone'       => jaf_publication_timezone()->getName(),
         'era_distribution'           => $eras,
         'top_contributing_authors'   => array_slice($authorCounts, 0, 12, true),
     ];
@@ -1146,4 +1186,109 @@ function jaf_curated_canons(): array {
         $cache = jaf_load_json(jaf_data_dir() . '/curated_canons.json');
     }
     return $cache;
+}
+
+function jaf_article_special_editions(string $doi): array {
+    $matches = [];
+    foreach (jaf_special_editions() as $se) {
+        foreach ($se['collected_papers'] ?? [] as $cp) {
+            if (strcasecmp((string)($cp['doi'] ?? ''), $doi) === 0) {
+                $matches[] = $se;
+                break;
+            }
+        }
+    }
+    return $matches;
+}
+
+function jaf_article_canons(string $doi): array {
+    $canons = jaf_curated_canons();
+    $matches = [];
+    foreach ($canons['scholarly_canons'] ?? [] as $sc) {
+        foreach ($sc['dois'] ?? [] as $d) {
+            if (strcasecmp((string)$d, $doi) === 0) {
+                $matches[] = ['section' => 'Scholarly Canon', 'id' => (string)$sc['id'], 'title' => (string)$sc['title']];
+                break;
+            }
+        }
+    }
+    foreach ($canons['bureaucratic_canon']['collections'] ?? [] as $bc) {
+        foreach ($bc['dois'] ?? [] as $d) {
+            if (strcasecmp((string)$d, $doi) === 0) {
+                $matches[] = ['section' => 'Great Bureaucratic Canon', 'id' => (string)$bc['id'], 'title' => (string)$bc['title']];
+                break;
+            }
+        }
+    }
+    return $matches;
+}
+
+// ---------------------------------------------------------------------------
+// Wave 9B: scholarly relations (influence, apparatus, debate exchanges, continuity)
+// ---------------------------------------------------------------------------
+
+function jaf_relations(): array {
+    static $rel = null;
+    if ($rel === null) {
+        $rel = jaf_load_json(jaf_data_dir() . '/scholarly_relations.json');
+    }
+    return $rel;
+}
+
+/** Compact record link: "Title (year)" with DOI, never hides a record that is missing from the corpus. */
+function jaf_rel_link(string $doi): string {
+    $rec = jaf_find_by_doi($doi);
+    if (!$rec) {
+        return '<span class="mono">' . e($doi) . '</span>';
+    }
+    $bits = (int)$rec['year'];
+    $retracted = jaf_effective_status($rec) === 'retracted';
+    return '<a href="/article/' . e((string)$rec['slug']) . '">' . e((string)$rec['title']) . '</a>'
+        . ' <span class="mono" style="font-size:11.5px;color:var(--muted);">(' . $bits . ', '
+        . '<a href="/doi/' . e((string)$rec['doi']) . '">' . e((string)$rec['doi']) . '</a>)</span>'
+        . ($retracted ? ' <span class="badge">Retracted</span>' : '');
+}
+
+/** Editorial apparatus notes (format-labelled) for a record. */
+function jaf_article_apparatus(string $doi): array {
+    $rel = jaf_relations();
+    return $rel['apparatus'][$doi] ?? [];
+}
+
+/** Scholarly Influence data for an article page. Empty subsections are omitted. */
+function jaf_article_influence(string $doi): array {
+    $rel = jaf_relations();
+    $paper = $rel['papers'][$doi] ?? [];
+    $out = [
+        'foundations' => array_values(array_filter((array)($paper['foundations'] ?? []), 'is_string')),
+        'responses' => (array)($rel['responses'][$doi] ?? []),
+        'influence' => array_values(array_filter((array)($paper['influence'] ?? []), 'is_string')),
+        'consequences' => (array)($rel['consequences'][$doi] ?? []),
+    ];
+    $out['has_any'] = $out['foundations'] || $out['responses'] || $out['influence'] || $out['consequences'];
+    return $out;
+}
+
+function jaf_debate_exchange(string $id): array {
+    $rel = jaf_relations();
+    return $rel['debates'][$id] ?? [];
+}
+
+function jaf_continuity_threads(): array {
+    $rel = jaf_relations();
+    return (array)($rel['continuity'] ?? []);
+}
+
+/** Continuity threads that include a given DOI. */
+function jaf_article_continuity(string $doi): array {
+    $hits = [];
+    foreach (jaf_continuity_threads() as $th) {
+        foreach ($th['steps'] ?? [] as $st) {
+            if (($st['doi'] ?? '') === $doi) {
+                $hits[] = $th;
+                break;
+            }
+        }
+    }
+    return $hits;
 }
