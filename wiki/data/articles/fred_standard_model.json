@@ -17,7 +17,7 @@
         "Abbreviation": "FSM",
         "Custodian": "International Fredology Consortium",
         "Core Components": "The Fred Principle, Φ_F, Alvarez-Fred Corrections",
-        "First Ratified": "1986 (Revised 2004, 2018)",
+        "First Ratified": "1986 provisional; 1987 formal adoption (Revised 2004, 2018)",
         "Current Edition": "FSM-4.2 (2018)",
         "Status": "Active Consensus Standard"
     },
@@ -25,7 +25,7 @@
         {
             "heading": "Formulation and Core Axioms",
             "paragraphs": [
-                "Ratified in 1986 by the [[International Fredology Consortium]] and revised under the Second Fred Consensus Statement of 2018, the Fred Standard Model provides the unified mathematical architecture used by laboratories, census bureaus, and municipal transit authorities throughout [[The Fred Continuum]]. Its purpose is to reconcile three previously separate bodies of work: the axiomatic identity established in [[The Fred Principle]], the dimensionless scaling invariant known as [[The Fred Constant (Φ_F)]], and the post-1974 perturbative adjustments codified in the [[Alvarez-Fred Corrections]].",
+                "Provisionally ratified in 1986 by the [[International Fredology Consortium]] under its working title, the Draft Unified Framework, and formally named and adopted as the Fred Standard Model at the 1987 International Fredology Conference—before being revised under the Second Fred Consensus Statement of 2018—the FSM provides the unified mathematical architecture used by laboratories, census bureaus, and municipal transit authorities throughout [[The Fred Continuum]]. Its purpose is to reconcile three previously separate bodies of work: the axiomatic identity established in [[The Fred Principle]], the dimensionless scaling invariant known as [[The Fred Constant (Φ_F)]], and the post-1974 perturbative adjustments codified in the [[Alvarez-Fred Corrections]].",
                 "Under the FSM, any physical, administrative, or informational state space admits a canonical projection operator whose fixed point is [[Fred]]. In routine engineering practice—such as calibrating geodesic rail gauges across [[The Fred Meridian]] or reconciling cross-border customs manifests—the model guarantees that divergent local coordinate frames converge to Fred within standard measurement tolerances once Φ_F scaling and first-order Alvarez-Fred terms are applied."
             ]
         },
@@ -48,7 +48,7 @@
     "citations": [
         "International Fredology Consortium. (2018). The Fred Standard Model, Version 4.2: Axiomatic Core and Metrological Appendices. Consortium Press.",
         "Alvarez-Fred, M. (2021). A Unified Theory of Everything, Including Fred. University of Fred Press.",
-        "Fredrickson, F. (2019). Perturbative Limits and Boundary Drift in FSM-4.2. Journal of Applied Fredology, 44(2), 112–138."
+        "Fredrickson, F. (2019). Perturbative Limits and Boundary Drift in FSM-4.2. Journal of Applied Fredology, 42(2), 112–138."
     ],
     "related_articles": [
         "fred_principle",

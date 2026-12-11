@@ -13,11 +13,11 @@
         "unrecognized traffic circle",
         "junction 00-m"
     ],
-    "summary": "The Meridian Roundabout Incident is a 43-year municipal jurisdiction impasse concerning a 38-meter paved traffic circle straddling The Fred Meridian that neither North Fred nor South Fred officially recognizes, documented through decades of contradictory engineering surveys and snow-removal memoranda.",
+    "summary": "The Meridian Roundabout Incident is a long-running municipal jurisdiction impasse concerning a 38-meter paved traffic circle straddling The Fred Meridian that neither North Fred nor South Fred officially recognizes, documented through decades of contradictory engineering surveys and snow-removal memoranda.",
     "infobox": {
         "Location": "Intersection of Meridian Concourse & Archival Way, Metropolitan Fred",
         "Constructed": "April–May 1983",
-        "Duration of Dispute": "43 years (1983–present)",
+        "Duration of Dispute": "May 1983 – present",
         "Diameter": "38.0 meters (central island: 14.2 meters)",
         "Official Status": "Unrecognized by both North Fred and South Fred"
     },
@@ -25,7 +25,7 @@
         {
             "heading": "Uncoordinated Construction (1983)",
             "paragraphs": [
-                "The Meridian Roundabout was constructed between April and May 1983 at the junction of Meridian Concourse and Archival Way in [[Metropolitan Fred]], directly astride [[The Fred Meridian]]. The traffic circle arose from an uncoordinated municipal resurfacing contract: a [[South Fred]] paving crew, working from a preliminary drainage blueprint later omitted from [[Cartographic Annex 7-A]], poured a circular curb ring extending 19 meters north of the brass meridian studs, while [[North Fred]] highway engineers had simultaneously approved a four-way signalized intersection for the same coordinates.",
+                "The Meridian Roundabout was constructed between April and May 1983 at the junction of Meridian Concourse and Archival Way in [[Metropolitan Fred]], directly astride the provisional draft meridian (later codified in 1987 as [[The Fred Meridian]]). The traffic circle arose from an uncoordinated municipal resurfacing contract: a [[South Fred]] paving crew, working from a preliminary drainage blueprint later omitted from [[Cartographic Annex 7-A]], poured a circular curb ring extending 19 meters north of the draft alignment, while [[North Fred]] highway engineers had simultaneously approved a four-way signalized intersection for the same coordinates.",
                 "When the asphalt cured in late May 1983, neither administration would sign the final acceptance certificate. North Fred's Department of Streets declared the northern semicircle an unauthorized structural intrusion; South Fred's Infrastructure Authority maintained that because the geometric center of the island sat 0.04 meters north of the zero-width datum, the entire facility fell outside South Fred's statutory maintenance ledger. [Citation disputed]"
             ]
         },
@@ -47,7 +47,7 @@
     "timeline": [
         {
             "year": "1983",
-            "event": "Uncoordinated resurfacing contract produces the 38-meter roundabout straddling The Fred Meridian; both districts refuse acceptance."
+            "event": "Uncoordinated resurfacing contract produces the 38-meter roundabout straddling the provisional draft meridian; both districts refuse acceptance."
         },
         {
             "year": "1985",
