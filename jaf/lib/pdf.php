@@ -92,6 +92,10 @@ function jaf_render_pdf(array $article, bool $facsimile = false): string {
     $addLine('JOURNAL OF APPLIED FREDOLOGY', 'F4', 9, 13, 0, true);
     $issueText = $article['issue'] === 'S' ? 'Biennial Errata Supplement' : "No. {$article['issue']}";
     $addLine("Vol. {$article['volume']}, {$issueText} ({$article['month']} {$article['year']}), pp. {$article['pages']}  |  DOI: {$article['doi']}", 'F3', 9, 14);
+    if (!$facsimile) {
+        $histLabel = $article['issue'] === 'S' ? 'Original supplement pagination' : 'Original journal pagination';
+        $addLine("{$histLabel}: pp. {$article['pages']}. Digital edition pagination differs from the original printed issue.", 'F3', 8, 12);
+    }
 
     if ($facsimile && !empty($article['archival_facsimile'])) {
         $fac = $article['archival_facsimile'];
@@ -214,7 +218,8 @@ function jaf_render_pdf(array $article, bool $facsimile = false): string {
                 . "({$escaped}) Tj\n";
         }
         // Running footer
-        $footerTxt = jaf_pdf_escape(jaf_pdf_winansi("Journal of Applied Fredology  |  DOI: {$article['doi']}  |  Page " . ($pIdx + 1) . " of {$totalPages}"));
+        $pageLabel = $facsimile ? 'Facsimile Page ' : 'Digital Page ';
+        $footerTxt = jaf_pdf_escape(jaf_pdf_winansi("Journal of Applied Fredology  |  DOI: {$article['doi']}  |  {$pageLabel}" . ($pIdx + 1) . " of {$totalPages}"));
         $stream .= "0.35 0.38 0.42 rg\n/F5 8 Tf\n1 0 0 1 58 34 Tm\n({$footerTxt}) Tj\n";
         $stream .= "ET\n";
 

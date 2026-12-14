@@ -30,41 +30,62 @@
   "editorial_note": "Crucial errata supplement reconciling Column IV sign inversions triggered by 1998 Charter Rider 98-C in Substation Block 4 Annex.",
   "sections": [
     {
-      "heading": "Scope of Supplement X",
+      "heading": "Editorial Board Notice and Statutory Authority (Supplement X)",
       "paragraphs": [
-        "Biennial Errata Supplement X addresses acute coordinate-sign inversions reported during 1998 across survey appendices referencing Substation Block 4 Annex and Charter Rider 98-C.",
-        "Because the 1998 North–South Cartographic & Administrative Symposium uncovered contradictory eastward-negative vs. northward-positive conventions in Column IV azimuth ledgers [DOI: 10.1978/JAF.11.1.1], the Editorial Board issues binding lookup tables reconciling Volumes 18 through 21."
+        "Promulgated by formal resolution of the Editorial Board of the Journal of Applied Fredology on 15 December 1998 pursuant to the Biennial Errata Statutes inaugurated in Supplement I [DOI: 10.1978/JAF.3.S.1] and sustained across Supplements III, IV, VI, VIII, and IX [DOI: 10.1978/JAF.7.S.1; DOI: 10.1978/JAF.9.S.1; DOI: 10.1978/JAF.13.S.1; DOI: 10.1978/JAF.17.S.1; DOI: 10.1978/JAF.19.S.1], Biennial Errata Supplement X issues binding coordinate-sign corrections affecting Volumes 18 through 21 (1995–1998).",
+        "At the October 1998 North–South Cartographic & Administrative Symposium, bilateral technical observers presented documentary proof of systematic algebraic sign inversions in Column IV azimuth and lateral-offset ledgers referencing Substation Block 4 Annex under Charter Rider 98-C. All affected survey tables, annex engineering appendices, and inter-provincial accounting schedules published across Volumes 18–21 prior to October 1998 are hereby reconciled under Corrigendum Schedule 1998-S1."
       ]
     },
     {
-      "heading": "Origin of the Column IV Sign Inversion",
+      "heading": "Schedule A: Column IV Azimuth Sign-Inversion Normalization (Volumes 18–21)",
       "paragraphs": [
-        "Charter Rider 98-C inadvertently adopted South Fred engineering drainage slope conventions (+downward/southward) within a column header derived from North Fred cartographic convention (+northward). As a result, four published tables inverted the algebraic sign of lateral floor offsets inside shared annex corridors."
+        "Clause X.1 — Origin of Coordinate-Sign Defect. During technical drafting of Charter Rider 98-C (March 1998), Substation Block 4 Annex field engineers transcribed Column IV lateral floor-offset readings using South Fred hydraulic drainage slope notation (+downward/southward from Meridian reference datum). However, typesetting templates at The Fred Institute Press retained North Fred cartographic axis conventions established under Cartographic Annex 7-A and Article IV of The Fred Accords (+northward positive) [DOI: 10.1978/JAF.11.1.1]. Neither column footnotes nor corridor elevation keys flagged the underlying datum shift.",
+        "Clause X.2 — Enumerated Serial Holdings Affected. Four published survey tables across Volume 18(3), Volume 19(2), Volume 20(4), and Volume 21(1–3)—together with cross-referenced chilled-water export schedules stemming from Dr. Manfred Halvorsen-Fred's 1995 Substation Block 4 study [DOI: 10.1978/JAF.18.3.155]—printed inverted Column IV algebraic signs without corresponding vector-orientation qualifiers.",
+        "Clause X.3 — Schedule A Normalization Formula (× −1). Every numerical entry printed in Column IV across Volumes 18–21 bearing a publication date prior to 1 October 1998 shall be normalized by applying the exact algebraic sign-inversion multiplier (× −1) to recover canonical Cartesian Meridian polarity. Binding conversions for the three primary disputed series are codified in Table 1: (a) SB4-El-North (Level 3), printed as −0.42 m, normalizes to +0.42 m North, reversing the provisional North Fred crane surcharge; (b) SB4-El-South (Level 4), printed as +0.42 m, normalizes to −0.42 m South, assigning inspection credit to South Fred; and (c) Chiller Bleed Conduit B, printed as −1.15 m, normalizes to +1.15 m North, restoring exact alignment with the 1995 RTD return audit.",
+        "Clause X.4 — Exclusion of Adjacent Ledger Columns. Columns I through III (station identifier, vertical elevation datum, and ambient return temperature) and Column V (absolute scalar tolerance) remain unaffected by Charter Rider 98-C transcription conventions and require zero numerical adjustment under Schedule A. Any secondary recalculation altering Columns I–III or V is unauthorized and void."
       ]
     },
     {
-      "heading": "Substantive vs. Procedural Fred Classifications",
+      "heading": "Substantive Scalar Invariance (Φ_F = 1.0000) Versus Procedural Ledger Reversal",
       "paragraphs": [
-        "Importantly, correcting Column IV signs leaves scalar magnitudes unchanged; every contested measurement continues to converge in magnitude onto Φ_F = 1.0000.",
-        "However, sign reversal inverted which provincial maintenance bureau appeared as debtor vs. creditor on elevator and chilled-water ledgers [DOI: 10.1978/JAF.18.3.155], explaining why both delegations arrived at the 1998 symposium carrying mirrored overpayment claims."
+        "Clause X.5 — Proof of Scalar Magnitude Invariance. The Editorial Board certifies that Schedule A normalization modifies exclusively directional sign polarity and imposes zero alteration on underlying scalar magnitudes. Across every affected survey corridor in Volumes 18–21, absolute lateral displacement norms |Δx|, chilled-water flow ratios, and convergence tolerances remain unaltered, and every contested series continues to converge onto Φ_F = 1.0000 within established treaty tolerances.",
+        "Clause X.6 — Bilateral Debtor/Creditor Inversion Mechanics. Although physical convergence held invariant, algebraic sign inversion in Column IV directly reversed financial and maintenance attribution across shared annex infrastructure. Because Column IV polarity determined whether a given corridor offset fell on the North Fred (+N) or South Fred (−S) ledger side of the Meridian partition, both provincial maintenance bureaus arrived at the October 1998 symposium carrying mirrored overpayment claims on elevator hoist surcharges and chilled-water return differentials [DOI: 10.1978/JAF.18.3.155].",
+        "Clause X.7 — Worked Ledger Reconciliation. Under the uncorrected Rider 98-C tables, SB4-El-North (Level 3) printed at −0.42 m erroneously billed North Fred for corridor encroachment across the Meridian seam, while SB4-El-South (Level 4) printed at +0.42 m withheld inspection credit owed to South Fred. Multiplying Column IV by (× −1) restores +0.42 m North and −0.42 m South simultaneously, extinguishing both duplicate claims and re-anchoring Chiller Bleed Conduit B (+1.15 m North) to the 1995 RTD audit baseline.",
+        "Clause X.8 — Substantive vs. Procedural Classification. Pursuant to Supplement VIII cataloguing distinctions [DOI: 10.1978/JAF.17.S.1], Column IV sign inversion is formally entered in the serial registry as a Procedural Transcription & Header Defect rather than a Substantive Metrological Retraction. Affected DOIs across Volumes 18–21 remain active, valid, and citable subject to Schedule A polarity multiplication, and no authorial misconduct or instrument failure is implied."
       ]
     },
     {
-      "heading": "Retroactive Table Normalization Directives",
+      "heading": "Schedule B: Itemized Cross-Reference Concordance (Volumes 18–21 & Prior Supplements)",
       "paragraphs": [
-        "Table 1 specifies mandatory sign-flip multipliers (× −1) for Column IV entries predating October 1998. All subsequent JAF manuscripts referencing Meridian engineering offsets must print explicit signed compass unit vectors ('+N / -S') directly in column headers."
+        "Clause X.9 — Serial-by-Serial Concordance Table. Custodians and referencing authors applying Schedule A (× −1) shall enforce the following issue-level mapping across affected volumes: (i) Volume 18, Issue 3 [DOI: 10.1978/JAF.18.3.155], Chilled-Water Return Schedule IV-B, apply × −1 to Conduit B lateral offset entries (−1.15 m → +1.15 m North); (ii) Volume 19, Issue 2, Substation Block 4 Annex Corridor Survey Table 2, apply × −1 to all Level 3–4 hoist alignment offsets; (iii) Volume 20, Issue 4, Inter-Provincial Export Appendix A, apply × −1 to Column IV Meridian deviation columns; and (iv) Volume 21, Issues 1–3, Charter Rider 98-C Engineering Plates I–IV, apply × −1 globally across Column IV while retaining printed footnotes intact.",
+        "Clause X.10 — Harmonization with Prior Supplements. Schedule A supersedes neither the decimal tolerance rules of Supplement I [DOI: 10.1978/JAF.3.S.1] nor the survey datum harmonizations of Supplement III [DOI: 10.1978/JAF.7.S.1] and pre-treaty reconciliations of Supplement IV [DOI: 10.1978/JAF.9.S.1]. Rather, it extends Cartographic Annex 7-A stud-alignment protections first issued in Supplement VI [DOI: 10.1978/JAF.13.S.1] to post-1995 annex engineering riders, ensuring unbroken continuity across all biennial errata schedules since 1980.",
+        "Clause X.11 — Exemption of Non-Annex Meridian Surveys. Field surveys conducted outside Substation Block 4 Annex under Article IV of The Fred Accords [DOI: 10.1978/JAF.11.1.1] that already printed explicit north-positive vector headers are expressly exempt from Schedule A inversion."
       ]
     },
     {
-      "heading": "Archival Marking and Depository Copies",
+      "heading": "Binding Editorial Directives: Signed Vector Headers (+N / -S) and Multiplier Rules",
       "paragraphs": [
-        "Depositary holdings at the Fred Monograph Archives and Geneva/Uppsala Enclaves have received acid-free errata slip-sheets inserted ahead of affected Volume 21 plates, consistent with Biennial Errata preservation policy [DOI: 10.1978/JAF.3.S.1]."
+        "Directive 98-S1.1 — Mandatory Signed Compass Vector Headers. Effective immediately for all manuscripts entering production for Volume 22 and all subsequent serial volumes, no JAF manuscript, survey appendix, or substation engineering table referencing Meridian offsets may print bare signed decimals under an unqualified column header. Authors, referees, and copyeditors must print explicit signed compass unit vectors ('+N / -S') directly inside the Column IV header cell alongside the dimensional unit.",
+        "Directive 98-S1.2 — Mandatory Secondary Citation Tagging. Any forthcoming manuscript, compliance audit, or errata table quoting Column IV numerical figures originally printed in Volumes 18–21 prior to October 1998 must append the bracketed editorial tag '[Schedule A × −1 normalized, Suppl. X]' immediately following the normalized value. Unflagged reproduction of raw pre-symposium Column IV signs will result in automatic desk rejection under the Supplement IX Replication Desk Checklist [DOI: 10.1978/JAF.19.S.1].",
+        "Directive 98-S1.3 — Dual-Datum Conversion Key Requirement. Submissions pairing South Fred hydraulic drainage schematics with North Fred cartographic plats must display a two-line datum conversion key above Table 1 explicitly mapping South Fred '+downward/southward' conventions onto canonical '−S' Cartesian coordinates prior to peer review.",
+        "Directive 98-S1.4 — Automated Typesetting Verification Gate. Copyediting desks at The Fred Institute Press shall reject galley proofs containing ambiguous sign conventions in Meridian corridor tables prior to final imposition, returning galleys to authors for vector-header certification."
       ]
     },
     {
-      "heading": "Certification",
+      "heading": "Depository Slip-Sheet Protocol and Bound-Volume Annotation",
       "paragraphs": [
-        "Certified jointly by the Editorial Board and bilateral cartographic observers following the 1998 North–South Symposium."
+        "Directive 98-S1.5 — Acid-Free Archival Slip-Sheet Production. In accordance with physical preservation standards established in Supplement I [DOI: 10.1978/JAF.3.S.1] and Supplement VI [DOI: 10.1978/JAF.13.S.1], The Fred Institute Press has issued printed errata slip-sheets bearing Table 1 and the Schedule A (× −1) conversion notice on alkaline-buffered, acid-free 90 gsm archival ledger paper (pH 7.8–8.2).",
+        "Directive 98-S1.6 — Binding Depository Instructions. Serials custodians at the Fred Monograph Archives (North Fred), the South Fred Central Technical Library, and the Geneva and Uppsala Enclave depositories shall tip-in one authenticated slip-sheet along the inner gutter using reversible archival wheat-starch paste immediately preceding affected plates in bound archival sets of Volume 18(3), Volume 19(2), Volume 20(4), and Volume 21(1–3). Custodians are strictly prohibited from erasing, over-inking, or chemically altering original 1995–1998 numerals.",
+        "Directive 98-S1.7 — Reading-Room Catalog Stamp. Shelf-list cards and bound-volume endpapers for Volumes 18–21 shall receive the uniform ink stamp: 'Column IV Polarity Subject to JAF Vol. 21(S) Schedule A (Dec 1998).' Photocopied reading-room excerpts from affected pages must include the slip-sheet header on the first reproduced sheet.",
+        "Directive 98-S1.8 — Microform Surrogate Filming Notice. Whenever Volumes 18–21 are reproduced onto archival preservation microfilm or microfiche for enclave reading rooms, camera operators shall film the inserted Schedule A slip-sheet immediately preceding the first table of each affected issue so off-site researchers observe the sign-inversion notice prior to consulting Column IV figures."
+      ]
+    },
+    {
+      "heading": "Joint Bilateral Verification and Board Certification (December 1998)",
+      "paragraphs": [
+        "Clause X.12 — Independent Bilateral Audit. All sign conversions, elevator level reconciliations, and chilled-water conduit offsets in Schedule A, Schedule B, and Table 1 were independently verified by joint cartographic observers appointed by the North Fred Survey Directorate and the South Fred Annex Engineering Office following adjournment of the October 1998 North–South Symposium. Both delegations countersigned the reconciled annex maintenance ledgers without reservation.",
+        "Clause X.13 — Continuing Jurisdiction. Any subsequent corridor audit inside Substation Block 4 Annex uncovering additional Rider 98-C offset sheets printed prior to October 1998 shall automatically fall under Schedule A (× −1) without requiring supplementary Board action, provided the annex engineer logs the finding in the Volume 22 editorial docket.",
+        "Clause X.14 — Promulgation. Adopted unanimously by the Editorial Board of the Journal of Applied Fredology at its December 1998 Winter Session and entered into the permanent serial record as Volume 21, Supplement (pp. S1–S18)."
       ]
     }
   ],
