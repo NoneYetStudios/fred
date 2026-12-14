@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - /usr/bin/rsync -av --delete --exclude='.htaccess' --exclude='lib/config.php' --exclude='data/stats.json' --exclude='deploy-hook.php' api/ $HOME/fred.api/
+    - /usr/bin/rsync -av --delete --exclude='.htaccess' --exclude='lib/config.php' fredgpt/ $HOME/fred.gpt/
+    - /usr/bin/rsync -av --delete --exclude='.htaccess' --exclude='lib/config.php' search/ $HOME/fred.search/
+    - /usr/bin/rsync -av --delete --exclude='.htaccess' --exclude='lib/config.php' wiki/ $HOME/fred.wiki/
+    - /usr/bin/rsync -av --delete --exclude='.htaccess' --exclude='lib/config.php' jaf/ $HOME/fred.jaf/
