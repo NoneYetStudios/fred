@@ -29,6 +29,8 @@ Real `.htaccess` files are excluded from Git via `.gitignore` so secrets are not
 
 *(Alternatively, set `FRED_TELEMETRY_TOKEN` directly in your server or hosting environment for those three apps.)*
 
+3. If desired, set up a repo -> CPanel clone, and configure auto-deploy webhooks so you never have to manually upload freds (aka files) again.
+
 ## 📜 License
 
 MIT License © 2026 Anthony Moore (aka Fred) / None Yet Studios (also aka Fred).
