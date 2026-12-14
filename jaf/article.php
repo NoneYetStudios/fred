@@ -211,7 +211,7 @@ jaf_header((string)$article['title'], 'archive');
       <span class="eyebrow">Scholarly Influence</span>
       <h2 id="influence-heading" style="margin-top:0;">Place in the Literature</h2>
       <?php if (!empty($influence['foundations'])): ?>
-      <h3>Intellectual Foundations</h3>
+      <h3>Cited Predecessors (Topically Related)</h3>
       <ul class="si-list">
         <?php foreach ($influence['foundations'] as $fd): ?><li><?= jaf_rel_link((string)$fd) ?></li><?php endforeach; ?>
       </ul>
@@ -225,7 +225,7 @@ jaf_header((string)$article['title'], 'archive');
       </ul>
       <?php endif; ?>
       <?php if (!empty($influence['influence'])): ?>
-      <h3>Subsequent Influence</h3>
+      <h3>Subsequent Related Citations</h3>
       <ul class="si-list">
         <?php foreach ($influence['influence'] as $inf): ?><li><?= jaf_rel_link((string)$inf) ?></li><?php endforeach; ?>
       </ul>
@@ -243,7 +243,7 @@ jaf_header((string)$article['title'], 'archive');
         <?php foreach ($continuityThreads as $ti => $th): ?><?= $ti ? '; ' : '' ?><a href="/history#thread-<?= e((string)$th['id']) ?>"><?= e((string)$th['title']) ?></a><?php endforeach; ?>.
       </p>
       <?php endif; ?>
-      <p class="si-basis" style="margin:10px 0 0;">Foundations are drawn from this record's own references and subsequent influence from later records that cite it on related subject matter. See <em>Cited By in JAF</em> for the complete list.</p>
+      <p class="si-basis" style="margin:10px 0 0;">Cited predecessors and subsequent related citations are filtered by keyword and title overlap from recorded references and <em>Cited By</em> edges and indicate topical proximity rather than proven direct influence; responses and consequences are verified against the published text.</p>
     </section>
     <style>
       .scholarly-influence h3{font-size:15px;margin:14px 0 6px;color:var(--accent);}

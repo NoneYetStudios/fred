@@ -94,7 +94,8 @@ function jaf_header(string $pageTitle, string $activeNav = '', string $searchQue
   .prose p{margin:0 0 16px}
   .lead{font-family:var(--serif);font-size:19px;line-height:1.65;color:#2c333d}
   .eyebrow{font-family:var(--sans);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin-bottom:6px;display:block}
-  .mono{font-family:var(--mono);font-size:12.5px}
+  .layout-2col > *,.layout-article > *{min-width:0}
+  .mono{font-family:var(--mono);font-size:12.5px;overflow-wrap:anywhere}
 
   /* Cards & Panels */
   .panel{background:var(--surface);border:1px solid var(--line);padding:22px 24px;margin-bottom:22px}
@@ -161,6 +162,7 @@ function jaf_header(string $pageTitle, string $activeNav = '', string $searchQue
     .nav-dropdown:focus-within .nav-drop-menu{display:none}
     .nav-dropdown.open .nav-drop-menu{display:block}
     .nav-drop-menu a{padding:10px 14px;font-size:13.5px}
+    table.data-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
   }
   @media(max-width:600px){
     .masthead{padding:16px}

@@ -140,8 +140,8 @@
   "10.1978/JAF.21.4.45": [
    {
     "doi": "10.1978/JAF.45.3.112",
-    "relation": "Author response",
-    "basis": "Reply titled 'A Reply to Fredrickson'; lists this paper in its references."
+    "relation": "Published reply (via 2022 monograph exchange)",
+    "basis": "Replies directly to Fredrickson's 2022 monograph Fred and Its Discontents and cites this 1998 critique in its references."
    },
    {
     "doi": "10.1978/JAF.47.3.145",
@@ -290,13 +290,13 @@
      "role": "Related audit",
      "doi": "10.1978/JAF.42.2.112",
      "note": "Dr. Fredrickson on perturbative limits and boundary drift in FSM-4.2; lists the 2018 paper in its references.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.21.4.45 and 10.1978/JAF.41.2.112"
     },
     {
      "role": "Author response",
      "doi": "10.1978/JAF.45.3.112",
      "note": "Prof. Alvarez's reply to Dr. Fredrickson.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.2.1.1, 10.1978/JAF.21.4.45, 10.1978/JAF.41.2.112, and 10.1978/JAF.42.2.112"
     },
     {
      "role": "Subsequent reassessment",
@@ -355,13 +355,13 @@
      "role": "Forensic reexamination",
      "doi": "10.1978/JAF.18.2.41",
      "note": "Reexamines the 480 control vouchers.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.17.2.44 and 10.1978/JAF.17.4.301"
     },
     {
      "role": "Procedural reform",
      "doi": "10.1978/JAF.18.2.75",
      "note": "First screening metrics of the Replication Desk.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.17.2.44, 10.1978/JAF.17.4.301, and 10.1978/JAF.18.2.41"
     },
     {
      "role": "Policy statement",
@@ -439,7 +439,7 @@
      "role": "Retrospective reassessment",
      "doi": "10.1978/JAF.30.4.211",
      "note": "Revisits the 1989 schism.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.12.4.297 and 10.1978/JAF.14.1.5"
     },
     {
      "role": "Custodial record",
@@ -451,7 +451,7 @@
      "role": "Later doctrinal discussion",
      "doi": "10.1978/JAF.41.2.112",
      "note": "Boundary conditions after the Gary Controversy.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.14.1.5, 10.1978/JAF.14.1.61, and 10.1978/JAF.30.4.211"
     }
    ],
    "gaps": [
@@ -510,7 +510,7 @@
      "role": "Four-year audit",
      "doi": "10.1978/JAF.49.4.299",
      "note": "Fredericksen Gate audit, 2022-2025.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.42.2.141"
     }
    ],
    "gaps": [
@@ -543,16 +543,16 @@
   "north-south-meridian-jurisdiction": {
    "steps": [
     {
-     "role": "Origin of dispute",
-     "doi": "10.1978/JAF.6.4.240",
-     "note": "Jurisdictional ambiguity after the 1983 resurfacing.",
-     "evidence": "Recorded in the debate dossier"
-    },
-    {
      "role": "Treaty draft",
      "doi": "10.1978/JAF.6.2.71",
      "note": "Halloway's zero-width partition draft.",
      "evidence": "Recorded in the debate dossier"
+    },
+    {
+     "role": "Origin of dispute",
+     "doi": "10.1978/JAF.6.4.240",
+     "note": "Jurisdictional ambiguity after the 1983 resurfacing.",
+     "evidence": "Cites 10.1978/JAF.6.2.71"
     },
     {
      "role": "Operational directive",
@@ -576,7 +576,7 @@
      "role": "Continuing study",
      "doi": "10.1978/JAF.49.2.85",
      "note": "Substation Block 4 reciprocity, 1998-2026.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.11.3.142"
     }
    ],
    "gaps": [
@@ -624,13 +624,13 @@
      "role": "Governance analysis",
      "doi": "10.1978/JAF.46.3.160",
      "note": "Forty-two-article ceiling.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.46.1.1"
     },
     {
      "role": "Follow-up",
      "doi": "10.1978/JAF.49.3.160",
      "note": "Three-year follow-up to Uppsala.",
-     "evidence": "Cites the earlier record"
+     "evidence": "Cites 10.1978/JAF.46.1.1 and 10.1978/JAF.46.3.160"
     }
    ],
    "gaps": [

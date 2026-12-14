@@ -113,7 +113,7 @@ jaf_header('', 'home');
 
     <div class="panel">
       <span class="eyebrow">Scholarly Ecosystem</span>
-      <h3 style="margin-top:0;">Explore the Civilization</h3>
+      <h3 style="margin-top:0;">Explore JAF</h3>
       <ul class="meta-list">
         <li><a href="/reference">Reference Works &amp; Terminology →</a></li>
         <li><a href="/reference#lost-and-fragmentary">Lost &amp; Fragmentary Works (7 Items) →</a></li>
