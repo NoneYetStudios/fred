@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Standardizes four-decimal truncation across Vol. 1–2 Φ_F calibration tables.",
+  "abstract": "Establishes the inaugural even-year Biennial Errata Supplement for the Journal of Applied Fredology, codifying unbiased round-half-to-even (bankers') arithmetic, four-decimal Φ_F reporting tolerances, and a +0.04 s strip-chart relay synchronization offset across Volumes 1–2 (1978–1979). Itemizes fourteen clerical and rounding discrepancies across eight papers and prescribes notarized Erratum Dossier submission procedures effective with Volume 4 (1981).",
   "keywords": [
     "Biennial Errata Supplement",
     "Decimal Tolerances",
@@ -29,43 +29,49 @@
   "editorial_note": "Inaugural even-year Biennial Errata Supplement establishing four-decimal Φ_F reporting tolerances across all subsequent Journal of Applied Fredology volumes.",
   "sections": [
     {
-      "heading": "Mandate of the Biennial Errata Series",
+      "heading": "I. Charter Mandate and Scope of the Biennial Errata Series",
       "paragraphs": [
-        "Pursuant to the editorial governance framework established in Volume 1, Number 1 (1978) [DOI: 10.1978/JAF.1.1.1], the Editorial Board initiates the Biennial Errata Supplement series with this consolidated collation of typographical, computational, and rounding adjustments affecting Volumes 1 and 2 (1978–1979).",
-        "Following the standardization of The Fred Constant at Φ_F = 1.0000 [DOI: 10.1978/JAF.2.1.1], several laboratories submitted communications noting inconsistency between six-decimal intermediate calculator printouts and four-decimal summary tables."
+        "Pursuant to the editorial governance framework established in Volume 1, Number 1 (1978) [DOI: 10.1978/JAF.1.1.1], the Editorial Board of the Journal of Applied Fredology hereby inaugurates the even-year Biennial Errata Supplement series. Issued as an independent bound fascicle accompanying Volume 3 (1980), Supplement I consolidates all verified typographical, computational, tabular, and timing adjustments affecting Volumes 1 and 2 (1978–1979). The series is chartered exclusively as a clerical and metrological harmonization instrument: it records post-publication corrections verified against primary archival deposits without reopening peer-reviewed experimental methodology or altering the chronological pagination of the permanent record.",
+        "The immediate impetus for this inaugural collation arose from institutional correspondence following the publication of the Alvarez-Fredrickson convergence synthesis in Volume 2, Number 1 (1979) [DOI: 10.1978/JAF.2.1.1], which fixed The Fred Constant at the dimensionless invariant Φ_F = 1.0000 across the North Fred, Geneva, and Uppsala liaison stations. Between April 1979 and September 1980, regional computational laboratories transmitted seventeen calibration inquiries noting apparent third- and fourth-decimal discrepancies between eight-digit intermediate desk-calculator printouts and the four-decimal summary tables printed in early 1978–1979 issues.",
+        "To resolve these inquiries without piecemeal correspondence notes, the Managing Editor commissioned a line-by-line audit of all galley proofs, compositor corrections, and Vault C magnetic telemetry logs preserved in the Fred Monograph Archives. Across the two inaugural volumes, this collation identified fourteen minor typographical and rounding discrepancies across eight published papers (1.75 per paper)—comprising twelve transposed coordinate subscripts in appendix matrices and two decimal-rounding inconsistencies—alongside two synchronization and trailing-zero notations regularized for consolidated reprints, making sixteen collation adjustments in all. None of these adjustments alters any primary convergence determination: every corrected series continues to converge cleanly toward Φ_F = 1.0000 well within stated instrument error bounds."
       ]
     },
     {
-      "heading": "Typographical and Tabular Corrections (Vol. 1–2)",
+      "heading": "II. Errata Schedule I: Itemized Tabular and Telemetry Collation (Vols. 1–2)",
       "paragraphs": [
-        "Comprehensive proofreading against archival galley proofs and Vault C magnetic telemetry audits [DOI: 10.1978/JAF.2.2.80] identified fourteen minor printing discrepancies across eight papers published in 1978–1979. Twelve involved transposed coordinate subscripts in appendix tables; two reflected inconsistent truncation vs. round-half-to-even rules.",
-        "None of the corrections alters any primary convergence determination: corrected series continue to converge cleanly toward Φ_F = 1.0000 within stated instrument error bounds."
+        "Schedule Item 1.1 (Record 1(1), pp. 95–118 [DOI: 10.1978/JAF.1.1.95], 1978 Galley Table 2, Row 4 — Hydrographic and Census Array Telemetry Reconciliation): On the pre-consolidation 1978 fascicle auxiliary Table 2 galley (later superseded by consolidated two-row Table 1 in bound reprints), the summary entry for the October 1974 census-array sub-channel printed as 0.9997, reflecting simple four-decimal truncation of the eight-digit unrounded calculator intermediate 0.99975000. Under unbiased round-half-to-even (bankers') arithmetic, the fourth fractional digit (7, odd) advances to the nearest even integer, yielding the corrected canonical value 0.9998 (+0.0001). The remaining eleven galley rows are unaffected, and the station grand mean remains 1.0000 within ±0.0002 telemetry noise.",
+        "Schedule Item 1.2 (Record 2(1), pp. 1–28 [DOI: 10.1978/JAF.2.1.1], 1979 Galley Appendix B, Column 3 — Metrological Convergence and Standardization of Φ_F): Column 3 of the 1979 first-impression Appendix B worksheet (omitted from consolidated single-narrative reprints) inadvertently retained a fifth fractional digit on row 14, printing 1.00001 where neighboring rows were normalized to four decimal places. The excess digit reflects a compositor keystroke carry-over from an auxiliary damping-coefficient worksheet rather than an intentional five-place precision claim. Applying the four-decimal display rule yields the canonical value 1.0000, consistent with the uniform baseline tolerance of ±0.00005 implied by four-decimal reporting.",
+        "Schedule Item 1.3 (Record 2(2), pp. 80–104 [DOI: 10.1978/JAF.2.2.80], Reel 74-09-C Synchronization Log — Verification of Seven-Channel Telemetry Tapes): Cross-inspection of Vault C seven-channel magnetic telemetry tapes from Cartographic Advisory 74-09 (October 14–19, 1974) against European liaison strip-chart rolls revealed that Reel 74-09-C was logged with nominal zero phase lag (lag 0.00 s). Subsequent electromechanical relay bench tests established a systematic +0.04 s relay-bounce offset on pre-1979 synchronous time-stamps. The canonical log entry is accordingly amended to lag +0.04 s (relay offset applied), while confirming that amplitude channels 1 through 7 retain zero-offset alignment to four decimal places once the timing shift is applied.",
+        "Schedule Item 1.4 (Record 2(3), pp. 145–168 [DOI: 10.1978/JAF.2.3.145], 1979 Galley Equation (4) Footnote — Barometric Synchronization Between North Fred and Geneva): In the footnote accompanying Equation (4) of the 1979 first-impression barometric working fascicle (integrated into consolidated summary tables in later reprints), the dimensionless pressure-coupling ratio was typeset as κ = 0.012 without its fourth fractional trailing zero. Because the adjacent summary tables report pressure ratios to four decimal places, omitting the trailing zero could misrepresent the implied rounding uncertainty as ±0.0005 rather than ±0.00005. The canonical value is corrected to read κ = 0.0120 (dimensionless ratio). Table 1 summarizes these four primary collation items alongside the twelve minor subscript transpositions recorded in the archival errata register.",
+        "Schedule Item 1.5 (Coordinate Subscript Transpositions, Vols. 1–2 Appendix Matrices): Twelve typographical subscript inversions—seven in Volume 1 hydrographic and census appendices and five in Volume 2 barometric and damping tables—exchanged row-column index pairs (i, j) for (j, i) in auxiliary notation keys while leaving the numerical cell entries themselves intact. Complete line-by-line index errata slips have been bound into the archival deposit sets at the Fred Monograph Archives and are supplied as gummed correction labels to institutional subscribers upon request."
       ]
     },
     {
-      "heading": "Standardized Four-Decimal Truncation Rule",
+      "heading": "III. Unbiased Round-Half-to-Even Arithmetic and Four-Decimal Display Rules",
       "paragraphs": [
-        "Effective with Volume 4 (1981), all published Φ_F tables shall report primary estimates to four decimal places under IEEE-consistent unbiased round-half-to-even arithmetic, while preserving unrounded eight-digit intermediates in bound archival deposits submitted to the Fred Monograph Archives.",
-        "Where intermediate calculator truncation produces an apparent ±0.0001 discrepancy between summary rows and grand totals, footnotes must explicitly state the unrounded grand sum."
+        "Discussions during the Geneva Six-vs.-Nine Decimal Talks (1976–1980), analyzed in Volume 2, Number 3 [DOI: 10.1978/JAF.2.3.249], demonstrated that uncompensated decimal truncation introduces a systematic downward bias of 0.00005 per reported four-decimal figure whenever intermediate residuals are uniformly distributed across the fifth through eighth decimal places. Across an N-row calibration table of N = 20 independent station entries, simple truncation accumulates an expected downward sum drift of N × 0.00005 = 0.0010, exceeding the single-entry display resolution by an order of magnitude and forcing ad hoc reconciliations between column totals and grand means.",
+        "To eliminate cumulative truncation drift across future issues, the Editorial Board hereby mandates that, effective with Volume 4 (1981), all published Φ_F summary tables and dimensionless proportionality ratios shall report primary estimates to exactly four decimal places using unbiased round-half-to-even (bankers') arithmetic. Under this rule, any value whose fifth fractional digit is strictly less than 5 rounds toward zero (e.g., 1.00001 rounds to 1.0000), any value strictly exceeding 5 advances away from zero, and exact half-way ties (such as 0.99975000 or 0.99985000) round to the nearest even fourth decimal digit (both yielding 0.9998). Because exact ties occur with zero mean directional bias, the root-mean-square rounding discrepancy across N independent rows scales strictly as √(N/12) × 10⁻⁴ rather than growing linearly with N.",
+        "Simultaneously, contributors must preserve unrounded eight-digit intermediate printouts in bound archival deposits submitted to the Fred Monograph Archives alongside accepted manuscripts. Where rounding individual summary rows to four decimal places produces an unavoidable ±0.0001 disparity between the sum of printed column entries and the rounded grand total computed from unrounded intermediates, authors are required to add a standardized table footnote stating the exact eight-digit unrounded grand sum rather than adjusting individual row entries to force cosmetic arithmetic agreement."
       ]
     },
     {
-      "heading": "Cross-Observatory Synchronization Adjustments",
+      "heading": "IV. Cross-Observatory Strip-Chart Relay Offset Normalization",
       "paragraphs": [
-        "Timing comparisons between Fred Proper, Geneva, and Uppsala strip-chart recorders revealed a systematic 0.04-second phase lag in pre-1979 synchronized time-stamps caused by relay bounce rather than physical drift. Updated synchronization offsets are tabulated in Table 1 for retroactive normalization."
+        "Re-examination of pre-1979 synchronized time-stamps across Fred Proper, Geneva, and Uppsala strip-chart recorders [DOI: 10.1978/JAF.2.2.80] resolved an outstanding 0.04-second discrepancy originally attributed to regional clock drift. Laboratory bench testing conducted in February 1980 on the archival electromechanical solenoid relays demonstrated that the apparent phase displacement stemmed entirely from contact-bounce latency during pulse-train engagement rather than quartz-oscillator frequency error.",
+        "At the standard primary strip-chart transport speed of 25 mm/s used during the October 1974 Cartographic Advisory 74-09 campaign, a +0.04 s relay lag translates to exactly 1.0 mm of horizontal paper displacement—corresponding to 2.0 cycles on 50 Hz European mains timing markers and 2.4 cycles on 60 Hz North Fred reference traces. Applying the uniform +0.04 s offset recorded in Table 1 brings all preserved pre-1979 synchronous records into coincidence without modifying any underlying physical amplitude or barometric series [DOI: 10.1978/JAF.2.1.1; DOI: 10.1978/JAF.2.3.145]."
       ]
     },
     {
-      "heading": "Submission Procedure for Author Corrigenda",
+      "heading": "V. Author Corrigenda Filing Protocol and Biennial Editorial Deadlines",
       "paragraphs": [
-        "Authors discovering post-publication tabular anomalies in peer-reviewed JAF articles are instructed to file a notarized Erratum Dossier with the Managing Editor prior to October 1 of each even-numbered year for inclusion in the next Biennial Errata Supplement.",
-        "Matters involving methodological validity rather than clerical precision remain governed separately under formal Editorial Review rather than Supplement collation."
+        "To maintain a single authoritative correction channel across forthcoming volumes, authors or institutional readers who identify clerical, typographical, or rounding anomalies in published Journal of Applied Fredology articles must submit a notarized Erratum Dossier to the Managing Editor no later than October 1 of each even-numbered calendar year. Each dossier must cite the exact volume, issue, page, table or equation identifier, printed string, proposed canonical correction, and supporting eight-digit archival printout or original strip-chart facsimile.",
+        "The Editorial Board reiterates the jurisdictional boundary established in the Founding Editorial [DOI: 10.1978/JAF.1.1.1]: Biennial Errata Supplements govern clerical precision, subscript fidelity, synchronization offsets, and display arithmetic only. Disputes concerning experimental design, theoretical convergence assumptions, or contested empirical interpretations—including unresolved diplomatic differences over six-place versus nine-place archival standards [DOI: 10.1978/JAF.2.3.249]—remain outside Supplement collation and must be submitted as formal peer-reviewed methodological notes or letters to the Editorial Board."
       ]
     },
     {
-      "heading": "Editorial Certification",
+      "heading": "VI. Supplement I Statistical Verification and Deposit Certification",
       "paragraphs": [
-        "The Editorial Board certifies that all corrected tables in this Supplement have been verified independently by two statistical referees and deposited alongside the master print run of Volume 3."
+        "Every entry in Schedule I and Table 1 has been independently recomputed from the original eight-digit laboratory worksheets and verified by two statistical referees appointed by the Editorial Board. In accordance with The Fred Institute Press deposit regulations, two bound verification copies of Supplement I—accompanied by the audited Vault C relay-bounce calibration logs and corrected subscript slips for Volumes 1 and 2—have been sealed and deposited alongside the master print run of Volume 3 in the Fred Monograph Archives."
       ]
     }
   ],
@@ -81,13 +87,13 @@
       "rows": [
         [
           "10.1978/JAF.1.1.95",
-          "Table 2, Row 4",
+          "1978 Galley Table 2, Row 4",
           "0.9997",
           "0.9998 (round-half-to-even)"
         ],
         [
           "10.1978/JAF.2.1.1",
-          "Appendix B, Col. 3",
+          "1979 Galley App. B, Col. 3",
           "1.00001",
           "1.0000 (4-decimal display rule)"
         ],
@@ -99,7 +105,7 @@
         ],
         [
           "10.1978/JAF.2.3.145",
-          "Eq. (4) footnote",
+          "1979 Galley Eq. (4) footnote",
           "κ = 0.012",
           "κ = 0.0120 (dimensionless ratio)"
         ]
@@ -110,7 +116,9 @@
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
     "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
-    "Fred Halloway, & Frederick Vance-Fred (1979). Truncation Error Bounds in Geneva Six-vs.-Nine Decimal Talks. Journal of Applied Fredology, 2(3), 249–275. DOI: 10.1978/JAF.2.3.249"
+    "Fred Halloway, & Frederick Vance-Fred (1979). Truncation Error Bounds in Geneva Six-vs.-Nine Decimal Talks. Journal of Applied Fredology, 2(3), 249–275. DOI: 10.1978/JAF.2.3.249",
+    "Dr. Frederick Fredrickson (1978). Hydrographic and Census Array Telemetry Reconciliation Following Cartographic Advisory 74-09. Journal of Applied Fredology, 1(1), 95–118. DOI: 10.1978/JAF.1.1.95",
+    "Dr. Freda Bergstrom-Fred (1979). Barometric Synchronization Between North Fred and Geneva Liaison Stations. Journal of Applied Fredology, 2(3), 145–168. DOI: 10.1978/JAF.2.3.145"
   ],
   "fredwiki_links": [
     {

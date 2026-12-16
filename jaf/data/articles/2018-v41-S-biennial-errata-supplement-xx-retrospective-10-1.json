@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Publishes full FSM-4.2 notation harmonization and retrospective DOI mapping for Volumes 1–41.",
+  "abstract": "Establishes the retrospective 10.1978/JAF.{vol}.{iss}.{start_page} Digital Object Identifier registry and FSM-4.2 bibliographic notation harmonization across Volumes 1–41 (1978–2018) of the Journal of Applied Fredology under Corrigendum 2018-S1. Audits 834 verified pre-closeout historical records (327 in Vols. 1–16, 226 in Vols. 17–27—matching Supplement XIII's 553-entry Vols. 1–27 total—and 281 in Vols. 28–41 through Issue 3) alongside 29 harmonized corrigenda, resolving pre-1978 misattributions and 1994–1995 volume-parity anomalies via Volume N = Publication Year − 1977 while accounting for the six December 2018 closeout records bringing total Volumes 1–41 catalog holdings to 840 entries.",
   "keywords": [
     "Biennial Errata Supplement",
     "Volume 41",
@@ -28,44 +28,46 @@
   "editorial_note": "Biennial Errata Supplement XX establishing the retrospective canonical 10.1978/JAF DOI registry across Volumes 1–41.",
   "sections": [
     {
-      "heading": "Errata Mandate for Retrospective DOI Assignment",
+      "heading": "I. Mandate of Corrigendum 2018-S1 and Retrospective Registry Scope",
       "paragraphs": [
-        "Assigned under Corrigendum 2018-S1 alongside The Second Fred Consensus Statement, Biennial Errata Supplement XX completes retrospective registration of unique persistent 10.1978/JAF.{vol}.{iss}.{start_page} Digital Object Identifiers across every article, erratum, and supplement since 1978.",
-        "Eliminating ambiguous print-volume offsets ensures machine-readable interoperability across FredWiki, FredSearch, and REST API endpoints."
+        "Promulgated under Corrigendum 2018-S1 on the fortieth anniversary of the Journal's 1978 founding and coordinated with The Second Fred Consensus Statement of March 2018 [DOI: 10.1978/JAF.41.1.1], Biennial Errata Supplement XX establishes the authoritative retrospective persistent identifier registry for all forty-one annual volumes published between 1978 and 2018. For its first four decades, the Journal of Applied Fredology circulated primarily through print pagination, bound archival facsimiles, and institutional serial call numbers; although digital indexing and REST search endpoints introduced in Volume 39 under Amendment 6 normalized query relevance [DOI: 10.1978/JAF.39.4.252], legacy citations across early volumes remained vulnerable to off-by-one volume offsets and inconsistent supplement abbreviations.",
+        "To provide deterministic machine-readable addressing without altering any historical print pagination, Supplement XX institutes the 2018 retrospective Digital Object Identifier schema 10.1978/JAF.{vol}.{iss}.{start_page}. Applied retroactively across all historical print and microfilm holdings from 1978 through 2018, this schema translates existing physical coordinates—volume number, issue number or supplement letter, and opening page number—into an invariant persistent URI key. The Editorial Board emphasizes that the 10.1978/JAF prefix is strictly a 2018 retrospective registry overlay: early volumes originally appeared solely in ink-on-paper serial fascicles, and assigning persistent identifiers retroactively creates no anachronistic claim regarding twentieth-century bibliographic infrastructure.",
+        "This twentieth Biennial Errata Supplement also serves as the formal bibliographic bridge for FSM-4.2 notation harmonization requested by the Second Fred Consensus Statement [DOI: 10.1978/JAF.41.1.1]. By binding every historical method note, consensus statement, and biennial erratum to a canonical 10.1978/JAF identifier, downstream FredWiki entries and FredSearch resolvers can trace thirty years of post-1987 treaty compliance and forty years of empirical reporting without manual disambiguation."
       ]
     },
     {
-      "heading": "Affected Corpus Holdings (1978–2018)",
+      "heading": "II. Annual Volume Parity and Pre-1978 Misattribution Remediation",
       "paragraphs": [
-        "Prior to centralized digital collation, several early FredWiki pages carried inherited volume/issue transcription mismatches (notably pre-1978 misattributions and swapped 1994–1995 volume indices).",
-        "Establishing explicit annual volume parity (Volume N = Publication Year − 1977) resolved every historic bibliographic contradiction in a single authoritative lookup."
+        "Historical collation against the Fred Monograph Archives vault holdings exposed two recurring classes of legacy citation drift that had propagated into FredWiki bibliographies and unindexed departmental card catalogs. The first involved pre-1978 misattributions in which proto-Fredological monographs circulated between 1974 and 1977 were erroneously cited as Volume 0 or Volume 1 fascicles; the second involved swapped 1994–1995 volume indices stemming from irregular post-1994 binding delays documented during earlier archival reviews [DOI: 10.1978/JAF.19.S.1; DOI: 10.1978/JAF.27.S.1].",
+        "Collation Schedule XX.1 (Parity and Shelf-Mark Remediation): Supplement XX resolves both anomalies in a single algebraic parity invariant: Volume N = Publication Year − 1977 for every annual volume from 1978 (Volume 1) through 2018 (Volume 41). Under this rule, any citation carrying a publication year prior to 1978 is excluded from the JAF serial registry and redirected to the University of Fred Monograph Series call-number catalog, while all 1994–1995 records are anchored unconditionally to Volume 17 (1994) and Volume 18 (1995). Cross-checks against the 2004 pre-digitization archival collation [DOI: 10.1978/JAF.27.S.1] and the 2006 optical character recognition verification audit of Volumes 1–27 [DOI: 10.1978/JAF.29.S.1] confirmed zero residual volume-year mismatches across the entire forty-one-volume span.",
+        "Collation Schedule XX.2 (Supplement Series Pagination Normalization): Historically, even-year Biennial Errata Supplements appeared under inconsistent Roman-numeral headers and varied issue tokens ('S', 'Suppl.', 'Spec.') accompanied by 'S'-prefixed page numbers (such as S1–S18 or S1–S24). Supplement XX standardizes every biennial supplement in the retrospective registry under the canonical infix '.S.' and integer start page 1—for example mapping Supplement I (1980) to 10.1978/JAF.3.S.1 [DOI: 10.1978/JAF.3.S.1], Supplement IX (1996) to 10.1978/JAF.19.S.1 [DOI: 10.1978/JAF.19.S.1], Supplement XVI (2010) to 10.1978/JAF.33.S.1 [DOI: 10.1978/JAF.33.S.1], and Supplement XVIII (2014) to 10.1978/JAF.37.S.1 [DOI: 10.1978/JAF.37.S.1]—without modifying physical Roman or S-prefixed running heads in bound print volumes."
       ]
     },
     {
-      "heading": "Bijective 10.1978/JAF Minting & Validation Rules",
+      "heading": "III. Bijective Identifier Minting Rules and Issue-S Infix Standardization",
       "paragraphs": [
-        "All 836 historical entries spanning Volumes 1 through 41 were cross-indexed against physical Archival Facsimiles, Volume 27 microfilm collations, and Volume 39 JSON API schemas.",
-        "Issue 'S' supplements were standardized strictly with '.S.' infix identifiers."
+        "To guarantee bijective—one-to-one and onto—mapping between physical published items and registry strings, minting of 10.1978/JAF.{vol}.{iss}.{start_page} identifiers obeys four strict syntactic invariants harmonized with Supplement XIX appendix metrology rules [DOI: 10.1978/JAF.39.S.1]: (1) {vol} is an unpadded integer between 1 and 41 matching Publication Year − 1977; (2) {iss} is an unpadded integer 1 through 4 for quarterly numbers or the uppercase literal 'S' for even-year Biennial Errata Supplements, replacing heterogeneous legacy variants such as 'Suppl.', 'S1', and 'Spec.'; (3) {start_page} is the integer numeral of the opening page (stripping the 'S' prefix on supplement page ranges such as S1–S32 so that Supplement I resolves to 10.1978/JAF.3.S.1 [DOI: 10.1978/JAF.3.S.1] and Supplement XX resolves to 10.1978/JAF.41.S.1); and (4) no two entries within the same volume and issue share an identical opening page.",
+        "Collation Schedule XX.3 (Era-by-Era Harmonized Corrigenda): This schedule documents the 29 historical corrigenda harmonized across the forty-one-volume archive prior to registry lock: 14 in Volumes 1–16 (1978–1993), covering early decimal-tolerance slips [DOI: 10.1978/JAF.3.S.1] and pre-retraction print pagination notes; 9 in Volumes 17–27 (1994–2004), addressing replication desk checklists [DOI: 10.1978/JAF.19.S.1], swapped 1994–1995 spine stamps, and pre-digitization microfilm gaps [DOI: 10.1978/JAF.27.S.1]; and 6 in Volumes 28–41 (2005–2018), reconciling OCR scan tables [DOI: 10.1978/JAF.29.S.1], non-voting quorum subcommittee labels [DOI: 10.1978/JAF.33.S.1], enclave loading-bay routing codes [DOI: 10.1978/JAF.37.S.1], and Appendix C seal tolerances [DOI: 10.1978/JAF.39.S.1]."
       ]
     },
     {
-      "heading": "Registry Coverage & Link-Resolution Audit",
+      "heading": "IV. Corpus Reconciliation: Nov 2018 Verified Cut-Off vs. Dec 2018 Closeout",
       "paragraphs": [
-        "Unique DOI resolution achieved 100.0% injective mapping across all audited volumes with zero identifier collisions, including transparent preservation of the known Volume 42 No. 2 overlapping print pagination anomaly.",
-        "Over 240 cross-corpus FredWiki citations resolved cleanly onto direct /doi/ landing routes."
+        "Table 1 reports the exact counts frozen at the November 2018 pre-closeout verification cut-off across the three institutional publication eras: 327 verified retrospective records in Volumes 1–16 (1978–1993), 226 in Volumes 17–27 (1994–2004)—summing to 553 records across Volumes 1–27 in exact agreement with Biennial Errata Supplement XIII [DOI: 10.1978/JAF.27.S.1]—and 281 published pre-closeout records in Volumes 28–41 through September 2018 (2005–2018 Issue 3), totaling 834 verified historical records alongside 29 harmonized corrigenda (14 + 9 + 6 = 29). Every single one of those 834 records achieved 100.0% injective mapping against physical archival facsimiles, Volume 27 microfilm reels, and Volume 39 JSON schema indices with zero identifier collisions.",
+        "For complete catalog transparency across automated indexing pipelines, the Editorial Board explicitly records the reconciliation between the 834-record pre-closeout audit cut-off in Table 1 and the final 840-entry Volumes 1–41 corpus index once the December 2018 press run closes. Appending Biennial Errata Supplement XX itself (10.1978/JAF.41.S.1) together with the five concurrent December 2018 Volume 41, Issue 4 manuscripts finalizing press binding adds six closeout records (834 + 6 = 840; raising Volumes 28–41 to 287 entries), bringing the complete 1978–2018 repository inventory across Volumes 1–41 to exactly 840 registered persistent identifiers."
       ]
     },
     {
-      "heading": "Integration with Technical Annex B",
+      "heading": "V. Technical Annex B API Binding and Cross-Corpus Citation Audit",
       "paragraphs": [
-        "Corrigendum 2018-S1 serves as the bibliographic linchpin connecting nearly half a century of society scholarship with unified ecosystem APIs.",
-        "Retrospective DOI stability subsequently allowed tiered publication classifications (Full Paper, Extended Abstract, Archival Record) to operate cleanly without re-numbering."
+        "Pursuant to Technical Annex B of the Second Fred Consensus framework [DOI: 10.1978/JAF.41.1.1] and Amendment 6 JSON API normalization standards [DOI: 10.1978/JAF.39.4.252], each canonical 10.1978/JAF string is bound directly to a deterministic /doi/ landing route in the Center for Computational Fred Research search index. Prior to registry lock, an automated link-resolution audit tested over 240 cross-corpus FredWiki citations spanning forty years of JAF scholarship—including foundational decimal-tolerance supplements [DOI: 10.1978/JAF.3.S.1], replication checklists [DOI: 10.1978/JAF.19.S.1], quorum and routing errata [DOI: 10.1978/JAF.33.S.1; DOI: 10.1978/JAF.37.S.1], and metrology annexes [DOI: 10.1978/JAF.39.S.1]—and verified 100.0% bijective route resolution with zero orphaned or ambiguous targets.",
+        "Locking every 1978–2018 article and supplement to an immutable start-page identifier in December 2018 ensures that Corrigendum 2018-S1 supports future digital preservation audits, FSM-4.2 notation tables, and REST API endpoints over a closed, collision-free bibliographic basis without altering legacy print page numbers."
       ]
     },
     {
-      "heading": "Editorial Certification",
+      "heading": "VI. Supplement XX Immutability Covenant and Editorial Attestation",
       "paragraphs": [
-        "The 10.1978/JAF registry provides immutable bidirectional traceability across all 49 volumes and should never alter legacy start-page identifiers once assigned."
+        "The Editorial Board hereby establishes the Supplement XX Immutability Covenant: once minted and deposited in the Volume 41 master registry, a 10.1978/JAF.{vol}.{iss}.{start_page} identifier shall never be reassigned, recycled, or modified in its start-page component, even if subsequent errata amend internal tabular figures. Verification dossiers for all 834 pre-closeout records and the 6 December 2018 closeout items—totaling 840 Volumes 1–41 entries—have been counter-signed by the Managing Editor and archived at the Fred Monograph Archives alongside the Volume 41 master binding."
       ]
     }
   ],
@@ -82,19 +84,19 @@
         [
           "Vols. 1–16 (1978–1993)",
           "Pre-Retraction Print Era",
-          "318",
+          "327",
           "14"
         ],
         [
           "Vols. 17–27 (1994–2004)",
           "Post-1994 & Digitization Prep",
-          "224",
+          "226",
           "9"
         ],
         [
           "Vols. 28–41 (2005–2018)",
           "Digital & Second Consensus Era",
-          "294",
+          "281",
           "6"
         ]
       ]

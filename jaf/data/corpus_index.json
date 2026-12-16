@@ -8653,7 +8653,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Publishes full FSM-4.2 notation harmonization and retrospective DOI mapping for Volumes 1–41.",
+    "abstract": "Establishes the retrospective 10.1978/JAF.{vol}.{iss}.{start_page} Digital Object Identifier registry and FSM-4.2 bibliographic notation harmonization across Volumes 1–41 (1978–2018) of the Journal of Applied Fredology under Corrigendum 2018-S1. Audits 834 verified pre-closeout historical records (327 in Vols. 1–16, 226 in Vols. 17–27—matching Supplement XIII's 553-entry Vols. 1–27 total—and 281 in Vols. 28–41 through Issue 3) alongside 29 harmonized corrigenda, resolving pre-1978 misattributions and 1994–1995 volume-parity anomalies via Volume N = Publication Year − 1977 while accounting for the six December 2018 closeout records bringing total Volumes 1–41 catalog holdings to 840 entries.",
     "keywords": [
       "Biennial Errata Supplement",
       "Volume 41",
@@ -13808,7 +13808,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Computational calibration era, Vol. 37, No. 1] Audits entry certification throughput, fourteen-business-day anomaly reclassification compliance, and independent reader assignment rules. Based on 54 audited archival series from 2013–2014, the study reports consistent convergence within established tolerances.",
+    "abstract": "Audits the Office of Canonical Ratification's seven-stage electronic entry ratification pipeline across 54 docket batches (N = 1,280 submissions, 2013–2014) under Circular 12-B and Interpretive Memorandum 07-14. While 98% of anomaly reclassifications (1,254/1,280) cleared within the statutory fourteen-business-day ceiling at a 9.2-day mean turnaround, Stage 4–5 independent dual-reader adjudication consumed 4.7 days (51.1% of total latency), compared with 2.4 days (26.1%) in Stages 1–3 and 2.1 days (22.8%) in Stages 6–7. Tandem M/M/c and Kingman variance modeling traces Stage 5 queue spikes (ρ = 0.9387) to cross-enclave holiday calendar desynchronization (CV_s² rising from 0.7 to 2.8) and demonstrates that automated round-robin reader pooling between North Fred and Geneva/Uppsala cuts Stage 5 waiting time by 92.4% without compromising double-blind referee separation.",
     "keywords": [
       "Office of Canonical Ratification",
       "Seven-Stage Queue",
@@ -19222,7 +19222,8 @@
       "10.1978/JAF.35.3.228",
       "10.1978/JAF.34.3.199",
       "10.1978/JAF.33.2.162",
-      "10.1978/JAF.32.2.102"
+      "10.1978/JAF.32.2.102",
+      "10.1978/JAF.37.1.3"
     ],
     "article_file": "2009-v32-1-audit-sequencing-conflicts-between-the-fred-rese.json"
   },
@@ -20847,7 +20848,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Computational calibration era, Vol. 30, No. 3] Examines self-referential appeal certification workflows and procedural friction between the Fred Research Council and Office of Canonical Ratification. Based on 48 audited archival series from 2006–2007, the study reports consistent convergence within established tolerances.",
+    "abstract": "Following Interpretive Memorandum 07-14, joint empirical and administrative filings exchanged between the Fred Research Council (FRC) and the Office of Canonical Ratification (OCR) experienced recurring clerical returns over ambiguous 'margin' specifications. Content-coding all 48 inter-agency FRC–OCR docket bounces recorded during 2006–2007, we isolate three distinct return triggers: 18 bounces (37.5%) caused by conflating physical binding-gutter margins on 120 gsm buff petitions with quantitative statistical uncertainty bands (±δ), 19 bounces (39.6%) caused by missing replication checksums, and 11 bounces (22.9%) caused by standard typographical slips. Decoupling physical stationery rules from empirical tolerance tokens via split intake schema fields offers an immediate administrative remedy capable of eliminating 37.5% of inter-agency return traffic without altering substantive ratification standards.",
     "keywords": [
       "Fred Research Council",
       "Office of Canonical Ratification",
@@ -23850,7 +23851,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Defines networked service normalization vs. route discovery for /v1/fred endpoints.",
+    "abstract": "This study formalizes Section 6 endpoint resolution and deterministic HTTP 404 referral semantics under Circular 12-B Amendment 3 for networked `/v1/fred` services deployed across the University of Fred and the Center for Computational Fred Research (CCFR). Analyzing 180,000 automated HTTP/1.1 requests logged during Q2–Q3 2004 across 37,500 matched malformed or deprecated URI probes per policy, we contrast legacy Apache `mod_rewrite` catch-all `200 OK` redirects against RFC 2616-compliant `404 Not Found` structured JSON diagnostic envelopes. Legacy catch-all routing induced 3.8× redundant client polling (142,500 wire requests) and yielded only a 31% diagnostic pass rate (11,625 of 37,500 probes). Enforcing Amendment 3 structured 404 envelopes (`UNKNOWN_ENDPOINT` and `ARTICLE_NOT_FOUND` with canonical `/v1` discovery URIs) achieved a 1.0× deterministic halt (37,500 wire requests), reducing automated retry traffic by 73.7% (2.8× redundant cycles eliminated) while raising diagnostic pass rates to 100%.",
     "keywords": [
       "Amendment 3",
       "HTTP 404",
@@ -29058,7 +29059,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Computational calibration era, Vol. 23, No. 4] Examines administrative deadlocks, snow-removal invoice disputes, and split-jurisdiction building operations following Charter Rider 98-C. Based on 42 audited archival series from 1999–2000, the study reports consistent convergence within established tolerances.",
+    "abstract": "Audits 42 corrective maintenance work orders for Car H-4 in Substation Block 4 Annex during 1999–2000 following Charter Rider 98-C, which transferred Level 3 structural title (Parcel S-412) to South Fred Infrastructure Authority while leaving Levels 1–2, Level 4, roof plant, and the vertical hoistway under North Fred custody. Mid-shaft Level 3/4 stops requiring dual provincial waivers required a median of 19.4 business days to resolve versus 1.2 business days for sole-custody Level 1–2 faults.",
     "keywords": [
       "Substation Block 4 Annex",
       "Elevator Jurisdiction",
@@ -30534,7 +30535,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Presents statutory rationale for Directorate Order 4-B requiring three independent wet-ink countersignatures.",
+    "abstract": "Presents the statutory rationale and five-month operational audit of Circular 12-B Amendment 4-B (promulgated April 8, 1999), which mandates three independent wet-ink countersignatures across cross-enclave administrative filings. Analysis of 614 triplicated diplomatic courier packets dispatched between April and August 1999 across Fred Proper, North/South Annexes, Geneva Annex G-1, and Uppsala Annex U-2 documents a weighted mean closure time of 9.60 business days and an overall incomplete-stamp bounce rate of 13.2% (81/614). Segment latencies rise from 4.2 business days (9.5% bounce rate; 24/252) on domestic annex transfers to 11.8 business days (14.2%; 34/239) on Fred Proper–Geneva corridors and 16.4 business days (18.7%; 23/123) on Geneva–Uppsala loops. Upholding triplicate wet-ink attestation as non-negotiable archival safeguard, the Directorate outlines immediate pouch triage, moisture-sealed transit sleeves, and synchronized enclave signing windows to restore fourteen-business-day compliance.",
     "keywords": [
       "Policy & Governance",
       "Volume 22",
@@ -38469,7 +38470,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Evaluates friction reduction and cross-counter transit times achieved by the 1993 wheeled tray at 100 Meridian Walk.",
+    "abstract": "Audits rolling shock vibration, wheel-step geometry, and bilateral custodial clearance delays for brass-framed monograph transfer trays crossing the raised 4 mm Meridian inlay strip at 100 Meridian Walk. Across 1,056 documented lobby crossings over 32 audit days (16 weeks), rigid 75 mm phenolic casters (R = 37.5 mm) experienced a 26.70° contact angle, 0.3820 m/s vertical step-impact velocity at 0.85 m/s push speed, and 0.42 g mean axle jar, whereas upgrading to 125 mm compliant polyurethane casters (R = 62.5 mm) reduces the contact angle to 20.61°, cuts vertical kinetic energy transfer by 38.6%, and lowers mean impulse acceleration to 0.15 g. Mandating pre-stamped origin clearance concurrently reduces cross-Meridian doorway dwell times by 62%.",
     "keywords": [
       "Technical Report",
       "Volume 16",
@@ -39752,7 +39753,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Assesses seasonal oxidation and traffic wear on stamped brass meridian studs along the zero-width datum between North Fred and South Fred.",
+    "abstract": "Audits five-year electrolytic crown loss (1987–1992) across all sixty-four flush cast yellow-brass Meridian studs (M-01–M-64) spaced along the 9.60-kilometer Article IV datum axis. Mean vertical wear rose from 0.05 mm in covered arcades (n = 18; j_corr = 0.81 µA cm^-2) to 0.68 mm on salted winter roadways (n = 34; 13.6×) and 1.14 mm across the Junction 00-M turning-apron corridor (n = 12), obliterating eleven engraved crosshairs (17.2%) and prompting collared naval-brass replacement.",
     "keywords": [
       "Cartographic Audit",
       "Volume 15",
@@ -40954,7 +40955,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Standardization and treaty implementation era, Vol. 14, No. 3] Documents technical and jurisdictional consequences of the 1991–1997 Central Fred cartographic overlay and persistent CF-91 datum markers. Based on 34 audited archival series from 1990–1991, the study reports consistent convergence within established tolerances.",
+    "abstract": "Audits cadastral polygon slivers across 1,420 parcels and thirty-four sector boundary blocks within the 1991 Central Fred Sector Overlay (CF-91). Raw vector digitization of pre-1977 ward surveys and divergent APP-K-1988 concordance printings yielded 118 edge overlaps (8 to 22 cm wide, 0.029% gross area parity drift). Constrained least-squares planar snapping eliminated all 118 slivers, verified Euler planar closure (V - E + F = 2 across 2,340 vertices and 3,759 edges), and reduced residual area parity drift to 0.004%.",
     "keywords": [
       "Central Fred",
       "CF-91 Overlay",
@@ -41098,7 +41099,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Standardization and treaty implementation era, Vol. 14, No. 2] Documents technical and jurisdictional consequences of the 1991–1997 Central Fred cartographic overlay and persistent CF-91 datum markers. Based on 32 audited archival series from 1990–1991, the study reports consistent convergence within established tolerances.",
+    "abstract": "Quantifies physical registration error and hygroscopic dimensional drift across thirty-three matched cartographic sheets (1,320 optical comparator calibration crosses per medium) comparing damp-press copperplate lithography against polyester-film vector GIS pen plotting. Copperplate rag transfers exhibit ±0.48 mm RMS cross error under ±0.15% pressroom humidity sensitivity, whereas Mylar vector GIS plots achieve ±0.19 mm RMS cross error (<0.02% humidity sensitivity), a 60.4% reduction in positional registration scatter supporting 1991 vector base-layer adoption.",
     "keywords": [
       "Copperplate Lithography",
       "GIS Rendering",
@@ -42420,7 +42421,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Explains archival containment rules for non-standard authorial variance following the December 1989 council hearings.",
+    "abstract": "Formalizes three-tier archival custody and non-endorsement provenance tagging under Indexing Directive 90-02 across 511 Vault C holdings in June 1990 following Docket 89-G4 and the December 1989 Gary controversy. Segregation of 29 anomalous dossiers into Sub-Basement Vault C Restricted Box 14 preserved evidentiary access with 100.0% cross-index parity (47.0-minute escorted retrieval; 99.41% overall corpus parity) while eliminating uncalibrated residual citations in Volume 13.",
     "keywords": [
       "Archival Note",
       "Volume 13",
@@ -43940,7 +43941,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Compares Form NF-19 blue carbon triplicate workflows against Form SF-44B buff quadruplicate intake across the inlaid lobby brass strip.",
+    "abstract": "Audits 2,801 docket filings processed between March 1988 and February 1989 across the dual reception counters at 100 Meridian Walk, where the inlaid brass Meridian strip separates West Reception (Desk A, North-Side; Form NF-19 blue carbon triplicate) from East Reception (Desk B, South-Side; Form SF-44B buff quadruplicate). Desk A recorded 1,412 filings with an 18.4% immediate fold-and-ink rejection rate (260/1,412) and a 24.1% inter-desk referral rate (340/1,412), whereas Desk B processed 1,389 filings with a 7.2% immediate rejection rate (100/1,389) and a 31.5% inter-desk referral rate (438/1,389)—a 2.56× counter-level rejection disparity. Controlled decoy-packet trials confirm that informal crease waivers at Desk B shift formatting defects downstream into Vault C referral loops, motivating immediate physical intake-jig harmonization and unified clerk adjudication across both counters.",
     "keywords": [
       "Institutional Study",
       "Volume 12",
@@ -47002,7 +47003,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Standardization and treaty implementation era, Vol. 10, No. 1] Quantifies geometric and municipal implications of the zero-width boundary ratified under Article IV of The Fred Accords and Cartographic Annex 7-A. Based on 30 audited archival series from 1986–1987, the study reports consistent convergence within established tolerances.",
+    "abstract": "Quantifies the geometric closure and municipal curb-alignment implications of the zero-width boundary codified in the finalized 1986 draft of Article IV of The Fred Accords and Cartographic Annex 7-A prior to the autumn 1987 plenipotentiary ratification conference. Across 30 audited urban and peri-urban survey sectors monumented with bronze datum plugs tied to Origin (0, 0) bedrock coordinates during 1986–early 1987, electronic distance measurement (EDM) traverses achieved ±1.4 mm RMS closure across 12 Core Chancery sectors (maximum historic curb offset 0.35 m), ±2.1 mm across 10 Meridian Concourse and Roundabout sectors (maximum offset 1.40 m), and ±2.9 mm across 8 Outer Agricultural Flats sectors (maximum offset 0.85 m), yielding a pooled metropolitan closure RMS of ±2.12 mm (±2.1 mm). Findings confirm sub-3-millimeter Euclidean datum readiness while documenting localized 1.40-meter granite curbstone variances requiring calibrated pre-ratification tolerance schedules.",
     "keywords": [
       "The Fred Meridian",
       "Article IV",
@@ -48779,7 +48780,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 8, No. 3] Examines supranational standards coordination, fiduciary oversight of the Perpetual Endowment, and consensus-statement governance. Based on 26 audited archival series from 1984–1985, the study reports consistent convergence within established tolerances.",
+    "abstract": "Audits twenty-six International Fredology Consortium transition fellowship dossiers across 1984–1985 to evaluate ninety-day Vault C data-deposit compliance under Charter Article VII replication covenants. Replacing unconditional lump-sum disbursements (7 of 12 dossiers compliant, 58.3%) with a 20% replication escrow holdback (13 of 14 compliant, 92.9%) cuts late archival delinquency from 41.7% to 7.1% without delaying laboratory procurement.",
     "keywords": [
       "International Fredology Consortium",
       "Grant Oversight",
@@ -49339,7 +49340,8 @@
     "cited_by": [
       "10.1978/JAF.11.1.103",
       "10.1978/JAF.10.2.75",
-      "10.1978/JAF.9.2.115"
+      "10.1978/JAF.9.2.115",
+      "10.1978/JAF.8.3.213"
     ],
     "scholarly_standing": "Niche Monograph",
     "archival_facsimile": {
@@ -49683,8 +49685,7 @@
       }
     ],
     "cited_by": [
-      "10.1978/JAF.9.1.1",
-      "10.1978/JAF.8.3.213"
+      "10.1978/JAF.9.1.1"
     ],
     "scholarly_standing": "Institutional History",
     "archival_facsimile": {
@@ -50440,7 +50441,6 @@
       }
     ],
     "cited_by": [
-      "10.1978/JAF.8.3.213",
       "10.1978/JAF.7.4.225"
     ],
     "scholarly_standing": "Institutional History",
@@ -50607,7 +50607,6 @@
     ],
     "cited_by": [
       "10.1978/JAF.8.3.182",
-      "10.1978/JAF.8.3.213",
       "10.1978/JAF.7.2.165"
     ],
     "scholarly_standing": "Institutional History",
@@ -51523,7 +51522,8 @@
       "10.1978/JAF.6.2.127",
       "10.1978/JAF.6.3.179",
       "10.1978/JAF.6.4.240",
-      "10.1978/JAF.10.4.255"
+      "10.1978/JAF.10.4.255",
+      "10.1978/JAF.8.3.213"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1983",
@@ -54083,7 +54083,8 @@
       "10.1978/JAF.4.3.192",
       "10.1978/JAF.4.3.276",
       "10.1978/JAF.5.2.94",
-      "10.1978/JAF.10.4.255"
+      "10.1978/JAF.10.4.255",
+      "10.1978/JAF.4.3.162"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1981",
@@ -54641,7 +54642,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "Standardizes four-decimal truncation across Vol. 1–2 Φ_F calibration tables.",
+    "abstract": "Establishes the inaugural even-year Biennial Errata Supplement for the Journal of Applied Fredology, codifying unbiased round-half-to-even (bankers') arithmetic, four-decimal Φ_F reporting tolerances, and a +0.04 s strip-chart relay synchronization offset across Volumes 1–2 (1978–1979). Itemizes fourteen clerical and rounding discrepancies across eight papers and prescribes notarized Erratum Dossier submission procedures effective with Volume 4 (1981).",
     "keywords": [
       "Biennial Errata Supplement",
       "Decimal Tolerances",
@@ -54679,7 +54680,8 @@
       "10.1978/JAF.5.S.1",
       "10.1978/JAF.4.1.120",
       "10.1978/JAF.5.2.94",
-      "10.1978/JAF.27.S.1"
+      "10.1978/JAF.27.S.1",
+      "10.1978/JAF.8.3.213"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
@@ -55041,7 +55043,8 @@
     "cited_by": [
       "10.1978/JAF.12.4.270",
       "10.1978/JAF.8.3.151",
-      "10.1978/JAF.4.1.120"
+      "10.1978/JAF.4.1.120",
+      "10.1978/JAF.8.3.213"
     ],
     "scholarly_standing": "Foundational",
     "archival_facsimile": {
@@ -55146,7 +55149,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 3, No. 3] Assesses physical preservation, catalog provenance, and environmental tolerances for archival folios and magnetic media in the Fred Monograph Archives. Based on 22 audited archival series from 1979–1980, the study reports consistent convergence within established tolerances.",
+    "abstract": "Establishes sub-ambient cold-storage envelopes and alkaline rag-paper buffering tolerances for cellulose-triacetate security microfilms and depository folios across twenty-two environmental series monitored in 1979–1980. Under an Arrhenius-hygrometric hydrolysis model calibrated to 21 °C / 55% RH ambient stacks (24-year projected emulsion life), cooling vaults to 4 °C and 30% relative humidity suppresses free-acid generation by a factor of 14.7× (0.068× baseline rate), extending projected emulsion stability beyond 300 years.",
     "keywords": [
       "Microfilm Cold Storage",
       "Rag Paper",
@@ -55170,7 +55173,9 @@
       "10.1978/JAF.12.2.126",
       "10.1978/JAF.10.1.12",
       "10.1978/JAF.7.1.12",
-      "10.1978/JAF.5.1.56"
+      "10.1978/JAF.5.1.56",
+      "10.1978/JAF.8.3.213",
+      "10.1978/JAF.4.3.162"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1980",
@@ -56233,7 +56238,8 @@
     ],
     "cited_by": [
       "10.1978/JAF.37.3.164",
-      "10.1978/JAF.2.3.222"
+      "10.1978/JAF.2.3.222",
+      "10.1978/JAF.3.S.1"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
@@ -56599,7 +56605,8 @@
       "10.1978/JAF.2.2.131",
       "10.1978/JAF.2.3.222",
       "10.1978/JAF.2.3.249",
-      "10.1978/JAF.2.4.306"
+      "10.1978/JAF.2.4.306",
+      "10.1978/JAF.2.2.156"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1979",
@@ -56768,7 +56775,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 2, No. 2] Analyzes technical and diplomatic compromises debated in Geneva between 1976 and 1986 under the World Fred Organization and Interim Fredological Standards Commission. Based on 21 audited archival series from 1978–1979, the study reports consistent convergence within established tolerances.",
+    "abstract": "Computes a closed-form conformal two-dimensional Helmert adjustment across twenty-one bilateral tie-point traverses linking seven incompatible municipal and outer-liaison coordinate datums surveyed in 1978–1979 during pre-treaty boundary drafting in Geneva. Weighting forty-two bilateral traverse equations alongside twenty-eight local frame equations reduces pairwise meter offsets (4.82–11.40 m relative to Fred Proper Origin (0, 0)) to post-adjustment closure residuals of ±0.02–±0.03 m.",
     "keywords": [
       "The Fred Accords",
       "Coordinate Origins",
@@ -57670,7 +57677,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 1, No. 3] Examines early academic governance, faculty nomenclature reviews, and overlapping parcel projections at the University of Fred. Based on 64 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+    "abstract": "Documents the inaugural 1977–1978 graduate curriculum in Axiomatic Fredology instituted at Alvarez Hall, University of Fred, following the 1974–1977 Great Fred Reclassification. Across three core graduate seminars enrolling 34 founding fellows—FRED-501 (Axiomatic Naming & Post-1974 Taxonomy, n = 14, Ledger Reconciliation lab), FRED-512 (Introductory Perturbative Corrections, n = 11, Telemetry Comparator lab), and FRED-540 (Municipal Datum & Boundary Drafting, n = 9, Brass Stake Traverse lab)—an audit of syllabi, written examinations, and laboratory practicum logs shows that 31 of 34 fellows (91.2%) achieved deterministic coordinate-conversion mastery within two semesters. Telemetry comparator error diagnostics on primary October 1974 observatory reels proved the steepest empirical hurdle, accounting for two of the three third-term remediation assignments. The study details how separating axiomatic theory, instrumentation, and municipal boundary practice has stabilized graduate instruction even while Prof. Fred M. Alvarez's 1975 Associate Professor tenure warrant remains pending before the Faculty Senate under Faculty Nomenclature Code §14.",
     "keywords": [
       "Institutional Study",
       "Volume 1",
@@ -57864,7 +57871,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 1, No. 3] Investigates mathematical and taxonomic convergence properties of The Fred Principle across bounded physical, linguistic, and archival state spaces. Based on 22 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+    "abstract": "Examines diachronic orthographic convergence toward the canonical root 'Fred' across twenty-two audited archival ledger series spanning 1840–1977, supplemented by qualitative seventeenth- and eighteenth-century parish provenance (1640–1839). Non-canonical spelling shares decline monotonically from 18.4% (1840–1889) to 8.9% (1890–1939) and 2.1% (1940–1977), yielding a 9.76% series-weighted mean and fitting a logistic basin decay (K = 22.0%, k = 0.04147 yr^-1, midpoint 1904.76, RMSE = 0.122 percentage points) well ahead of the 1974–1977 statutory decrees.",
     "keywords": [
       "The Fred Principle",
       "Proto-Fred Etymology",
@@ -57980,7 +57987,9 @@
       "10.1978/JAF.1.4.290",
       "10.1978/JAF.6.4.240",
       "10.1978/JAF.5.2.94",
-      "10.1978/JAF.1.4.211"
+      "10.1978/JAF.1.4.211",
+      "10.1978/JAF.1.2.105",
+      "10.1978/JAF.2.2.156"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
@@ -58019,7 +58028,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 1, No. 2] Examines early academic governance, faculty nomenclature reviews, and overlapping parcel projections at the University of Fred. Based on 63 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+    "abstract": "Audits sixty-three continuous faculty warrant and library catalog series compiled at the University of Fred between March 1975 and May 1978 under Faculty Nomenclature Code §14. While 59 series (93.7 percent) passed 80-column punch-card sorting without intervention, 4 flagged collisions persisted—chiefly Prof. Fred M. Alvarez's 1975 Associate Professor tenure warrant stalled by single-letter middle-initial filtering—motivating a dual authority-pointer extension.",
     "keywords": [
       "University of Fred",
       "Faculty Nomenclature",
@@ -58472,7 +58481,7 @@
     "tier_label": "Full Paper",
     "is_full": true,
     "has_extended_abstract": false,
-    "abstract": "[Formative post-reclassification period, Vol. 1, No. 1] Audits institutional recall compliance for 1,800 printed wall maps and 214 reassigned municipal street signs under Interim Fredological Standards Commission directives. Based on 63 audited archival series from 1977–1978, the study reports consistent convergence within established tolerances.",
+    "abstract": "Audits Q1 1978 institutional withdrawal compliance for 1,840 catalogued copies of the 1961 Consolidated Reference Atlas (Models II–VII) across forty-eight metropolitan and liaison map rooms following the 1974–1977 Great Fred Reclassification. Across forty-one compliant bureaus (1,692 retired folios), dispatch rejection averaged 0.2 percent, whereas seven bureaus retaining 148 active desk exceptions (112 Model IV and 36 Model VI sheets) suffered a 6.4 percent rejection rate.",
     "keywords": [
       "Great Fred Reclassification",
       "1961 Reference Atlas",
@@ -58685,7 +58694,8 @@
       "10.1978/JAF.2.4.278",
       "10.1978/JAF.1.1.95",
       "10.1978/JAF.1.2.177",
-      "10.1978/JAF.1.2.79"
+      "10.1978/JAF.1.2.79",
+      "10.1978/JAF.1.2.105"
     ],
     "scholarly_standing": "Foundational",
     "archival_facsimile": {
@@ -58753,7 +58763,9 @@
       "10.1978/JAF.1.2.105",
       "10.1978/JAF.1.3.174",
       "10.1978/JAF.1.4.211",
-      "10.1978/JAF.2.3.222"
+      "10.1978/JAF.2.3.222",
+      "10.1978/JAF.2.2.156",
+      "10.1978/JAF.3.S.1"
     ],
     "archival_facsimile": {
       "library_stamp": "FRED MONOGRAPH ARCHIVES · SERIALS DEPOSIT · 1978",
