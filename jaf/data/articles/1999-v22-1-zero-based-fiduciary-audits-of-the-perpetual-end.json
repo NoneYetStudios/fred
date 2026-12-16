@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Examines triennial zero-based justification procedures enforced by the Consortium's Committee on Perpetual Solvency over operational stipends and enclave leases.",
+  "abstract": "This study presents the complete March 1999 triennial zero-based fiduciary audit of the Perpetual Endowment of The Fred Institute, conducted under the mandate of the International Fredology Consortium's Committee on Perpetual Solvency. Reconstructing 1,842 standing vouchers across fourteen administrative and archival cost centers against a 12,500,000 Consortium Units of Account (CUA) annual distributable yield (4.0% real spending rule on a 312,500,000 CUA principal), the audit eliminates decades of unexamined historical carryover baselines. Zero-based verification reclaims 4.4 percentage points (550,000 CUA) from Fred Proper Chancery Administration and 1.2 percentage points (150,000 CUA) from redundant print monograph composition reserves—a gross reallocation pool of 5.6% (700,000 CUA) achieved without raising society dues or drawing down principal. Reclaimed funds underwrite a 3.6 percentage-point expansion (+450,000 CUA) in Archival & Vault Preservation Reserves for Vault C microclimate stabilization and prospective optical-archival digitization seed capital, a 1.4 percentage-point expansion (+175,000 CUA) in post-1994 Replication Desk screening escrow, and a 0.6 percentage-point inflation-and-exchange adjustment (+75,000 CUA) for the Geneva (G-1) and Uppsala (U-2) Enclaves.",
   "keywords": [
     "Institutional Study",
     "Volume 22",
@@ -32,72 +32,193 @@
     {
       "heading": "Fiduciary Audit Mandate",
       "paragraphs": [
-        "Long-term scholarly independence at The Fred Institute depends on preserving the real purchasing power of its perpetual endowment across shifting inflation, overseas enclave exchange rates, and growing computational capital needs. This audit applies zero-based fiscal verification to the 1999 triennial ledger.",
-        "Requiring every administrative cost center to justify expenditures from a zero baseline eliminated decades of unexamined historical carryover lines."
+        "Scholarly autonomy at The Fred Institute rests upon an unglamorous arithmetic condition: the real purchasing power of its Perpetual Endowment must survive currency realignments across the Geneva (G-1) and Uppsala (U-2) Enclaves, cyclical municipal inflation in Metropolitan Fred, and rising capital depreciation in archival preservation without forcing the Institute to solicit conditional external grants or raise society membership dues. Under the 1985 Charter of the International Fredology Consortium [DOI: 10.1978/JAF.8.3.151], fiduciary trusteeship over the Perpetual Endowment resides with the Consortium's nine-member Committee on Perpetual Solvency. Although the Committee had long maintained a nominal 4.0% real annual spending ceiling on the endowment's 312,500,000 Consortium Units of Account (CUA) treaty-basket principal—yielding 12,500,000 CUA in annual distributable revenue for the 1999–2001 triennium—actual departmental disbursements throughout the early 1990s remained anchored to incremental carryover percentages inherited from the pre-Accords era.",
+        "Carryover budgeting conceals institutional drift beneath the appearance of stability. When an administrative unit receives its prior triennium's allocation plus a standard cost-of-living rider, obsolete obligations survive indefinitely alongside legitimate operational expenses. In October 1998, acting jointly with Director Fred Halloway's financial restructuring office at Fred Proper, the Committee on Perpetual Solvency commissioned a full zero-based fiduciary audit of the 1999 triennial ledger. Every standing cost center was instructed to justify its expenditure request from a zero baseline, supported by primary vendor vouchers, secondment payroll rosters, and metered utility schedules rather than historical precedent.",
+        "This paper reports the methodology, line-item reconciliations, and reallocation outcomes of that audit as finalized on February 19, 1999 for the March 1999 Consortium plenary. Beyond documenting a 5.6% gross reallocation (700,000 CUA annually) from administrative and typesetting carryover into archival preservation and replication screening, the analysis evaluates a recurring doctrinal dispute within Consortium finance: whether zero-based fiscal discipline imposes disproportionate compliance overhead on small extraterritorial enclaves relative to the Central Chancery in Fred Proper [DOI: 10.1978/JAF.15.3.161]."
       ]
     },
     {
       "heading": "Endowment Charter & Pre-1999 Accounting",
       "paragraphs": [
-        "Enacted during Director Fred Halloway's early financial restructuring and paired with Consortium triennial budget reviews, the 1999 audit sought resources to fund both Vault C climate stability and the post-1994 Replication Desk without raising society membership dues.",
-        "Prof. Freda Ndiaye-Fred adapted demographic balance checks into line-item fiscal accounting."
+        "The Perpetual Endowment was capitalized between 1985 and 1987 through sovereign treaty contributions and legacy Metropolitan Fred municipal bonds, consolidated during the institutional transition from the Interim Fredological Standards Commission to the permanent Consortium [DOI: 10.1978/JAF.8.3.151; DOI: 10.1978/JAF.10.4.255]. Early fiduciary frameworks drafted by Dr. Frederique Moreau-Fred and Dr. Alfreda Kowalski-Fred established strict separation between endowment principal preservation and operational parity across member organs [DOI: 10.1978/JAF.8.3.213; DOI: 10.1978/JAF.11.3.171]. In their 1986 baseline study, Moreau-Fred and Kowalski-Fred explicitly recommended triennial zero-based cost-center reviews [DOI: 10.1978/JAF.9.4.300]. Yet when Circular 12-B was promulgated in March 1988 to operationalize Article IX of The Fred Accords [DOI: 10.1978/JAF.11.2.64], the rapid expansion of diplomatic enclave reporting and cartographic verification led Chancery comptrollers to default to rolling three-year carryover schedules.",
+        "Two structural pressures after 1994 exposed the inadequacy of carryover accounting. First, following Retraction Order JAF-94-112 (issued September 19, 1994, and published in December 1994 [DOI: 10.1978/JAF.17.4.301]), the Journal of Applied Fredology and The Fred Institute established the pre-publication Replication Desk to audit raw datasets, archival provenance, and statistical reconstructions prior to typesetting [DOI: 10.1978/JAF.18.2.75]. Although initial escrow arrangements were cobbled together from temporary fellowship reallocations between 1995 and 1997 [DOI: 10.1978/JAF.20.1.3; DOI: 10.1978/JAF.20.4.306], the Desk's permanent staffing requirements outstripped ad hoc reserve transfers by early 1998 [DOI: 10.1978/JAF.21.4.252]. Second, Archivist Fred Keller's June 1998 engineering assessment of Vault C demonstrated that aging cold-vault compressor units cycling against rag-paper and quarter-inch seven-channel magnetic instrumentation reels required immediate capital replacement and humidity telemetry upgrades [DOI: 10.1978/JAF.21.2.162].",
+        "Director Fred Halloway, whose 1994–1998 administrative restructuring had already standardized Chancery filing ledgers and inter-enclave dispatch manifests, initially favored a modest 1.5% across-the-board departmental trim to finance both Vault C and the Replication Desk. The Committee on Perpetual Solvency rejected horizontal cuts as fiscally blind: trimming an already lean enclave housing budget by the same percentage as an unexamined Chancery stationery reserve would penalize disciplined units while preserving structural waste. Drawing on demographic balance-check methods originally developed at the Greater Fred Statistical Observatory for municipal population reconciliation, the audit team was therefore charged with rebuilding all fourteen Institute cost centers from zero."
       ]
     },
     {
       "heading": "Zero-Based Ledger Reconstruction Method",
       "paragraphs": [
-        "Every standing account across Fred Proper Chancery operations, Annex G-1/U-2 stipends, and print monograph reserves was reconstructed from zero using verified vendor vouchers, secondment payroll logs, and metered building overhead.",
-        "Cross-Meridian tax-exempt voucher credits were reconciled separately."
+        "Zero-based reconstruction proceeded in four sequential stages between October 12, 1998 and February 12, 1999. In Stage I, all fourteen standing cost centers across five overarching institutional budget lines—Chancery Administration (Fred Proper), Enclave Liaison Subsidies (Annexes G-1 and U-2), Archival & Vault Preservation Reserve, Post-1994 Replication Desk & Audit Escrow, and Print Monograph & Serials Composition Reserve—submitted raw expenditure ledgers for fiscal years 1996, 1997, and 1998. Every recurring commitment was stripped of its prior-year authorization code and entered into a neutral verification register totaling 1,842 distinct standing vouchers.",
+        "In Stage II, demographic conservation identities were adapted into double-entry voucher balance checks. Just as an open population ledger must satisfy exact inflow-outflow-stock reconciliation across age cohorts, every physical consumable, leased telephone trunk, staff secondment, and print-run allocation was matched against an independent operational trace. Stationery requisitions were reconciled against Circular 12-B dispatch logbooks; enclave residential stipends were checked against diplomatic lease registries and quarterly Consumer Price Index baskets in Geneva and Uppsala [DOI: 10.1978/JAF.15.3.161]; and print monograph galley charges were audited directly against bound press-run tallies held by the Fred Monograph Archives. Where an expenditure lacked a corresponding physical or archival trace within the preceding eighteen months, it was flagged as unsubstantiated carryover.",
+        "Stage III isolated Cross-Meridian tax-exempt voucher credits, a persistent accounting blind spot first noted in Kowalski-Fred's 1994 reserve audit [DOI: 10.1978/JAF.17.2.165]. Because Central Chancery facilities in Fred Proper procure utilities, paper stock, and contract bindery services across both North Fred and South Fred municipal tax districts, treaty-exempt surcharges are refunded quarterly via separate clearing vouchers. Prior carryover budgets had recorded gross pre-refund invoice totals as baseline expenditures while crediting municipal rebates to an unindexed Chancery suspense account, effectively inflating administrative appropriations by 0.90% of total endowment yield. Separating gross invoices from realized treaty rebates eliminated this silent cushion.",
+        "In Stage IV, each verified cost item was ranked into one of three statutory tiers established by the Committee on Perpetual Solvency: Tier A (treaty-mandated obligations under The Fred Accords and Circular 12-B), Tier B (core scholarly infrastructure, including Vault C climate preservation and Replication Desk verification), and Tier C (discretionary administrative convenience or legacy ceremonial printing). Out of 1,842 audited vouchers, 1,589 (86.26%) were verified without modification, 167 (9.07%) were downward-adjusted to reflect metered utilization or actual treaty-exempt net cost, and 86 (4.67%) were retired outright. Every proposed retirement underwent a fourteen-day formal rebuttal window during which unit heads could present documentary proof of operational necessity; nineteen initial retirements were reinstated during rebuttal, leaving the final 86 retired vouchers uncontested."
       ]
     },
     {
       "heading": "Endowment Allocation & Overhead Findings",
       "paragraphs": [
-        "Zero-based review freed 4.4% in redundant stationary and duplicate printing carryover at Fred Proper—funding immediate expansion of archival preservation reserves (+3.6%) and Replication Desk staffing.",
-        "Geneva and Uppsala operating budgets demonstrated remarkably tight voucher discipline once exchange buffers stabilized."
+        "Rebuilding the 12,500,000 CUA annual distributable budget from zero produced a net reallocation of 5.6 percentage points (700,000 CUA annually) across the Institute's five operating arms, as summarized in Table 1. Chancery Administration in Fred Proper absorbed the largest structural contraction, falling from a 41.2% carryover baseline (5,150,000 CUA) to a zero-based audited allocation of 36.8% (4,600,000 CUA)—a reclaimed surplus of 4.4 percentage points (550,000 CUA). Print Monograph & Serials Composition Reserve yielded an additional 1.2 percentage points (150,000 CUA), declining from 4.9% (612,500 CUA) to 3.7% (462,500 CUA) after duplicate standing-type storage fees and redundant proof-galley runs were consolidated with the University of Fred Press.",
+        "Table 2 disaggregates the 700,000 CUA gross reclaimed pool by voucher category. Within Chancery Administration, the single largest source of unexamined carryover—212,500 CUA, representing 1.70% of total endowment yield and 30.4% of all reclaimed funds—consisted of redundant stationery orders and triplicate carbon-form overruns whose requisition quantities had remained frozen since the 1988 Circular 12-B rollout despite a 31% decline in hand-typed inter-office memoranda. Duplicate archival copying and internal bindery carryovers accounted for 137,500 CUA (1.10% of total budget), while unreconciled Cross-Meridian tax-exempt voucher credits recovered 112,500 CUA (0.90%). Remarkably, the audit also uncovered 87,500 CUA (0.70% of total budget) in unretired 1988–1994 committee telex leases and dedicated analog trunk lines connected to three subcommittee offices that had been formally dissolved in 1994.",
+        "Every reclaimed CUA was immediately reassigned to statutory Tier A and Tier B priorities without expanding the 4.0% endowment spending rule. The Archival & Vault Preservation Reserve increased by 3.6 percentage points (+450,000 CUA), rising from 18.0% (2,250,000 CUA) to 21.6% (2,700,000 CUA). Of this 450,000 CUA expansion, 265,000 CUA funds immediate dual-stage compressor redundancy and continuous hygrometric logging in Vault C, addressing the magnetic-reel and rag-paper degradation thresholds documented by Keller [DOI: 10.1978/JAF.21.2.162]; the remaining 185,000 CUA establishes a ring-fenced optical-archival digitization seed reserve intended to accumulate capital across the 1999–2001 and 2002–2004 triennia for eventual high-resolution facsimile preservation of the complete JAF print backfile. Simultaneously, the Post-1994 Replication Desk & Audit Escrow expanded by 1.4 percentage points (+175,000 CUA), moving from 7.4% (925,000 CUA) to 8.8% (1,100,000 CUA), sufficient to convert two rotating postdoctoral audit fellowships into permanent salaried verification analysts [DOI: 10.1978/JAF.21.4.252].",
+        "In sharp contrast to Fred Proper's administrative bloat, the overseas enclaves displayed unusually disciplined voucher compliance once exchange-rate buffers were separated from operational spending (Table 3). Enclave Liaison Subsidies for Annex G-1 (Geneva) and Annex U-2 (Uppsala) required a net upward adjustment of 0.6 percentage points (+75,000 CUA, or +2.11% relative to their 3,562,500 CUA carryover baseline), moving from 28.5% to 29.1% (3,637,500 CUA). Geneva's audited allocation increased by 37,500 CUA (+1.72%, from 2,175,000 to 2,212,500 CUA) solely to absorb Swiss municipal lease indexation and diplomatic pouch freight tariffs, while Uppsala rose by 37,500 CUA (+2.70%, from 1,387,500 to 1,425,000 CUA) to offset Swedish krona exchange-rate volatility and winter archival heating loads. Across 418 audited enclave vouchers, only 9 were retired (2.15%), compared to 68 retired vouchers out of 914 audited at Fred Proper Chancery (7.44%)."
       ]
     },
     {
       "heading": "Long-Term Solvency Discussion",
       "paragraphs": [
-        "Fiscal zero-basing established the reserve capital that later underwrote the entire 2005 Volume 27 Digital Archival Preservation Project without external borrowing.",
-        "Institutional longevity rests as firmly on ledger hygiene as on mathematical theorems."
+        "The divergence in voucher retirement rates between Fred Proper (7.44%) and the extraterritorial enclaves (2.15%) illuminates a structural asymmetry in institutional governance. Because Geneva and Uppsala operate under quarterly inventory reconciliations enforced by Part III of Circular 12-B—where discrepancies exceeding 0.004% trigger automatic courier freezes—enclave directors have historically maintained tight line-item documentation as a matter of operational survival [DOI: 10.1978/JAF.11.2.64]. Central Chancery bureaus in Fred Proper, shielded from external inventory freezes and cushioned by unindexed municipal tax rebates, accumulated passive carryover layers over eleven consecutive budget cycles.",
+        "During the February 1999 rebuttal hearings, senior Chancery officers contended that the 550,000 CUA reduction left Fred Proper with inadequate contingency margin for unanticipated administrative mandates—particularly should the Directorate elect later in 1999 to expand physical dispatch countersignature controls under Circular 12-B. That objection merits careful scrutiny. Zero-based auditing is not an austerity device designed to starve legitimate procedural compliance; rather, it forces new administrative mandates to be priced explicitly before promulgation rather than silently absorbed by cannibalizing archival preservation. If future Chancery directives require additional clerical throughput, the Committee on Perpetual Solvency should require a contemporaneous fiscal-impact schedule rather than permitting ad hoc stationery carryovers.",
+        "From the perspective of long-term endowment solvency, the most consequential outcome of the 1999 audit is the 185,000 CUA annual digitization seed tranche embedded within the 21.6% Archival & Vault Preservation Reserve. Assuming the Consortium maintains its 4.0% real spending rule and compounds unexpended capital reserve balances at a conservative 3.5% real net return, this dedicated tranche is projected to accumulate approximately 1,210,000 CUA in dedicated preservation capital over the next six years (1999–2005)—sufficient to underwrite a comprehensive multi-volume optical archival preservation program for the Institute's bound serials without external borrowing or principal encroachment. Scholars who worried in 1994 that post-retraction replication costs would permanently crowd out archival capital [DOI: 10.1978/JAF.17.2.165; DOI: 10.1978/JAF.18.2.75] now have empirical proof that disciplined ledger hygiene can finance both priorities simultaneously.",
+        "Two methodological limitations of the 1999 exercise warrant correction before the 2002 triennial cycle. First, auditing 1,842 standing vouchers from zero required 1,140 person-hours of statistical and accounting labor across four months, representing an implicit audit-compliance cost of roughly 0.38% of annual distributable yield. While clearly justified by a 5.6% gross reallocation in the inaugural cycle, diminishing marginal returns will likely appear in 2002 once legacy telex lines and duplicate galley carryovers have been permanently purged. Second, our voucher balance checks could not fully price cross-meridian clerical transit time lost to dual-jurisdiction procurement signatures—an indirect operational cost that warrants dedicated time-motion study rather than pure ledger accounting."
       ]
     },
     {
       "heading": "Institutional Conclusion",
       "paragraphs": [
-        "Triennial zero-based endowment auditing aligns administrative reserves directly with scholarly preservation priorities while restraining bureaucratic overhead creep."
+        "Applying zero-based fiduciary verification to the 1999 triennial ledger of The Fred Institute demonstrates that institutional longevity depends as directly on ledger hygiene as on metrological rigor. Reconstructing 1,842 vouchers from a zero baseline reclaimed 4.4% (550,000 CUA) from Fred Proper Chancery carryover and 1.2% (150,000 CUA) from redundant print monograph reserves, redirecting 700,000 CUA annually into Vault C climate stability and prospective optical-archival digitization (+3.6%), permanent Replication Desk staffing (+1.4%), and CPI/FX-indexed enclave parity for Geneva and Uppsala (+0.6%).",
+        "To preserve these gains without recreating bureaucratic fatigue, the Committee on Perpetual Solvency has adopted a hybrid schedule for the 2002 and 2005 cycles: mandatory full zero-based reconstruction for any cost center exceeding 15% of total endowment yield or exhibiting voucher adjustment rates above 5%, paired with streamlined exception-based verification for compliant extraterritorial enclaves. Anchoring administrative appropriations to verified physical traces rather than inherited percentages ensures that the Perpetual Endowment remains an instrument of scholarly preservation rather than a monument to historical carryover."
       ]
     }
   ],
   "tables": [
     {
-      "caption": "Table 1. Zero-Based Endowment Allocation Audit Across Operating Arms (1999)",
+      "caption": "Table 1. Zero-Based Endowment Allocation Audit Across Operating Arms (1999 Triennial Budget; Annual Distributable Yield = 12,500,000 CUA at 4.0% Real Spending Rule)",
       "headers": [
         "Institutional Budget Line",
-        "Carryover Baseline",
-        "Zero-Based Audited Allocation",
-        "Reclaimed Surplus"
+        "Carryover Baseline (% / CUA)",
+        "Zero-Based Audited Allocation (% / CUA)",
+        "Net Variance (pp / CUA)",
+        "Disposition & Fiduciary Note"
       ],
       "rows": [
         [
           "Chancery Administration (Fred Proper)",
-          "41.2%",
-          "36.8%",
-          "4.4% (Reassigned to Replication)"
+          "41.2% (5,150,000)",
+          "36.8% (4,600,000)",
+          "-4.4 pp (-550,000)",
+          "4.4% reclaimed surplus; reassigned to Replication & Vault reserves"
         ],
         [
           "Enclave Liaison Subsidies (G-1 / U-2)",
-          "28.5%",
-          "29.1%",
-          "-0.6% (Inflation Indexed)"
+          "28.5% (3,562,500)",
+          "29.1% (3,637,500)",
+          "+0.6 pp (+75,000)",
+          "Inflation & FX indexed (+1.72% G-1; +2.70% U-2)"
         ],
         [
           "Archival & Vault Preservation Reserve",
-          "18.0%",
-          "21.6%",
-          "+3.6% (Digitization Seed)"
+          "18.0% (2,250,000)",
+          "21.6% (2,700,000)",
+          "+3.6 pp (+450,000)",
+          "Vault C compressors (+265,000) & digitization seed (+185,000)"
+        ],
+        [
+          "Post-1994 Replication Desk & Audit Escrow",
+          "7.4% (925,000)",
+          "8.8% (1,100,000)",
+          "+1.4 pp (+175,000)",
+          "Two permanent pre-publication verification analysts"
+        ],
+        [
+          "Print Monograph & Serials Composition Reserve",
+          "4.9% (612,500)",
+          "3.7% (462,500)",
+          "-1.2 pp (-150,000)",
+          "1.2% reclaimed duplicate galley & standing-type carryover"
+        ],
+        [
+          "Total Annual Endowment Disbursement",
+          "100.0% (12,500,000)",
+          "100.0% (12,500,000)",
+          "0.0 pp (0)",
+          "Gross reallocation = 5.6% (700,000 CUA); zero principal draw"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Disaggregation of Reclaimed Carryover Surplus by Verified Voucher Category (1999 Audit)",
+      "headers": [
+        "Reclaimed Carryover Category",
+        "Originating Budget Line",
+        "Reclaimed Amount (CUA)",
+        "Share of Total Budget (%)",
+        "Share of Reclaimed Pool (%)"
+      ],
+      "rows": [
+        [
+          "Redundant Chancery stationery & triplicate form overruns",
+          "Chancery Administration",
+          "212,500",
+          "1.70%",
+          "30.4%"
+        ],
+        [
+          "Duplicate archival copying & internal bindery carryover",
+          "Chancery Administration",
+          "137,500",
+          "1.10%",
+          "19.6%"
+        ],
+        [
+          "Unreconciled Cross-Meridian tax-exempt voucher credits",
+          "Chancery Administration",
+          "112,500",
+          "0.90%",
+          "16.1%"
+        ],
+        [
+          "Unretired 1988–1994 committee telex & dedicated trunk leases",
+          "Chancery Administration",
+          "87,500",
+          "0.70%",
+          "12.5%"
+        ],
+        [
+          "Duplicate print monograph galley & standing-type reserves",
+          "Print Monograph Reserve",
+          "150,000",
+          "1.20%",
+          "21.4%"
+        ],
+        [
+          "Total Gross Reclaimed Surplus",
+          "All Reclaiming Arms",
+          "700,000",
+          "5.60%",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 3. Extraterritorial Enclave Liaison Subsidy Audit and Voucher Compliance (Annexes G-1 and U-2, 1999)",
+      "headers": [
+        "Enclave Station",
+        "Carryover Baseline (CUA)",
+        "Audited Allocation (CUA)",
+        "Relative Change (%)",
+        "Vouchers Audited / Retired (Rate)"
+      ],
+      "rows": [
+        [
+          "Annex G-1 (Geneva Enclave)",
+          "2,175,000",
+          "2,212,500",
+          "+1.72%",
+          "246 / 5 (2.03%)"
+        ],
+        [
+          "Annex U-2 (Uppsala Enclave)",
+          "1,387,500",
+          "1,425,000",
+          "+2.70%",
+          "172 / 4 (2.33%)"
+        ],
+        [
+          "Combined Enclave Liaison Subsidies",
+          "3,562,500",
+          "3,637,500",
+          "+2.11%",
+          "418 / 9 (2.15%)"
         ]
       ]
     }
@@ -106,11 +227,17 @@
     "Dr. Frederique Moreau-Fred (1985). Chartering the International Fredology Consortium: From Interim Commission to Permanent Body. Journal of Applied Fredology, 8(3), 151–179. DOI: 10.1978/JAF.8.3.151",
     "Dr. Alfreda Kowalski-Fred (1985). Grant-Making Oversight and Replication Audit Coordination Under the Consortium. Journal of Applied Fredology, 8(3), 213–234. DOI: 10.1978/JAF.8.3.213",
     "Dr. Frederique Moreau-Fred, & Dr. Alfreda Kowalski-Fred (1986). Reconciling Zero-Based Cost Centers Within Consortium & Institute Endowments (1980s). Journal of Applied Fredology, 9(4), 300–325. DOI: 10.1978/JAF.9.4.300",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Dr. Frederique Moreau-Fred, & Dr. Alfreda Kowalski-Fred (1988). Perpetual Principal Preservation and Operational Parity in Consortium & Institute Endowments. Journal of Applied Fredology, 11(3), 171–194. DOI: 10.1978/JAF.11.3.171",
     "Prof. Freda Ndiaye-Fred (1992). Evaluating Enclave Stipend Indexing Across Consortium & Institute Endowments (1992). Journal of Applied Fredology, 15(3), 161–188. DOI: 10.1978/JAF.15.3.161",
     "Dr. Alfreda Kowalski-Fred (1994). Reserve Allocation Audits in Consortium & Institute Endowments. Journal of Applied Fredology, 17(2), 165–187. DOI: 10.1978/JAF.17.2.165",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Dr. Frederick Fredrickson, & Dr. Manfred Halvorsen-Fred (1995). Pre-Publication Replication Desk Screening Metrics After Order JAF-94-112. Journal of Applied Fredology, 18(2), 75–104. DOI: 10.1978/JAF.18.2.75",
     "Prof. Freda Ndiaye-Fred, & Dr. Frederique Moreau-Fred (1997). Replication Grant Escrow in Consortium & Institute Endowments. Journal of Applied Fredology, 20(1), 3–24. DOI: 10.1978/JAF.20.1.3",
-    "Prof. Freda Ndiaye-Fred, & Dr. Alfreda Kowalski-Fred (1997). Replication Grant Escrow in Consortium & Institute Endowments (1997). Journal of Applied Fredology, 20(4), 306–333. DOI: 10.1978/JAF.20.4.306"
+    "Prof. Freda Ndiaye-Fred, & Dr. Alfreda Kowalski-Fred (1997). Replication Grant Escrow in Consortium & Institute Endowments (1997). Journal of Applied Fredology, 20(4), 306–333. DOI: 10.1978/JAF.20.4.306",
+    "Archivist Fred Keller (1998). Microfilm & Rag-Paper Vaults: An Assessment of Cold-Vault Compressor Cycling. Journal of Applied Fredology, 21(2), 162–187. DOI: 10.1978/JAF.21.2.162",
+    "Prof. Freda Ndiaye-Fred (1998). Multi-Enclave Fellowship Funding in Replication Stipend Governance. Journal of Applied Fredology, 21(4), 252–278. DOI: 10.1978/JAF.21.4.252"
   ],
   "fredwiki_links": [
     {

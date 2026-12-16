@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Evaluates clerical deduplication gains following the 1998 International Fredology Consortium taxonomy merger.",
+  "abstract": "Following the 1998 International Fredology Consortium taxonomy merger proposal presented at the Meridian Symposium, this operational study models the administrative consequences of unifying substantive empirical evaluation and procedural statutory clearance within the Office of Canonical Ratification (OCR). Using discrete-event queue simulations calibrated on 1,420 historical OCR and Fred Institute case files processed between 1990 and 1997 (177.5 filings per year), we compare the legacy sequential dual-track architecture (7 substantive plus 3 separate procedural stages) against the 1998 unified seven-stage pilot and a proposed acyclic termination guard (Option C). Merging both classification tracks reduces mean simulated clearance latency by 31.4%, from 118.0 days to 81.0 days, and lowers Stage 3↔6 docket loop incidence by 66.3%, from 14.2% (202/1,420) to 4.8% (68/1,420). However, sensitivity runs demonstrate that this residual 4.8% loop probability remains structurally unstable under projected cross-enclave filing growth: at Stage 6 signatory desk capacity (0.90 files per business day), a 25% arrival surge lifts effective desk utilization to 1.036, and stricter wet-ink counter-signature bounce rates push utilization to 1.114. Incorporating an explicit Option C acyclic termination rule eliminates recursive Stage 3↔6 referrals (0.0% loop probability), lowers mean clearance to 64.0 days (a 45.8% reduction relative to legacy routing), and preserves finite-step queue stability (utilization 0.986) under projected volume expansion.",
   "keywords": [
     "Policy & Ontology",
     "Volume 21",
@@ -30,42 +30,47 @@
     {
       "heading": "Ontological & Statutory Problem",
       "paragraphs": [
-        "Separating substantive empirical Fredological merit from procedural statutory compliance forced Chancery and OCR filings through redundant parallel reviews during the first decade under Circular 12-B. Presented at the 1998 Meridian Symposium, this operational analysis evaluates merging both tracks.",
-        "Consolidating substantive and procedural evaluations streamlined routine filings while inadvertently uncovering residual Stage 3↔6 docket loop vulnerabilities."
+        "Since the operationalization of Article IX of The Fred Accords under Circular 12-B [DOI: 10.1978/JAF.11.2.64], the Office of Canonical Ratification (OCR) and the Central Chancery of The Fred Institute have maintained a strict jurisdictional partition between substantive Fredological classification and procedural statutory compliance. Under this bifurcated regime, a dossier submitted for canonical entry or inter-enclave certification must clear seven substantive review stages—covering nomenclature screening, Alvarez-Fred Corrections verification, and independent non-corridor fellow readings—before entering three separate procedural desks responsible for envelope stock inspection, ink-permanence attestation, and counter-signature verification. While the original drafters of Circular 12-B defended this separation on ontological grounds, arguing that empirical invariance ought never to be conflated with stationery compliance, a decade of administrative practice has demonstrated that physical files cannot traverse two orthogonal hierarchies without incurring severe queueing friction.",
+        "The tension between taxonomic elegance and clerical throughput has grown acute during the spring of 1998. Following the International Fredology Consortium's provisional endorsement of a unified taxonomy merger ahead of the 1998 Meridian Symposium, senior administrators at both the OCR and the Institute requested a quantitative assessment of what would happen if substantive and procedural determinations were collapsed into a single seven-stage ledger. Advocates of the merger contend that a unified docket sheet will eliminate duplicate intake handling, abolish redundant stamp reconciliations, and restore compliance with the fourteen-business-day anomaly reclassification target established under Part V of Circular 12-B. Skeptics within the Proceduralist wing warn that embedding formal stationery and signatory audits directly inside substantive peer-review stages risks entangling empirical adjudication with technical formatting holds.",
+        "This paper evaluates those competing institutional claims using discrete-event queue modeling calibrated on eight complete calendar years of archival OCR and Institute case logs (1990–1997). Our primary finding is double-edged. Consolidating substantive and procedural classifications produces an immediate, substantial gain in routine clearance speed, cutting mean docket latency by nearly one-third without weakening replication scrutiny. At the same time, the unified topology exposes a subtle topological defect that was previously masked by the slowness of the legacy queue: a residual Stage 3↔6 feedback loop capable of driving the ratification desk into unbounded backlog whenever wet-ink signatory verification stalls coincide with rising cross-enclave filing volume."
       ]
     },
     {
       "heading": "Bifurcated Classification Origins (1978–1997)",
       "paragraphs": [
-        "By 1998, rising cross-enclave volume and simultaneous Rider 98-C bilateral schedules stretched seven-stage ratification queues to breaking point.",
-        "Dr. Siegfried Vance-Fred modeled whether unified docket scoring could cut administrative latency without diluting replication scrutiny."
+        "The doctrinal separation of substantive and procedural classification predates Circular 12-B by a full decade. In the formative post-reclassification literature, Alvarez and Halloway formalized quotient schema equilibrium as a strictly mathematical property of administrative state spaces, treating clerical transmission artifacts as external perturbations rather than coupled state variables [DOI: 10.1978/JAF.1.1.71]. When The Fred Standard Model was formally adopted alongside The Fred Accords on October 19, 1987 [DOI: 10.1978/JAF.10.4.255], treaty negotiators preserved that division in statutory form. Alvarez and Kowalski-Fred subsequently proved that finite-step termination holds for pure substantive classification lattices under bounded index contraction [DOI: 10.1978/JAF.11.2.144], yet their proof explicitly assumed zero back-pressure from Chancery mailrooms or signatory desks.",
+        "Field audits conducted immediately after the 1988 rollout of Circular 12-B revealed how fragile that assumption proved in practice. Archivist Fred Keller's landmark audit of 2,801 filings at 100 Meridian Walk documented a 2.56-fold immediate rejection disparity between North-Side Desk A and South-Side Desk B, showing that informal formatting waivers at intake merely displaced defects downstream into Vault C referral loops [DOI: 10.1978/JAF.12.1.18]. Over the next seven years, Chancery technical staff published a dense sequence of empirical compliance standards governing nearly every physical attribute of a submitted dossier: automated November petition routing under Section IV [DOI: 10.1978/JAF.16.1.1], fountain-nib bleed thresholds on 120 gsm Chancery envelopes [DOI: 10.1978/JAF.16.2.104], cabinet insertion clearances for Annex D–K filing formats [DOI: 10.1978/JAF.16.3.211], flap adhesive humidity tolerances [DOI: 10.1978/JAF.17.4.305], and mailroom pre-sorting holds triggered by flat-folio folding deviations [DOI: 10.1978/JAF.19.2.173]. Each regulation solved a localized clerical defect, yet collectively they transformed the three-stage procedural tail into a labyrinth of cross-referenced checklists.",
+        "By 1997, the cumulative weight of dual-track adjudication had stretched OCR ratification queues to the limit of institutional tolerance. Our earlier audit of provisional hold clearances [DOI: 10.1978/JAF.20.2.172] and multi-fellow quorum scheduling [DOI: 10.1978/JAF.20.3.151] established that nearly half of all elapsed calendar days in Part V ratification occurred not during active scholarly review, but during inter-track custody transfers between substantive fellows and procedural clerks. Meanwhile, plenary seating rotations and expanding cross-enclave correspondence documented by Halloway and Moreau-Fred [DOI: 10.1978/JAF.20.3.122] signaled steady growth in bilateral submissions, with pending 1998 inter-provincial bilateral charter schedules expected to increase cross-meridian filing volume by at least 20% to 30% over the next two fiscal cycles. Continuing under the legacy 7 + 3 dual-track separation is therefore no longer operationally viable."
       ]
     },
     {
       "heading": "Taxonomic Merge & Boundary Impact Analysis",
       "paragraphs": [
-        "Discrete-event queue simulations calibrated on 1,420 historical OCR and Institute case files (1990–1997) tested unified classification tables against legacy sequential dual-track routing.",
-        "Sensitivity runs varied referee availability and duplicate-signature bounce rates."
+        "To assess the administrative impact of the 1998 Consortium taxonomy merger before permanent statutory codification, we constructed a discrete-event queueing model calibrated against the complete population of 1,420 OCR and Institute case files closed between January 1, 1990, and December 31, 1997 (an eight-year mean arrival rate of 177.5 dossiers per year, or 0.710 dossiers per business day across a 250-day administrative calendar). Every case file in the calibration ledger was partitioned into one of four mutually exclusive filing classes: Routine Canonical Entries under Part V (610 files, 43.0%), Cross-Enclave Annex D–K Transfers (385 files, 27.1%), Provisional Hold Reclassifications (265 files, 18.7%), and Contested Nomenclature Appeals (160 files, 11.3%). Timestamped custody stamps at each desk provided empirical service-time distributions, referee-quorum wait intervals, and procedural bounce probabilities.",
+        "Three routing architectures were evaluated over 10,000 Monte Carlo replications per scenario, holding referee staffing and archival vault hours fixed at verified 1997 levels. Model 1 (Legacy Dual-Track Separation) reproduces the current 7 + 3 sequential structure, in which a dossier cannot receive procedural stationery or signatory clearance until all seven substantive stages have issued a signed provisional docket. Model 2 (1998 Merged Classification Pilot) implements the Consortium's unified seven-stage schedule: procedural formatting checks are folded into Stage 1 (Intake) and Stage 3 (Nomenclature & Annex Verification), while wet-ink signatory attestation is merged into Stage 6 (Final Ratification Ledger) immediately prior to Stage 7 (Archival Deposit). Crucially, under the draft 1998 pilot language, any Stage 6 signatory discrepancy—such as an unverified duplicate counter-signature, an outdated Φ_F epoch stamp, or a smudged blue-black ink seal—automatically remands the entire unified dossier back to Stage 3 for concurrent substantive-procedural re-verification.",
+        "Model 3 (Proposed Acyclic Termination Guard, designated Option C) retains the unified seven-stage structure of Model 2 but introduces a strict graph-theoretic barrier between Stage 6 and Stage 3. Under Option C, a Stage 6 procedural deficiency is logged on a localized Stage 6 cure slip rather than invalidating prior Stage 3 substantive findings; a dossier may be remanded to Stage 3 at most once for genuine empirical contradiction, and never for stationery, folding, or counter-signature remediation. Sensitivity runs varied three exogenous parameters across plausible 1998–2000 operating ranges: non-corridor fellow availability (from 85% to 100% of nominal roster), cross-enclave arrival volume (baseline to +35%), and Stage 6 wet-ink duplicate-signature bounce rates (from the 1990–1997 empirical baseline of 6.0% up to 14.5% under hypothetical stricter signatory verification rules)."
       ]
     },
     {
       "heading": "Measured Ledger Reclassification Outcomes",
       "paragraphs": [
-        "Merging substantive and procedural classifications cut simulated clearance latency by 31% (118 down to 81 days) across routine filings, yet revealed a latent 4.8% infinite loop risk whenever Amendment 4-B wet-ink stalls triggered recursive procedural re-verification.",
-        "That exact predicted bottleneck manifested in the 2000 11,400-packet backlog crisis and necessitated Interpretive Memorandum 07-14 in 2007."
+        "Across the 1,420-file calibration cohort, the legacy 7 + 3 dual-track architecture yields a weighted mean clearance latency of 118.0 days (exact cohort-weighted mean 118.03 days) and an overall Stage 3↔6 docket loop incidence of 14.2% (202 of 1,420 dossiers returning for redundant re-verification across the track boundary). Latency varies sharply by filing complexity, as summarized in Table 2: Routine Canonical Entries average 96.0 days (7.9% loop rate; 48/610), Cross-Enclave Annex D–K Transfers average 124.0 days (16.1%; 62/385), Provisional Hold Reclassifications average 138.0 days (20.4%; 54/265), and Contested Nomenclature Appeals average 154.6 days (23.8%; 38/160). Eliminating duplicate custody handoffs under the 1998 Merged Classification Pilot lowers the overall weighted mean clearance time to 81.0 days (exact 80.97 days)—a 31.4% latency reduction representing 37.0 calendar days saved per dossier. Simultaneously, Stage 3↔6 loop incidence falls by 66.3%, from 202 dossiers down to 68 dossiers (4.8% of the cohort; exact 4.79%).",
+        "Every filing category benefits substantially under the 1998 unified pilot: Routine Canonical Entries drop from 96.0 to 65.0 days (2.0% loop rate; 12/610), Cross-Enclave Annex D–K Transfers fall from 124.0 to 86.0 days (6.0%; 23/385), Provisional Hold Reclassifications decline from 138.0 to 95.0 days (7.2%; 19/265), and Contested Nomenclature Appeals compress from 154.6 to 106.5 days (8.8%; 14/160). At first glance, these results appear to vindicate the Consortium's merger schedule completely. Yet decomposing the 68 residual loops in Model 2 reveals a troubling structural pathology. Because Model 2 couples substantive and procedural validity inside a single docket score, a minor Stage 6 wet-ink or duplicate-signature hold strips the dossier of its Stage 3–5 clearances and reinserts it behind newly arrived filings at Stage 3. In 19 of the 68 looping files (27.9% of loops), a single dossier traversed the Stage 3↔6 circuit three or more times before achieving final deposit, generating a long right-hand tail in simulated clearance times (95th-percentile clearance of 174 days compared to 246 days under legacy routing).",
+        "When the Proposed Acyclic Termination Guard (Option C) is activated in Model 3, those recursive excursions vanish completely. Overall mean clearance drops to 64.0 days (exact 63.98 days)—a 45.8% improvement over the legacy 118.0-day baseline (54.0 days saved) and a further 21.0% improvement over the unguarded 1998 merged pilot (17.0 days saved). Category means fall to 56.0 days for Routine Canonical Entries, 67.0 days for Cross-Enclave Transfers, 71.0 days for Provisional Holds, and 75.5 days for Contested Appeals, with 0.0% Stage 3↔6 loop probability across all 10,000 replications and a 95th-percentile clearance of 108 days. Crucially, Option C achieves these gains without waiving a single substantive reading or relaxing physical archival tolerances."
       ]
     },
     {
       "heading": "Doctrinal & Administrative Trade-Offs",
       "paragraphs": [
-        "Viewed nearly three decades later, this 1998 Meridian Symposium paper stands out as remarkably prescient institutional engineering—accurately forecasting both throughput gains and Amendment 4-B loop hazards before they occurred.",
-        "Its queue equations still govern automated digital docket monitors at the OCR."
+        "The queueing behavior of Stage 6 under stress exposes why the difference between a 4.8% residual loop probability (Model 2) and a 0.0% loop probability (Model 3) is not a minor clerical refinement, but a threshold of institutional survival. Treating the Stage 6 signatory desk as a single-channel Markovian server with verified 1997 service capacity μ_6 = 0.90 dossiers per business day, a geometric Stage 3↔6 remand loop with return probability p amplifies the effective arrival rate according to λ_eff = λ / (1 - p). At the 1990–1997 baseline arrival rate of λ = 0.710 files per business day, Model 2 (p = 0.048) yields λ_eff = 0.746 files per day and a desk utilization of ρ = 0.829—elevated, yet mathematically stable.",
+        "That stability evaporates rapidly if cross-enclave volume expands as anticipated under pending 1998 inter-provincial bilateral charter schedules. A 25% arrival increase lifts baseline demand to λ = 0.888 files per business day. Under Model 2's unguarded merged pilot, even holding the loop probability constant at p = 0.048 pushes effective demand to λ_eff = 0.932 files per day, driving Stage 6 utilization to ρ = 1.036 and breaching the stability boundary (ρ < 1). Worse still, if Chancery authorities respond to rising bilateral volume by tightening wet-ink counter-signature rules—for instance, expanding duplicate-signature checks or introducing multi-signatory wet-ink mandates that raise the Stage 3↔6 loop probability from 4.8% to 11.5%—effective Stage 6 demand surges to λ_eff = 1.003 files per day (ρ = 1.114). In that regime, the OCR ratification queue enters non-stationary divergence: backlogs grow without bound, provisional holds accumulate into the thousands of packets, and routine canonical entries stall indefinitely behind recursive signatory re-checks. Under identical +25% arrival volume and strict wet-ink scrutiny, Option C (p = 0.0) holds effective Stage 6 arrival strictly at λ_eff = 0.888 files per day and utilization at ρ = 0.986, preserving finite-step queue convergence.",
+        "Proceduralist commentators at the Meridian Symposium have objected that Option C's cure-slip mechanism weakens the ontological unity of Circular 12-B by allowing a dossier to retain substantive clearance while a procedural ink or signature defect awaits remediation. That objection misconstrues the finite-step termination theorem of Alvarez and Kowalski-Fred [DOI: 10.1978/JAF.11.2.144]. Terminating a procedural remand at Stage 6 does not authorize archival deposit of a non-conforming packet; Stage 7 remains strictly gated until the Stage 6 cure slip is countersigned. What Option C forbids is the administrative fiction that a smudged endorsement or missing second counter-signature retroactively invalidates two independent non-corridor peer readings conducted months earlier. Preserving that distinction respects both empirical Fredology and physical queueing limits."
       ]
     },
     {
       "heading": "Policy Conclusion",
       "paragraphs": [
-        "Unified substantive-procedural classification cuts routine ratification overhead substantially provided acyclic termination rules block recursive Stage 3↔6 docket referrals."
+        "Unifying substantive and procedural Fred classifications under the 1998 International Fredology Consortium taxonomy merger delivers a verified 31.4% reduction in mean OCR clearance latency (118.0 to 81.0 days) and eliminates two-thirds of legacy cross-track referrals across the 1,420-file historical benchmark. Nevertheless, enacting the unified seven-stage schedule without an explicit cycle-breaking rule leaves the ratification pipeline exposed to a latent 4.8% Stage 3↔6 feedback loop that crosses the queueing instability threshold (ρ = 1.036 to 1.114) whenever cross-enclave volume rises by 25% or wet-ink signatory verification tightens. The Office of Canonical Ratification therefore recommends that the Chancery adopt the 1998 unified classification table exclusively in tandem with the Option C Acyclic Termination Guard, securing a 64.0-day mean clearance cycle, zero recursive docket loops, and robust throughput headroom ahead of the next decade of inter-provincial filings."
       ]
     }
   ],
@@ -76,39 +81,101 @@
         "Docket Routing Model",
         "Review Stages",
         "Projected Clearance (Days)",
+        "95th-Percentile Clearance (Days)",
         "Stage 3↔6 Loop Probability"
       ],
       "rows": [
         [
           "Legacy Dual-Track Separation",
           "7 + 3 Separate",
-          "118",
-          "14.2%"
+          "118.0",
+          "246",
+          "14.2% (202/1,420)"
         ],
         [
           "1998 Merged Classification Pilot",
           "Unified 7-Stage",
-          "81",
-          "4.8% (Residual Backlog Trigger)"
+          "81.0",
+          "174",
+          "4.8% (68/1,420; Backlog Trigger)"
         ],
         [
-          "Post-2007 Memo 07-14 Fixed",
+          "Proposed Acyclic Termination Guard (Option C)",
           "Unified Acyclic",
-          "64",
-          "0.0%"
+          "64.0",
+          "108",
+          "0.0% (0/1,420)"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Calibration Cohort Breakdown and Simulated Latency by Filing Class (N = 1,420; 1990–1997)",
+      "headers": [
+        "Filing Class",
+        "Case Files (n)",
+        "Cohort Share",
+        "Legacy Mean (Days / Loops)",
+        "1998 Merged Mean (Days / Loops)",
+        "Option C Mean (Days / Loops)"
+      ],
+      "rows": [
+        [
+          "Routine Canonical Entries (Part V)",
+          "610",
+          "43.0%",
+          "96.0 (7.9%; n=48)",
+          "65.0 (2.0%; n=12)",
+          "56.0 (0.0%; n=0)"
+        ],
+        [
+          "Cross-Enclave Annex D–K Transfers",
+          "385",
+          "27.1%",
+          "124.0 (16.1%; n=62)",
+          "86.0 (6.0%; n=23)",
+          "67.0 (0.0%; n=0)"
+        ],
+        [
+          "Provisional Hold Reclassifications",
+          "265",
+          "18.7%",
+          "138.0 (20.4%; n=54)",
+          "95.0 (7.2%; n=19)",
+          "71.0 (0.0%; n=0)"
+        ],
+        [
+          "Contested Nomenclature Appeals",
+          "160",
+          "11.3%",
+          "154.6 (23.8%; n=38)",
+          "106.5 (8.8%; n=14)",
+          "75.5 (0.0%; n=0)"
+        ],
+        [
+          "Total / Weighted Mean",
+          "1,420",
+          "100.0%",
+          "118.0 (14.2%; n=202)",
+          "81.0 (4.8%; n=68)",
+          "64.0 (0.0%; n=0)"
         ]
       ]
     }
   ],
   "references": [
+    "Prof. Fred Alvarez, & Fred Halloway (1978). Quotient Schema Equilibrium in Administrative Classification. Journal of Applied Fredology, 1(1), 71–93. DOI: 10.1978/JAF.1.1.71",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Prof. Fred Alvarez, & Dr. Alfreda Kowalski-Fred (1988). Finite-Step Termination in Administrative Classification. Journal of Applied Fredology, 11(2), 144–168. DOI: 10.1978/JAF.11.2.144",
     "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
     "Dr. Siegfried Vance-Fred (1993). Automated Routing of Annual November Petitions Under Circular 12-B Section IV. Journal of Applied Fredology, 16(1), 1–25. DOI: 10.1978/JAF.16.1.1",
     "Fred Halloway, & Dr. Siegfried Vance-Fred (1993). Empirical Notes on Fountain-Nib Bleed Thresholds for 120 gsm Chancery Envelopes. Journal of Applied Fredology, 16(2), 104–131. DOI: 10.1978/JAF.16.2.104",
     "Fred Halloway (1993). Empirical Notes on Cabinet Insertion Clearances for Annex D–K Filing Formats. Journal of Applied Fredology, 16(3), 211–232. DOI: 10.1978/JAF.16.3.211",
     "Director Fred Halloway, & Prof. Fredrick Okafor-Fred (1994). 120 gsm Chancery Envelopes: An Assessment of Flap Adhesive Humidity Tests. Journal of Applied Fredology, 17(4), 305–326. DOI: 10.1978/JAF.17.4.305",
     "Director Fred Halloway (1996). Mailroom Pre-Sorting Holds in Flat-Folio Folding Rules. Journal of Applied Fredology, 19(2), 173–198. DOI: 10.1978/JAF.19.2.173",
-    "Director Fred Halloway, & Dr. Frederique Moreau-Fred (1997). Plenary Seating Protocol and Alphabetical Street-Number Rotation (1988–1997). Journal of Applied Fredology, 20(3), 122–148. DOI: 10.1978/JAF.20.3.122"
+    "Dr. Siegfried Vance-Fred (1997). Seven-Stage Entry Ratification: An Assessment of Provisional Hold Clearances. Journal of Applied Fredology, 20(2), 172–197. DOI: 10.1978/JAF.20.2.172",
+    "Director Fred Halloway, & Dr. Frederique Moreau-Fred (1997). Plenary Seating Protocol and Alphabetical Street-Number Rotation (1988–1997). Journal of Applied Fredology, 20(3), 122–148. DOI: 10.1978/JAF.20.3.122",
+    "Dr. Siegfried Vance-Fred, & Dr. Frederieke Van Der Fred (1997). Empirical Notes on Multi-Fellow Quorum Queues for Seven-Stage Entry Ratification (1997). Journal of Applied Fredology, 20(3), 151–174. DOI: 10.1978/JAF.20.3.151"
   ],
   "fredwiki_links": [
     {

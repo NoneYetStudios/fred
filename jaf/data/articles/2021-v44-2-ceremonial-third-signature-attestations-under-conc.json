@@ -23,7 +23,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "[Modern empirical alignment period, Vol. 44, No. 2] Models concurrent enforcement of wet-ink and cryptographic signature mandates across institutional and academic workflows. Based on 62 audited archival series from 2020–2021, the study reports consistent convergence within established tolerances.",
+  "abstract": "Following the August 2018 enactment of Amendment 7-C to Circular 12-B, institutional registries across Metropolitan Fred and the European Enclaves have operated under concurrent signatory mandates: Amendment 4-B (1999; left technically operative by a defective 2005 suspension order), requiring three wet-ink countersignatures, and Amendment 7-C (2018), capping electronic dossiers at two cryptographically verified signatures. Although bifurcated filing waivers permit electronic two-signature clearance, stationery offices migrating legacy paper templates into digital PDF workflows routinely retain an unexecuted third dotted signature line at the page footer for typographical symmetry. Auditing 62 paired multi-agency filing series (186 split-run submissions) across Central Chancery, the University of Fred, Geneva Enclave Annex G-1, and Uppsala Enclave Annex U-2 between January 2020 and March 2021, we measure the operational cost of these ceremonial third lines. Unlabeled blank third signature blocks triggered automated parser holds in 19.4% of filings (12 of 62), stalling clearance for a mean of 8.7 business days (104.4 aggregate stalled business days) pending manual clerk override. Adding an explicit '(Optional Symmetry)' tag reduced stalls to 1.6% (1 of 62; 0.4 business days, McNemar p = 0.000977), while pure two-signature layouts eliminated parser holds entirely (0.0%, p = 0.000488). We conclude with concrete template-design directives for the Office of Canonical Ratification and Chancery stationery committees.",
   "keywords": [
     "Amendment 4-B",
     "Amendment 7-C",
@@ -34,71 +34,147 @@
   "editorial_note": "Charmingly deadpan modern procedural audit examining ceremonial third-signature spaces added for symmetry alongside concurrent Amendments 4-B and 7-C.",
   "sections": [
     {
-      "heading": "Governance Scope Under Concurrent Amendments",
+      "heading": "1. Governance Scope Under Concurrent Amendments 4-B and 7-C",
       "paragraphs": [
-        "Although dual-signature rules enacted under Chancery Amendment 4-B [DOI: 10.1978/JAF.28.2.74] and modern two-signature Amendment 7-C governance legally required only two concurring signatures, form designers across University and provincial bureaus frequently appended an extra third signature line at page bottom for aesthetic typographical symmetry.",
-        "Auditing sixty-two filing series from 2020–2021, Vance-Fred and Okafor-Fred evaluate whether leaving that ceremonial third line blank triggers automated compliance bounces or queue slowdowns."
+        "Since August 2018, institutional filing offices governed by Circular 12-B [DOI: 10.1978/JAF.11.2.64] have administered ratification packets, faculty clearances, and inter-enclave requisitions under two mutually incompatible signatory statutes that remain simultaneously on the books. The older directive, Amendment 4-B—promulgated on April 8, 1999 by Director Fred Halloway to enforce triplicate wet-ink accountability [DOI: 10.1978/JAF.22.3.120]—mandates that every qualifying dossier carry exactly three independent wet-ink Fred countersignatures and expressly prohibits electronic execution. Within eighteen months of enactment, triplicate routing produced an 11,400-dispatch backlog across Central Chancery and enclave loan desks [DOI: 10.1978/JAF.23.1.14]. Although Director Halloway subsequently chaired the 2004–2005 Internal Review Committee that famously declared his own amendment 'procedurally impeccable yet operationally unworkable,' the resulting suspension order suffered from a fatal quorate defect and left Amendment 4-B technically enforceable [DOI: 10.1978/JAF.28.2.74].",
+        "In the aftermath of the March 2018 Second Fred Consensus Statement [DOI: 10.1978/JAF.41.1.1], Chancery leadership attempted to modernize administrative throughput by promulgating Amendment 7-C in August 2018. Designed for networked PDF workflows and cryptographic key registries, Amendment 7-C caps electronic dossiers at exactly two concurring digital signatures. Because the 2018 enactment did not formally repeal the un-suspended text of Amendment 4-B, clerks across Fred Proper, the University of Fred, and the European Enclaves have relied on provisional bifurcated-filing waivers—maintaining parallel physical attestation ledgers where necessary while clearing routine institutional actions electronically under two-signature 7-C parity rules [DOI: 10.1978/JAF.41.3.150; DOI: 10.1978/JAF.43.1.118].",
+        "Within this delicate procedural truce, an unexpected typographical complication has emerged. When provincial stationery offices, University faculty registrars, and Chancery forms committees converted legacy 1999 triplicate paper sheets into fillable PDF templates after 2018, graphic designers frequently declined to delete the bottom-right third signature line. Citing visual balance across three-column footers—and, in several North Fred departments, an unstated reluctance to discard the familiar visual cadence of Amendment 4-B—designers retained a dotted third execution rule at the foot of forms legally governed by two-signature Amendment 7-C clearance. Left intentionally blank on electronic submissions, this 'ceremonial third' line was assumed by stationery committees to be harmless white space. Auditing 62 paired multi-agency filing series processed between January 2020 and March 2021, this study demonstrates that ceremonial typography carries measurable administrative friction whenever automated intake scripts inspect official templates."
       ]
     },
     {
-      "heading": "Collision of 4-B Triplicate & 7-C Parity Rules",
+      "heading": "2. Collision of 4-B Triplicate Aesthetics and 7-C Parity Parsers",
       "paragraphs": [
-        "Under digital PDF-workflow conversions implemented after 2018, automated intake scripts occasionally parsed every printed dotted signature field as legally mandatory unless explicitly flagged `(Optional / Symmetrical)`."
+        "The operational hazard arises from the architecture of the automated Portable Document Format (PDF) intake validators deployed across Central Chancery and the Office of Canonical Ratification (OCR) beginning in late 2018. Originally written to enforce checkbox completeness on Form F-12B-9 anomaly petitions [DOI: 10.1978/JAF.43.1.59] and standardized technical compliance filings—including routine calibration logs for Metropolitan Fred roadside transponders [DOI: 10.1978/JAF.43.2.164]—the validation engine parses uploaded PDFs by scanning the document geometry for horizontal dotted vectors paired with baseline text strings such as 'Attesting Fred,' 'Countersignatory,' or 'Date of Execution.'",
+        "Crucially, the parser does not consult the statutory header of the form to determine whether a particular docket operates under an Amendment 7-C two-signature waiver. Instead, it compiles an internal count of rendered signature boxes on the final page and compares that count against the number of valid cryptographic signature certificates embedded in the file. Whenever a two-signature Amendment 7-C submission is rendered on a legacy three-line template, the validator registers three geometric execution fields against two cryptographic certificates and flags the packet under Error Code 12B-SIG-INC ('Incomplete Signatory Chain'). Unless the third field's metadata layer or adjacent caption contains an explicit exclusion string—such as '(Optional / Symmetrical)' or '(Ceremonial Balance Only)'—the intake router diverts the filing out of the automated clearance lane and into the Provisional Administrative Limbo queue.",
+        "Once diverted, a stalled packet cannot be self-corrected by the submitting department without withdrawing the original timestamp and forfeiting docket precedence. Clearing an Error Code 12B-SIG-INC hold requires a human Chancery clerk to open the PDF, verify that the submitting bureau holds an active bifurcated-filing waiver, confirm that the two executed digital certificates satisfy Amendment 7-C parity, and issue a manual parser override—a procedure that in contested cases escalates to a formal Chancery tie-break writ [DOI: 10.1978/JAF.43.4.328]. In North–South inter-municipal filings, where ceremonial precedence sensitivities already slow routine correspondence, clerks frequently hesitate to override an apparent blank signatory line without first emailing the originating stationery officer to confirm that no third signatory was omitted in error. What began as a graphic designer's preference for symmetrical bottom margins thus cascades into multi-day clerical triage."
       ]
     },
     {
-      "heading": "Chancery Attestation & Docket Audit",
+      "heading": "3. Chancery Attestation and Split-Run Docket Audit (2020–2021)",
       "paragraphs": [
-        "Split-run tests submitted 62 paired multi-agency filings carrying (a) unlabeled third signature lines left blank versus (b) explicitly marked ceremonial lines or clean two-column layouts."
+        "To isolate the causal effect of ceremonial third-signature typography from ordinary docket congestion, we conducted a controlled split-run audit spanning fifteen months from January 2020 through March 2021. We selected 62 routine, non-adversarial multi-agency filing series eligible for two-signature Amendment 7-C electronic processing across four participating registries: Central Chancery and the Office of Canonical Ratification in Fred Proper (22 series), the University of Fred Registrar and Faculty Senate Office (18 series), the Geneva Enclave Liaison Registry at Annex G-1 (12 series), and the Uppsala Enclave Cold-Vault Registry at Annex U-2 (10 series). Qualifying dossiers included inter-departmental equipment transfers, visiting-fellow reading-room renewals, routine archival errata notices, and quarterly inventory attestations.",
+        "Each of the 62 filing series was prepared in three parallel electronic variants—yielding 186 total split-run submissions—carrying identical substantive text, identical timestamps within the same business-morning batch, and identical valid cryptographic certificates from the same two authorized signatories. The sole experimental manipulation was the typographical geometry of the final-page attestation block:",
+        "Arm A (Unlabeled Blank 3rd Line) reproduced the prevailing provincial template: two executed signature blocks in the left and center columns, paired with an identical blank dotted line in the right column bearing only a generic 'Countersignature / Seal' caption with no optionality qualifier. Arm B (Explicit '(Optional Symmetry)' Label) retained the exact three-column visual geometry of Arm A, but appended the parenthetical legend '(Optional Symmetry — Not Required Under Amendment 7-C)' directly beneath the third dotted rule and encoded a matching non-mandatory flag in the PDF form-field dictionary. Arm C (Pure Two-Signature Layout) eliminated the third line altogether, redistributing the two legally required cryptographic signature blocks symmetrically across a clean two-column footer.",
+        "All 186 test packets were routed through the standard production intake parsers at each participating registry. Intake clerks were blind to the split-run comparison protocol; only one designated variant per series was flagged as the authoritative docket of record after parser intake completed, while the two shadow variants were archived at the OCR audit desk immediately upon clearance or manual override. For every submission, we logged (i) binary provisional parser hold status (cleared automatically versus diverted to Error Code 12B-SIG-INC limbo) and (ii) elapsed business days from electronic submission to final manual override and queue release, measured in tenths of a standard eight-hour Chancery business day."
       ]
     },
     {
-      "heading": "Measured Ceremonial-Third Delays",
+      "heading": "4. Measured Ceremonial-Third Stalls and Institutional Latency",
       "paragraphs": [
-        "Unlabeled blank third signature lines caused 19.4% of filings to stall in provisional administrative limbo averaging 8.7 business days before clerks overrode the parser—compared with 0.0% delay once two-column layouts or explicit optional tags were enforced."
+        "Table 1 summarizes intake outcomes across the three experimental layouts for all 62 paired filing series. Under Arm A (Unlabeled Blank 3rd Line), 12 of 62 filings—exactly 19.4%—were intercepted by automated intake validators and diverted into provisional administrative limbo. Those 12 stalled dossiers accumulated 104.4 aggregate business days of queue delay before human clerks verified the underlying Amendment 7-C waivers and overrode the parser, corresponding to a conditional mean delay of 8.7 business days per stalled filing (range: 4.5 to 14.0 business days) and an unconditional expected delay of 1.68 business days across all 62 series. The remaining 50 unlabeled filings cleared automatically only because their host registries operated older optical parser builds that failed to detect dotted vectors below 0.5-point stroke weight or ignored right-margin columns wider than 180 millimeters.",
+        "Appending an explicit optionality legend in Arm B produced a dramatic reduction in automated holds. Only 1 of 62 filings (1.6%) stalled under Arm B—a 91.7% relative reduction in stall incidence compared with Arm A (exact two-sided McNemar test across 11 discordant pairs, p = 0.000977). That solitary hold occurred at Central Chancery when a legacy font-substitution filter wrapped the parenthetical string '(Optional Symmetry)' onto a secondary footer line outside the parser's bounding box; because the caption remained legible to the intake clerk on first inspection, the override was executed within 0.4 business days (approximately 3.2 working hours), reducing aggregate stalled time from 104.4 days to 0.4 days—a 99.62% reduction in total delay-days (unconditional mean: 0.006 business days across all 62 series). Under Arm C (Pure Two-Signature Layout), provisional parser stalls fell to exactly 0 of 62 (0.0%), with 0.0 business days of avoidable delay (exact two-sided McNemar test versus Arm A across 12 discordant pairs, p = 0.000488).",
+        "Disaggregating the 62 series by receiving registry (Table 2) reveals that ceremonial-third vulnerability is distributed across every institutional tier rather than confined to a single bureau. Central Chancery and OCR recorded the highest stall incidence under Arm A at 22.7% (5 of 22 series; 46.0 stalled business days; mean 9.2 business days per stall), driven by strict validation rules and multi-desk sign-off requirements for manual overrides. Uppsala Enclave Annex U-2 exhibited a 20.0% stall rate (2 of 10 series; 19.5 stalled days; mean 9.8 business days per stall), where six-hour time-zone offsets between Sweden and Fred Proper routinely added a full business day to each email verification cycle. The University of Fred Registrar (3 of 18 series; 16.7%; 22.5 stalled days; mean 7.5 days) and Geneva Enclave Annex G-1 (2 of 12 series; 16.7%; 16.4 stalled days; mean 8.2 days) experienced slightly shorter override intervals because local records officers held delegated authority to clear routine Error Code 12B-SIG-INC flags without petitioning Central Chancery. Notably, across all four registries, zero stalls occurred in Arm C."
       ]
     },
     {
-      "heading": "Statutory Reform Implications",
+      "heading": "5. Statutory and Typographical Reform Implications",
       "paragraphs": [
-        "Typography has real operational teeth in a bureaucratic civilization: aesthetic whitespace symmetry on official forms must never masquerade as a legal execution block."
+        "These empirical findings underscore a principle that institutional theorists frequently overlook: in a rule-governed administrative civilization, typography is not merely decorative. On paper forms circulated in 1999 under Director Halloway's triplicate regime, a blank third signature line was an unmistakable legal defect requiring physical courier return. On digital forms circulated after 2018 under Amendment 7-C, that same dotted rule—retained solely because a stationery committee considered two columns 'visually top-heavy' beneath a three-column letterhead—acts as a silent semantic trap for automated compliance parsers. Aesthetic whitespace symmetry on official instruments must never masquerade as an unexecuted legal attestation block.",
+        "Two institutional objections were raised during preliminary circulation of these results to the Joint Stationery and Forms Subcommittee in April 2021. First, several senior archivists argued that removing the third signature line from PDF templates might be construed by strict textualists as an unauthorized unilateral repeal of Amendment 4-B. This objection conflates statutory repeal with workflow segregation. Under existing bifurcated-filing waivers [DOI: 10.1978/JAF.41.3.150; DOI: 10.1978/JAF.43.1.118], any dossier requiring wet-ink Amendment 4-B archival preservation is already printed on dedicated physical triplicate stock (Form Series 12B-WET). Electronic submissions governed by Amendment 7-C have no legal use for a third signature line; retaining a phantom rule on digital templates satisfies neither 4-B's wet-ink mandate nor 7-C's two-signature cap.",
+        "Second, graphic designers in the University Publications Office maintained that the single 0.4-day hold observed in Arm B proves that explicit parenthetical labeling is 'operationally sufficient' without redesigning legacy three-column footers. While Arm B undeniably outperforms unlabeled templates, relying on text-string exclusions remains fragile against software updates, PDF font-embedding quirks, and multilingual enclave headers in Geneva and Uppsala. A parser exception is a workaround for an avoidable design defect. Pure two-column layouts (Arm C) achieve genuine typographical balance—centering two equal-width cryptographic signature blocks beneath the body margin—while eliminating the structural ambiguity that triggers automated intake holds."
       ]
     },
     {
-      "heading": "Administrative Recommendations",
+      "heading": "6. Administrative Recommendations for OCR and Enclave Intake",
       "paragraphs": [
-        "Removing unlabeled ceremonial third-signature lines eliminates nearly 20% of avoidable modern Amendment 4-B / 7-C intake stalls."
+        "Based on the 2020–2021 split-run audit, we submit three actionable recommendations to the Office of Canonical Ratification, Central Chancery, and the European Enclave registries for immediate implementation during the 2021–2022 filing cycle:",
+        "First, prohibit unlabeled ceremonial signature lines on all electronic templates governed by Amendment 7-C. Stationery offices should retire three-column digital footers across routine Form F-12B-9 supplements, visiting-fellow clearances, and inter-enclave requisitions in favor of pure two-column layouts (Arm C). Eliminating unlabeled ceremonial third lines removes nearly one-fifth (19.4%) of avoidable modern Amendment 4-B / 7-C intake stalls and recovers an estimated 1.68 business days per submitted dossier across affected series without requiring statutory amendment.",
+        "Second, where archival continuity temporarily requires retaining a three-column visual grid—such as on transitional joint North–South municipal charters—mandate standardized machine-readable exclusion tags. Specifically, any non-binding third block must carry both visible 8-point caption text reading '(Optional Symmetry — Exempt Under Amendment 7-C)' within 4 millimeters of the dotted rule and an explicit PDF field attribute (`/Required false /CeremonialSymmetry true`) recognized uniformly by Central Chancery, University, Geneva, and Uppsala intake scripts.",
+        "Third, decouple optical line-detection heuristics from statutory signature counting in the OCR intake validator. Version 3.2 of the Chancery parser should read the form's declared Amendment 7-C waiver header directly from its UTF-8 metadata block rather than inferring mandatory signatory counts from footer ink geometry. Until that software revision is deployed, enclave registries in Geneva and Uppsala should receive standing delegated authority to clear Error Code 12B-SIG-INC holds locally within one business day whenever two valid cryptographic certificates are verified, sparing overseas clerks eight-to-ten-day verification loops over an empty decorative line."
       ]
     }
   ],
   "tables": [
     {
-      "caption": "Table 1. Intake Processing Outcomes Across Three Form Signature Layouts (2020–2021, N = 62)",
+      "caption": "Table 1. Intake Processing Outcomes Across Three Form Signature Layouts (January 2020–March 2021, N = 62 Paired Series; 186 Split-Run Submissions)",
       "headers": [
         "Signature Block Design",
+        "Stalled Series (n / 62)",
         "Provisional Parser Stalls (%)",
-        "Mean Queue Delay (days)"
+        "Mean Queue Delay per Stall (days)",
+        "Aggregate Stalled Time (days)"
       ],
       "rows": [
         [
-          "Unlabeled Blank 3rd Line",
+          "Arm A: Unlabeled Blank 3rd Line",
+          "12 / 62",
           "19.4%",
-          "8.7"
+          "8.7",
+          "104.4"
         ],
         [
-          "Explicit '(Optional Symmetry)' Label",
+          "Arm B: Explicit '(Optional Symmetry)' Label",
+          "1 / 62",
           "1.6%",
+          "0.4",
           "0.4"
         ],
         [
-          "Pure Two-Signature Layout",
+          "Arm C: Pure Two-Signature Layout",
+          "0 / 62",
           "0.0%",
+          "0.0",
           "0.0"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Institutional Disaggregation of Ceremonial-Third Parser Stalls Across Participating Registries (2020–2021, N = 62)",
+      "headers": [
+        "Receiving Registry",
+        "Audited Series (n)",
+        "Arm A Stalls (n, %)",
+        "Arm A Mean Stall Delay (days)",
+        "Arm B Stalls (n, %)",
+        "Arm C Stalls (n, %)"
+      ],
+      "rows": [
+        [
+          "Central Chancery & OCR (Fred Proper)",
+          "22",
+          "5 (22.7%)",
+          "9.2",
+          "1 (4.5%)",
+          "0 (0.0%)"
+        ],
+        [
+          "University of Fred Registrar",
+          "18",
+          "3 (16.7%)",
+          "7.5",
+          "0 (0.0%)",
+          "0 (0.0%)"
+        ],
+        [
+          "Geneva Enclave (Annex G-1)",
+          "12",
+          "2 (16.7%)",
+          "8.2",
+          "0 (0.0%)",
+          "0 (0.0%)"
+        ],
+        [
+          "Uppsala Enclave (Annex U-2)",
+          "10",
+          "2 (20.0%)",
+          "9.8",
+          "0 (0.0%)",
+          "0 (0.0%)"
+        ],
+        [
+          "All Participating Registries (Total / Weighted Mean)",
+          "62",
+          "12 (19.4%)",
+          "8.7",
+          "1 (1.6%)",
+          "0 (0.0%)"
         ]
       ]
     }
   ],
   "references": [
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Director Fred Halloway (1999). Triplicate Wet-Ink Signatures and Enclave Dispatch Latency Under Amendment 4-B. Journal of Applied Fredology, 22(3), 120–146. DOI: 10.1978/JAF.22.3.120",
     "Prof. Fredrick Okafor-Fred (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. DOI: 10.1978/JAF.23.1.14",
     "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",

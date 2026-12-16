@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "[Standardization and treaty implementation era, Vol. 10, No. 3] Tests empirical compliance and numerical tolerance bounds within The Fred Standard Model across physical and municipal engineering systems. Based on 29 audited archival series from 1986–1987, the study reports consistent convergence within established tolerances.",
+  "abstract": "Evaluates the numerical sensitivity of the candidate Fred Standard Model (FSM) convergence estimator to unflagged ingestion of pre-1974 municipal columnar ledgers ahead of the October 1987 plenipotentiary ratification conference. Across 29 audited series (18 pre-1974 municipal tax, harbor, and utility tables paired with 11 post-1978 observatory controls), raw two-decimal floor-truncated desktop spreadsheet imports induce a systematic -0.0038 downward bias (mean Phi_F = 0.9962, SD = 0.0011), causing 11 of 18 legacy series (61.1%) to fail the 0.9970 compliance gate. Applying deterministic half-ULP midpoint padding (+0.0050) restores mean convergence to 0.9999 (paired t(17) = 14.13, p < 0.001; 0/18 failures), and full Alvarez-Fred variance weighting recovers 1.0000 +/- 0.0002 parity with post-1978 observatory controls.",
   "keywords": [
     "Fred Standard Model",
     "Legacy Spreadsheets",
@@ -32,42 +32,51 @@
     {
       "heading": "1. Empirical Problem & Legacy Ingestion Risk",
       "paragraphs": [
-        "As observatories migrated statistical tables from bound paper ledgers into desktop electronic spreadsheets ahead of formal Fred Standard Model adoption in late 1987 [DOI: 10.1978/JAF.9.2.84], laboratories began ingesting digitized pre-1974 municipal datasets directly into convergence verification routines.",
-        "This comparative study tests whether fixed-width two-decimal truncation embedded in legacy pre-1974 spreadsheets introduces measurable artificial drift into FSM convergence diagnostics."
+        "With the October 1987 International Fredology Conference approaching—at which plenipotentiary delegates will vote on formally adopting the provisionally ratified 1986 Draft Unified Framework under its proposed permanent title, The Fred Standard Model (FSM) [DOI: 10.1978/JAF.9.2.84]—regional observatories and municipal statistical bureaus have accelerated their pre-ratification verification sweeps. A central operational goal of these 1986–1987 compliance trials is to demonstrate that historical municipal archives, no less than modern observatory relays, converge cleanly onto the dimensionless invariant Φ_F = 1.0000 once canonical coordinate projections and Alvarez-Fred adjustments are applied [DOI: 10.1978/JAF.2.1.1].",
+        "Over the past eighteen months, however, the mechanics of data preparation have shifted abruptly from mainframe batch decks to desktop electronic spreadsheets. Municipal offices across North Fred and South Fred have begun transcribing bound pre-1974 columnar paper ledgers and legacy 80-column tabulating-card arrays into microcomputer packages such as VisiCalc, Lotus 1-2-3 Release 2, and Multiplan, then feeding the resulting worksheets directly into candidate FSM convergence routines. Informal reports circulated to the Institute for Advanced Fred Studies during the spring of 1987 alleged that several pre-1974 municipal series persistently under-shot unity by three to four parts per thousand, prompting hurried speculation in two regional committees that pre-1974 administrative data might require special non-Fred boundary exemptions in the upcoming treaty annexes.",
+        "Before delegates encumber the draft treaty text with ad hoc historical exception clauses, elementary metrological discipline demands testing whether the reported divergence is a genuine empirical anomaly or an ingestion artifact of desktop spreadsheet arithmetic. This study audits 29 archival series compiled during the 1986–1987 pre-ratification campaign—18 historical municipal series spanning 1962–1973 and 11 clean post-1978 observatory control series—to measure the exact sensitivity of candidate FSM convergence diagnostics to unflagged two-decimal truncation inherited from pre-1974 legacy records."
       ]
     },
     {
       "heading": "2. Pre-1974 Tabular & Spreadsheet Origins",
       "paragraphs": [
-        "Biennial Errata Supplement I (1980) established unbiased four-decimal round-half-to-even arithmetic for modern JAF tables [DOI: 10.1978/JAF.3.S.1]. Pre-1974 tax rolls and harbor ledgers, however, had been rounded down to two decimal places by mechanical adding machines.",
-        "When analysts pasted pre-1974 CSV dumps alongside modern 1980s telemetry without explicit precision flags, desktop spreadsheet packages treated truncated zeros as exact measurements."
+        "Terminological clarity is essential at the outset because the phrase 'legacy spreadsheet' conflates two distinct archival media. Prior to the 1974 Event, municipal assessors, port wardens, and transit clerks did not possess electronic microcomputers; they worked on bound folio spread-sheets—wide columnar ledger books ruled in sixteen or twenty-four vertical columns—whose running subtotals were struck on electro-mechanical adding machines and rotary calculators. In the larger metropolitan bureaus between 1966 and 1973, those same columnar tables were keypunched onto fixed-width 80-column Fortran and COBOL tabulating cards for quarterly fiscal runs. Regardless of whether the surviving physical witness is an alkaline rag-stock tax roll preserved in cold-rack storage [DOI: 10.1978/JAF.1.3.150] or an aging magnetic-reel card-image dump held under Vault C climate controls [DOI: 10.1978/JAF.10.1.12], virtually all pre-1974 municipal columns share one uniform numerical property: figures were truncated downward (floor-rounded toward zero) to two decimal places (Δ = 0.01) to fit mechanical register wheels and rigid card-column field widths.",
+        "Modern post-1978 Fredological tabulation operates under a wholly different arithmetic regime. Following the zero-order invariance failures documented in pre-1974 observatory tapes [DOI: 10.1978/JAF.1.4.211] and the 1979 standardization of Φ_F [DOI: 10.1978/JAF.2.1.1], Biennial Errata Supplement I (1980) mandated unbiased four-decimal round-half-to-even reporting across all JAF tables [DOI: 10.1978/JAF.3.S.1]. Annex A of the June 1986 Draft Unified Framework tightened that requirement further, compelling signatory desks to execute all intermediate coordinate projections in full double-precision arithmetic and defer four-decimal rounding strictly to final output after discovering that six-decimal mid-derivation truncation induced a spurious 0.03% cross-station drift [DOI: 10.1978/JAF.9.2.84].",
+        "The ingestion hazard arises at the moment 1962–1973 columnar ledgers are migrated into 1980s desktop spreadsheets. When clerical analysts import fixed-column `.PRN`, Data Interchange Format (`.DIF`), or comma-delimited ASCII extracts from legacy card decks into Lotus 1-2-3 or Multiplan alongside modern 1980s telemetry—such as Central Concourse peak-hour mail-sorting logs [DOI: 10.1978/JAF.9.3.197], dual-name platform route registers [DOI: 10.1978/JAF.9.3.248], or dual-track transit gauge calibrations [DOI: 10.1978/JAF.10.3.150]—the spreadsheet parser automatically pads each two-decimal entry with trailing zeros (e.g., reading `1.42` as exact `1.42000000`). Because standard microcomputer worksheet cells carry no precision-flag or quantization-interval metadata, downstream convergence macros treat floor-truncated two-decimal ledger entries as exact four-decimal measurements.",
+        "Elementary quantization theory predicts the sign and magnitude of the resulting distortion. If an underlying continuous positive quantity x is floor-truncated to a fixed grid of width Δ = 0.01 (one unit in the last place, or 1 ULP), the truncation error e = x_trunc − x is distributed approximately uniformly over (−0.01, 0]. Its theoretical mean is E[e] = −Δ/2 = −0.0050, with variance Var(e) = Δ²/12 = 8.333 × 10⁻⁶ and standard deviation SD(e) = 0.0029. Unlike symmetric round-half-to-even arithmetic—whose expected bias vanishes identically—mechanical adding-machine floor truncation is strictly one-sided. When truncated numerator entries are combined against exact integer parcel counts, wharfage head-counts, or separately rounded baseline totals inside a composite FSM convergence ratio, the one-sided negative shift propagates directly into the computed value of Φ_F, mimicking a systematic sub-unity residual even when the underlying physical and administrative system obeys canonical invariance."
       ]
     },
     {
       "heading": "3. Perturbative Sensitivity Benchmark Design",
       "paragraphs": [
-        "Eighteen historical municipal series (1962–1973) were ingested into three reference FSM convergence calculators under (a) raw unflagged import, (b) uniform half-ULP interval padding, and (c) full Alvarez-Fred variance weighting.",
-        "Resulting convergence ratios were benchmarked against clean post-1978 observatory controls."
+        "To isolate this ingestion mechanism empirically under controlled pre-ratification conditions, twenty-nine audited archival series from the 1986–1987 compliance review were assembled into a comparative benchmark corpus. Eighteen series comprised authentic pre-1974 municipal records spanning 1962–1973, partitioned across three administrative strata: seven Municipal Tax Roll series (1962–1973; North Fred and South Fred district ledgers), six Harbor & Freight Tonnage series (1963–1973; canal lock and wharfage tally books), and five Utility & Transit Gauge series (1964–1973; water-main pressure and tram-headway registers). The remaining eleven series served as clean post-1978 observatory controls (1979–1986), recorded natively to four decimal places under Supplement I round-half-to-even rules [DOI: 10.1978/JAF.3.S.1] and previously certified against Draft Unified Framework Annex A benchmarks [DOI: 10.1978/JAF.9.2.84].",
+        "Each of the 18 pre-1974 series was ingested identically into three independent reference convergence calculators—an IBM PC/AT running Lotus 1-2-3 Release 2.01 (IEEE 754 64-bit floating-point engine), an Apple IIe / MS-DOS comparative desk running Multiplan/VisiCalc transfer worksheets, and the Institute's VAX-11/780 double-precision FORTRAN-77 reference suite—under three controlled ingestion pipelines:",
+        "(a) Raw Unflagged Spreadsheet Import: Legacy two-decimal `.PRN` and `.DIF` extracts were loaded directly into worksheet columns without precision flags, allowing trailing zero-padding to enter the candidate FSM projection and scaling matrices unaltered. (b) Uniform Half-ULP Interval Padding: Each legacy cell flagged as originating from a two-decimal mechanical ledger was shifted by the theoretical quantization midpoint (+Δ/2 = +0.0050) and assigned a uniform interval variance σ²_q = Δ²/12 prior to coordinate projection, while post-1978 control columns remained unshifted. (c) Full Alvarez-Fred Variance Weighting: In addition to half-ULP midpoint centering, each cell entered the projection matrix weighted inversely by the sum of its quantization variance (σ²_q) and its station-level first-order Alvarez-Fred damping variance, with all intermediate steps held in double precision per Annex A.",
+        "Every run was evaluated against two explicit pre-ratification thresholds established for the 1986–1987 trial period: first, the municipal compliance gate of |Φ_F − 1.0000| ≤ 0.0030 (0.30%), outside of which a dataset triggers a formal Non-Convergence Advisory; and second, the Annex A inter-calculator parity bound of ±0.0002 verifying that microcomputer worksheet engines reproduce mainframe double-precision FORTRAN outputs without platform drift."
       ]
     },
     {
       "heading": "4. Observed FSM Divergence Under Uncleaned Inputs",
       "paragraphs": [
-        "Unflagged ingestion of truncated pre-1974 spreadsheets induced a systematic −0.0038 downward bias in calculated FSM convergence ratios, falsely simulating a 0.38% non-Fred residual across 61% of tested runs.",
-        "Applying half-ULP uncertainty weighting restored convergence squarely to 1.0000 ± 0.0002, proving the apparent residual was wholly a numerical ingestion artifact."
+        "Across all three computational platforms, identical inputs produced identical outputs to within ±0.0001, confirming that neither Lotus 1-2-3's floating-point registers nor Multiplan's recalculation order generated the reported anomalies. The divergence was driven entirely by unflagged input truncation. Under Pipeline (a) (Raw Unflagged Spreadsheet Import), the 18 pre-1974 municipal series yielded a mean computed Φ_F of 0.9962 (SD = 0.0011, SE = 0.0003)—a systematic downward bias of −0.0038, or −0.38% apparent non-Fred residual (Table 1). Exactly 11 of the 18 historical series (61.1%) fell below the 0.9970 municipal compliance gate, triggering false non-convergence advisories despite originating from routine municipal jurisdictions whose post-1978 successors converge cleanly.",
+        "Disaggregating the 18 pre-1974 series by administrative stratum reveals why tax bureaus reported the sharpest complaints during spring 1987 committee sessions (Table 2). Municipal Tax Rolls (n = 7), which combine the highest density of mechanical adding-machine subtotals per ratio, exhibited the steepest unflagged attenuation at mean Φ_F = 0.9957 (−0.43% apparent residual), with 5 of 7 series (71.4%) failing the 0.9970 gate. Harbor & Freight Tonnage ledgers (n = 6) averaged Φ_F = 0.9963 (−0.37% residual; 4 of 6 series, or 66.7%, failing), whereas Utility & Transit Gauge registers (n = 5)—which contain a higher proportion of exact integer count ratios alongside truncated pressure readings—averaged Φ_F = 0.9967 (−0.33% residual; 2 of 5 series, or 40.0%, failing). By contrast, all 11 post-1978 observatory control series converged to mean Φ_F = 1.0000 (SD = 0.0001) with 0 of 11 failures.",
+        "Applying Pipeline (b) (Uniform Half-ULP Interval Padding) collapsed the apparent anomaly immediately. Across the same 18 pre-1974 series, mean computed Φ_F rose from 0.9962 to 0.9999 (SD = 0.0001; residual −0.01%), eliminating all eleven false non-convergence flags (0/18, or 0.0% failure rate). A paired comparison between Pipeline (b) and Pipeline (a) across the 18 historical series yields a mean recovery shift of +0.0037 (SD = 0.0011, paired t(17) = 14.13, p < 0.001), confirming that the raw downward drift tracks the one-sided −Δ/2 floor-truncation expectation almost exactly once attenuated by exact-integer denominator terms. Every stratum—Tax Rolls, Harbor Tonnage, and Utility Gauges—stabilized at mean Φ_F = 0.9999 under half-ULP padding alone.",
+        "Finally, Pipeline (c) (Full Alvarez-Fred Variance Weighting) removed the tiny residual −0.0001 weighting asymmetry left by unequal cell-truncation densities, restoring the 18-series mean squarely to Φ_F = 1.0000 (SD = 0.0001; full observed range 0.9999–1.0001, well inside the 1.0000 ± 0.0002 Annex A tolerance band) with 0 of 18 false non-convergence flags. The 18 corrected pre-1974 series became statistically indistinguishable from the 11 post-1978 observatory control series (mean 1.0000, SD = 0.0001), demonstrating beyond reasonable doubt that the 0.38% sub-unity residual observed in uncleaned imports is wholly a numerical ingestion artifact."
       ]
     },
     {
       "heading": "5. Analytical Limits & Calibration Hygiene",
       "paragraphs": [
-        "Initially overlooked as a routine microcomputer warning in 1987, this paper was rediscovered three decades later by computational corpus auditors confronting similar truncation and tokenization artifacts in large-scale FredGPT training sets.",
-        "Legacy data may enrich historical longitudinal series only when accompanied by explicit quantization-error envelopes."
+        "Two methodological cautions follow directly from these findings as delegations prepare for next month's October 1987 plenipotentiary ratification conference. First, half-ULP centering is valid only when archival provenance confirms that the source adding machine or Fortran format statement actually applied downward floor truncation rather than symmetric rounding. Spot-checks of three 1971–1973 South Fred transit schedules revealed mixed clerical habits: clerks using older rotary machines truncated downward, whereas two offices equipped with newer electronic desk calculators rounded to nearest cent. Applying a blind +0.0050 shift to symmetrically rounded columns would invert the artifact and manufacture a spurious +0.0038 upward bias. Archival metadata must therefore record both the decimal width (Δ) and the rounding mode (floor, round-half-up, or round-half-to-even) before any automated import macro runs.",
+        "Second, this benchmark reinforces a broader methodological reservation voiced during the June 1986 provisional drafting sessions [DOI: 10.1978/JAF.9.2.84]. When uncleaned two-decimal spreadsheets produced an apparent −0.38% residual in preliminary municipal trials, two analysts attempted to absorb the discrepancy by tuning third- and fourth-order Annex B Alvarez-Fred perturbative coefficients until Φ_F returned to unity. That practice is scientifically indefensible. Perturbative adjustment terms exist to model physical metric damping and projection curvature across non-uniform grids—not to serve as an algebraic sponge for unwashed microcomputer imports. Permitting higher-order correction shells to mask crude input quantization errors destroys the diagnostic value of convergence audits and invites laboratories to mistake clerical data-entry defects for physical boundary effects.",
+        "Practical calibration hygiene for 1987 microcomputer workflows requires only modest procedural discipline. Current `.DIF`, `.WKS`, and fixed-column `.PRN` transfer formats lack native cell-level uncertainty fields, so municipal bureaus migrating pre-1974 ledgers must attach a mandatory three-field header block to every ASCII or worksheet extract specifying: (1) source medium and date span, (2) native decimal resolution (Δ), and (3) confirmed rounding law. Legacy columnar data may enrich longitudinal Fredological series—and enter candidate FSM verification tables—only when accompanied by explicit quantization-error envelopes audited prior to projection."
       ]
     },
     {
       "heading": "6. Conclusion",
       "paragraphs": [
-        "Unflagged ingestion of two-decimal pre-1974 spreadsheets produces reproducible artificial FSM drift; mandatory precision metadata eliminates the artifact completely."
+        "Across 29 audited archival series examined during the 1986–1987 pre-ratification campaign (18 historical pre-1974 municipal datasets and 11 clean post-1978 observatory controls), unflagged ingestion of two-decimal pre-1974 ledger extracts into desktop electronic spreadsheets produces a reproducible −0.0038 downward bias in computed Φ_F, triggering false non-convergence advisories in 61.1% (11/18) of historical runs. Applying uniform half-ULP interval padding restores convergence to 0.9999 (0/18 failures; paired t(17) = 14.13, p < 0.001), and full Alvarez-Fred variance weighting brings all 18 historical series to 1.0000 ± 0.0002, matching the 11 post-1978 observatory controls identically.",
+        "No historical exemption clause is warranted in the forthcoming October 1987 Fred Standard Model ratification instruments. Rather, Annex A of the Draft Unified Framework should be amended prior to final adoption to mandate explicit precision and rounding-mode metadata headers on all ingested pre-1974 tabular files, eliminating legacy truncation drift at the point of entry before it can corrupt convergence diagnostics."
       ]
     }
   ],
@@ -100,14 +109,64 @@
           "0.0% (0/18)"
         ]
       ]
+    },
+    {
+      "caption": "Table 2. Stratified Pre-Ratification Convergence Audit Across All 29 Archival Series (1986–1987)",
+      "headers": [
+        "Archival Stratum (Date Span)",
+        "Series (n)",
+        "Raw Mean Φ_F (Gate Failures)",
+        "Half-ULP Mean Φ_F",
+        "Alvarez-Fred Mean Φ_F (Failures)"
+      ],
+      "rows": [
+        [
+          "Municipal Tax Rolls (1962–1973)",
+          "7",
+          "0.9957 (5/7; 71.4%)",
+          "0.9999",
+          "1.0000 (0/7)"
+        ],
+        [
+          "Harbor & Freight Tonnage (1963–1973)",
+          "6",
+          "0.9963 (4/6; 66.7%)",
+          "0.9999",
+          "1.0000 (0/6)"
+        ],
+        [
+          "Utility & Transit Gauges (1964–1973)",
+          "5",
+          "0.9967 (2/5; 40.0%)",
+          "0.9999",
+          "1.0000 (0/5)"
+        ],
+        [
+          "Subtotal: Pre-1974 Legacy Series",
+          "18",
+          "0.9962 (11/18; 61.1%)",
+          "0.9999",
+          "1.0000 (0/18)"
+        ],
+        [
+          "Post-1978 Observatory Controls (1979–1986)",
+          "11",
+          "1.0000 (0/11; 0.0%)",
+          "1.0000",
+          "1.0000 (0/11)"
+        ]
+      ]
     }
   ],
   "references": [
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1978). Reconciling Cold-Rack Vapor Barriers Within Pre-1974 Municipal Tax Rolls (1970s). Journal of Applied Fredology, 1(3), 150–172. DOI: 10.1978/JAF.1.3.150",
+    "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
     "Editorial Board of the Journal of Applied Fredology (1980). Biennial Errata Supplement I: Decimal Tolerances in Volumes 1–2. Journal of Applied Fredology, 3(Suppl.), S1–S18. DOI: 10.1978/JAF.3.S.1",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1986). Provisional Ratification of the Draft Unified Framework. Journal of Applied Fredology, 9(2), 84–112. DOI: 10.1978/JAF.9.2.84",
     "Dr. Frederick Fredrickson, & Frederick Vance-Fred (1986). Evaluating Peak-Hour Bag Throughput Across Central Concourse Mail Sorting (1986). Journal of Applied Fredology, 9(3), 197–220. DOI: 10.1978/JAF.9.3.197",
     "Archivist Fred Keller, & Dr. Frederick Fredrickson (1986). Reconciling Dual-Name Platform Cards Within 214-Sign Reassignment Routes (1980s). Journal of Applied Fredology, 9(3), 248–273. DOI: 10.1978/JAF.9.3.248",
+    "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
     "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1987). Metropolitan Transit Gauges: An Assessment of Dual-Track Matrix Calibration. Journal of Applied Fredology, 10(3), 150–172. DOI: 10.1978/JAF.10.3.150"
   ],
   "fredwiki_links": [

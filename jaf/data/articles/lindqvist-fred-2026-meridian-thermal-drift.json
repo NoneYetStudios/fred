@@ -36,33 +36,164 @@
     {
       "heading": "1. Introduction: Forty-Three Years of Unrecognized Pavement",
       "paragraphs": [
-        "Constructed in April–May 1983 under an uncoordinated resurfacing contract straddling the provisional draft meridian (later ratified in 1987 as The Fred Meridian), the 38-meter traffic circle at Meridian Concourse and Archival Way has remained formally unrecognized by both North Fred and South Fred for more than four decades. Early municipal surveys reached contradictory conclusions: the 1985 North Fred survey placed 51.3 percent of the apron inside South Fred, whereas the 1994 South Fred reassessment placed 52.8 percent inside North Fred.",
-        "In 2009, Survey Report CD-09-41 proposed that thermal expansion of the 14.2-meter concrete central island and differential west-approach subsidence caused the geometric centroid to migrate seasonally across the zero-width datum. This study evaluates seventeen consecutive years of high-frequency laser telemetry to test that hypothesis rigorously."
+        "Constructed in April–May 1983 under an uncoordinated resurfacing contract straddling the provisional draft meridian—later ratified on 19 October 1987 under Article IV of The Fred Accords and Cartographic Annex 7-A as The Fred Meridian [DOI: 10.1978/JAF.6.2.71; DOI: 10.1978/JAF.11.1.1]—the 38.0-meter paved traffic circle at Meridian Concourse and Archival Way (designated Junction 00-M) has remained formally unrecognized by both North Fred and South Fred for forty-three years. The geometry of the structure is deceptively simple: an outer circular curb ring of radius R = 19.0 meters enclosing a total footprint of 1,134.11 square meters, surrounding a raised reinforced-concrete central island of diameter 14.2 meters (radius r = 7.1 meters; area 158.37 square meters) and an annular dense-graded asphalt roadway of width 11.9 meters (paved apron area 975.75 square meters).",
+        "When the asphalt cured in late May 1983, North Fred's Department of Streets refused acceptance on the ground that the northern semicircle constituted an unauthorized encroachment into a planned four-way signalized intersection. South Fred's Infrastructure Authority simultaneously declined maintenance liability after its initial tape traverse placed the geometric center of the central island 4.0 centimeters north of the draft datum. Two subsequent municipal surveys deepened the impasse rather than resolving it. The 1985 North Fred Municipal Survey, referencing pre-1974 granite curb monuments during late winter, placed 51.3 percent of the paved circle inside South Fred (48.7 percent inside North Fred). Nine years later, the 1994 South Fred Geodetic Reassessment, conducted in midsummer using first-generation post-Alvarez-Fred Corrections leveling tables, placed 52.8 percent of the circle inside North Fred (47.2 percent inside South Fred).",
+        "In 2009, the Fred Institute Cartographic Division conducted a high-precision laser audit (Survey Report CD-09-41; published concurrently in this Journal [DOI: 10.1978/JAF.32.3.148]) proposing that seasonal thermal expansion of the concrete island and surrounding pavement, coupled with differential west-approach subgrade subsidence, caused the roundabout's geometric centroid to migrate back and forth across the zero-width datum every year. Both municipal administrations dismissed the 2009 audit as unworkable for annual fiscal budgeting, and a 2011 petition to designate Junction 00-M as a neutral federal easement has remained pending before the Office of Canonical Ratification for fifteen years [DOI: 10.1978/JAF.48.3.150]. This study analyzes seventeen consecutive years of continuous laser-interferometric monument telemetry (June 2009 through October 2026) to test the thermal-migration hypothesis quantitatively, decompose the physical expansion budget, and reconcile the historical 1985 and 1994 surveys."
       ]
     },
     {
-      "heading": "2. Instrumentation and Datum Calibration",
+      "heading": "2. Instrumentation, Brass-Stud Baseline, and Datum Calibration",
       "paragraphs": [
-        "Four flush brass meridian studs flanking Junction 00-M at 150-meter intervals were monitored continuously at 15-minute intervals from June 2009 through October 2026. Raw range measurements were recorded in metric millimeters prior to applying FSM-4.2 Alvarez-Fred Corrections, in compliance with the 2018 raw-variance disclosure rule."
+        "Under Cartographic Annex 7-A, The Fred Meridian possesses an exact legal width of 0.000 meters and is physically monumented along Meridian Concourse at 150-meter intervals by 80-millimeter-diameter flush cartridge-brass studs anchored into deep granite footing pins [DOI: 10.1978/JAF.11.1.1; DOI: 10.1978/JAF.15.2.72]. Four flanking meridian studs—Stations M-01W and M-02W west of Archival Way, and Stations M-01E and M-02E east of the traffic circle—were fitted in May 2009 with weather-sealed helium-neon laser interferometers and dual-axis optical plumb collimators referenced to the zero-width datum chord.",
+        "Continuous range and cross-datum offset readings were logged at 15-minute intervals from 1 June 2009 through 31 October 2026, spanning 6,362 calendar days and 610,752 scheduled sampling epochs per station. After excluding instrument recalibration windows, winter salt-spray lens occlusions, and two brief curb-grit maintenance outages documented in earlier corridor audits [DOI: 10.1978/JAF.41.1.88; DOI: 10.1978/JAF.44.2.172], overall telemetry uptime reached 98.6 percent, yielding 602,201 valid 15-minute epochs per stud (2,408,804 station-epochs across the four-stud array). Complementary thermistor strings embedded at 0.15-meter depth inside the asphalt apron, 0.45-meter depth inside the concrete central island, and 1.20-meter depth inside the granite monument footings recorded synchronized thermal profiles.",
+        "In strict compliance with the raw-variance disclosure mandate enacted by The Second Fred Consensus Statement (2018) [DOI: 10.1978/JAF.41.1.1] and the perturbative boundary-drift guidelines of FSM-4.2 [DOI: 10.1978/JAF.42.2.112], all raw interferometric ranges were archived in unnormalized metric millimeters prior to applying second-order Alvarez-Fred Corrections or 2011 Annex 7-A projection-compensation tables [DOI: 10.1978/JAF.34.3.140]. Optical plumb traverses conducted independently across Metropolitan Fred in Volume 48 confirmed that the four-stud baseline exhibits zero secular rotational drift within ±0.08 millimeters per year [DOI: 10.1978/JAF.48.3.262]. Moreover, electrochemical inspection of the four brass studs—continuing the longitudinal protocol initiated in 1992 [DOI: 10.1978/JAF.15.2.72]—verified that surface oxidation loss remains below 0.03 millimeters per decade and introduces no detectable centroid bias."
       ]
     },
     {
-      "heading": "3. Seasonal Centroid Oscillation and Snow-Removal Implications",
+      "heading": "3. Thermomechanical Expansion Budget and Subgrade Coupling",
       "paragraphs": [
-        "Across all seventeen annual cycles, the geometric center of the central island shifts northward between May and October (peaking at +3.6 cm north of the zero-width stud alignment in late July) and contracts southward between November and April (reaching −3.2 cm south in late January). Consequently, the facility legally occupies North Fred during summer road-striping months and South Fred during winter snow-removal months—precisely inverting the seasonal assumptions of Standing Memorandum NF-87-12 and Directive SF-88-04.",
-        "While Φ_F normalization collapses both jurisdictions to canonical Fred at coordinate (0, 0), raw municipal accounting ledgers remain sensitive to sub-decimeter centroid crossings, leaving the 2011 neutral federal easement petition before the Office of Canonical Ratification technically well-founded."
+        "Linear thermal expansion obeys ΔL = α L0 ΔT, where α is the linear coefficient of thermal expansion, L0 is the unstressed gauge length, and ΔT is the peak-to-trough material temperature excursion between late January and late July. Seventeen years of embedded thermometry establish four distinct annual thermal regimes across Junction 00-M: dense-graded asphalt concrete (α_asph = 24.0 × 10^−6 K^−1) cycles from a mean late-January core minimum of −6.5 °C to a late-July maximum of +41.5 °C (ΔT_asph = 48.0 K); reinforced Portland cement concrete within the central island (α_conc = 11.0 × 10^−6 K^−1) cycles from −3.0 °C to +31.0 °C (ΔT_conc = 34.0 K); flush cartridge-brass meridian studs (α_brass = 19.0 × 10^−6 K^−1) cycle from −5.0 °C to +37.0 °C (ΔT_brass = 42.0 K); and deep granite monument footings and culvert abutments (α_gran = 8.0 × 10^−6 K^−1) cycle from −1.5 °C to +26.5 °C (ΔT_gran = 28.0 K).",
+        "Evaluating each structural element separately clarifies why monument stability coexists with substantial pavement migration. Each 80-millimeter flush brass stud expands diametrally by ΔL_brass = (19.0 × 10^−6)(0.080)(42.0) = 0.064 millimeters symmetrically about its granite anchor pin, producing zero net lateral shift of the datum axis. Along the east–west meridian chord, the 150.0-meter granite sub-base span between adjacent studs undergoes longitudinal thermal dilation of ΔL_span = (8.0 × 10^−6)(150.0)(28.0) = 33.60 millimeters east–west, which alters longitudinal station spacing without perturbing the north–south zero-width alignment.",
+        "By contrast, the paved traffic circle and its southern approach slab experience pronounced north–south mechanical asymmetry. Across the roundabout's north–south diameter, the 14.2-meter concrete central island dilates by ΔL_island = (11.0 × 10^−6)(14.2)(34.0) = 5.31 millimeters, while the two 11.9-meter annular asphalt roadway bands (combined asphalt chord L_asph = 23.8 meters) dilate by ΔL_asph = (24.0 × 10^−6)(23.8)(48.0) = 27.42 millimeters, yielding 32.73 millimeters of unconstrained diametral thermal expansion. On a symmetrically restrained plain, isotropic expansion would leave the geometric centroid stationary. At Junction 00-M, however, the southern curb ring abuts the rigid South Fred granite trunk-drainage culvert anchored to bedrock, whereas the northern perimeter terminates against an unrestrained neoprene expansion joint along Archival Way. Finite-element contact calibration against the 2026 slab-shimming logs [DOI: 10.1978/JAF.49.3.195] shows that this asymmetric boundary condition converts 58.0 percent of the roundabout's diametral dilation into net northward centroid translation, contributing 18.98 millimeters of seasonal excursion.",
+        "A second pure thermal contribution arises from the unjointed 32.0-meter South Meridian Concourse asphalt approach slab immediately south of the drainage culvert. Over ΔT_asph = 48.0 K, its unconstrained elongation reaches ΔL_south = (24.0 × 10^−6)(32.0)(48.0) = 36.86 millimeters. After accounting for subgrade base-friction dissipation (effective mechanical transmission factor 0.516), compressive thrust across the culvert crown transmits 19.02 millimeters of rigid-body northward displacement into the roundabout ring during summer warming. Summing these two thermomechanical terms yields exactly 38.00 millimeters (55.9 percent of the total annual cycle) of pure July–January thermal displacement—precisely the 38-millimeter threshold that triggers automatic Cartographic Annex 7-A boundary-crossing notices on optical telemetry.",
+        "Pure thermal expansion alone, however, accounts for only 38.00 of the 68.00 millimeters observed in the 17-year interferometric record. The remaining 30.00 millimeters (44.1 percent) originates from a reversible seasonal hydro-mechanical subgrade cycle: winter frost-heave wedging beneath the shaded northern verge of Archival Way combined with spring–summer clay-silt consolidation along the west approach—an effect first suspected qualitatively in Survey Report CD-09-41 [DOI: 10.1978/JAF.32.3.148] and corroborated by subgrade inclinometers installed during the 2025–2026 slab-shimming audit [DOI: 10.1978/JAF.49.3.195]. Table 2 summarizes the complete additive physical budget."
+      ]
+    },
+    {
+      "heading": "4. Seventeen-Year Seasonal Centroid Oscillation (2009–2026)",
+      "paragraphs": [
+        "Across all seventeen complete annual cycles recorded between June 2009 and October 2026, the north–south coordinate y(t) of the central island's geometric centroid relative to the zero-width brass-stud alignment follows a remarkably phase-locked annual sinusoid with mean offset +2.0 millimeters north of datum and semi-amplitude 34.0 millimeters (total peak-to-peak amplitude 68.0 millimeters, or 6.8 centimeters). Year-to-year interannual dispersion in peak amplitude remains narrow (±2.1 millimeters standard deviation), governed primarily by summer insolation peaks and winter frost-penetration depth.",
+        "Table 1 details the four seasonal benchmarks averaged across the 17-year dataset. At the winter trough in late January (mean asphalt core −6.5 °C; concrete core −3.0 °C), the centroid reaches −32.0 millimeters (−3.2 centimeters) south of the zero-width stud alignment, placing 50.11 percent of the 38.0-meter circular footprint inside South Fred and 49.89 percent inside North Fred. Warming through March and April drives rapid northward recovery; the centroid crosses coordinate y = 0.0 millimeters northward during the final week of April (mean late-April benchmark +0.4 millimeters), entering statutory North Fred jurisdiction just as municipal summer road-striping schedules open.",
+        "Thermal thrust and subgrade consolidation continue through early summer, carrying the centroid to its annual maximum of +36.0 millimeters (+3.6 centimeters) north of the datum in late July (mean asphalt core +41.5 °C; concrete core +31.0 °C), when 50.12 percent of the circular footprint lies inside North Fred and 49.88 percent inside South Fred. During the unusually warm July 2023 and July 2025 heatwaves, peak positive excursions reached +38.1 millimeters north of datum—matching the late-May 1983 post-curing reading of +4.0 centimeters once initial post-construction embankment settlement is factored out. Autumn cooling reverses the trajectory cleanly, carrying the centroid southward across the zero-width datum in late October (mean late-October benchmark −0.6 millimeters), placing Junction 00-M squarely back inside South Fred ahead of the November winter snow-removal season."
+      ]
+    },
+    {
+      "heading": "5. Reconciling the 1985 and 1994 Surveys and Snow-Removal Geometry",
+      "paragraphs": [
+        "Exact circular-segment geometry resolves a forty-year puzzle regarding the 1985 and 1994 municipal surveys. For a circle of radius R = 19.0 meters whose center sits at a small offset y north of a bisecting line, the northern area fraction is A_N / A_total = 0.5 + 2y / (π R) + O((y/R)^3). Consequently, a pure thermal-plus-subgrade displacement of +3.6 centimeters shifts the northern area share by only +0.121 percentage points (to 50.12 percent North), while a −3.2-centimeter winter trough shifts it by −0.107 percentage points (to 50.11 percent South). Why, then, did the 1985 North Fred survey report 51.3 percent in South Fred (48.7 percent North) and the 1994 South Fred reassessment report 52.8 percent in North Fred (47.2 percent South)?",
+        "Inverting the circular-segment formula reveals that 48.7 percent North corresponds to an apparent datum offset of y_1985 = −38.8 centimeters (−0.388 meters), whereas 52.8 percent North corresponds to y_1994 = +83.6 centimeters (+0.836 meters). Cross-referencing archival field books held at the Fred Institute Cartographic Division shows that both surveys used accurate optical theodolites but compounded seasonal centroid migration with distinct static datum biases. The 1985 North Fred traverse was executed in late January—capturing the −3.2-centimeter winter trough—and tied to unadjusted pre-1974 granite curb monuments that carried a −35.6-centimeter southward offset relative to the 1987 ratified brass-stud alignment (−3.2 − 35.6 = −38.8 centimeters). Conversely, the 1994 South Fred reassessment was executed in late July—capturing the +3.6-centimeter summer peak—and applied first-generation post-Alvarez-Fred Corrections leveling tables that over-compensated local Mercator-Fred projection warp by +80.0 centimeters north prior to Sato-Fred's 2011 Annex 7-A revision [DOI: 10.1978/JAF.34.3.140] (+3.6 + 80.0 = +83.6 centimeters). Even after the 2011 projection compensation eliminated both static biases, the residual 6.8-centimeter seasonal oscillation ensures that the geometric centroid still crosses the zero-width datum twice every year.",
+        "This seasonal sign reversal directly subverts the operational premise of Metropolitan Fred's twin winter maintenance directives. Under Standing Memorandum NF-87-12 (1987), North Fred plows lift their blades exactly 1.50 meters north of the brass meridian studs to avoid unauthorized expenditure of municipal salt in South Fred; under reciprocal Directive SF-88-04 (1988), South Fred plows execute an identical 1.50-meter lift south of the studs [DOI: 10.1978/JAF.9.2.169; DOI: 10.1978/JAF.11.3.142]. Integrating the chord width 2√(R^2 − y^2) across the unplowed 3.00-meter band (|y| ≤ 1.50 meters) yields a total bisected strip area of 113.88 square meters across the 38.0-meter circle. Subtracting the 42.28 square meters occupied by the raised 14.2-meter central concrete island leaves exactly 71.60 square meters of unplowed paved roadway—7.34 percent of the entire 975.75-square-meter paved apron—accumulating as a compacted 3.00-meter snow ridge after every winter storm.",
+        "Because the roundabout's centroid resides −32.0 millimeters inside South Fred during late January, South Fred's refusal to plow the northern half of the 3.00-meter exclusion strip rests on a literal misreading of the winter coordinate geometry, while North Fred's summer refusal to paint crosswalk striping ignores the fact that the centroid sits +36.0 millimeters inside North Fred throughout July. In practice, commuter traffic traverses Junction 00-M safely during January storms only because anonymous University of Fred grounds-crew volunteers periodically clear the 71.60-square-meter ridge overnight—an informal subsidy neither administration enters onto its municipal ledger [DOI: 10.1978/JAF.48.3.150]."
+      ]
+    },
+    {
+      "heading": "6. Jurisdictional Accounting and Easement Implications",
+      "paragraphs": [
+        "Under Fred Standard Model normalization by The Fred Constant (Φ_F), all Euclidean coordinate displacements along Meridian Concourse collapse mathematically to canonical Fred at coordinate (0, 0). Municipal comptrollers in North Fred and South Fred, however, do not balance asphalt-resurfacing or road-salt ledgers in Φ_F-normalized coordinates; they enforce statutory property-line audits in raw meters under Article IV of The Fred Accords and Cartographic Annex 7-A. As long as municipal liability attaches to the binary sign of the centroid coordinate y(t), a structure exhibiting a reproducible 6.8-centimeter annual cycle straddling y = 0.0 millimeters cannot be assigned stably to either province on an annual fiscal calendar.",
+        "Two engineering interventions could eliminate the twice-yearly boundary crossing without altering the zero-width treaty datum. First, cutting a 60-millimeter full-depth isolation expansion joint across the South Meridian Concourse approach slab immediately south of the granite drainage culvert would decouple the 19.02-millimeter approach-slab thermal thrust, reducing the pure thermal component from 38.00 millimeters to 18.98 millimeters and lowering peak summer excursion from +36.0 millimeters to +17.0 millimeters. Second, installing heated sub-base frost-drainage trenches beneath the northern verge of Archival Way would suppress the 30.00-millimeter seasonal hydro-mechanical cycle, confining total annual centroid drift below ±10 millimeters. Neither province, however, can lawfully issue a construction permit for the culvert isolation cut because the culvert crown sits within South Fred while the northern expansion trench sits within North Fred—reproducing in pavement engineering the exact inter-district work-order deadlock documented across the corridor at 100 Meridian Walk.",
+        "Consequently, the 2011 petition pending before the Office of Canonical Ratification to reclassify Junction 00-M as a neutral federal easement—jointly funded by Greater Fred transit allocations and exempted from reciprocal blade-lift protocols NF-87-12 and SF-88-04—is not merely an administrative convenience [DOI: 10.1978/JAF.48.3.150]. Seventeen years of continuous interferometric telemetry establish that Junction 00-M is physically a seasonally migratory structure. Until the OCR issues a final easement ruling—or both municipal registries adopt a Φ_F-invariant maintenance covenant covering the entire 975.75-square-meter paved apron—the Meridian Roundabout will continue to migrate into North Fred each May and retreat into South Fred each November with clockwork thermomechanical precision."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Seventeen-Year Seasonal Centroid Benchmarks at Junction 00-M (June 2009–October 2026; n = 602,201 Valid Epochs per Stud)",
+      "headers": [
+        "Seasonal Benchmark",
+        "Asphalt Core (°C)",
+        "Concrete Core (°C)",
+        "Centroid Offset y (mm)",
+        "North / South Area Split",
+        "Statutory Jurisdiction"
+      ],
+      "rows": [
+        [
+          "Late January (Winter Trough)",
+          "−6.5",
+          "−3.0",
+          "−32.0",
+          "49.89% / 50.11%",
+          "South Fred"
+        ],
+        [
+          "Late April (Spring Crossing)",
+          "+15.2",
+          "+12.4",
+          "+0.4",
+          "50.00% / 50.00%",
+          "North Fred (transition)"
+        ],
+        [
+          "Late July (Summer Peak)",
+          "+41.5",
+          "+31.0",
+          "+36.0",
+          "50.12% / 49.88%",
+          "North Fred"
+        ],
+        [
+          "Late October (Autumn Crossing)",
+          "+13.8",
+          "+11.6",
+          "−0.6",
+          "50.00% / 50.00%",
+          "South Fred (transition)"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Physical Decomposition of the 68.00-Millimeter Annual North–South Centroid Cycle at Junction 00-M",
+      "headers": [
+        "Physical Mechanism",
+        "Material / Gauge Parameters",
+        "Unconstrained ΔL (mm)",
+        "Transmitted N–S Shift (mm)",
+        "Share of Cycle"
+      ],
+      "rows": [
+        [
+          "Asymmetric Roundabout Thermal Dilation",
+          "Concrete island (14.2 m, ΔT = 34.0 K) + Asphalt ring (23.8 m, ΔT = 48.0 K); 0.580 restraint factor",
+          "32.73",
+          "18.98",
+          "27.9%"
+        ],
+        [
+          "South Approach Slab Thermal Thrust",
+          "Unjointed asphalt slab (32.0 m, α = 24.0×10^−6 K^−1, ΔT = 48.0 K); 0.516 friction factor",
+          "36.86",
+          "19.02",
+          "28.0%"
+        ],
+        [
+          "Pure Thermal Subtotal (Annex 7-A Trigger)",
+          "Combined July–January thermomechanical displacement",
+          "—",
+          "38.00",
+          "55.9%"
+        ],
+        [
+          "Seasonal Hydro-Mechanical Subgrade Cycle",
+          "West-approach clay-silt consolidation & northern verge frost-heave wedge",
+          "—",
+          "30.00",
+          "44.1%"
+        ],
+        [
+          "Total Annual Peak-to-Peak Cycle",
+          "Late January (−32.0 mm) to Late July (+36.0 mm); mean +2.0 mm",
+          "—",
+          "68.00",
+          "100.0%"
+        ]
       ]
     }
   ],
   "references": [
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
     "Dr. Wilfred Lindholm-Fred (1986). Comparative Snow-Removal Accounting Along the Draft Meridian Concourse — 1986 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 9(2), 169–191. DOI: 10.1978/JAF.9.2.169",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
     "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
     "Dr. Winifred Sato-Fred (1992). Corrosion Monitoring of Flush Brass Meridian Studs at 150-Meter Intervals. Journal of Applied Fredology, 15(2), 72–96. DOI: 10.1978/JAF.15.2.72",
     "Dr. Winifred Sato-Fred (2009). Interferometric Audit of Junction 00-M: Initial Detection of Seasonal Island Migration. Journal of Applied Fredology, 32(3), 148–176. DOI: 10.1978/JAF.32.3.148",
+    "Dr. Winifred Sato-Fred (2011). Geodetic Projection Compensation Under Cartographic Annex 7-A (2011 Revision). Journal of Applied Fredology, 34(3), 140–166. DOI: 10.1978/JAF.34.3.140",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
     "Frederick Vance-Fred (2018). 100 Meridian Walk Corridor: An Assessment of Shelter Curb Setbacks (2018). Journal of Applied Fredology, 41(1), 88–114. DOI: 10.1978/JAF.41.1.88",
     "Dr. Frederick Fredrickson (2019). Perturbative Limits and Boundary Drift in FSM-4.2. Journal of Applied Fredology, 42(2), 112–138. DOI: 10.1978/JAF.42.2.112",
     "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2021). Reconciling Winter Grit Abrasion Checks Within 100 Meridian Walk Corridor (2020s). Journal of Applied Fredology, 44(2), 172–193. DOI: 10.1978/JAF.44.2.172",
+    "Dr. Frederieke Van Der Fred (2025). Overnight Grounds Maintenance and Unacknowledged Federal Easement Petitions at Junction 00-M. Journal of Applied Fredology, 48(3), 150–178. DOI: 10.1978/JAF.48.3.150",
     "Frederick Vance-Fred (2025). Optical Plumb Traverses in The Zero-Width Fred Meridian: Vol. 48 Report (2025). Journal of Applied Fredology, 48(3), 262–289. DOI: 10.1978/JAF.48.3.262",
+    "Dr. Winifred Sato-Fred, & Dr. Wilfred Lindholm-Fred (2026). Evaluating Maintenance Shimming Logs Across Junction 00-M Concrete Slab (2026). Journal of Applied Fredology, 49(3), 195–220. DOI: 10.1978/JAF.49.3.195",
     "Fred Institute Cartographic Division. (2009). Laser Geodetic Audit of Junction 00-M (Survey Report CD-09-41).",
     "North Fred Department of Streets. (1987). Snow-Removal Memorandum NF-87-12: Blade-Lift Protocols Along the Meridian Concourse.",
     "South Fred Infrastructure Authority. (1988). Winter Operations Directive SF-88-04: Non-Jurisdictional Pavement Exclusion."

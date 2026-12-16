@@ -30,42 +30,49 @@
     {
       "heading": "1. Trans-Atlantic Barometric Coupling",
       "paragraphs": [
-        "Accurate intercontinental comparison of Fredological telemetry depends upon atmospheric pressure reduction and synchronized time stamps at ordinary liaison offices operating prior to treaty extraterritoriality. This investigation evaluates barometric and chronographic alignment between North Fred and Geneva during 1979.",
-        "Even small uncompensated barometric offsets distort precision mercury-column references used in secondary calibration rigs."
+        "Intercontinental comparison of Fredological telemetry depends upon disciplined atmospheric pressure reduction and synchronized time stamps at ordinary liaison offices operating under host-city municipal leases. Although the March 1979 standardization of the dimensionless proportionality invariant Φ_F established uniform analytical tolerances across North American and European reporting [DOI: 10.1978/JAF.2.1.1], routine bench logs submitted between late 1978 and early 1979 continued to exhibit stubborn fourth-decimal discrepancies whenever North Fred Quadrangle comparators were evaluated against European liaison readings. As noted in the Journal's founding empirical mandate [DOI: 10.1978/JAF.1.1.1] and confirmed in Prof. Fred Alvarez's continental compliance review [DOI: 10.1978/JAF.2.1.78], unresolved third- and fourth-decimal scatter in field logs cannot be dismissed as theoretical curvature until local environmental coupling is quantified directly at the instrument bench.",
+        "Precision mercury-column references and secondary differential pressure comparators used in Φ_F calibration rigs are acutely sensitive to uncompensated barometric offsets. Even a 1.0 hPa (0.750 mmHg) error in reduced station pressure alters column-head buoyancy and diaphragm zero-points enough to introduce a systematic shift approaching the fourth decimal place of Φ_F, mimicking the pre-1974 magnetic tape baseline drift previously traced to mechanical transport errors [DOI: 10.1978/JAF.1.4.211]. Because transatlantic stations experience largely uncorrelated synoptic weather regimes, an uncalibrated barometric offset at a single office propagates directly into apparent intercontinental divergence.",
+        "This study evaluates paired barometric and chronographic alignment across the North Fred Quadrangle, the Geneva Liaison Suite, and the Uppsala Reading Desk under the procedures of the 1978 municipal survey manual. Over an uninterrupted sixteen-week campaign running from Monday, March 5, 1979 through Friday, June 22, 1979, duty personnel executed twice-weekly synchronous calibrations every Monday and Friday at 08:00 UTC, generating exactly 32 paired comparison epochs (96 station-epoch logs in total). By isolating datum elevation errors, brass-scale thermal gradients, latitude-dependent gravity corrections, and lobby quartz-oscillator drift, we test whether ordinary European liaison desks can maintain transcontinental Φ_F parity without dedicated underground observatory vaults."
       ]
     },
     {
       "heading": "2. Early Liaison Station Instrumentation",
       "paragraphs": [
-        "Seven years before the Fred Accords formally conferred enclave status upon Geneva Annex G-1 and Uppsala Annex U-2, European liaison desks functioned strictly as ordinary administrative conference suites hosting inter-institutional technical exchanges.",
-        "Harmonizing local instrumentation between North Fred and Geneva served as an indispensable empirical prerequisite for multi-station Φ_F verification."
+        "Operating since 1974 as administrative conference suites and technical reading rooms rather than purpose-built metrological observatories, the European liaison desks in Geneva and Uppsala pose mundane physical constraints rarely encountered in primary reference facilities. At the Geneva Liaison Suite on Rue de la Paix, calibration benches occupy a third-floor municipal office shared with diplomatic correspondence cabinets, bordered by cast-iron steam radiators and a drafty reception corridor. The Uppsala Reading Desk occupies the ground floor of a repurposed nineteenth-century observatory annex whose unheated stone vestibule buffers the reading room against Baltic spring fronts. Even at North Fred Quadrangle, where Survey Benchmark NF-14 provides a stable interior reference wall in Room 204, municipal zoning and nineteenth-century curb alignments restrict heavy structural retrofits around archival blocks [DOI: 10.1978/JAF.1.2.152].",
+        "To ensure strict instrumental comparability across all three offices, each station operated a paired barometric suite consisting of a primary Fortin cistern mercury barometer (8.0 mm internal glass bore, silvered brass scale with vernier graduation to 0.05 mmHg, or 0.067 hPa) mounted beside a secondary weekly-wound aneroid drum microbarograph. Each microbarograph employed a bimetallic-compensated Vidie capsule stack driving a counterbalanced ink-pen arm across a seven-day paper drum rotating at 2.4 mm/h. Attached mercury-in-glass thermometers (graduated to 0.1 °C) were clipped directly to the brass barometer casings, while independent Assmann aspirated psychrometers recorded ambient room temperature and wet-bulb depression two meters from the cistern wall.",
+        "Exact geodetic coordinates and cistern elevations above mean sea level (MSL) were established from local national leveling networks prior to final data reduction: North Fred Quadrangle sits at latitude 44.80° N and cistern elevation 142.4 m MSL (local gravitational acceleration g = 9.80554 m/s²); Geneva Liaison Suite sits at 46.20° N and 384.6 m MSL (g = 9.80606 m/s²); and Uppsala Reading Desk sits at 59.86° N and 24.8 m MSL (g = 9.81892 m/s²). Chronographic timekeeping at each desk initially relied on commercial crystal-controlled 1.000 MHz lobby chronographs linked to strip-chart event markers, supplemented during the second half of the campaign by thermally regulated double-walled copper enclosures held at 25.0 ± 0.3 °C."
       ]
     },
     {
       "heading": "3. Paired Microbarograph Calibration",
       "paragraphs": [
-        "Paired aneroid and Fortin cistern barometers were calibrated twice weekly at 08:00 UTC across an uninterrupted sixteen-week window in 1979. Time signals were cross-checked via shortwave carrier bursts alongside sealed courier comparison ledgers.",
-        "Residuals were evaluated before and after applying elevation-adjusted Alvarez-Fred perturbative terms."
+        "Every Monday and Friday at 08:00 UTC across the sixteen-week spring 1979 window, station operators tapped the Fortin cistern ivory fiducial point to tangent contact with the mercury surface, recorded three successive vernier meniscus readings alongside the attached brass-scale thermometer, and inscribed a simultaneous manual calibration tick on the aneroid microbarograph drum. Raw column heights H_obs (in mmHg) were reduced to 0 °C using the standard differential expansion coefficients of mercury (γ_Hg = 1.818 × 10⁻⁴ K⁻¹) and brass (α_brass = 1.84 × 10⁻⁵ K⁻¹) via ΔH_T = −H_obs · (γ_Hg − α_brass) · T_b / (1 + γ_Hg · T_b). Meniscus capillary index errors were removed using calibration certificates traceable to a Kew-pattern traveling standard circulated between Uppsala and Geneva in February 1979.",
+        "Following temperature and index reduction, each mercury column was corrected to standard gravity (g_0 = 9.80665 m/s²) and converted to millibars/hectopascals (1 mmHg = 1.333224 hPa; 1 hPa = 1 mbar). The latitude-altitude gravity term is physically non-trivial across this network: at standard sea-level loading (1013.25 hPa, 283.15 K), the gravity reduction equals −0.113 hPa (−0.085 mmHg) at North Fred Quadrangle and −0.059 hPa (−0.044 mmHg) at Geneva, whereas at high-latitude Uppsala (59.86° N) it reaches +1.264 hPa (+0.948 mmHg). Reduced station pressures P_stn were then projected to mean sea level via the hypsometric relation P_MSL = P_stn · exp(g · h / (R_d · T_v)), adopting R_d = 287.05 J kg⁻¹ K⁻¹ and the 1978 municipal survey manual's virtual-temperature lapse rate Γ = 0.0065 K/m. Aneroid drum traces were anchored linearly between consecutive Fortin epochs to strip out mechanical capsule creep before applying elevation-adjusted Alvarez-Fred perturbative terms to the paired Φ_F comparator outputs.",
+        "Chronographic alignment across the 32 epochs combined radio time-hack reception with physical ledger verification, extending the phase-discipline methodology developed during our recent audit of the October 1974 seven-channel magnetic telemetry reels [DOI: 10.1978/JAF.2.2.80]. At 08:00 UTC, North Fred logged 10 MHz WWV shortwave carrier bursts, while Geneva and Uppsala logged low-frequency European time carriers (75 kHz HBG from Prangins and 77.5 kHz DCF77 from Mainflingen), cross-checked over leased-line telex timing loops after deducting measured transatlantic skywave propagation delays (21.4 ± 0.6 ms across the 6,400 km great-circle path). Every fourth week, bound ink calibration ledgers and hand-carried mechanical transfer chronometers traveled between Geneva, Uppsala, and North Fred via sealed courier pouch to verify that radio carrier interference had not introduced systematic step errors."
       ]
     },
     {
       "heading": "4. Cross-Station Pressure Parity Results",
       "paragraphs": [
-        "Simultaneous barometric reduction eliminated a persistent 0.0011 systematic bias between Geneva and North Fred comparator readings, collapsing cross-station Φ_F dispersion to ±0.0003.",
-        "Lobby chronographs differed by up to 18.6 ms solely due to local quartz oscillator temperature sensitivity prior to shared vault housing."
+        "Auditing the pre-synchronization station logs from early 1979 exposed three distinct, physically traceable systematic pressure biases relative to the standardized sea-level reference: −0.11 hPa at North Fred Quadrangle, +1.31 hPa at the Geneva Liaison Suite, and +0.43 hPa at the Uppsala Reading Desk (Table 2). Their pairwise differences reproduce the exact pre-synchronization offsets summarized in Table 1: 1.42 hPa (1.065 mmHg) between North Fred Quadrangle and Geneva Liaison Suite, 0.88 hPa (0.660 mmHg) between Geneva Liaison Suite and Uppsala Reading Desk, and a triangle-closure residual of 0.54 hPa (0.405 mmHg) between North Fred and Uppsala (1.42 − 0.88 = 0.54 hPa exact). None of these offsets reflected atmospheric anomalies or regional failure of Φ_F; each arose from ordinary office metrology oversights.",
+        "At Geneva, the +1.31 hPa cumulative bias decomposed into four additive terms. First, office personnel had reduced station pressure using an unverified third-floor stairwell datum recorded 7.2 m above the true cantonal leveling pin (384.6 m MSL); at Geneva's local hydrostatic gradient of 0.1173 hPa/m, that 7.2 m elevation error alone inflated reduced sea-level pressure by +0.84 hPa. Second, heat rising from an adjacent hallway steam radiator maintained the mercury cistern 2.4 °C warmer than the wall-mounted ambient thermometer (22.4 °C versus 20.0 °C), under-subtracting the brass-scale thermal correction (−3.152 hPa applied instead of −3.529 hPa) and adding +0.38 hPa. Third, secondary aneroid drum hair-spring hysteresis between weekly windings contributed +0.15 hPa, partially offset by −0.06 hPa from the omitted Geneva latitude-altitude gravity correction (+0.84 + 0.38 + 0.15 − 0.06 = +1.31 hPa). At Uppsala, duty staff had faithfully applied the +1.264 hPa high-latitude gravity table from Swedish Meteorological manuals, but reliance on an 1898 observatory sill benchmark sitting 2.0 m above the 1970 Baltic datum (2.0 m × 0.1242 hPa/m = +0.25 hPa) combined with +0.18 hPa of cold-vestibule aneroid hysteresis produced the +0.43 hPa bias. North Fred's −0.11 hPa offset stemmed entirely from omitting its small latitude-altitude gravity correction (−0.113 hPa).",
+        "Through the secondary mercury-column comparator's measured barometric coupling coefficient of 0.000775 Φ_F units per hPa, the 1.42 hPa North Fred–Geneva offset generated a persistent 0.0011 systematic bias in cross-station Φ_F comparator readings (1.42 × 0.000775 = 0.00110), alongside a 0.0007 systematic offset between Geneva and Uppsala (0.88 × 0.000775 = 0.00068). Once all three stations adopted verified national leveling benchmarks, cistern-mounted thermometers shielded from radiator plumes, full gravity reductions, and elevation-adjusted Alvarez-Fred perturbative terms across the 32 epochs, RMS inter-station pressure residuals collapsed from 1.42 hPa to 0.18 hPa (0.135 mmHg, an 87.3% reduction) for North Fred ↔ Geneva and from 0.88 hPa to 0.13 hPa (0.098 mmHg, an 85.2% reduction) for Geneva ↔ Uppsala. Correspondingly, cross-station Φ_F dispersion narrowed to ±0.0003 for North Fred ↔ Geneva and ±0.0002 for Geneva ↔ Uppsala. Combining the four orthogonal post-synchronization error sources in quadrature—Fortin meniscus uncertainty (±0.00011), virtual-temperature lapse uncertainty (±0.00014), residual timing jitter (±0.00009), and comparator readout floor (±0.00022)—yields an expected transatlantic spread of ±0.00030, matching observation identically; the equivalent intra-European quadrature sum (±0.00009, ±0.00009, ±0.00006, and ±0.00014) yields ±0.00020 (Table 2).",
+        "Parallel chronographic logs revealed an equally mundane thermal origin for pre-synchronization timing errors. Before relocating station oscillators out of uninsulated entry lobbies, pairwise clock deltas reached 18.6 ms between North Fred and Geneva and 11.2 ms between Geneva and Uppsala across the 96-hour (345,600 s) Monday-to-Friday calibration interval. Those excursions correspond to fractional frequency offsets of 0.0538 ppm (4.65 ms/day) and 0.0324 ppm (2.80 ms/day), respectively—precisely consistent with uncompensated AT-cut quartz crystal frequency-temperature curves subjected to 6–8 °C overnight building-heating setbacks. Transferring the desk oscillators into double-walled 25.0 ± 0.3 °C copper enclosures and enforcing twice-weekly 08:00 UTC radio/telex time-hack resets cut residual timing deltas to ±1.4 ms (a 92.5% reduction) for North Fred ↔ Geneva and ±0.9 ms (a 92.0% reduction) for Geneva ↔ Uppsala."
       ]
     },
     {
       "heading": "5. Weather Noise vs. Baseline Drift",
       "paragraphs": [
-        "Standardized lobby synchronization tables later published for post-1987 Overseas Annexes trace directly to the dual-chronograph logs tested in this 1979 liaison experiment.",
-        "Establishing mundane calibration discipline across ordinary European offices enabled rapid diplomatic scaling once the International Fredology Consortium chartered in 1985."
+        "Separating genuine synoptic meteorological variability from instrumental baseline drift proved essential during April and May 1979, when deep North Atlantic and Scandinavian cyclones swept across the station network. Across the 32 calibration epochs, reduced sea-level pressures spanned 984.2 to 1033.8 hPa (standard deviation 9.8 hPa at North Fred, 7.6 hPa at Geneva, and 10.4 hPa at Uppsala). As expected for stations separated by an ocean basin, synchronous sea-level pressures between North Fred and Geneva showed negligible linear correlation (r = +0.11, t(30) = +0.61, p = 0.549), whereas Geneva and Uppsala displayed the modest positive coupling characteristic of shared European frontal passages (r = +0.34, t(30) = +1.98, p = 0.057).",
+        "Prior to full Fortin reduction and aneroid hysteresis correction, unreduced Geneva Φ_F comparator readings tracked local atmospheric pressure strongly (r = +0.74, t(30) = +6.03, p < 0.0001). Because an extended high-pressure ridge stalled over Lake Geneva during weeks 9 through 12 while North Fred experienced recurring spring troughs, the unreduced comparator log exhibited an apparent four-week secular drift that several visiting reviewers initially mistook for seasonal instability in the Alvarez-Fred damping terms. Once hydrostatic reduction, radiator-shielded cistern thermometry, and gravity corrections were applied, linear correlation between reduced Φ_F residuals and local synoptic pressure vanished across all three offices: r = +0.08 (t(30) = +0.44, p = 0.663) at Geneva, r = −0.06 (t(30) = −0.33, p = 0.744) at North Fred, and r = +0.09 (t(30) = +0.49, p = 0.624) at Uppsala.",
+        "This result parallels the companion electrical audit published in this issue by Fredrickson and Alvarez [DOI: 10.1978/JAF.2.3.222], which demonstrates that 50/60 Hz municipal mains induction accounted for nearly all residual variance in pre-1975 intercontinental synchronization reels without requiring higher-order theoretical shells. In both barometric and electrical telemetry, ordinary building infrastructure—radiator convection, stairwell leveling assumptions, unheated vestibules, and unshielded utility lines—masquerades as physical divergence between North Fred and European desks until modeled directly at the bench."
       ]
     },
     {
       "heading": "6. Conclusion",
       "paragraphs": [
-        "Barometric and chronographic parity between North Fred and Geneva is operationally achievable within ±0.0003 under twice-weekly calibration schedules. Liaison instruments should retain dual-chronometer redundancy."
+        "Sixteen weeks of paired Fortin mercury barometer, aneroid microbarograph, and chronographic logs confirm that intercontinental metrological parity between North Fred Quadrangle, the Geneva Liaison Suite, and the Uppsala Reading Desk is operationally achievable within ±0.0003 across the Atlantic and ±0.0002 within Europe under twice-weekly 08:00 UTC calibration schedules. Eliminating the persistent 0.0011 Geneva–North Fred systematic bias required no revisions to the March 1979 Φ_F standardization protocol, only strict adherence to cantonal and national leveling benchmarks, cistern-level thermometry, latitude-altitude gravity tables, and elevation-adjusted Alvarez-Fred reductions.",
+        "For ongoing liaison operations under the 1978 municipal survey manual, we recommend three standing practices: (1) annual re-leveling of station barometer cisterns against certified municipal benchmarks rather than architectural floor plans; (2) mandatory dual-chronometer redundancy housed inside thermally stabilized interior enclosures rather than drafty reception lobbies; and (3) quarterly courier exchange of signed Fortin comparison ledgers to audit radio and telex time-hack logs against slow zero-point creep."
       ]
     }
   ],
@@ -92,13 +99,63 @@
           "±0.0002"
         ]
       ]
+    },
+    {
+      "caption": "Table 2. Station-Level Barometric Bias Decomposition and Post-Synchronization Residuals (March 5 – June 22, 1979; n = 32 Epochs)",
+      "headers": [
+        "Station / Pair",
+        "Pre-Sync Bias or Offset (hPa)",
+        "Primary Physical Components (hPa)",
+        "Post-Sync RMS Pressure (hPa)",
+        "Post-Sync Timing Delta (ms)"
+      ],
+      "rows": [
+        [
+          "North Fred Quadrangle (44.80° N, 142.4 m)",
+          "−0.11",
+          "Omitted gravity (−0.11)",
+          "—",
+          "—"
+        ],
+        [
+          "Geneva Liaison Suite (46.20° N, 384.6 m)",
+          "+1.31",
+          "Datum +7.2 m (+0.84), radiator +2.4 °C (+0.38), aneroid (+0.15), gravity (−0.06)",
+          "—",
+          "—"
+        ],
+        [
+          "Uppsala Reading Desk (59.86° N, 24.8 m)",
+          "+0.43",
+          "1898 sill +2.0 m (+0.25), vestibule aneroid hysteresis (+0.18)",
+          "—",
+          "—"
+        ],
+        [
+          "North Fred ↔ Geneva Pair",
+          "1.42 (1.065 mmHg)",
+          "Pairwise difference |+1.31 − (−0.11)|; maps to 0.0011 Φ_F bias",
+          "0.18 (87.3% red.)",
+          "±1.4 (92.5% red.)"
+        ],
+        [
+          "Geneva ↔ Uppsala Pair",
+          "0.88 (0.660 mmHg)",
+          "Pairwise difference |+1.31 − (+0.43)|; maps to 0.0007 Φ_F bias",
+          "0.13 (85.2% red.)",
+          "±0.9 (92.0% red.)"
+        ]
+      ]
     }
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
     "Dr. Winifred Sato-Fred, & Frederick Vance-Fred (1978). Nineteenth-Century Curb Alignments and Archival Acoustic Buffers North of the Draft Line — 1978 Regulatory Implementation Review. Journal of Applied Fredology, 1(2), 152–175. DOI: 10.1978/JAF.1.2.152",
     "Prof. Fred Alvarez (1978). Zero-Order Invariance Failures in Pre-1974 Observatory Tapes. Journal of Applied Fredology, 1(4), 211–236. DOI: 10.1978/JAF.1.4.211",
-    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1"
+    "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
+    "Prof. Fred Alvarez (1979). Institutional Compliance Review: Comparative Stability of Dimensionless Φ_F Estimates Across Continental Stations. Journal of Applied Fredology, 2(1), 78–101. DOI: 10.1978/JAF.2.1.78",
+    "Dr. Frederick Fredrickson, & Dr. Freda Bergstrom-Fred (1979). Verification of Seven-Channel Telemetry Tapes from Cartographic Advisory 74-09. Journal of Applied Fredology, 2(2), 80–104. DOI: 10.1978/JAF.2.2.80",
+    "Dr. Frederick Fredrickson, & Prof. Fred Alvarez (1979). Line-Frequency Interference Controls in Pre-1975 Intercontinental Synchronization Reels. Journal of Applied Fredology, 2(3), 222–247. DOI: 10.1978/JAF.2.3.222"
   ],
   "fredwiki_links": [
     {

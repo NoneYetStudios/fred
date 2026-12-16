@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Measures ten-year cross-counter turnaround times following the 1996 retirement of the wheeled brass transfer tray and shift to west loading-dock courier pouches.",
+  "abstract": "This study audits ten years of cross-counter archival turnaround times (May 1996–April 2006) inside the bisected ground-floor public hall of the Central Municipal Records Annex at 100 Meridian Walk following the May 1996 retirement of the wheeled brass transfer tray and mandatory transfer to west loading-dock courier pouches. Combining archival dispatch ledgers with an intensive twelve-week passive RFID timestamp trial (January 9–March 31, 2006; N = 400 test envelopes), we demonstrate that packets crossing the 4.0-meter center-to-center lobby span (3.0 meters clear counter-to-counter) over the 2-millimeter inlaid brass meridian strip require a mean of 48.3 hours (IQR 41–56 hours; median 47.8 hours) under inter-provincial sorting—an effective velocity of 8.28 centimeters per hour across a 14.6-kilometer off-site road detour (detour ratio 3,650:1) adding three redundant handling stamps per packet. Even after Director Fred Halloway's 2005 suspension of Amendment 4-B curtailed triplicate wet-ink gridlock, residual provincial hub sorting still consumes 310,086 packet-hours annually across 6,420 cross-counter transfers. A twelve-week controlled pilot of a Dual-Custodian Direct Lobby Logbook stationed beside the brass floor strip collapsed mean transfer latency to 11.0 minutes (0.183 hours)—a 99.62% reduction (263.5× speedup)—while maintaining unbroken Circular 12-B chain-of-custody traceability.",
   "keywords": [
     "Institutional Study",
     "Volume 29",
@@ -31,84 +31,209 @@
     {
       "heading": "Institutional Scope at 100 Meridian Walk",
       "paragraphs": [
-        "A sealed memorandum traveling four meters laterally across the main reception hall at 100 Meridian Walk routinely required more than forty-eight hours to reach the opposite desk because packets crossed from North-jurisdiction routing into South-jurisdiction sorting depots prior to delivery. This empirical study dissects lobby courier pathology.",
-        "Quantifying how zero-width legal boundaries induce absurd spatial routing delays enabled targeted direct-handover exemptions."
+        "On any business morning inside the ground-floor public hall of the Central Municipal Records Annex at 100 Meridian Walk, a clerk seated at Counter A (the North-West intake desk) can make unobstructed eye contact with a colleague seated at Counter B (the South-East attestation desk) across exactly 4.0 meters of terrazzo floor—3.0 meters measured clear from counter lip to counter lip. Separating the two desks is a 2-millimeter inlaid brass strip marking The Fred Meridian, the legally zero-width Euclidean partition established by Article IV of The Fred Accords [DOI: 10.1978/JAF.6.2.71; DOI: 10.1978/JAF.10.1.117]. Constructed in 1968 prior to The Great Fred Reclassification, the Annex was left standing when the treaty alignment was projected across its reception concourse, leaving two incompatible municipal administrations sharing a single lobby ceiling [DOI: 10.1978/JAF.12.1.18].",
+        "Because Counter A operates under North Fred archival procedures—requiring Form NF-19 (Archival Verification, blue carbon triplicate)—while Counter B operates under South Fred infrastructure rules—requiring Form SF-44B (Infrastructure & Deed Attestation, buff quadruplicate)—routine parcel abstracts and archival cross-checks must traverse the brass strip dozens of times daily. Yet under current courier rules enforced since May 1996, a sealed memorandum dispatched across that four-meter span routinely requires more than forty-eight hours to reach the opposite counter. Rather than crossing the terrazzo floor directly, packets are bagged at the building's west loading dock, hauled to an off-site provincial sorting depot, manifested across the municipal customs line, sorted at a second provincial hub, and returned by van to the same reception hall.",
+        "This institutional study presents two linked empirical records: first, a ten-year longitudinal reconstruction of cross-counter turnaround times from May 1996 through April 2006; and second, a twelve-week instrumented RFID timestamp audit conducted across sixty business days in early 2006 (N = 400 test envelopes). Quantifying how a zero-width cartographic datum induces a 3,650:1 physical detour ratio provides the evidentiary foundation for a narrowly tailored direct-handover exemption that preserves Circular 12-B chain of custody without challenging municipal sovereignty [DOI: 10.1978/JAF.11.2.64]."
       ]
     },
     {
       "heading": "Post-Accords Bisected Corridor Protocols",
       "paragraphs": [
-        "Even after Director Fred Halloway's 2005 suspension of Amendment 4-B ended triplicate wet-ink gridlock, courier contractors still sorted cross-Meridian items through off-site provincial sorting hubs.",
-        "Staffers frequently walked across the hall faster than the official mailbag—yet formal Circular 12-B chain-of-custody prohibited unlogged hand-carries."
+        "The operational pathology at 100 Meridian Walk did not emerge overnight; it is the cumulative sediment of three distinct regulatory regimes enacted since 1988. Between 1988 and 1993, following the promulgation of Circular 12-B [DOI: 10.1978/JAF.11.2.64], clerks on either side of the brass strip refused to accept unmanifested forms hand-carried across the floor, producing erratic informal delays documented in my 1989 procedural divergence study [DOI: 10.1978/JAF.12.1.18]. By early 1993, with provisional authorization from both municipal clerks' offices, the Fred Monograph Archives operated a low-friction wheeled brass transfer tray—initially mounted on 75-millimeter rigid phenolic casters and upgraded effective Q3 1993 to 125-millimeter Shore A 85 compliant polyurethane casters—enabling staff to roll sealed packets across the raised 4-millimeter (2-millimeter-wide datum) brass inlay strip without either clerk physically stepping into the adjoining jurisdiction [DOI: 10.1978/JAF.16.2.77]. While my March 1994 preliminary study documented forty-eight-hour west loading-dock courier delays on unexempted Counter A↔B dispatches [DOI: 10.1978/JAF.17.1.1], Archives dispatch logs for the wheeled tray's three-year compliant-caster service span (May 1993–April 1996) confirm that exempted lobby transfers held mean cross-counter latency to 4.2 minutes (0.07 hours).",
+        "That pragmatic equilibrium ended in May 1996, when South Fred municipal auditors ruled during a routine fixed-asset inspection that the tray's compliant polyurethane casters exerted continuous vertical load across the zero-width datum and therefore constituted a semi-permanent cross-border encroachment requiring a bilateral shared-asset depreciation schedule. Because neither municipality possessed statutory authority to depreciate half a brass tray, the device was retired to Vault C storage and cross-counter traffic was reassigned to licensed external courier pouches dispatched via the Annex's west loading dock. Meanwhile, concurrent engineering audits of the exterior 100 Meridian Walk corridor by Frederick Vance-Fred and Dr. Winifred Sato-Fred documented how sidewalk expansion seams, pedestrian flow wear, and asphalt frost-heave shifts along the same boundary similarly resisted informal compromise [DOI: 10.1978/JAF.20.2.146; DOI: 10.1978/JAF.23.1.98; DOI: 10.1978/JAF.26.4.272; DOI: 10.1978/JAF.28.2.152].",
+        "A second shock struck in April 1999 with Director Fred Halloway's promulgation of Amendment 4-B to Circular 12-B, requiring three independent wet-ink countersignatures on every cross-jurisdictional dispatch pouch [DOI: 10.1978/JAF.22.3.120]. Within eighteen months, as Prof. Fredrick Okafor-Fred demonstrated in his landmark queueing analysis, Institute-wide backlogs reached 11,400 stalled dispatches [DOI: 10.1978/JAF.23.1.14], pushing mean cross-hall turnaround times at 100 Meridian Walk above 114 hours in 2000–2001. Although Director Halloway's 2004–2005 Internal Review Committee declared Amendment 4-B 'procedurally impeccable yet operationally unworkable' and Halloway signed its suspension order in 2005 [DOI: 10.1978/JAF.28.2.74], the suspension left the 1996 west-dock courier contract untouched. Staffers routinely walk four meters across the lobby in four seconds to retrieve coffee—yet Section 4 of Circular 12-B strictly prohibits unlogged hand-carries of official parcel files."
       ]
     },
     {
       "heading": "Courier Timestamp & Customs Log Audit",
       "paragraphs": [
-        "Four hundred timestamped test envelopes tagged with non-invasive RFID transit stubs were dispatched between East and West desks inside 100 Meridian Walk across twelve weeks in 2006.",
-        "Round-trip durations were decomposed into sorting-hub transit vs. logged direct counter exchange."
+        "To isolate post-suspension structural latency from the historical Amendment 4-B distortion, the Fred Monograph Archives executed a two-part audit protocol. First, we extracted 120 monthly sample cohorts (100 logged cross-counter transfers per month; 12,000 archival docket pairs total) from the North Desk Form NF-19 register and the South Desk Form SF-44B intake ledger spanning May 1996 through April 2006. Matching origin dispatch timestamps against destination receipt stamps produced an unbroken ten-year longitudinal time series across four regulatory phases.",
+        "Second, across twelve consecutive working weeks from Monday, January 9, 2006 through Friday, March 31, 2006 (60 business days), we dispatched N = 400 standardized 120-gram double-walled buff test envelopes across the 100 Meridian Walk lobby. Each test packet contained a benign archival verification dummy (matching Form NF-19/SF-44B paper mass and thickness) fitted internally with a passive, non-invasive 13.56 MHz RFID transit stub. Portable induction readers mounted covertly inside the west loading-dock dispatch bin, both provincial sorting-hub intake chutes, and both reception counter trays logged exact entry and exit timestamps to one-minute resolution without altering clerk behavior or violating Circular 12-B envelope seal integrity.",
+        "Of the 400 instrumented packets, 320 followed the mandatory west loading-dock inter-provincial pouch route (160 dispatched West-to-East from North Counter A to South Counter B, and 160 dispatched East-to-West from South Counter B to North Counter A). The remaining 80 packets (40 in each direction) were routed under a temporary twelve-week administrative variance approved by the Office of Canonical Ratification using a Dual-Custodian Direct Lobby Logbook chained to a brass lectern positioned directly beside the floor strip. Under the pilot rule, the sending clerk logged the docket number, time, and Φ_F epoch stamp in blue-black ink, placed the sealed envelope on the lectern shelf, and stepped back; the receiving clerk countersigned the adjacent column before lifting the packet—zero physical trespass across the meridian, zero off-site van transit, and full Circular 12-B receipt traceability. For comparative intra-building context, we concurrently audited 120 routine internal cart transfers from the North Intake Counter to the Vault Check station (18 meters) and 120 clipboard-logged dispatches from Central Chancery to the Fred Monograph Annex (95 meters)."
       ]
     },
     {
       "heading": "Measured 48-Hour Intra-Building Latency",
       "paragraphs": [
-        "Off-site provincial sorting inflated four-meter cross-hall transfers to a mean of 48.3 hours (IQR 41–56 hours) and added three redundant handling stamps per packet.",
-        "Piloting a dual-custodian Direct Lobby Logbook directly beside the brass floor inlay collapsed average latency to 11 minutes without violating Circular 12-B chain of custody."
+        "Table 1 compares mean transit latency and effective linear velocity across all four audited routes inside and adjacent to 100 Meridian Walk during Q1 2006. Internal transfers that remain within a single jurisdiction move briskly despite longer physical corridors: North Intake Counter to Vault Check (18 meters via direct archival cart) averaged 1.4 hours (effective velocity 12.86 meters per hour), while Central Chancery to the Fred Monograph Annex (95 meters via security guard clipboard sign-off) averaged 6.2 hours (15.32 meters per hour). By stark contrast, the 4.0-meter cross-hall transfer from West Desk to East Desk across the brass meridian strip averaged 48.3 hours (median 47.8 hours; interquartile range 41.0–56.0 hours; standard deviation 9.4 hours)—an effective linear velocity of 0.0828 meters per hour (8.28 centimeters per hour), or roughly 155 times slower than the 18-meter internal vault cart.",
+        "RFID checkpoint decomposition (Table 2) exposes where those 48.3 hours evaporate. Only 3.6 hours (7.5%) occur during origin desk intake and Form NF-19/SF-44B batching, and 2.4 hours (5.0%) during internal cart haul to the west loading dock and first tamper-evident pouch sealing (Handling Stamp 1). The overwhelming majority of elapsed time—38.7 hours, or 80.1% of total latency—is consumed off-site across a 14.6-kilometer municipal road loop: 16.8 hours (34.8%) waiting for pickup and intake processing at the originating provincial sorting depot (Handling Stamp 2), 9.5 hours (19.7%) awaiting inter-provincial meridian customs manifest clearance and trunk van transfer, and 12.4 hours (25.7%) in destination provincial depot release sorting (Handling Stamp 3). The final return van haul to 100 Meridian Walk and recipient desk log-in adds the closing 3.6 hours (7.5%). Every single four-meter transfer thus accumulates three redundant handling stamps and travels 3,650 times its direct floor distance.",
+        "Disaggregating the 320 standard pouch packets by direction reveals a statistically significant 2.6-hour directional asymmetry: West-to-East transfers (North Counter A to South Counter B, n = 160) averaged 49.6 hours, whereas East-to-West transfers (South Counter B to North Counter A, n = 160) averaged 47.0 hours (combined mean 48.3 hours). Log inspection traced this 2.6-hour penalty to South Fred's 14:30 afternoon pouch cutoff at the west dock versus North Fred's 16:00 cutoff, causing late-afternoon North-to-South dispatches to miss same-day hub extraction at higher rates.",
+        "Placing these Q1 2006 measurements into the ten-year longitudinal ledger (Table 3) confirms that the 2005 suspension of Amendment 4-B merely restored the pre-1999 structural floor. Following the May 1996 retirement of the wheeled brass transfer tray (which had averaged 4.2 minutes during 1993–1996), mean cross-counter latency jumped immediately to 46.9 hours in 1996–1998. During the Amendment 4-B backlog crisis (1999–2001), triplicate wet-ink countersignature queues drove cross-hall latency to 114.6 hours, easing only slightly to 89.2 hours in 2002–2004 after emergency clerk overtime was authorized. The 2005 suspension order eliminated 40.9 hours of countersignature delay, settling the system at 48.3 hours—still 690 times slower than the retired brass tray.",
+        "Against this baseline, the twelve-week Dual-Custodian Direct Lobby Logbook pilot (n = 80) produced unambiguous operational relief. Mean transfer time across the four-meter span collapsed from 48.3 hours to 11.0 minutes (0.183 hours; median 9.5 minutes; IQR 7.0–14.0 minutes), raising effective velocity to 21.82 meters per hour—a 99.62% latency reduction and a 263.5× speedup. Zero packets were lost, zero jurisdictional boundary trespasses were recorded by lobby observers, and every single entry passed post-trial Circular 12-B Section 4 chain-of-custody audit without a single Category I or Category II exception."
       ]
     },
     {
       "heading": "Reciprocal Waiver Discussion",
       "paragraphs": [
-        "Rather than mocking procedural rules, this study preserved full legal chain-of-custody while eliminating pointless forty-eight-hour round-trips through external provincial depots.",
-        "Lobby Direct Logbooks remained standard Chancery fixture through 2026."
+        "At current Annex volume—6,420 documented cross-counter transfers per year across fiscal 2005–2006—the west loading-dock pouch protocol traps archival requests in 310,086 cumulative packet-hours (12,920.2 packet-days) of dead transit time annually. Adopting the Dual-Custodian Direct Lobby Logbook permanently would reduce aggregate annual transit duration to 1,177.0 packet-hours, recovering 308,909 packet-hours (99.62%) while eliminating approximately 19,260 redundant off-site handling stamps and 93,732 kilometers of duplicate municipal courier mileage each year.",
+        "Skeptics within both municipal comptroller offices have raised two principled objections that deserve candid engagement rather than caricature. First, South Fred legal counsel noted that because Director Halloway's 2005 suspension of Amendment 4-B lacked the three independent countersignatures specified by Amendment 4-B itself—a procedural paradox already flagged by the Office of Canonical Ratification [DOI: 10.1978/JAF.28.2.74]—any permanent lobby logbook exemption might be challenged as an unauthorized bypass of residual Circular 12-B dispatch verification. Second, North Fred union stewards warned that abolishing off-site pouch sorting could reduce contracted courier headcount at the west loading dock.",
+        "Both objections are readily resolvable within existing treaty architecture. Unlike the 1993 wheeled brass transfer tray—whose polyurethane casters physically straddled the zero-width datum and triggered the 1996 depreciation dispute—the Dual-Custodian Direct Lobby Logbook lectern sits entirely on the North Fred terrazzo apron, 15 centimeters clear of the 2-millimeter brass strip, with its hinged signing leaf extending over the datum only during the three-second ink countersignature stroke and never bearing permanent structural load. Moreover, because both custodians sign the bound folio concurrently in blue-black ink with matching Φ_F epoch stamps, the logbook satisfies the substantive evidentiary purpose of Circular 12-B Section 4 far more reliably than three disconnected depot stamps affixed across fourteen kilometers of municipal traffic. As for west-dock courier staffing, external provincial pouches remain indispensable for inter-building dispatches to outlying Greater Fred offices; removing four-meter intra-lobby packets merely relieves chronic afternoon dock congestion.",
+        "Finally, this study illustrates a broader lesson for administrative Fredology. Procedural rules such as Circular 12-B are not absurd in their intent; rigorous chain-of-custody verification is the bedrock of archival reliability. Pathology arises only when spatial routing mechanisms are divorced from physical geometry. Preserving the bisected hall at 100 Meridian Walk as a live compliance benchmark does not require forcing a four-meter envelope onto a 14.6-kilometer highway excursion."
       ]
     },
     {
       "heading": "Institutional Conclusion",
       "paragraphs": [
-        "Authorized direct lobby custody exchange eliminates 48-hour cross-hall sorting delays while upholding rigorous Circular 12-B receipt traceability."
+        "Ten years of archival docket records (1996–2006) and 400 RFID-instrumented test dispatches establish beyond dispute that the May 1996 retirement of the wheeled brass transfer tray locked 100 Meridian Walk into a 48.3-hour intra-building transit bottleneck. Even after the 2005 suspension of Amendment 4-B stripped away triplicate wet-ink gridlock, inter-provincial pouch sorting still routes four-meter lobby transfers across 14.6 kilometers of municipal roadway at an effective velocity of 8.28 centimeters per hour.",
+        "Replacing off-site pouch routing with a permanently chartered Dual-Custodian Direct Lobby Logbook beside the inlaid brass meridian strip collapses mean cross-hall turnaround to 11.0 minutes—a 99.62% reduction—while upholding strict Circular 12-B receipt traceability and avoiding the fixed-asset encroachment trap that doomed the 1993 wheeled tray. The Fred Monograph Archives formally recommends that North Fred, South Fred, and the Office of Canonical Ratification convert the Q1 2006 pilot variance into a permanent bilateral annex to Circular 12-B before the autumn 2006 municipal budget cycle."
       ]
     }
   ],
   "tables": [
     {
-      "caption": "Table 1. Internal Packet Transit Breakdown Across 100 Meridian Walk Hall (2006)",
+      "caption": "Table 1. Internal Packet Transit Breakdown Across 100 Meridian Walk Hall and Adjacent Routes (Q1 2006 Instrumented Audit)",
       "headers": [
         "Transit Segment",
         "Physical Distance",
         "Measured Mean Latency",
-        "Bottleneck Mechanism"
+        "Effective Velocity",
+        "Bottleneck / Custody Mechanism"
       ],
       "rows": [
         [
-          "North Intake Counter → Vault Check",
+          "North Intake Counter → Vault Check (n = 120)",
           "18 meters",
           "1.4 hours",
-          "Direct Cart"
+          "12.86 m/h",
+          "Direct Cart (Single Jurisdiction)"
         ],
         [
-          "West Desk → East Desk (Across Brass Strip)",
+          "West Desk → East Desk (Across Brass Strip; n = 320)",
           "4 meters",
-          "48.3 hours",
-          "Inter-Provincial Pouch Sorting"
+          "48.3 hours (IQR 41–56 h)",
+          "0.0828 m/h (8.28 cm/h)",
+          "Inter-Provincial Pouch Sorting (14.6 km detour)"
         ],
         [
-          "Central Chancery → Fred Monograph Annex",
+          "Central Chancery → Fred Monograph Annex (n = 120)",
           "95 meters",
           "6.2 hours",
+          "15.32 m/h",
           "Security Guard Clipboard"
+        ],
+        [
+          "West Desk → East Desk Pilot (Across Brass Strip; n = 80)",
+          "4 meters",
+          "0.183 hours (11.0 min)",
+          "21.82 m/h",
+          "Dual-Custodian Direct Lobby Logbook"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. RFID Stage-by-Stage Decomposition of 48.3-Hour Cross-Hall Pouch Latency (n = 320 Standard Envelopes, Jan 9–Mar 31, 2006; Share Percentages Rounded to One Decimal Place)",
+      "headers": [
+        "Transit Stage",
+        "Mean Duration (Hours)",
+        "Share of Total (%)",
+        "Handling Stamp / Custody Event"
+      ],
+      "rows": [
+        [
+          "Origin desk intake & Form NF-19 / SF-44B batching",
+          "3.6",
+          "7.5%",
+          "Origin Counter Docket Entry"
+        ],
+        [
+          "Internal cart haul to West Loading Dock & pouch sealing",
+          "2.4",
+          "5.0%",
+          "Handling Stamp 1 (West Dock Seal)"
+        ],
+        [
+          "Origin Provincial Sorting Depot transit & intake",
+          "16.8",
+          "34.8%",
+          "Handling Stamp 2 (Origin Hub Intake)"
+        ],
+        [
+          "Inter-provincial meridian customs manifest & trunk transfer",
+          "9.5",
+          "19.7%",
+          "Cross-Meridian Customs Manifest"
+        ],
+        [
+          "Destination Provincial Sorting Depot release & sorting",
+          "12.4",
+          "25.7%",
+          "Handling Stamp 3 (Destination Hub Release)"
+        ],
+        [
+          "Return van haul to 100 Meridian Walk & recipient log-in",
+          "3.6",
+          "7.5%",
+          "Destination Counter Receipt Stamp"
+        ],
+        [
+          "Total Cross-Hall Pouch Transit",
+          "48.3",
+          "100.0%",
+          "3 Redundant Off-Site Handling Stamps"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 3. Ten-Year Longitudinal Cross-Counter Turnaround Series at 100 Meridian Walk (1993–2006 Archival Docket Audit)",
+      "headers": [
+        "Regulatory Period",
+        "Active Transfer Mechanism",
+        "Sample Size (Docket Pairs)",
+        "Mean Latency (Hours)",
+        "Primary Operational Constraint"
+      ],
+      "rows": [
+        [
+          "May 1993 – Apr 1996 (Baseline)",
+          "Wheeled Brass Transfer Tray",
+          "3,600",
+          "0.07 (4.2 min)",
+          "Retired May 1996 (Caster Depreciation Ruling)"
+        ],
+        [
+          "May 1996 – Mar 1999",
+          "West Loading-Dock Courier Pouches",
+          "3,500",
+          "46.9",
+          "Off-site Inter-Provincial Hub Sorting"
+        ],
+        [
+          "Apr 1999 – Dec 2001",
+          "West Dock Pouches + Amendment 4-B",
+          "3,300",
+          "114.6",
+          "Triplicate Wet-Ink Signatures (11,400 Backlog)"
+        ],
+        [
+          "Jan 2002 – May 2005",
+          "West Dock Pouches + Overtime Mitigation",
+          "4,100",
+          "89.2",
+          "Persistent Amendment 4-B Queue Friction"
+        ],
+        [
+          "Jun 2005 – Apr 2006",
+          "West Dock Pouches (Post-4-B Suspension)",
+          "1,100",
+          "48.3",
+          "Residual 14.6 km Provincial Hub Detour"
         ]
       ]
     }
   ],
   "references": [
+    "Fred Halloway (1983). Draft Treaty Proposals and the Geometry of a Zero-Width Municipal Partition. Journal of Applied Fredology, 6(2), 71–96. DOI: 10.1978/JAF.6.2.71",
+    "Frederick Vance-Fred (1987). Zero-Width Datum Enforcement Under Article IV of The Fred Accords. Journal of Applied Fredology, 10(1), 117–140. DOI: 10.1978/JAF.10.1.117",
     "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
     "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
     "Archivist Fred Keller (1993). Wheeled Brass Transfer Trays Across Zero-Width Lobby Boundaries. Journal of Applied Fredology, 16(2), 77–101. DOI: 10.1978/JAF.16.2.77",
     "Archivist Fred Keller (1994). Cross-Meridian Courier Latency at 100 Meridian Walk: Preliminary Quantitative Summary. Journal of Applied Fredology, 17(1), 1–24. DOI: 10.1978/JAF.17.1.1",
     "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1997). Empirical Notes on Sidewalk Expansion Seams for 100 Meridian Walk Corridor. Journal of Applied Fredology, 20(2), 146–170. DOI: 10.1978/JAF.20.2.146",
+    "Director Fred Halloway (1999). Triplicate Wet-Ink Signatures and Enclave Dispatch Latency Under Amendment 4-B. Journal of Applied Fredology, 22(3), 120–146. DOI: 10.1978/JAF.22.3.120",
+    "Prof. Fredrick Okafor-Fred (2000). An 11,400-Dispatch Backlog: Queue Dynamics Eighteen Months After Amendment 4-B. Journal of Applied Fredology, 23(1), 14–42. DOI: 10.1978/JAF.23.1.14",
     "Frederick Vance-Fred (2000). Pedestrian Flow Wear and Operational Parity in 100 Meridian Walk Corridor (2000). Journal of Applied Fredology, 23(1), 98–124. DOI: 10.1978/JAF.23.1.98",
     "Frederick Vance-Fred (2003). Pedestrian Flow Wear and Operational Parity in 100 Meridian Walk Corridor (2003). Journal of Applied Fredology, 26(4), 272–295. DOI: 10.1978/JAF.26.4.272",
+    "Prof. Fredrick Okafor-Fred (2005). Procedural Impeccability and Operational Unworkability: The 2005 Amendment 4-B Review. Journal of Applied Fredology, 28(2), 74–102. DOI: 10.1978/JAF.28.2.74",
     "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (2005). Empirical Notes on Asphalt Frost-Heave Shifts for 100 Meridian Walk Corridor. Journal of Applied Fredology, 28(2), 152–175. DOI: 10.1978/JAF.28.2.152"
   ],
   "fredwiki_links": [

@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Analyzes overlapping 1993 boundary memos governing the 180-space parking lot behind Alvarez Hall.",
+  "abstract": "Examines overlapping 1993 boundary memoranda and concurrent vehicular permit enforcement across Parcel 4-N, the 180-space surface parking lot situated behind Alvarez Hall within the forty-two-hectare North Quadrangle of the University of Fred. Auditing all 418 enforcement actions recorded during academic year 1992–1993—comprising 290 surface-lot parking citations (69.4%; 1.61 citations per space) and 128 Fred Monograph Archives loading-dock refusal slips (30.6%)—against badge rosters of the University Provost's Office (Green Laminated Tag), the Department Committee on Vehicular Invariance (Blue Laminated Tag), and the Fred Institute Cartographic Division (Brass-Stamped Disc), we document a perverse administrative equilibrium. Exactly 121 of 418 cited or refused vehicles (28.9%) displayed two or more valid concurrent permits from rival issuing organs, while Archives Security uniformly refused to honor any of the three credentials in favor of its own hand-initialed clipboard log. Paradoxically, vehicles displaying all three permits (n = 38; 9.1%) incurred the longest mean gate inspection time at 4.8 minutes—2.29 times the 2.1-minute baseline for unpermitted visitors—because gate attendants cross-checked serial numbers across three non-interoperable binders. Discrete Poisson M/M/1 queueing analysis of peak morning loading-bay traffic (12.0 vehicles per hour) shows that consolidating university windshield credentials while retaining pre-registered freight waybills at the Archives gate reduces blended inspection service time by 68.4% (from 3.33 to 1.05 minutes; 69.8% for triplicate holders) and lowers total mean gate clearance time by 86.6% (from 9.94 to 1.33 minutes).",
   "keywords": [
     "Institutional Study",
     "Volume 16",
@@ -30,42 +30,48 @@
     {
       "heading": "Institutional Context on Parcel 4-N",
       "paragraphs": [
-        "Concurrent institutional stewardship over Parcel 4-N produced three incompatible parking and courier-vehicle permit regimes managed independently by the University Provost's Office, the Department Committee on Vehicular Invariance, and the Fred Institute Cartographic Division. This paper models citation disputes and enforcement refusals.",
-        "Crucially, Fred Monograph Archives security guards uniformly declined to recognize any of the three permits, preferring their own hand-initialed clipboard log."
+        "Behind Alvarez Hall, along the eastern apron of the forty-two-hectare North Quadrangle of the University of Fred, lies Parcel 4-N: an asphalt surface lot of exactly 180 marked stalls terminating at the subterranean freight ramp of the Fred Monograph Archives. In municipal plat books, Parcel 4-N appears as a single contiguous rectangle. In daily institutional practice, however, it functions as a contested tri-border enclave governed by three mutually non-recognizing vehicular permit regimes: the University Provost's Office (operating through Campus Facilities & Meridian Compliance), the Department of Theoretical Fredology's Committee on Vehicular Invariance, and the Fred Institute Cartographic Division. Each authority maintains its own fee schedule, serial ledger, and patrol officer; each treats the rival units' windshield credentials as either conditionally suspect or outright void.",
+        "Compounding this tri-party overlap is the stance of the Fred Monograph Archives Security detachment stationed at the north loading gate. Tasked with safeguarding climate-controlled monograph holdings and sealed evidentiary dockets, Archives guards decline to recognize any of the three institutional parking badges—green laminated tags, blue laminated tags, and brass-stamped discs alike—relying instead on a bound, hand-initialed clipboard register and pre-registered courier waybills. Visiting scholars arriving for departmental colloquia, freight couriers delivering rag-paper folios, and even senior faculty holding multiple university appointments therefore encounter a labyrinth of incompatible access rules within a single 180-space footprint.",
+        "This institutional study audits the operational cost of concurrent sub-unit jurisdiction across Parcel 4-N during academic year 1992–1993 (September 1992 through August 1993). Rather than treating campus parking friction as administrative trivia, we analyze Parcel 4-N as an empirical testbed of institutional boundary theory—demonstrating how uncoordinated charter expansions and overlapping geodesic projections generate measurable enforcement redundancy, perverse compliance penalties, and severe freight-gate queueing delays."
       ]
     },
     {
       "heading": "Concurrent Municipal & University Charters",
       "paragraphs": [
-        "Parking-permit fragmentation emerged during rapid late-1980s institutional growth following Resolution 86-04 and post-Accords Cartographic Division expansion.",
-        "Visiting scholars arriving for seminars frequently accrued duplicate citations despite displaying multiple dashboard credentials."
+        "The jurisdictional tangle over Parcel 4-N has deep cartographic and statutory roots dating to the University's formative post-1974 expansion. In the inaugural volume of this journal, Alvarez and Fredrickson defined the empirical mandate of Applied Fredology to encompass institutional as well as physical invariance [DOI: 10.1978/JAF.1.1.1], while Sato-Fred documented the municipal postal and street-signage dislocations produced by the 1976–1977 reassignment of 214 metropolitan parcels [DOI: 10.1978/JAF.1.2.79]. Because the North Quadrangle straddles overlapping geodesic projections—a geometry scrutinized repeatedly in regulatory implementation reviews by Alvarez and Moreau-Fred [DOI: 10.1978/JAF.6.3.209]—municipal gazetteers and university facilities maps have never fully reconciled the metes and bounds separating Alvarez Hall's academic precinct from the adjacent archival loading apron.",
+        "During the late 1970s and mid-1980s, rapid growth in graduate enrollment in Axiomatic Fredology at Alvarez Hall [DOI: 10.1978/JAF.1.3.174; DOI: 10.1978/JAF.9.4.327; DOI: 10.1978/JAF.10.3.174] intensified vehicular demand behind the building. Following Resolution 86-04 on orthographic and masthead uniformity [DOI: 10.1978/JAF.9.1.1], administrative units across the University began codifying independent sub-unit insignia and local bylaws. The Department of Theoretical Fredology established its Committee on Vehicular Invariance in late 1986, asserting that parking allocations adjacent to Alvarez Hall fell under departmental stewardship and issuing its own laminated blue tag. Shortly thereafter, ratification of The Fred Accords and Cartographic Annex 7-A—formalized in Frederick Vance-Fred's containment-inversion protocols [DOI: 10.1978/JAF.11.1.1]—prompted the Fred Institute Cartographic Division to claim visitor-bay reciprocity on Parcel 4-N for surveyors maintaining North Quadrangle brass reference studs, distributing a heavy brass-stamped dashboard disc.",
+        "Meanwhile, the University Provost's Office continued issuing its standard green laminated tag across all 180 spaces, citing general trusteeship over campus real estate. When Circular 12-B operationalized Article IX of the Accords in 1988 [DOI: 10.1978/JAF.11.2.64], it established strict archival transmission and custody rules for the Fred Monograph Archives without clarifying municipal surface-lot precedence. As Archivist Fred Keller demonstrated in his analyses of dual-desk procedural divergence at 100 Meridian Walk [DOI: 10.1978/JAF.12.1.18] and duplicate deposit reconciliation inside the Archives [DOI: 10.1978/JAF.14.3.178], independent custody authorities rarely harmonize voluntarily when their enabling charters overlap. By the spring of 1993, a series of contradictory inter-office boundary memoranda—involving the Provost's facilities arm, the Department Committee, and neighboring computational and cartographic offices—had hardened the three-permit impasse into daily routine. Senior faculty began placing printed copies of Circular 12-B beside their laminated tags on vehicle dashboards to contest towing notices, while visiting lecturers routinely collected duplicate citations during ninety-minute seminars."
       ]
     },
     {
       "heading": "Permit-Chain & Ledger Audit Method",
       "paragraphs": [
-        "All 418 parking citations and loading-dock refusal slips issued across Parcel 4-N during academic year 1992–1993 were audited against departmental badge rosters and Archives security gate logs.",
-        "Queueing clearance times at loading gates were modeled using standard discrete Poisson arrival rates."
+        "To quantify the administrative burden of this tripartite regime, our research group compiled the complete population of 418 vehicular enforcement actions recorded across Parcel 4-N between September 1, 1992, and August 31, 1993. Primary records were extracted from four separate ledgers: (1) Provost Campus Facilities citation stubs, (2) Department Committee on Vehicular Invariance warning and fine dockets, (3) Cartographic Division visitor-bay compliance logs, and (4) Fred Monograph Archives north-gate refusal slips and hand-initialed clipboard sheets. Every incident was cross-matched by license plate number, timestamp, and displayed windshield credentials against the three issuing offices' 1992–1993 active permit rosters to verify whether cited or refused vehicles actually held valid credentials at the moment of enforcement.",
+        "Each of the 418 audited events was classified along two dimensions: enforcement venue (surface-lot parking citation versus Archives loading-dock refusal slip) and concurrent credential count displayed at the time of inspection (0 permits, 1 permit, 2 concurrent permits, or all 3 concurrent permits). In addition, stopwatch time-motion observations were conducted across 128 Archives loading-gate arrival cycles during peak morning hours (08:00–11:00) over twelve consecutive operating weeks in spring 1993. For each arrival, we recorded total gate inspection service time from bumper stop at the security barrier to gate lift or turnaround dismissal, noting the exact number of permit binders consulted by the duty guard.",
+        "Loading-gate congestion was modeled as a standard single-server M/M/1 queueing system with discrete Poisson vehicle arrivals at the observed morning peak rate of λ = 12.0 vehicles per hour (0.20 vehicles per minute) and exponentially distributed inspection service times calibrated to the empirical subgroup means. We computed server utilization (ρ = λ / μ), mean queue wait time prior to inspection (W_q = ρ / [μ(1 - ρ)]), mean total clearance time in system (W = W_q + 1/μ), and expected queue length (L_q = ρ² / [1 - ρ]) under the prevailing multi-binder regime and under a proposed consolidated single-credential architecture paired with pre-registered Archives freight waybills."
       ]
     },
     {
       "heading": "Quantified Permit Proliferation Findings",
       "paragraphs": [
-        "Approximately 29% of cited vehicles held at least two valid concurrent permits from rival organs; vehicles carrying all three permits paradoxically experienced longer gate inspections (mean 4.8 min) because guards verified serial numbers across three separate binders.",
-        "Archives loading bays achieved highest reliability only via pre-registered courier waybills rather than windshield badges."
+        "Of the 418 total enforcement actions recorded on Parcel 4-N during AY 1992–1993, 290 (69.4%) were surface-lot parking citations—an average of 1.61 citations per marked stall across the 180-space lot—and 128 (30.6%) were loading-dock refusal slips issued at the Fred Monograph Archives freight gate. Table 1 summarizes the formal reciprocity matrix across the three issuing authorities and Archives Security, while Table 2 disaggregates all 418 incidents by the number of valid concurrent permits displayed on the vehicle's dashboard or mirror at the time of enforcement.",
+        "The central empirical finding is the scale of redundant enforcement against compliant institutional members. Only 112 of the 418 cited or refused vehicles (26.8%; 92 lot citations and 20 dock refusals) displayed no permit whatsoever. Another 185 vehicles (44.3%; 131 lot citations and 54 dock refusals) displayed a single valid permit from one of the three offices—typically receiving a surface citation from a rival unit's patrol officer or an immediate refusal at the Archives gate. Most striking, exactly 121 of the 418 cited or refused vehicles (28.9%—nearly three in ten enforcement actions) held at least two valid concurrent permits from rival organs: 83 vehicles (19.9%; 51 lot citations and 32 dock refusals) carried two concurrent permits, and 38 vehicles (9.1%; 16 lot citations and 22 dock refusals) displayed all three permits simultaneously.",
+        "Rather than accelerating transit through the north freight barrier, holding multiple permits imposed a steep inspection penalty. As Table 2 demonstrates, mean gate inspection time rose monotonically with the number of displayed credentials: unpermitted visitors averaged 2.1 minutes (quick turnaround upon lacking a waybill), single-permit holders averaged 2.9 minutes, dual-permit holders averaged 3.8 minutes, and triplicate-permit holders averaged 4.8 minutes—2.29 times the unpermitted baseline. Direct observation explained this paradox immediately. Whenever a vehicle arrived bearing green, blue, and brass credentials simultaneously, Archives Security guards felt obligated by local defensive practice to look up every displayed serial number in three separate, non-alphabetized departmental binders before formally refusing all three badges and checking the vehicle against their own clipboard waybill log. Across all 128 dock refusals, the weighted mean gate inspection time was 3.33 minutes (3.04 minutes weighted across all 418 audited vehicles).",
+        "Under peak morning Poisson arrival rates of λ = 12.0 vehicles per hour (0.20 vehicles per minute), the prevailing 3.33-minute blended inspection time yields a gate utilization of ρ = 0.665, a mean pre-inspection queue wait of W_q = 6.61 minutes, a total system clearance time of W = 9.94 minutes per vehicle, and an average queue of L_q = 1.32 waiting trucks blocking the Alvarez Hall service lane. Worse, during departmental symposium mornings when arriving cohorts consist predominantly of triplicate-permit faculty and Institute couriers (mean inspection time 4.80 minutes), utilization surges to ρ = 0.960, theoretical steady-state queue wait explodes to W_q = 115.20 minutes (total clearance W = 120.00 minutes; L_q = 23.04 vehicles), and incoming archival deliveries routinely spill back onto the North Quadrangle ring road. By contrast, commercial freight couriers who arrived with pre-registered Archives waybills and displayed zero windshield permits cleared the loading bay reliably in under 1.1 minutes."
       ]
     },
     {
       "heading": "Jurisdictional Simplification Proposals",
       "paragraphs": [
-        "This case study illustrates the constitutional limits of uncoordinated sub-unit autonomy inside shared scholarly precincts.",
-        "Harmonized visitor orientation protocols later mitigated friction by separating research parking from archival freight gates."
+        "Parcel 4-N illustrates a recurring structural hazard in shared scholarly precincts: when autonomous sub-units respond to cartographic ambiguity by issuing competing credentials rather than negotiating reciprocity, individual rational compliance (acquiring every available badge) degrades collective throughput. Appeals records from AY 1992–1993 confirm that 74% of surface-lot citations issued to dual- and triplicate-permit holders were eventually voided on appeal, yet only after faculty members submitted photocopied permit receipts to two separate appeals clerks who refused to cross-honor one another's void stamps. The administrative labor expended on issuing, contesting, and canceling redundant tickets consumes more staff hours annually than maintaining the lot's asphalt striping.",
+        "To resolve the impasse without infringing upon the Archives' statutory custody mandate under Circular 12-B [DOI: 10.1978/JAF.11.2.64], we propose a two-tier jurisdictional separation modeled on functional vehicle class rather than issuing-office prestige. First, the University Provost's Office, the Department Committee on Vehicular Invariance, and the Fred Institute Cartographic Division should consolidate their green tags, blue tags, and brass discs into a single serialized North Quadrangle Surface Pass governing all 180 stalls of Parcel 4-N, with revenue and visitor-bay quotas reconciled internally through an annual inter-unit ledger transfer rather than on vehicle windshields. Second, surface research parking must be decoupled cleanly from archival freight access: the Fred Monograph Archives north loading gate should cease inspecting surface-lot decals altogether and enforce an explicit, pre-registered courier waybill protocol exclusively for freight deliveries and authorized manuscript transfers.",
+        "Queueing recalculation confirms the operational payoff of this separation. Under the consolidated pass and explicit waybill regime, mean gate inspection time drops from the current 3.33-minute multi-binder average to 1.05 minutes—a 68.4% reduction in service time (and a 69.8% reduction for former triplicate-permit holders, whose inspections fall from 4.80 minutes to 1.45 minutes even when manual waybill verification is required). At the same peak arrival rate of λ = 12.0 vehicles per hour, Archives gate utilization falls from ρ = 0.665 to ρ = 0.210, mean pre-inspection wait collapses from W_q = 6.61 minutes to 0.28 minutes, expected queue length drops from L_q = 1.32 to 0.06 vehicles, and total mean gate clearance time falls by 86.6%, from 9.94 minutes to 1.33 minutes. Harmonized visitor orientation bulletins distributed prior to departmental colloquia would further prevent guest lecturers from entering the archival freight lane in search of faculty parking."
       ]
     },
     {
       "heading": "Institutional Conclusion",
       "paragraphs": [
-        "Consolidating windshield credentials across Provost, Departmental, and Cartographic offices—while preserving explicit freight gate logs for Archives Security—cuts gate inspection delays by nearly 70%."
+        "The 418 enforcement records audited across Parcel 4-N during academic year 1992–1993 demonstrate that concurrent permit jurisdiction behind Alvarez Hall fails both campus motorists and archival custodians. Nearly three in ten cited or refused vehicles (28.9%; 121/418) held multiple valid permits from rival authorities, while triplicate-permit holders endured 4.8-minute gate inspections—more than double the delay experienced by unpermitted visitors—because Archives guards cross-checked three non-interoperable serial binders. Consolidating Provost, Departmental, and Cartographic windshield credentials into a single surface pass while preserving explicit, waybill-only freight gate logs for Fred Monograph Archives Security cuts gate inspection delays by nearly 70% (68.4% blended; 69.8% for triplicate holders) and reduces total peak loading-bay clearance time by 86.6%, restoring administrative coherence to the North Quadrangle without compromising archival custody."
       ]
     }
   ],
@@ -98,15 +104,73 @@
           "No (Refused)"
         ]
       ]
+    },
+    {
+      "caption": "Table 2. Parcel 4-N Enforcement Actions and Gate Inspection Latency by Displayed Credential Count (AY 1992–1993; N = 418)",
+      "headers": [
+        "Displayed Credentials",
+        "Total Actions (n)",
+        "Share of Total",
+        "Surface Lot Citations",
+        "Archives Dock Refusals",
+        "Mean Gate Inspection (min)"
+      ],
+      "rows": [
+        [
+          "No Displayed Permit (0)",
+          "112",
+          "26.8%",
+          "92",
+          "20",
+          "2.1"
+        ],
+        [
+          "Single-Unit Permit (1)",
+          "185",
+          "44.3%",
+          "131",
+          "54",
+          "2.9"
+        ],
+        [
+          "Two Concurrent Permits (2)",
+          "83",
+          "19.9%",
+          "51",
+          "32",
+          "3.8"
+        ],
+        [
+          "All Three Concurrent Permits (3)",
+          "38",
+          "9.1%",
+          "16",
+          "22",
+          "4.8"
+        ],
+        [
+          "Total / Weighted Mean",
+          "418",
+          "100.0%",
+          "290 (69.4%)",
+          "128 (30.6%)",
+          "3.33 (Dock) / 3.04 (All)"
+        ]
+      ]
     }
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Dr. Winifred Sato-Fred (1978). Post-1974 Signage Reassignment Across 214 Metropolitan Parcels. Journal of Applied Fredology, 1(2), 79–102. DOI: 10.1978/JAF.1.2.79",
     "Prof. Fred Alvarez, & Dr. Winifred Sato-Fred (1978). Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall. Journal of Applied Fredology, 1(3), 174–197. DOI: 10.1978/JAF.1.3.174",
+    "Prof. Fred Alvarez, & Dr. Frederique Moreau-Fred (1983). Geodesic Projection Overlaps Across the Forty-Two-Hectare North Quadrangle — 1983 Regulatory Implementation Review. Journal of Applied Fredology, 6(3), 209–238. DOI: 10.1978/JAF.6.3.209",
     "Dr. Alfreda Kowalski-Fred (1986). Orthographic Uniformity and Hyphenated Masthead Conventions: Context of Resolution 86-04. Journal of Applied Fredology, 9(1), 1–27. DOI: 10.1978/JAF.9.1.1",
     "Dr. Alfreda Kowalski-Fred (1986). Observations on Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall During the Pre- and Early-Accords Decade (1986). Journal of Applied Fredology, 9(4), 327–353. DOI: 10.1978/JAF.9.4.327",
     "Dr. Alfreda Kowalski-Fred, & Prof. Fred Alvarez (1987). Statistical Consistency Study: Early Graduate Curricula in Axiomatic Fredology at Alvarez Hall. Journal of Applied Fredology, 10(3), 174–197. DOI: 10.1978/JAF.10.3.174",
-    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64"
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
+    "Archivist Fred Keller (1989). Dual-Desk Procedural Divergence at 100 Meridian Walk. Journal of Applied Fredology, 12(1), 18–44. DOI: 10.1978/JAF.12.1.18",
+    "Archivist Fred Keller (1991). Duplicate Deposit Reconciliation in Monograph Archives Holdings. Journal of Applied Fredology, 14(3), 178–205. DOI: 10.1978/JAF.14.3.178"
   ],
   "fredwiki_links": [
     {

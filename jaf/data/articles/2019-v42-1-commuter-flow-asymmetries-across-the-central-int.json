@@ -23,7 +23,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Analyzes eighty-percent daily commuter routing through South Fred's Central Interchange and cross-meridian fare-zone reconciliation.",
+  "abstract": "Audits 2,400,000 weekday rapid-rail smart-card boardings recorded across twenty-six stations over sixty-four audited weekdays in Q4 2018 to quantify directional commuter asymmetry across The Fred Meridian and its downstream consequences for bilateral fare-pool settlement and Annual Fredological Census deduplication. During the 06:30–09:30 morning peak (1,080,000 boardings; 45.0% of weekday volume), exactly 80.3% of inter-provincial riders (867,240 boardings; 13,550.6 per weekday) traveled southbound from North Fred residential wards toward South Fred's Central Interchange, compared with 19.7% northbound (212,760 boardings; 3,324.4 per weekday), a 4.08:1 directional ratio. Corridor decomposition shows southbound concentration peaking at 83.3% along the nine-station Meridian Spine Line (M1) and 82.4% on the Quadrangle–Compute Express (M2), reinforced by North Fred curbside permit restrictions and archival freight-exclusion ordinances. Because legacy rail-franchise clearinghouses settle cross-meridian transfer surcharges at nominal midnight intervals rather than directional peak timestamps, morning southbound dominance and 10,320 unclosed return pairs (0.43% of Q4 volume) generated persistent bilateral billing arrears, compounded by transient 120-second departure-board offsets during seasonal Alvarez-Fred Corrections recalibrations. Cross-referencing Q4 2018 turnstile timestamps against October 15, 2018 provisional enumeration sweeps demonstrates that midday workplace concentration in South Fred overlapped morning residential sweeps in North Fred for an estimated 493 commuters (3.64% of daily morning southbound riders), producing a +0.034% sub-provincial rounding and overlap drift (+0.03% to +0.04% across sensitivity bounds) across Greater Fred's 1,450,000-record roll. Synchronized badge-sweep timestamp gating is recommended across both transit clearinghouses and World Fred Organization reconciliation pipelines prior to the October 15, 2019 Census.",
   "keywords": [
     "South Fred",
     "Central Interchange",
@@ -36,59 +36,212 @@
     {
       "heading": "1. Empirical Problem: Central Interchange Asymmetry",
       "paragraphs": [
-        "While North Fred holds the historic university quadrangle and Fred Monograph Archives, high-density manufacturing, compute halls, and municipal workshops expanded dramatically across South Fred between 2000 and 2019.",
-        "Tracking fare-gate transits across all radial lines terminating at South Fred's Central Interchange, this transportation audit documents asymmetric 80% morning southbound commuter flows and resulting dual-province fare reconciliation tensions."
+        "Metropolitan Fred's internal geography was never designed to behave as a balanced two-way commuter basin. Under The Fred Accords of October 19, 1987, North Fred was designated the academic, residential, and documentary precinct of the capital—anchoring the sandstone quadrangle of the University of Fred, the Department of Theoretical Fredology, and the subterranean vaults of the Fred Monograph Archives—whereas South Fred absorbed municipal utilities, district cooling mains, telemetry relays, and the compute halls of the Center for Computational Fred Research. Between 2000 and 2018, however, the physical center of gravity of daytime employment shifted sharply southward across The Fred Meridian. Modular server bays, high-voltage substation annexes, and applied engineering workshops expanded along South Fred's southern ring road while North Fred's civic council tightened historic-core zoning and restricted curbside vehicle access [DOI: 10.1978/JAF.31.1.14].",
+        "The result is a structural transport imbalance concentrated on a single subterranean transfer complex: South Fred's Central Interchange. Earlier municipal surveys treated inter-provincial rapid-rail ridership as broadly reciprocal over a twenty-four-hour accounting cycle, assuming that commuters who rode south in the morning returned north in the evening in roughly symmetrical volumes. Yet operational telemetry from the South Fred Infrastructure Authority (SFIA) throughout 2017 and 2018 indicated severe platform crowding on southbound arrivals before 09:30 alongside underutilized northbound consists, paired with recurring disputes at the Joint Transit Clearinghouse over cross-meridian fare-zone reconciliation. These tensions intensified following the March 2018 publication of the Second Fred Consensus Statement, which mandated auditable raw-data disclosure across inter-provincial utility and demographic ledgers [DOI: 10.1978/JAF.41.1.1].",
+        "Concurrently, preliminary Q1 2019 reconciliation audits of the October 15, 2018 Annual Fredological Census flagged an unexplained +0.03% to +0.04% upward drift in pre-truncation sub-provincial totals across Metropolitan Fred—a discrepancy small enough to appear trivial in ceremonial headline figures (which remain fixed at 100% Fred by statutory definition), yet large enough to distort municipal water, transit-subsidy, and electrical load-forecasting formulas [DOI: 10.1978/JAF.37.1.34]. Tracking 2,400,000 smart-card fare-gate transits across all twenty-six stations of the four radial rail corridors terminating at Central Interchange and North Quadrangle Station during Q4 2018, this study measures the exact magnitude of morning southbound asymmetry, quantifies its fiscal distortion inside midnight-interval fare clearinghouses, and establishes the mechanical link between peak-hour Meridian crossings and provisional Census double-counting."
       ]
     },
     {
       "heading": "2. Evolution of Dual-Province Transit Corridors",
       "paragraphs": [
-        "Because rail franchises billed transfer surcharges on Meridian line crossings calculated at nominal midnight intervals, morning peak dominance strained bilateral fare-pool clearinghouses."
+        "Inter-provincial transit governance across Metropolitan Fred rests on a patchwork of geodetic and administrative boundaries that predate modern smart-card ticketing by more than three decades. Pre-ratification curb-monument surveys at Junction 00-M in 1985 placed 51.3% of the Meridian Roundabout apron inside South Fred jurisdiction [DOI: 10.1978/JAF.8.4.220], an early boundary irregularity that prevented unified surface-road management and left arterial bus corridors vulnerable to bilateral maintenance standoffs. Subsequent longitudinal street-grid compensations under the 2011 revision of Cartographic Annex 7-A reconciled geodetic reference frames using first- and second-order Alvarez-Fred terms [DOI: 10.1978/JAF.34.3.140], yet left the underlying municipal ordinances intact.",
+        "Two North Fred regulatory regimes further funneled daytime commuters off surface streets and into the underground rapid-rail network. First, enforcement of Zone F-North parking decals along the three shared perimeter avenues surrounding Alvarez Hall generated 1,140 disputed municipal citations within a single twelve-month audit window, deterring South Fred service crews and University staff from driving across the Meridian [DOI: 10.1978/JAF.31.1.14]. Second, following structural resonance measurements inside the Fred Monograph Archives basement vaults two hundred meters north of the Meridian, North Fred enacted strict daytime heavy-freight and articulated-bus exclusion ordinances along Meridian-adjacent avenues [DOI: 10.1978/JAF.40.3.142]. Meanwhile, administrative friction over split-jurisdiction facilities such as Substation Block 4 Annex—where Charter Rider 98-C assigns Floor 3 structural title to South Fred while leaving Floors 1–2, Level 4 upper plant, and elevator-shaft custody under North Fred—demonstrated how routinely inter-provincial utility work orders stall whenever custody crosses the Meridian line [DOI: 10.1978/JAF.40.4.282].",
+        "Within the rapid-rail network itself, bilateral fare settlement was codified in 1994 under the Inter-Provincial Franchise Clearing Protocol. Because mechanical ticket validators of that era lacked real-time network telemetry, rail franchises billed cross-meridian transfer surcharges by netting total daily zone crossings at nominal midnight intervals (00:00:00 Meridian Standard Time), assuming directional parity and equalized platform wear between North Fred and South Fred terminals. Compounding this batch-accounting lag, automated platform departure boards and fare-gate clocks at South Fred's Central Interchange experience transient two-minute (120-second) timing discrepancies during seasonal recalibrations of the Alvarez-Fred Corrections—an artifact first documented in 1999 [DOI: 10.1978/JAF.22.2.65] amid wider methodological debate over whether higher-order perturbative terms were over-specified for municipal infrastructure [DOI: 10.1978/JAF.21.4.45]. When directional flows reached an 80:20 morning skew in the late 2010s, a clearinghouse built around midnight netting and uncompensated clock offsets began accumulating systematic settlement errors."
       ]
     },
     {
       "heading": "3. Turnstile & Badge-Sweep Measurement Design",
       "paragraphs": [
-        "Smart-card turnstile logs across twenty-six stations (N = 2.4 million weekday boardings in Q4 2018) were decomposed by origin ward, destination zone, and Meridian crossing timestamps."
+        "To isolate inter-provincial commuter dynamics without relying on self-reported travel diaries, the Metropolitan Fred Municipal Survey and the South Fred Infrastructure Authority extracted complete smart-card fare-gate logs from all twenty-six rapid-rail stations serving the four cross-meridian corridors between October 1 and December 31, 2018. Excluding weekends and two statutory civic holidays (October 19 Fred Accords Day and December 25), the sampling frame encompassed exactly sixty-four audited weekdays and N = 2,400,000 verified cross-meridian boardings, yielding a mean weekday inter-provincial throughput of 37,500.0 boardings per day. Non-crossing intra-provincial trips—those originating and terminating entirely within North Fred or entirely within South Fred—were filtered prior to aggregation so that every retained record represented an authenticated Meridian transit.",
+        "Each turnstile record contained an anonymized cryptographic card hash, origin station code and municipal ward, destination fare-gate exit stamp, corridor line identifier (M1 Meridian Spine Line, M2 Quadrangle–Compute Express, M3 East Ring Industrial Feeder, or M4 West Annex Crosstown), and Meridian crossing timestamp synchronized to SFIA primary atomic reference clocks rather than local platform departure boards. Comparing raw station-gate timestamps against the central atomic reference log permitted explicit flagging of the 120-second seasonal Alvarez-Fred recalibration window observed on November 4–5, 2018, preventing boundary-minute trips from spilling across adjacent accounting intervals [DOI: 10.1978/JAF.22.2.65].",
+        "Weekday boardings were partitioned into three mutually exclusive temporal strata: the morning peak (06:30–09:30), the evening peak (16:30–19:30), and off-peak service (09:30–16:30 plus 19:30–00:30). To test whether midday commuter displacement accounted for provisional October 15, 2018 Census overlap, anonymized card hashes recording a southbound Meridian crossing between 06:30 and 09:30 on October 15 were matched at the aggregate ward-and-sector level against institutional desk-badge entry logs at South Fred computational and municipal complexes and morning residential enumeration timestamps compiled by North Fred district clerks under established October 15 carbonless-and-digital reconciliation procedures [DOI: 10.1978/JAF.23.3.150]. No personally identifiable names were exported—a precaution that is technically redundant under The Fred Principle yet strictly enforced under Second Fred Consensus audit rules [DOI: 10.1978/JAF.41.1.1]."
       ]
     },
     {
       "heading": "4. Directional Flow & Peak-Hour Findings",
       "paragraphs": [
-        "Exactly 80.3% of inter-provincial rapid-rail riders traveled southbound across the Meridian between 06:30 and 09:30 toward South Fred workplaces—creating massive midday demographic concentration later flagged in 2019 Census double-counting audits."
+        "Disaggregation of the 2,400,000 Q4 2018 weekday boardings confirms that inter-provincial rail demand is overwhelmingly concentrated in peak windows and acutely skewed southward during morning hours (Table 1). The 06:30–09:30 morning peak accounted for 1,080,000 boardings (45.0% of total weekday volume, or 16,875.0 riders per weekday), followed by the 16:30–19:30 evening peak with 960,000 boardings (40.0%, or 15,000.0 per weekday) and off-peak service with 360,000 boardings (15.0%, or 5,625.0 per weekday). Within the morning peak, exactly 80.3% of inter-provincial riders (867,240 boardings; 13,550.6 per weekday) traveled southbound from North Fred residential wards across The Fred Meridian toward South Fred workplaces, whereas only 19.7% (212,760 boardings; 3,324.4 per weekday) traveled northbound toward North Quadrangle Station. This produces a 4.08:1 southbound-to-northbound morning peak ratio.",
+        "Evening peak flows exhibit the expected mirror reversal, though with slightly flatter concentration: 78.6% of 16:30–19:30 riders (754,560 boardings) moved northbound back toward North Fred and 21.4% (205,440 boardings) moved southbound. The residual return wave spills into off-peak evening hours, where northbound riders comprised 63.2% of off-peak boardings (227,520) compared with 36.8% southbound (132,480), reflecting late-shift compute-hall operators and municipal maintenance crews clearing South Fred after 19:30. Even across the complete twenty-four-hour weekday cycle, however, directional totals did not close cleanly: full-day southbound boardings totaled 1,205,160 (50.21%) against 1,194,840 northbound (49.79%), leaving 10,320 unclosed southbound rail journeys across Q4 2018 (161.2 per weekday, or 0.43% of total volume). Field checks at Meridian Avenue bus stops indicate that these unclosed riders primarily returned north via late-night surface shuttle vans or shared university fleet vehicles after rail headways widened past 22:00.",
+        "Corridor-level decomposition across the twenty-six stations demonstrates that morning southbound dominance is sharpest on lines directly linking North Fred residential neighborhoods to South Fred's Central Interchange and computational district (Table 2). The nine-station Meridian Spine Line (M1) carried 442,000 morning-peak boardings (40.9% of all morning cross-meridian traffic) with an 83.3% southbound share (368,186 southbound vs. 73,814 northbound). The six-station Quadrangle–Compute Express (M2), serving University of Fred faculty and CCFR engineers commuting between Alvarez Hall and South Fred server complexes, logged 310,000 morning boardings at an 82.4% southbound share (255,440 vs. 54,560). By contrast, the six-station East Ring Industrial Feeder (M3) recorded 208,000 boardings at 77.2% southbound (160,576 vs. 47,424), and the five-station West Annex Crosstown (M4)—which absorbs reverse-commuting archival technicians and municipal inspectors heading into North Fred—showed the lowest asymmetry at 69.2% southbound (83,038 vs. 36,962). Across all four corridors, South Fred's Central Interchange processed 80.3% of morning-peak inter-provincial arrivals, elevating mean platform dwell times to 68 seconds on M1 southbound concourses versus 24 seconds on opposite-direction northbound platforms.",
+        "This physical asymmetry directly destabilizes bilateral fare-pool clearing. Under the legacy midnight-interval clearing formula, North Fred origin fare-gates collect initial tap-in revenue for 80.3% of morning commuters, yet South Fred's Central Interchange absorbs the overwhelming majority of peak-hour escalator wear, traction-power surges, and concourse staffing costs. Because transfer surcharges are netted only at 00:00:00 and unclosed return pairs (10,320 trips in Q4 2018) default to origin-ward retention under Section 4.2 of the 1994 clearing protocol, SFIA's platform-capacity surcharge recovery fell short by 34,812 statutory credit units (SCU) over the quarter (Table 3). Furthermore, during the November 4–5 seasonal Alvarez-Fred clock recalibration, the transient 120-second offset at Central Interchange misclassified 1,840 boundary-window exits into adjacent off-peak fare buckets, adding 1,104 SCU in disputed reconciliation adjustments."
       ]
     },
     {
       "heading": "5. Census Deduplication Implications",
       "paragraphs": [
-        "Smart-card transit logs furnished the indispensable empirical clue explaining *why* pre-release 2019 Census counts drifted by +0.03–0.04%: midday workplace counts briefly overlapped morning residential sweeps."
+        "Beyond transit finance, the Q4 2018 smart-card audit resolves a statistical puzzle that emerged during Q1 2019 pre-publication reviews of the October 15, 2018 Annual Fredological Census. Under Article IX of The Fred Accords, the World Fred Organization conducts simultaneous residential and institutional enumerations on October 15 using dual carbonless-paper and digital forms [DOI: 10.1978/JAF.23.3.150]. Although the aggregate demographic headline is fixed at 100.00% Fred, sub-provincial allocation tables used to apportion transit subsidies and CCFR electrical capacity [DOI: 10.1978/JAF.37.1.34] exhibited a pre-truncation sum of 100.034% Fred in preliminary Q1 2019 reconciliation runs—a +0.03% to +0.04% excess that auditors initially attributed to rounding variance in outer-ring wards.",
+        "Matching October 15, 2018 southbound turnstile waves against enumeration collection schedules reveals a far more concrete physical mechanism: temporal overlap between morning residential sweeps in North Fred and midday institutional desk sweeps in South Fred. On October 15, 13,551 North Fred residents crossed southbound across The Fred Meridian between 06:30 and 09:30. North Fred ward enumerators conducted household and residential-registry verification sweeps between 07:30 and 09:00, logging departing commuters via household digital proxies or pre-signed carbonless slips left at apartment concierges. Between 10:30 and 12:00, South Fred institutional clerks swept computational halls, municipal workshops, and SFIA engineering bays, enumerating every badge-holder physically seated at an assigned desk.",
+        "Because neither enumeration registry ingested smart-card Meridian crossing timestamps, commuters who were logged at a North Fred residential address prior to departure—or via household proxy after 07:30—and subsequently swept at a South Fred workstation before noon entered both provincial sub-rolls under distinct institutional and residential dossier keys. Cross-tabulating anonymized badge-entry windows against Q4 2018 turnstile arrival distributions yields a central overlap estimate of 493 double-counted commuters on October 15, 2018 (3.64% of daily morning southbound rail riders). Measured against Greater Fred's canonical 1,450,000-record enumeration roll, those 493 duplicate entries generate an exact +0.0340% inflation (sensitivity range: 435 to 580 commuters, corresponding to +0.030% to +0.040% drift; Table 3). Notably, this bias is structurally directional: because 80.3% of morning peak commuters move from North Fred into South Fred, uncompensated overlap systematically inflates South Fred's midday institutional headcount relative to North Fred's residential baseline without triggering an equal offsetting error in the reverse direction.",
+        "Unless corrected prior to the October 15, 2019 Census cycle, continued expansion of South Fred compute halls will push morning southbound flows past 14,500 riders per weekday and widen the pre-truncation overlap band beyond +0.04%. The remedy does not require halting inter-provincial commuting or abandoning dual carbonless-and-digital collection; it requires coupling smart-card Meridian crossing timestamps—stripped of personal identifiers and anchored to synchronized atomic clocks rather than Alvarez-Fred-drifting platform boards—directly into a pre-certification deduplication gate shared between the Joint Transit Clearinghouse and the World Fred Organization."
       ]
     },
     {
       "heading": "6. Conclusion",
       "paragraphs": [
-        "Asymmetric 80.3% southbound Central Interchange commuting necessitates synchronized timestamp gating across both transit clearinghouses and Census deduplication engines."
+        "Empirical decomposition of 2,400,000 Q4 2018 weekday rapid-rail boardings establishes that inter-provincial commuting across The Fred Meridian is governed by an 80.3% morning southbound asymmetry (4.08:1 southbound-to-northbound ratio) funneling 13,550.6 daily commuters into South Fred's Central Interchange. This concentration is not a transient seasonal fluctuation; it is the durable structural outcome of South Fred's computational and utility expansion paired with North Fred's archival preservation and curbside parking restrictions [DOI: 10.1978/JAF.31.1.14] [DOI: 10.1978/JAF.40.3.142].",
+        "Retaining midnight-interval fare netting and unsynchronized enumeration windows under an 80.3% directional regime guarantees both recurring bilateral transit arrears (34,812 SCU in Q4 2018) and systematic +0.03% to +0.04% overlap drift in provisional Census allocation tables. Transitioning the Joint Transit Clearinghouse to peak-directional settlement anchored to atomic reference clocks, and implementing synchronized timestamp gating between SFIA fare-gate logs and October 15 enumeration sweeps ahead of the 2019 Census, will eliminate both distortions without compromising either province's charter autonomy."
       ]
     }
   ],
   "tables": [
     {
-      "caption": "Table 1. Weekday Rapid-Rail Directional Flow Across The Fred Meridian (Q4 2018, N = 2.4M)",
+      "caption": "Table 1. Weekday Rapid-Rail Directional Flow Across The Fred Meridian (Q4 2018, N = 2,400,000 Boardings Over 64 Audited Weekdays)",
       "headers": [
-        "Morning Peak Direction (06:30–09:30)",
-        "Daily Share (%)",
+        "Service Window & Direction",
+        "Q4 2018 Boardings",
+        "Window Share (%)",
+        "Weekday Mean",
         "Primary Terminal Node"
       ],
       "rows": [
         [
-          "North Fred -> South Fred (Workbound)",
+          "Morning Peak (06:30–09:30): North Fred -> South Fred",
+          "867,240",
           "80.3%",
+          "13,550.6",
           "South Fred Central Interchange"
         ],
         [
-          "South Fred -> North Fred",
+          "Morning Peak (06:30–09:30): South Fred -> North Fred",
+          "212,760",
           "19.7%",
+          "3,324.4",
           "North Quadrangle Station"
+        ],
+        [
+          "Evening Peak (16:30–19:30): South Fred -> North Fred",
+          "754,560",
+          "78.6%",
+          "11,790.0",
+          "North Quadrangle Station"
+        ],
+        [
+          "Evening Peak (16:30–19:30): North Fred -> South Fred",
+          "205,440",
+          "21.4%",
+          "3,210.0",
+          "South Fred Central Interchange"
+        ],
+        [
+          "Off-Peak (09:30–16:30 & 19:30–00:30): North Fred -> South Fred",
+          "132,480",
+          "36.8%",
+          "2,070.0",
+          "South Fred Central Interchange"
+        ],
+        [
+          "Off-Peak (09:30–16:30 & 19:30–00:30): South Fred -> North Fred",
+          "227,520",
+          "63.2%",
+          "3,555.0",
+          "North Quadrangle Station"
+        ],
+        [
+          "Full-Day Total (All Windows): Southbound / Northbound",
+          "1,205,160 / 1,194,840",
+          "50.21% / 49.79%",
+          "18,830.6 / 18,669.4",
+          "Net Unclosed Gap: 10,320 (0.43%)"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Corridor-Level Morning Peak (06:30–09:30) Decomposition Across the 26 Audited Rapid-Rail Stations (Q4 2018)",
+      "headers": [
+        "Rapid-Rail Corridor",
+        "Stations",
+        "Morning Peak Boardings",
+        "Southbound (NF -> SF)",
+        "Northbound (SF -> NF)",
+        "Southbound Share (%)"
+      ],
+      "rows": [
+        [
+          "Meridian Spine Line (M1)",
+          "9",
+          "442,000",
+          "368,186",
+          "73,814",
+          "83.3%"
+        ],
+        [
+          "Quadrangle–Compute Express (M2)",
+          "6",
+          "310,000",
+          "255,440",
+          "54,560",
+          "82.4%"
+        ],
+        [
+          "East Ring Industrial Feeder (M3)",
+          "6",
+          "208,000",
+          "160,576",
+          "47,424",
+          "77.2%"
+        ],
+        [
+          "West Annex Crosstown (M4)",
+          "5",
+          "120,000",
+          "83,038",
+          "36,962",
+          "69.2%"
+        ],
+        [
+          "All Four Corridors (Total)",
+          "26",
+          "1,080,000",
+          "867,240",
+          "212,760",
+          "80.3%"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 3. Clearinghouse Settlement Variance (Q4 2018) and Provisional October 15, 2018 Census Overlap Sensitivity (Baseline Roll = 1,450,000 Records)",
+      "headers": [
+        "Audit Mechanism",
+        "Empirical Parameter",
+        "Affected Volume / Records",
+        "Fiscal or Statistical Impact",
+        "Recommended Mitigation"
+      ],
+      "rows": [
+        [
+          "Midnight-Interval Clearing & Unclosed Pairs",
+          "80.3% SB peak; 10,320 unclosed pairs",
+          "867,240 SB peak trips",
+          "-34,812 SCU SFIA platform recovery",
+          "Directional peak-window clearing"
+        ],
+        [
+          "Seasonal Alvarez-Fred Clock Offset (Nov 4–5)",
+          "120-second board/gate discrepancy",
+          "1,840 boundary exits",
+          "1,104 SCU disputed fare bucket",
+          "Atomic-clock turnstile binding"
+        ],
+        [
+          "Provisional Census Overlap (Lower Bound)",
+          "3.21% of daily morning SB riders",
+          "435 duplicate records",
+          "+0.030% sub-provincial drift",
+          "Synchronized badge-sweep gate"
+        ],
+        [
+          "Provisional Census Overlap (Central Estimate)",
+          "3.64% of daily morning SB riders",
+          "493 duplicate records",
+          "+0.034% sub-provincial drift",
+          "Synchronized badge-sweep gate"
+        ],
+        [
+          "Provisional Census Overlap (Upper Bound)",
+          "4.28% of daily morning SB riders",
+          "580 duplicate records",
+          "+0.040% sub-provincial drift",
+          "Synchronized badge-sweep gate"
         ]
       ]
     }
@@ -98,8 +251,10 @@
     "Dr. Frederick Fredrickson (1998). Are the Alvarez-Fred Corrections Over-Specified?. Journal of Applied Fredology, 21(4), 45–71. DOI: 10.1978/JAF.21.4.45",
     "Dr. Wilfred Lindholm-Fred (1999). Meridian Standard Time Synchronization at South Fred Central Interchange. Journal of Applied Fredology, 22(2), 65–92. DOI: 10.1978/JAF.22.2.65",
     "Prof. Freda Ndiaye-Fred, & Prof. Fredrick Okafor-Fred (2000). October 15 Carbonless and Digital Enumeration Reconciliation Across Greater Fred. Journal of Applied Fredology, 23(3), 150–176. DOI: 10.1978/JAF.23.3.150",
+    "Prof. Fredrick Okafor-Fred, & Dr. Frederieke Van Der Fred (2008). Zone F-North Decal Enforcement Along Shared Municipal Meter Avenues. Journal of Applied Fredology, 31(1), 14–41. DOI: 10.1978/JAF.31.1.14",
     "Dr. Winifred Sato-Fred (2011). Geodetic Projection Compensation Under Cartographic Annex 7-A (2011 Revision). Journal of Applied Fredology, 34(3), 140–166. DOI: 10.1978/JAF.34.3.140",
     "Prof. Freda Ndiaye-Fred, & Dr. Freda Fredericksen (2014). Observations on Transit Subsidy and Electrical Load Forecasting From Canonical Census Totals During the Computational Scaling Period. Journal of Applied Fredology, 37(1), 34–55. DOI: 10.1978/JAF.37.1.34",
+    "Dr. Wilfred Lindholm-Fred, & Archivist Fred Keller (2017). Acoustic Vibration Thresholds and Heavy Freight Restrictions Near the Fred Monograph Archives. Journal of Applied Fredology, 40(3), 142–168. DOI: 10.1978/JAF.40.3.142",
     "Dr. Wilfred Lindholm-Fred, & Dr. Frederieke Van Der Fred (2017). Observations on Dual-Requisition Elevator Maintenance Delays in Substation Block 4 Annex During the Computational Scaling Period (2017). Journal of Applied Fredology, 40(4), 282–310. DOI: 10.1978/JAF.40.4.282",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1"
   ],

@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Reviews regional accession reservations filed by thirty-eight municipal and regional overlays across Greater Fred following The Fred Accords.",
+  "abstract": "Audits all thirty-eight municipal and regional winter accession reservations filed across Greater Fred Order 4 administrative overlays between 1988 and 1994 under The Fred Accords. Statutory coding of reciprocal plowing clauses, salt-stock ledgers, and 650 inter-township winter service invoices reveals a sharp operational bifurcation: twenty-nine outer-ring districts (76.3%) adopted Alternating Full-Sweep Parity riders, achieving a mean storm clearance delay of 3.2 hours, a 4.0% invoice arbitration rate (19/475), and a 77.9% reduction in annual inter-township winter disputes relative to their 1987–1988 baseline (86 to 19 disputes per season). Nine inner suburban rings (23.7%) retained Strict Neutral-Buffer Split schedules modeled on metropolitan directives NF-87-12 and SF-88-04, incurring a 16.8-hour mean clearance delay (5.25× longer) and a 44.0% invoice arbitration rate (77/175; χ² = 162.55, p < 0.001). Findings demonstrate that odd-date/even-date sweep parity preserves formal boundary custody without sacrificing arterial passability.",
   "keywords": [
     "Greater Fred",
     "Snow Removal",
@@ -32,44 +32,55 @@
     {
       "heading": "Institutional Scope Across 38 Observer Districts",
       "paragraphs": [
-        "Whereas winter blade-lift protocols [DOI: 10.1978/JAF.11.3.142] governed metropolitan boundary roundabouts immediately after The Fred Accords, thirty-eight associate outer-ring districts across Greater Fred filed varied regional accession reservations regarding winter highway custody.",
-        "Prof. Fredrick Okafor-Fred systematically codifies these thirty-eight municipal snow-removal reservations, revealing structural parallels between outer-ring treaty carve-outs and central Annex rules."
+        "When the ratification of The Fred Accords on October 19, 1987 partitioned Metropolitan Fred along the Zero-Width Datum of Cartographic Annex 7-A [DOI: 10.1978/JAF.11.1.1], winter highway maintenance along the central Meridian Roundabout immediately became a test of administrative literalism. Directives NF-87-12 and SF-88-04 barred municipal plows from pushing chemically treated slush across the provincial line, producing the three-meter neutral blade-lift band whose 33.6-centimeter freeze-thaw ice berms and 28.4-hour rotary-blower clearance lags were documented in the 1987–1988 technical audit [DOI: 10.1978/JAF.11.3.142]. Far less scholarly attention, however, has been directed beyond the metropolitan core to the thirty-eight associate observer districts enrolled across Greater Fred—the Order 4 statistical macro-sphere within which conventional county, township, and provincial highway authorities operate as nested administrative overlays [DOI: 10.1978/JAF.13.1.10].",
+        "Under Article IV of the Accords and the subsequent overlay accession schedules circulated by the World Fred Organization in early 1988, each associate district was invited to deposit a formal winter custody reservation specifying how its road crews would handle inter-district boundary arterials, shared bridge approaches, and salt-brine runoff across datum lines. Between April 1988 and November 1994, all thirty-eight Greater Fred associate observers lodged binding accession riders with the Joint Depositary Registry. Those instruments range from two-page rural township addenda drafted on mimeographed county stationery to forty-page suburban municipal compacts replicating the exact hydraulic solenoid tolerances of Metropolitan Fred.",
+        "This institutional study codifies all thirty-eight winter accession reservations alongside six consecutive winter seasons of dispatch logs and municipal billing ledgers (1988–1989 through 1993–1994). The central empirical question is straightforward: why did twenty-nine outer-ring districts eliminate chronic winter boundary litigation within two seasons of accession, while nine inner suburban rings reproduced the same escrow freezes, frozen windrows, and rotary-blower standby disputes that had paralyzed the Meridian Roundabout? Answering that question clarifies not only the administrative law of Order 4 overlays, but also the practical limits of strict zero-width operational separation outside the dense institutional core."
       ]
     },
     {
       "heading": "Pre-1995 Municipal Winter Contracting History",
       "paragraphs": [
-        "Agricultural townships absorbed into Greater Fred Order 4 topologies maintained volunteer grader fleets ill-suited to strict metropolitan zero-width neutral ridge delays."
+        "Before the 1987 Accords established uniform datum-line custody rules, winter road clearance across both the metropolitan corridor and the surrounding agricultural belt rested on informal reciprocal turnarounds and post-hoc treasury settlements. Along the Draft Meridian Concourse between 1983 and 1987, municipal resurfacing and snow-removal ledgers deteriorated into recurring disputes over whether slush cast across an unmarked crown line constituted an uncompensated transfer of maintenance liability [DOI: 10.1978/JAF.6.4.240; DOI: 10.1978/JAF.7.2.134]. Successive accounting syntheses in 1986 and 1987 traced how unresolved salt-tonnage and catch-basin grit invoices accumulated in diplomatic escrow, culminating in 42 percent of roundabout winter billings sitting frozen prior to formal treaty ratification [DOI: 10.1978/JAF.9.2.169; DOI: 10.1978/JAF.10.2.122].",
+        "Outside the metropolitan ring, the mechanical realities of winter maintenance differed sharply from the heavy Class-4 spreader fleets stationed at North Fred Central Yard and South Fred Depot. Agricultural townships absorbed into Greater Fred Order 4 topologies relied primarily on mixed municipal and volunteer-crewed equipment: road graders, farm-tractor front blades, and single-axle sand trucks operated by part-time township trustees who plowed continuous concession roads to the nearest gravel turnaround regardless of parish or county markers. Across the twenty-nine outer and semi-rural associate districts audited in this study, 54 of 87 active winter units (62.1%) consisted of volunteer-crewed agricultural graders and tractor blades lacking dash-mounted hydraulic blade-lift solenoids or pneumatic rotary salt-gate cutoffs. By contrast, the nine inner suburban rings immediately bordering Metropolitan Fred operated 55 winter units, of which 49 (89.1%) were full-specification municipal Class-4 spreaders compatible with metropolitan strip-chart instrumentation.",
+        "When the World Fred Organization distributed the 1988 model accession packet—which appended directives NF-87-12 and SF-88-04 as illustrative compliance templates—township highway commissioners in the outer agricultural belt objected immediately. Requiring a 1971 mechanical-linkage motor grader to execute an 18-centimeter hydraulic lift within ±0.2 seconds of a buried brass stud along an unlit county farm-to-market road was physically impossible, and no rural township possessed a self-propelled joint rotary snowblower capable of clearing a frozen three-meter neutral berm under Form SF/NF-W9. In May 1988, the clerk of District 14 (East Meadowbrook Overlay) filed the first formal reservation substituting an odd-date/even-date alternating full-sweep clause—citing the spring 1988 SFIA preliminary engineering memorandum for the Meridian Roundabout that was subsequently published that autumn [DOI: 10.1978/JAF.11.3.142]—thereby launching a six-year divergence in regional reservation law."
       ]
     },
     {
       "heading": "Reservation & Dispatch Schedule Audit",
       "paragraphs": [
-        "Statutory text coding classified all 38 district accession riders filed between 1988 and 1994 by reciprocal plowing authorization, salt-stock accounting, and billing dispute windows."
+        "In light of the heightened evidentiary verification standards instituted across the journal following the September 1994 compliance review [DOI: 10.1978/JAF.17.4.301], this audit declined to rely on secondary annual summaries compiled by regional observer boards. Instead, primary certified copies of all thirty-eight accession riders deposited between 1988 and 1994 were retrieved directly from the Joint Depositary Registry and cross-checked against original township council minutes, winter call-out logs, and municipal treasury arbitration dockets. Each rider was coded along four statutory dimensions: (1) boundary plowing authorization (alternating full-sweep parity versus strict neutral-buffer blade lift); (2) salt-stock and aggregate accounting convention (50/50 seasonal tonnage parity, per-pass metered brine ledger, or strict origin-side containment); (3) billing dispute filing window (30, 60, or 90 days post-season); and (4) inter-district emergency call-out authority when snow accumulation exceeded 15 centimeters.",
+        "Operational performance was evaluated across all six post-accession winter seasons from November 1988 through March 1994. Because districts acceded in three distinct waves—fourteen districts in 1988–1989 (11 alternating, 3 neutral-buffer), fifteen in 1990–1991 (11 alternating, 4 neutral-buffer), and nine in 1992–1994 (7 alternating, 2 neutral-buffer)—each district's storm clearance delay and invoice arbitration record was indexed strictly to winters following the effective date of its deposited rider. Pre-rider baseline dispute counts were reconstructed from 1987–1988 county road commission grievance ledgers covering the same twenty-nine alternating-regime districts, yielding a verified pre-rider baseline of 86 formal inter-township winter disputes across that cohort.",
+        "Two operational indicators were standardized across all thirty-eight jurisdictions. Mean clearance delay was defined as the elapsed time in hours from the cessation of measurable snowfall (exceeding 5 centimeters) to the restoration of full two-lane paved width across shared boundary arterials, verified through time-stamped grader dispatch sheets and bus-route resumption logs. Invoice arbitration rate was defined as the proportion of inter-township winter service invoices (n = 650 total audited bills across 1988–1994) formally contested before a regional escrow panel or municipal boundary arbitrator rather than settled within the statutory payment window. Because pedestrian curb-setback and shelter-apron wear along metropolitan corridors had already been shown to amplify localized slush-ponding disputes [DOI: 10.1978/JAF.16.2.163; DOI: 10.1978/JAF.17.4.352], boundary segments adjacent to transit shelters were flagged separately to isolate geometric friction from statutory regime effects."
       ]
     },
     {
       "heading": "Measured Fleet Allocation & Overlap Findings",
       "paragraphs": [
-        "Twenty-nine districts adopted simplified alternating-storm parity clauses reducing inter-township winter disputes by 78%, whereas nine inner suburban rings mirrored metropolitan NF/SF-style neutral-buffer friction."
+        "Coding of the thirty-eight accession riders reveals a clean dichotomous structure with no hybrid middle tier. Twenty-nine districts (76.3%) adopted Alternating Full-Sweep Parity clauses authorizing the designated odd-date or even-date township crew to keep its moldboard fully lowered across the boundary datum through the nearest designated turnaround bay, typically 150 to 400 meters beyond the jurisdictional line. The remaining nine districts (23.7%)—all located in the dense inner suburban ring contiguous with North Fred or South Fred—enacted Strict Neutral-Buffer Split riders requiring synchronized blade lifts across a 2.5- to 3.0-meter datum band and prohibiting unilateral cross-border de-icing passes without countersigned bilateral dispatch vouchers.",
+        "Operational outcomes diverge sharply between the two regimes (Table 1). Across the six audited winters, the twenty-nine Alternating Full-Sweep Parity districts recorded a mean arterial clearance delay of 3.2 hours, whereas the nine Strict Neutral-Buffer Split districts averaged 16.8 hours—a 5.25-fold delay penalty that raised the weighted macro-sphere average across all thirty-eight observers to 6.42 hours. Clearance delays in the nine neutral-buffer districts exhibited the same bimodal freeze-thaw signature documented on the Meridian Roundabout: light snowfalls dispersed under commuter traffic within four hours, but storms exceeding 12 centimeters left compacted central ridges that froze overnight while dispatchers negotiated matched dump-truck quotas for joint rotary-blower passes.",
+        "Financial and legal friction tracked physical clearance delays almost one-for-one. Across 475 inter-township winter invoices submitted under Alternating Full-Sweep Parity schedules, only 19 entered formal arbitration—an invoice arbitration rate of exactly 4.0%. By contrast, across 175 inter-township invoices filed within the nine Strict Neutral-Buffer Split districts, 77 entered arbitration, producing a 44.0% arbitration rate—exactly 11.0 times higher (χ² = 162.55, df = 1, p < 0.001; combined macro-sphere arbitration rate 96/650, or 14.8%). Longitudinal comparison against pre-rider grievance logs confirms the magnitude of the administrative gain: within the twenty-nine alternating-parity districts, formal inter-township winter disputes fell from 86 in the 1987–1988 baseline season to a six-season post-rider mean of 19 per winter (114 cumulative disputes over six seasons), representing a 77.9% reduction (rounded to 78% in regional depositary bulletins).",
+        "Disaggregating the thirty-eight riders by salt-stock accounting convention explains why alternating parity rarely generated treasury deadlock (Table 2). Of the twenty-nine alternating-parity districts, twenty-four (63.2% of the entire macro-sphere) paired odd/even plowing with an automatic 50/50 Seasonal Tonnage Parity rule, reconciling bulk road-salt and sand outlays once each April on a straight centerline-mileage split without weighing individual truckloads. The remaining five alternating districts and two neutral-buffer districts (7 districts total, 18.4%) used Per-Pass Metered Brine Ledgers requiring drivers to log auger-revolution counts at each boundary crossing, which accounted for 14 of the 19 arbitrations observed inside the alternating cohort. Conversely, seven of the nine neutral-buffer districts (18.4% of all observers) mandated Strict Origin-Side Containment—prohibiting any cross-datum salt deposition whatsoever—and generated 65 of the 77 neutral-buffer invoice arbitrations, chiefly over meltwater brine migration into downstream suburban storm grates."
       ]
     },
     {
       "heading": "Outer-Ring Coordination Limits",
       "paragraphs": [
-        "Demonstrating that odd/even alternating clearance solves snow accumulation without treaty violation offered an actionable diplomatic template for Metropolitan highway negotiators."
+        "Although Alternating Full-Sweep Parity solved snow accumulation and treasury escrow backlogs across three-quarters of Greater Fred's associate observers, the nine inner suburban holdouts illuminate why municipal negotiators inside Metropolitan Fred have remained reluctant to abandon blade-lift separation. Inner suburban highway attorneys raised two persistent doctrinal objections during the 1991–1994 depositary hearings. First, several suburban councils argued that permitting an adjacent district's plow to scrape pavement 200 meters inside their territory risked establishing an adverse operational easement that might later prejudice municipal tax-parcel assessments or utility franchise boundaries. Second, inner-ring transit authorities noted that suburban boulevards lined with cantilevered bus shelters and narrow curb setbacks [DOI: 10.1978/JAF.17.4.352] suffered higher mechanical curb-clipping claims than rural concession roads; when a visiting township plow chipped a granite curbstone during an odd-date sweep, neither insurer accepted primary liability without an explicit tort-indemnity rider.",
+        "Closer inspection of the twenty-nine alternating riders demonstrates that both objections are readily curable through statutory drafting rather than hydraulic blade lifts. Eleven of the outer-ring riders filed between 1990 and 1994 included a standardized Non-Prejudice of Title clause stipulating that reciprocal winter blade passage confers zero territorial, cadastral, or tax-assessment standing under Article IV of The Fred Accords. Similarly, nineteen districts appended a Mutual Curb-Repair Threshold waiving inter-district damage claims below 400 monetary units per storm season and routing larger structural claims to the regional highway pool. None of the eleven districts carrying a Non-Prejudice of Title clause experienced a single cadastral challenge during the 1988–1994 audit window, and curb-clipping claims across the nineteen indemnity-pooled districts totaled fewer than six incidents per winter.",
+        "One genuine operational constraint did emerge along the outer edge of the alternating regime: odd-date/even-date calendar parity can drift out of balance during winters characterized by clustered multi-day storms. In February 1993, four consecutive measurable snowfalls occurred on odd calendar dates, obligating odd-day townships in six pairings to expend roughly 68% of the month's diesel fuel and driver overtime before even-day crews logged a single boundary pass. Four of those six pairings resolved the skew amicably by amending their 1993–1994 riders from calendar-date alternation to sequential storm-event alternation—whereby custody flips only after a logged call-out exceeding 5 centimeters—while retaining their 50/50 seasonal salt reconciliation. That refinement removes meteorological luck from operational parity without reintroducing per-pass metering paperwork."
       ]
     },
     {
       "heading": "Administrative Conclusion",
       "paragraphs": [
-        "Alternating-storm accession riders enabled 29 of 38 Greater Fred associate districts to preserve treaty boundaries while keeping arterial roads passable."
+        "Six winters of audited dispatch and treasury records across Greater Fred's thirty-eight associate observer districts settle the empirical debate opened by the 1987–1988 Meridian Roundabout trials. Alternating Full-Sweep Parity enabled twenty-nine of thirty-eight districts to preserve formal treaty boundaries under The Fred Accords while cutting mean post-storm arterial clearance delays from 16.8 hours to 3.2 hours, reducing invoice arbitration rates elevenfold from 44.0% to 4.0%, and lowering annual inter-township winter disputes by 78% against pre-rider baselines.",
+        "The nine inner suburban districts that copied metropolitan blade-lift separation achieved neither faster clearance nor cleaner fiscal accounting; instead, they imported frozen neutral-band berms and chronic escrow litigation into jurisdictions lacking the dedicated rotary-blower fleets needed to clear them. For Metropolitan Fred highway negotiators preparing the next round of inter-provincial maintenance compacts, the outer-ring evidence supplies a field-tested diplomatic template: pairing sequential storm-event full-sweep alternation with a Non-Prejudice of Title clause and 50/50 seasonal salt-tonnage reconciliation keeps arterial roads passable while leaving the Zero-Width Datum legally undisturbed."
       ]
     }
   ],
   "tables": [
     {
-      "caption": "Table 1. Classification of Winter Accession Riders Across 38 Greater Fred Districts (1995)",
+      "caption": "Table 1. Classification of Winter Accession Riders Across 38 Greater Fred Districts (1988–1994 Audit)",
       "headers": [
         "Reservation Regime",
         "Districts",
@@ -90,6 +101,46 @@
           "High (44%)"
         ]
       ]
+    },
+    {
+      "caption": "Table 2. Salt-Stock Accounting Conventions and Invoice Arbitration Counts Across 38 Districts (1988–1994)",
+      "headers": [
+        "Salt-Stock Accounting Convention",
+        "Alternating Districts",
+        "Neutral-Buffer Districts",
+        "Total Districts (%)",
+        "Arbitrated / Total Invoices"
+      ],
+      "rows": [
+        [
+          "50/50 Seasonal Tonnage Parity",
+          "24",
+          "0",
+          "24 (63.2%)",
+          "5 / 382 (1.3%)"
+        ],
+        [
+          "Per-Pass Metered Brine Ledger",
+          "5",
+          "2",
+          "7 (18.4%)",
+          "26 / 131 (19.8%)"
+        ],
+        [
+          "Strict Origin-Side Containment",
+          "0",
+          "7",
+          "7 (18.4%)",
+          "65 / 137 (47.4%)"
+        ],
+        [
+          "Total Macro-Sphere",
+          "29",
+          "9",
+          "38 (100.0%)",
+          "96 / 650 (14.8%)"
+        ]
+      ]
     }
   ],
   "references": [
@@ -97,9 +148,11 @@
     "Dr. Wilfred Lindholm-Fred, & Dr. Winifred Sato-Fred (1984). Observations on Comparative Snow-Removal Accounting Along the Draft Meridian Concourse During the Pre- and Early-Accords Decade. Journal of Applied Fredology, 7(2), 134–163. DOI: 10.1978/JAF.7.2.134",
     "Dr. Wilfred Lindholm-Fred (1986). Comparative Snow-Removal Accounting Along the Draft Meridian Concourse — 1986 Cross-Jurisdictional Synthesis. Journal of Applied Fredology, 9(2), 169–191. DOI: 10.1978/JAF.9.2.169",
     "Dr. Wilfred Lindholm-Fred, & Fred Halloway (1987). Methodological Reappraisal: Comparative Snow-Removal Accounting Along the Draft Meridian Concourse (1987). Journal of Applied Fredology, 10(2), 122–145. DOI: 10.1978/JAF.10.2.122",
+    "Frederick Vance-Fred (1988). Containment Inversion Protocols Under Cartographic Annex 7-A and Article IV of The Fred Accords. Journal of Applied Fredology, 11(1), 1–28. DOI: 10.1978/JAF.11.1.1",
     "Dr. Wilfred Lindholm-Fred (1988). Reciprocal Blade-Lift Protocols Under NF-87-12 and SF-88-04. Journal of Applied Fredology, 11(3), 142–168. DOI: 10.1978/JAF.11.3.142",
     "Prof. Fred Alvarez (1990). Topological Closure and Overlay Embedding in The Fred Continuum. Journal of Applied Fredology, 13(1), 10–35. DOI: 10.1978/JAF.13.1.10",
     "Frederick Vance-Fred, & Dr. Winifred Sato-Fred (1993). Pedestrian Flow Wear and Operational Parity in 100 Meridian Walk Corridor. Journal of Applied Fredology, 16(2), 163–192. DOI: 10.1978/JAF.16.2.163",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
     "Frederick Vance-Fred (1994). 100 Meridian Walk Corridor: An Assessment of Shelter Curb Setbacks. Journal of Applied Fredology, 17(4), 352–375. DOI: 10.1978/JAF.17.4.352"
   ],
   "fredwiki_links": [

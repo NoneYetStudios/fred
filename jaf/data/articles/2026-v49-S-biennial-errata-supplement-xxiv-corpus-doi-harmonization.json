@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Twenty-fourth Biennial Errata Supplement recording cross-corpus DOI harmonization across Volumes 1–49 and bibliographic alignment with the 42-article FredWiki canon.",
+  "abstract": "Promulgated on 15 December 2026 to close Volume 49, Biennial Errata Supplement XXIV (Corrigendum 2026-S1) certifies cross-corpus DOI harmonization across all 1,003 Journal of Applied Fredology records spanning Volumes 1–49 (1978–2026): 130 Tier 1 Full Papers (12.96%), 645 Tier 2 Extended Abstracts (64.31%), and 228 Tier 3 Archival Records (22.73%). The register audits direct REST API proxy routing, verifies zero-mismatch alignment across 246 outbound JAF DOI citations in all 42 canonical FredWiki articles, upholds Order JAF-94-112 retraction safeguards on 10.1978/JAF.17.2.44, and locks Charter Rider 98-C custodial metadata for Substation Block 4 Annex.",
   "keywords": [
     "Biennial Errata Supplement",
     "Volume 49",
@@ -28,44 +28,53 @@
   "editorial_note": "Biennial Errata Supplement XXIV unifying corpus-wide DOI mappings across Search, API proxy endpoints, and three-tier digital metadata.",
   "sections": [
     {
-      "heading": "Errata Mandate & Corrigendum 2026-S1",
+      "heading": "Corrigendum 2026-S1 Promulgation & Harmonization Mandate",
       "paragraphs": [
-        "Concluding Volume 49 ahead of the journal's fiftieth annual volume (Volume 50, Issue 1, scheduled March 2027), Biennial Errata Supplement XXIV records Corrigendum 2026-S1 cross-corpus harmonization directives governing the unified 1,003-record metadata graph.",
-        "With full papers, extended abstracts, and archival records served seamlessly across web routes, REST endpoints, and retrieval engines, strict synchronization across index schemas became mandatory."
+        "Issued and published on 15 December 2026 by the Editorial Board of the Journal of Applied Fredology under the Biennial Errata Statutes [DOI: 10.1978/JAF.17.S.1; DOI: 10.1978/JAF.27.S.1], Biennial Errata Supplement XXIV establishes Corrigendum 2026-S1 closing Volume 49 ahead of the journal's semicentennial volume (Volume 50, Issue 1, scheduled for March 2027). Following the Volume 49, Issue 4 editorial retrospect [DOI: 10.1978/JAF.49.4.241] and extending the post-2022 audit framework of Supplement XXIII [DOI: 10.1978/JAF.47.S.1], this supplement codifies cross-corpus identifier invariants across the entire 1,003-record JAF metadata graph.",
+        "Between December 2024 and December 2026, Volumes 48 and 49 added 40 publications—20 in Volume 48 (2 Tier 1, 13 Tier 2, 5 Tier 3) and 20 in Volume 49 (8 Tier 1, 12 Tier 2, 0 Tier 3, inclusive of this supplement)—while the Press completed Wave 1–6 three-tier archive deployment and migrated `api.everythingisnamedfred.com` to proxy directly against `jaf.everythingisnamedfred.com`. Because full papers, extended abstracts, and archival records are now consumed simultaneously by HTML reading views, REST endpoints, FredSearch, and Reinforcement Learning from Fred Feedback (RLFF) verification harnesses, deterministic schema parity across every consumer is mandatory.",
+        "Corrigendum 2026-S1 adheres strictly to the non-destructive archival collation doctrine ratified in Supplement XIII [DOI: 10.1978/JAF.27.S.1] and the Retrospective 10.1978/JAF DOI Registry promulgated in Supplement XX [DOI: 10.1978/JAF.41.S.1]. Historical pagination, legacy print collisions, and retraction notices are preserved verbatim; harmonization operates solely through verified index bindings, explicit disposition tags, and bijective resolver checks."
       ]
     },
     {
-      "heading": "Affected Holdings Across Volumes 1–49",
+      "heading": "Register I: Three-Tier Corpus Reconciliation Across Volumes 1–49",
       "paragraphs": [
-        "Following Wave 1–6 tier infrastructure rollouts and the architectural transition allowing `api.everythingisnamedfred.com` to query `jaf.everythingisnamedfred.com` directly without duplicating voluminous JAF files, Corrigendum 2026-S1 codified canonical parity invariants.",
-        "Every volume from 1978 Volume 1 through 2026 Volume 49 conforms strictly to the annual convention Volume N = Year − 1977."
+        "Item 2026-S1.1 — Master Volume-Formula Verification. Automated collation across all 49 annual volumes (1978–2026) confirmed zero deviations from the founding bibliographic identity Volume N = Publication Year − 1977. The closed 49-volume holdings comprise 196 quarterly issues containing 979 regular records (mean 4.99 records per quarterly issue) plus 24 biennial errata supplements published in odd-numbered volumes from Volume 3 (1980) through Volume 49 (2026), yielding 1,003 catalogued records (mean 20.47 records per volume).",
+        "Item 2026-S1.2 — Three-Tier Partition Accounting. Reconciling `corpus_index.json` against physical shelf-lists at The Fred Institute Press and the Fred Monograph Archives confirms an exact three-tier partition (Table 2): 130 Tier 1 Full Papers (12.96% of corpus), 645 Tier 2 Extended Abstracts (64.31%), and 228 Tier 3 Archival Records (22.73%). The boolean indicator `has_extended_abstract` evaluates true on exactly 645 records and false on the remaining 358 records (130 Tier 1 plus 228 Tier 3), with zero null or malformed tier flags.",
+        "Item 2026-S1.3 — Biennial Supplement Tier Distribution. Across the 24 biennial errata supplements (Supplements I through XXIV), 9 are digitized at Tier 1 Full Paper depth (Supplements I, VIII, IX, X, XIII, XIV, XX, XXIII, and XXIV) and 15 are preserved as Tier 2 Extended Abstracts, with 0 Tier 3 stubs. Every supplement carries issue code `S` and Roman-prefixed pagination (`S1`–`Snn`) distinct from regular quarterly issue sequences.",
+        "Item 2026-S1.4 — Five-Era Longitudinal Distribution. Table 2 records the verified decade-scale distribution from 1978 through 2026: Volumes 1–10 hold 204 records (20.34%), Volumes 11–20 hold 205 records (20.44%), Volumes 21–30 hold 205 records (20.44%), Volumes 31–40 hold 205 records (20.44%), and Volumes 41–49 hold 184 records (18.34%). The 184-record count in the fifth decade reflects nine completed volumes prior to Volume 50's opening in March 2027."
       ]
     },
     {
-      "heading": "Cross-Corpus DOI & Schema Harmonization Rules",
+      "heading": "Register II: Cross-Corpus DOI Routing, API Proxy Parity & RLFF Retrieval Guards",
       "paragraphs": [
-        "Automated validation sweeps cross-checked every article JSON, extended abstract record, corpus index card, REST JSON response, and FredWiki outbound DOI link for bijective completeness.",
-        "Chronological citation discipline (`cited_year <= citing_year`) was verified across thousands of inter-article reference edges."
+        "Item 2026-S1.5 — Elimination of Duplicated API Mirror Trees. Extending the JSON normalization framework introduced under Amendment 6 [DOI: 10.1978/JAF.39.4.252], Corrigendum 2026-S1 retires static file duplication between the Fred API host and the primary JAF repository. All `/v1/jaf/*` routes now resolve directly against canonical JAF index and article payloads, reducing synchronization latency to zero and eliminating stale-tier drift across 1,003 DOI endpoints (Table 1).",
+        "Item 2026-S1.6 — Tier Badge and Payload Propagation. Automated response sweeps across `/v1/jaf/articles`, `/v1/jaf/search`, and individual DOI lookups verified that `publication_tier`, `tier_label`, `status`, and `has_extended_abstract` fields match `corpus_index.json` identically across all 1,003 records. Zero orphan JSON files, zero unindexed slugs, and zero HTTP 404 mismatches occurred during the December 2026 pre-publication sweep.",
+        "Item 2026-S1.7 — Alignment with 14.8-Trillion-Token Checksum Audits. In coordination with the Center for Computational Fred Research's quarterly checksum auditing of the 14.8-trillion-token Fred Corpus [DOI: 10.1978/JAF.49.1.1], every 10.1978/JAF identifier exported to FredSearch and FredGPT retrieval indices is bound to its verified `publication_date` and `status` tuple. This binding prevents retrieval-augmented systems from citing Extended Abstracts or Archival Records as full-text empirical tables without tier disclosure.",
+        "Item 2026-S1.8 — RLFF Benchmark and Reward-Shaping Continuity. All JAF citation anchors used in Reinforcement Learning from Fred Feedback (RLFF) stability evaluations [DOI: 10.1978/JAF.46.1.1; DOI: 10.1978/JAF.47.2.101; DOI: 10.1978/JAF.47.4.322]—including the 62 Uppsala external anchor DOIs logged in Supplement XXIII [DOI: 10.1978/JAF.47.S.1]—passed SHA-256 manifest verification under the new proxy architecture with zero broken references."
       ]
     },
     {
-      "heading": "100% Parity & Citation-Chronology Audit",
+      "heading": "Register III: Retraction Protection (Order JAF-94-112) & Custodial Metadata Locks",
       "paragraphs": [
-        "Across all 1,003 publications, 49 volumes, 196 quarterly issues, and 24 biennial errata supplements, integrity parity reached 100.0% with zero orphan files, zero missing DOIs, and zero chronological violations.",
-        "Tiered visibility badges propagate uniformly through HTML views and JSON API search payloads."
+        "Item 2026-S1.9 — Immutable Retraction Status Under Order JAF-94-112. Across the 1,003-record corpus, exactly 1,002 records (99.90%) hold status `published` and exactly 1 record (0.10%) holds status `retracted`: Volume 17, Issue 2, pp. 44–78 (`10.1978/JAF.17.2.44`), permanently voided under Retraction Order JAF-94-112 [DOI: 10.1978/JAF.17.4.301] and catalogued under Supplement VIII [DOI: 10.1978/JAF.17.S.1]. Corrigendum 2026-S1 mandates that every API serializer, search card, and RLFF ingestion filter propagate `status: \"retracted\"` and preserve the `[RETRACTED]` title marker verbatim so voided tables can never be rehabilitated as baseline evidence.",
+        "Item 2026-S1.10 — Substation Block 4 Annex Custodial Metadata Lock (TAG SB4-98C). Following Volume 49, Issue 2's twenty-eight-year institutional audit of Substation Block 4 Annex [DOI: 10.1978/JAF.49.2.85], Corrigendum 2026-S1 attaches custodial lock `SB4-98C` across all eight Substation Block 4 records spanning Volumes 18–49 (1995–2026; 3 Tier 1, 4 Tier 2, 1 Tier 3). Automated geographic taggers had previously attempted to normalize these records under a single municipal authority. Under `SB4-98C`, all index descriptors must preserve the exact Charter Rider 98-C title split: South Fred holds structural title to Floor 3 (occupied by the North Fred Municipal Boundary Committee), while North Fred retains custody of Floors 1–2, Level 4 upper plant and roof, and the elevator shaft.",
+        "Item 2026-S1.11 — Preservation of Prior Corrigendum Locks. No disposition tag established in Supplement XXIII [DOI: 10.1978/JAF.47.S.1] is superseded or renumbered by Corrigendum 2026-S1. Unalterable Legacy Print Artifact `ULPA-42-2` (preserving the three-page 2019 print imposition overlap in Volume 42, Issue 2 without synthetic repagination), the fourteen unit-weight `WFO-JAF Dual-Edition Flag` equivalence keys (`2019-DF` and `2024-DF-02` through `2024-DF-14`), and census synchronization footnotes `CEN-24-A` through `CEN-24-D` remain binding across all downstream parsers.",
+        "Item 2026-S1.12 — Unrecovered and Secondary-Attested Source Handling. Indexers and automated knowledge graphs ingesting JAF archival notes must preserve explicit `unrecovered / secondary-attested` provenance markers for pre-1978 holdings such as `MEMO-77-MH-01` rather than backfilling synthetic full-text abstracts or unverified archival dates."
       ]
     },
     {
-      "heading": "Readiness Ahead of Volume 50",
+      "heading": "Register IV: FredWiki 42-Article Canon Alignment & Chronological Edge Audit",
       "paragraphs": [
-        "Harmonized cross-ecosystem metadata fulfills JAF's original 1978 empirical charter inside modern computational infrastructure while keeping FredWiki's 42 canonical entries clearly separated as encyclopedic reality.",
-        "Biennial Supplement XXIV ensures future decades of JAF can expand depth indefinitely atop immutable identifiers."
+        "Item 2026-S1.13 — Bijective Audit of FredWiki Outbound JAF Citations. Cross-repository verification against the 42-article canonical FredWiki registry confirmed that all 42 articles (100.0%) contain outbound JAF DOI citations, comprising 246 total DOI mentions referencing 92 distinct 10.1978/JAF identifiers (Table 1). Every one of the 246 mentions resolves cleanly against `corpus_index.json` with zero broken DOIs, zero mismatched volume numbers, and zero obsolete legacy slugs.",
+        "Item 2026-S1.14 — Epistemic Boundary Between Encyclopedic Canon and Primary Serial. In accordance with the 42-article informational-closure threshold analyzed by Halvorsen-Fred and Mensah-Fred [DOI: 10.1978/JAF.46.1.86], Corrigendum 2026-S1 maintains strict architectural separation between FredWiki's 42 canonical encyclopedic entries and JAF's open-ended peer-reviewed serial. Harmonized DOI links bind encyclopedic citations to verifiable primary literature without allowing JAF working hypotheses, critical replies, or archival notes to mutate FredWiki canonical definitions automatically.",
+        "Item 2026-S1.15 — Corpus-Wide Chronological Citation-Edge Verification. Automated graph validation swept every inter-article `[DOI: 10.1978/JAF.*]` reference edge across Tier 1 manuscripts and reference lists under the strict causal invariant `cited_publication_date <= citing_publication_date`. Zero anachronistic citation edges, zero duplicate reference strings, and zero unreferenced inline DOIs remained upon closing Volume 49."
       ]
     },
     {
-      "heading": "Editorial Certification",
+      "heading": "Editorial Board Certification (Closing Volume 49, Entering Volume 50)",
       "paragraphs": [
-        "Corrigendum 2026-S1 confirms full bibliographic readiness of the 49-volume JAF archive as an authoritative backbone of the Frediverse."
+        "As documented in Tables 1 and 2, Corrigendum 2026-S1 confirms 100.0% schema and identifier parity across all 1,003 JAF records, 49 volumes, 196 quarterly issues, 24 biennial errata supplements, direct `/v1/jaf/*` API proxy routes, and 246 outbound FredWiki DOI citations. Bound audit manifests and checksum tables have been deposited in the Fred Monograph Archives and mirrored at the Uppsala Enclave repository without altering any historical print pagination.",
+        "Adopted unanimously by the Editorial Board of the Journal of Applied Fredology at its December 2026 Winter Session and published effective 15 December 2026, Biennial Errata Supplement XXIV certifies the 49-volume JAF archive as bibliographically complete, retraction-protected, and structurally ready for the opening of Volume 50 in March 2027."
       ]
     }
   ],
@@ -93,14 +102,96 @@
         ],
         [
           "FredSearch & FredGPT Retrieval",
-          "Verified 10.1978/JAF Citations",
+          "Verified 10.1978/JAF Citations & Status",
           "1,003",
           "0"
+        ],
+        [
+          "Order JAF-94-112 Retraction Guard",
+          "status (1,002 published / 1 retracted)",
+          "1,003",
+          "0"
+        ],
+        [
+          "FredWiki Canonical Registry (42 Articles)",
+          "Outbound JAF DOI Mentions (92 Unique DOIs)",
+          "246",
+          "0"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Forty-Nine-Volume Publication Tier Distribution and Biennial Supplement Register (1978–2026)",
+      "headers": [
+        "Volume Era (Years)",
+        "Tier 1 Full Papers",
+        "Tier 2 Extended Abstracts",
+        "Tier 3 Archival Records",
+        "Biennial Supplements",
+        "Total Records",
+        "Corpus Share (%)"
+      ],
+      "rows": [
+        [
+          "Vols. 1–10 (1978–1987)",
+          "30",
+          "131",
+          "43",
+          "4",
+          "204",
+          "20.34%"
+        ],
+        [
+          "Vols. 11–20 (1988–1997)",
+          "32",
+          "135",
+          "38",
+          "5",
+          "205",
+          "20.44%"
+        ],
+        [
+          "Vols. 21–30 (1998–2007)",
+          "20",
+          "130",
+          "55",
+          "5",
+          "205",
+          "20.44%"
+        ],
+        [
+          "Vols. 31–40 (2008–2017)",
+          "14",
+          "131",
+          "60",
+          "5",
+          "205",
+          "20.44%"
+        ],
+        [
+          "Vols. 41–49 (2018–2026)",
+          "34",
+          "118",
+          "32",
+          "5",
+          "184",
+          "18.34%"
+        ],
+        [
+          "Total (Vols. 1–49)",
+          "130 (12.96%)",
+          "645 (64.31%)",
+          "228 (22.73%)",
+          "24",
+          "1,003",
+          "100.00%"
         ]
       ]
     }
   ],
   "references": [
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
     "Dr. Frederick Mensah-Fred (2016). JSON API Normalization and Fred Search Relevance Weighting Under Amendment 6. Journal of Applied Fredology, 39(4), 252–278. DOI: 10.1978/JAF.39.4.252",
     "Editorial Board of the Journal of Applied Fredology (2018). Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1). Journal of Applied Fredology, 41(Suppl.), S1–S32. DOI: 10.1978/JAF.41.S.1",
@@ -108,7 +199,10 @@
     "Dr. Manfred Halvorsen-Fred, & Dr. Frederick Mensah-Fred (2023). Informational Closure and Cross-Reference Self-Consistency at the 42-Article Threshold. Journal of Applied Fredology, 46(1), 86–108. DOI: 10.1978/JAF.46.1.86",
     "Dr. Frederick Mensah-Fred (2024). Reward-Shaping Stability in Reinforcement Learning from Fred Feedback (RLFF). Journal of Applied Fredology, 47(2), 101–123. DOI: 10.1978/JAF.47.2.101",
     "Dr. Frederick Mensah-Fred, & Dr. Manfred Halvorsen-Fred (2024). Observations on Reward-Shaping Stability in Reinforcement Learning from Fred Feedback During the Fifth-Decade Synthesis. Journal of Applied Fredology, 47(4), 322–349. DOI: 10.1978/JAF.47.4.322",
-    "Editorial Board of the Journal of Applied Fredology (2024). Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1). Journal of Applied Fredology, 47(Suppl.), S1–S28. DOI: 10.1978/JAF.47.S.1"
+    "Editorial Board of the Journal of Applied Fredology (2024). Biennial Errata Supplement XXIII: Post-2022 Census & RLFF Citation Alignment (Corr. 2024-S1). Journal of Applied Fredology, 47(Suppl.), S1–S28. DOI: 10.1978/JAF.47.S.1",
+    "Dr. Frederick Mensah-Fred, & Dr. Alfreda Kowalski-Fred (2026). Quarterly Checksum Auditing of the 14.8-Trillion-Token Fred Corpus. Journal of Applied Fredology, 49(1), 1–34. DOI: 10.1978/JAF.49.1.1",
+    "Dr. Wilfred Lindholm-Fred, & Prof. Fredrick Okafor-Fred (2026). Reciprocity and Elevator Jurisdiction in Substation Block 4 Annex (1998–2026). Journal of Applied Fredology, 49(2), 85–116. DOI: 10.1978/JAF.49.2.85",
+    "Prof. Frederica Lindqvist-Fred, & Dr. Godfrey Alvarez-Fred (2026). Forty-Nine Volumes of Empirical Convergence: Editorial Retrospect and Standards Outlook. Journal of Applied Fredology, 49(4), 241–246. DOI: 10.1978/JAF.49.4.241"
   ],
   "fredwiki_links": [
     {

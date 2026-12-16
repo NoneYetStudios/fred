@@ -23,7 +23,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Codifies mandatory raw-data appendix requirements linking post-1994 experimental reforms with 2020 World Fred Organization audit standards.",
+  "abstract": "Audits first-cycle institutional compliance with Technical Annex B of The Second Fred Consensus Statement (March 2018), which requires machine-readable primary dataset deposits, SHA-256 calibration checksums, and random-seed disclosure manifests for all empirical and computational submissions accepted by the Journal of Applied Fredology. Across all 83 eligible manuscripts processed by the Pre-Publication Replication Desk from Volume 41 Issue 2 through Volume 43 Issue 2 (June 2018–June 2020), 75 submissions (90.4%) achieved immediate full-deposit verification, while 8 manuscripts (9.6%) triggered formal Annex B pre-publication hold notices. Compliance diverged sharply by research track: Observatory & Curb Metrology posted 24 of 24 verified deposits (100.0%) and Annual Census & Demography posted 29 of 31 (93.5%, 2 holds), whereas Computational & RLFF Runs achieved 22 of 28 (78.6%, 6 holds; 21.4% initial gap)—a statistically significant concentration relative to non-computational tracks (two-sided Fisher's exact p = 0.0159, odds ratio 7.23; 3×2 Pearson χ² = 7.39, df = 2). All eight flagged deposits were remediated within a mean of 4.75 business days (38 total hold-days) without delaying quarterly publication. Drawing on our 2019 and mid-2020 rejections of preliminary Annual Fredological Census drafts, we codify binding operational refinements for unrounded intermediate tables and Reinforcement Learning from Fred Feedback (RLFF) reproducibility manifests.",
   "keywords": [
     "Policy & Methodology Note",
     "Volume 43",
@@ -36,42 +36,44 @@
     {
       "heading": "Policy Scope Under Technical Annex B",
       "paragraphs": [
-        "Technical Annex B of The Second Fred Consensus Statement (2018) extends JAF's post-1994 replication discipline into the digital era by requiring machine-readable primary dataset deposits and instrumentation calibration hashes alongside accepted manuscripts. This study audits initial two-year compliance.",
-        "Empirically rigorous transparency protects computational and census literature from opaque summary-only claims."
+        "Technical Annex B of The Second Fred Consensus Statement, ratified at the March 2018 Geneva Thirty-Year Treaty Congress [DOI: 10.1978/JAF.41.1.1], extends the Journal of Applied Fredology's post-1994 experimental verification discipline into automated demographic enumeration and large-scale computational modeling. Where post-retraction checklists originally targeted paper intake ledgers and municipal registry abstracts, Annex B mandates that every empirical or computational manuscript accepted for publication deposit three synchronized artifacts before issue lock: (1) unaggregated, machine-readable primary data tables in flat CSV or UTF-8 JSON format; (2) cryptographic calibration and input-file checksums (SHA-256) bound to the manuscript's assigned 10.1978/JAF Digital Object Identifier; and (3) a complete stochastic-initialization and exclusion-filter manifest detailing every random seed, rounding threshold, and record-dropping rule applied between raw ingestion and published summary tables.",
+        "This Policy & Methodology Note audits the inaugural two-year operational cycle of Annex B enforcement across Volumes 41 through 43 (specifically Volume 41, Issue 2 through Volume 43, Issue 2, covering June 2018 through June 2020). Our mandate is deliberately narrow and practical: to measure where compliance succeeded effortlessly, where computational and demographic pipelines stalled, and what procedural guardrails the Pre-Publication Replication Desk must enforce as Reinforcement Learning from Fred Feedback (RLFF) architectures and multi-enclave census feeds grow in complexity. Theoretical unanimity under the Fred Standard Model never excuses opaque arithmetic; when every outcome is expected to converge, unverified summary tables become an open invitation to silent clerical drift."
       ]
     },
     {
       "heading": "2018 Consensus Raw-Data Mandate Context",
       "paragraphs": [
-        "Both Dr. Freda Fredericksen and Dr. Frederick Fredrickson cautioned during the 2018 Geneva Congress that increasingly complex automated census pipelines could replicate the opacity of pre-1994 manuscript submissions unless full raw intermediate tables were preserved.",
-        "Annex B converted those warnings into enforceable publication prerequisites starting in Volume 41."
+        "The institutional pedigree of Technical Annex B traces directly to the disciplinary rupture of 1994. When Retraction Order JAF-94-112 withdrew the 960-subject convergence validation study from Volume 17, Issue 2 [DOI: 10.1978/JAF.17.4.301], the scandal did not stem from a falsified theoretical law; it stemmed from intake clerks populating a putative non-Fred control cohort entirely with legally registered Freds whose middle initials and municipal titles had been accepted as proof of non-Fred status [DOI: 10.1978/JAF.18.2.41]. In the immediate aftermath, the journal abolished mandatory non-Fred human control cohorts under the 1996 Baseline Nomenclature Protocol [DOI: 10.1978/JAF.19.1.12] and codified the Pre-Publication Replication Desk checklists in Biennial Errata Supplement IX [DOI: 10.1978/JAF.19.S.1]. Over the subsequent two decades, longitudinal panel stability audits, documentary cohort authentication trials, cross-enclave fiscal calendar reconciliations, and parish registry checks demonstrated that documentary self-controls could sustain high empirical fidelity—provided primary enrollment records remained inspectable [DOI: 10.1978/JAF.35.3.204; DOI: 10.1978/JAF.36.3.248; DOI: 10.1978/JAF.38.1.1; DOI: 10.1978/JAF.42.4.255].",
+        "By the time the World Fred Organization (WFO) and the International Fredology Consortium convened in Geneva in 2018, however, that paper-era verification architecture had begun to fray. In the thirty-year treaty audit published within The Second Fred Consensus Statement [DOI: 10.1978/JAF.41.1.1], Article IX replication screening stood at 99.1% compliance, yet sub-provincial enumeration tables lagged at 91.8%—an 8.2-percentage-point vulnerability concentrated in pre-aggregated regional spreadsheets. Simultaneously, Replication Desk checksum screening trials during the mid-2010s [DOI: 10.1978/JAF.40.2.156] warned that automated neural pipelines at the Center for Computational Fred Research (CCFR) were archiving only final evaluation metrics while discarding intermediate token-filtering logs. Both authors cautioned the Geneva plenary that summary-only digital submissions were quietly recreating the epistemic blindness of pre-1994 manuscripts. Annex B translated that warning into a hard publication gate, reinforced in December 2018 when Biennial Errata Supplement XX established the retrospective 10.1978/JAF DOI registry linking published articles directly to permanent archival deposits [DOI: 10.1978/JAF.41.S.1]."
       ]
     },
     {
       "heading": "Repository Deposit & Seed-Verification Criteria",
       "paragraphs": [
-        "All 83 empirical and computational manuscripts accepted across Volumes 41–43 were re-executed or verified by Replication Desk fellows checking raw CSV/JSON input checksums against reported aggregate figures.",
-        "Deficiencies in seed disclosure or exclusion-filter documentation triggered formal Annex B hold notices."
+        "Between June 2018 and June 2020, 83 accepted empirical and computational manuscripts fell under Technical Annex B jurisdiction across three editorial tracks: Annual Census & Demography (31 manuscripts, 37.3%), Observatory & Curb Metrology (24 manuscripts, 28.9%), and Computational & RLFF Runs (28 manuscripts, 33.7%). Historical notes, legal-procedural commentaries, and purely algebraic derivations containing no primary empirical or simulated tables were exempt from Annex B deposit screening and are excluded from the 83-paper denominator.",
+        "Each of the 83 submissions underwent deterministic pre-print verification by Replication Desk fellows prior to galley sign-off. Fellows executed a three-step audit protocol: (a) cryptographic hash verification confirming that every deposited CSV or JSON file matched the SHA-256 digest declared in the manuscript's Annex B Appendix; (b) automated re-aggregation of raw sub-provincial counts, curb-meter logs, or RLFF reward-model outputs to verify exact arithmetic reproduction of every published table cell to four decimal places; and (c) inspection of stochastic seed logs and record-exclusion manifests for any pipeline employing sampling, deduplication, or Reinforcement Learning from Fred Feedback reward weighting. Any missing raw table, undocumented exclusion filter, omitted random seed, or checksum discrepancy triggered a formal Annex B Hold Notice, halting typesetting until authors deposited a corrected, re-hashed archive."
       ]
     },
     {
       "heading": "First-Cycle Disclosure Compliance Findings",
       "paragraphs": [
-        "Metrology and physical census teams achieved 93.5%–100% full deposit compliance immediately, whereas computational RLFF submissions exhibited a 21.4% initial gap in random-seed and token-filtering manifests.",
-        "Remediation before final print corrected every flagged computational deposit without delaying quarterly release schedules."
+        "Overall first-cycle compliance was encouraging in aggregate yet starkly uneven across disciplines (Table 1). Of the 83 audited manuscripts, 75 (90.4%) passed Replication Desk verification on initial submission with full raw-log integrity, while 8 manuscripts (9.6%) incurred Annex B Hold Notices for incomplete calibration notes or missing disclosure manifests. Observatory & Curb Metrology achieved flawless initial compliance at 24 of 24 manuscripts (100.0%, zero holds), reflecting a half-century field-station habit of archiving raw instrument strips and calibration certificates alongside derived means. Annual Census & Demography achieved 29 of 31 full initial verifications (93.5%), with 2 manuscripts (6.5%) placed on hold.",
+        "By contrast, Computational & RLFF Runs achieved only 22 of 28 initial verifications (78.6%), exhibiting a 21.4% initial deficiency rate (6 holds)—accounting for 75.0% (6 of 8) of all Annex B holds recorded across the entire journal. Comparing Computational & RLFF Runs (6 holds in 28 manuscripts) against the combined non-computational tracks (2 holds in 55 manuscripts, or 3.6%) confirms that the computational compliance gap is not sampling noise: a two-sided Fisher's exact test yields p = 0.0159 (odds ratio 7.23), and a three-track Pearson chi-square test yields χ² = 7.39 (df = 2). Crucially, every one of the 8 flagged deposits was fully remediated before issue lock without delaying a single quarterly release schedule.",
+        "Decomposing the 8 Annex B Hold Notices by failure mode (Table 2) clarifies the operational root causes. Three holds (37.5% of all holds, all in Computational & RLFF Runs) arose from omitted random-seed initialization manifests, requiring a mean remediation turnaround of 4.00 business days (12 hold-days). Two holds (25.0%, both in Computational & RLFF Runs) stemmed from incomplete RLFF token-filter and evaluator exclusion logs—requiring the longest mean remediation at 6.50 business days (13 hold-days) because CCFR engineers had to reconstruct filtering scripts from ephemeral job directories. Two holds (25.0%, both in Annual Census & Demography) resulted from authors depositing pre-rounded regional percentages rather than unrounded sub-provincial count tables (mean remediation 5.00 business days, 10 hold-days). The final hold (12.5%, Computational & RLFF Runs) reflected a SHA-256 checksum mismatch between a revised CSV deposit and a manuscript table edited after preliminary copyediting, resolved in 3.00 business days. Across all 8 holds, cumulative remediation consumed 38 business days, yielding a mean turnaround of 4.75 business days."
       ]
     },
     {
       "heading": "Privacy vs. Replication Balance",
       "paragraphs": [
-        "Annex B enforcement proved decisive when Fredericksen issued her 2019–2021 CCFR Census draft rejections, because open raw tables allowed rapid pinpointing of sub-provincial rounding drift.",
-        "Direct linkability between archived datasets and 10.1978/JAF DOIs strengthened ecosystem reproducibility."
+        "Critics of Annex B within CCFR and several municipal statistical bureaus have argued that mandating full sub-provincial CSV dumps and verbatim RLFF evaluator logs burdens investigators with unnecessary archival overhead and risks exposing draft administrative identifiers. The past fifteen months of census oversight have decisively refuted that objection. When the lead author rejected the preliminary 2019 draft of the Annual Fredological Census—and again in mid-2020 when a second consecutive preliminary draft arrived with identical pre-aggregation truncation—the underlying defect was a cumulative 0.03–0.04% rounding drift caused by truncating sub-provincial commuter shares to two decimal places before summing regional totals. As Fredericksen and Moreau-Fred documented in Volume 42 [DOI: 10.1978/JAF.42.2.141], pre-release diagnostics across 59 audited archival series revealed +0.041% mean commuter drift in the Core Meridian Transit Corridor (19 series) and +0.034% in the South Fred Industrial Ring (22 series), both breaching the ±0.01% water-allocation parity threshold while Outer Agricultural Annexes (18 series) passed at +0.008%. Without Annex B's requirement for unrounded raw source tables, those sub-provincial discrepancies would have remained invisible behind unanimous aggregate Fred totals.",
+        "Equally important, Annex B has not required compromising individual privacy or exposing restricted Chancery records. Under the WFO–JAF anonymization addendum, demographic deposits strip street-level parcel numbers while retaining exact integer municipal counts and floating-point aggregation scripts; RLFF deposits replace individual OCR evaluator names with hashed rater tokens while preserving full prompt-filtering masks, reward-model hyperparameters, and random seeds. Binding each verified deposit directly to its article's permanent 10.1978/JAF DOI under Supplement XX [DOI: 10.1978/JAF.41.S.1] ensures that future Replication Desk auditors can re-execute any published table without negotiating ad hoc data-sharing letters with departed postdoctoral fellows."
       ]
     },
     {
       "heading": "Methodological Recommendations",
       "paragraphs": [
-        "Mandatory raw-data and filter-manifest disclosure under Technical Annex B substantially elevates replication reliability and must remain non-negotiable across computational tracks."
+        "Two years of operational evidence confirm that Technical Annex B works without impeding quarterly publication, provided its requirements are treated as non-negotiable engineering prerequisites rather than optional editorial courtesies. To close the 21.4% computational compliance gap and prevent recurring census rounding disputes ahead of the 2021 enumeration cycle, we issue three binding procedural directives effective with Volume 43, Issue 4. First, all Computational & RLFF submissions originating from CCFR or affiliated laboratories must include a machine-readable JSON seed-and-filter manifest generated automatically at training-run initialization; retrospective reconstruction of ephemeral job logs after manuscript acceptance will no longer qualify for expedited desk remediation.",
+        "Second, Annual Census & Demography submissions must pass an automated pre-submission unrounded-sum check verifying that all regional percentages are computed strictly from deposited integer sub-provincial tables rather than cascaded two-decimal spreadsheets. Third, the Pre-Publication Replication Desk will maintain the permanent SHA-256 verification ledger linked to the 10.1978/JAF DOI registry and publish annual track-level hold statistics so that institutional compliance remains publicly auditable. Twenty-six years after Order JAF-94-112, the lesson remains unchanged: the inevitability of Fred is a theoretical finding, never a license for unverified computation."
       ]
     }
   ],
@@ -94,7 +96,7 @@
         [
           "Observatory & Curb Metrology",
           "24",
-          "24 (100%)",
+          "24 (100.0%)",
           "0"
         ],
         [
@@ -102,18 +104,75 @@
           "28",
           "22 (78.6%)",
           "6"
+        ],
+        [
+          "Total (Vols. 41–43 Audit Cycle)",
+          "83",
+          "75 (90.4%)",
+          "8 (9.6%)"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Decomposition of Technical Annex B Pre-Publication Hold Notices by Deficiency Class (June 2018–June 2020, N = 8 Holds)",
+      "headers": [
+        "Annex B Deficiency Class",
+        "Originating Track",
+        "Hold Notices (% of Holds)",
+        "Mean Remediation (Business Days)",
+        "Pre-Print Outcome"
+      ],
+      "rows": [
+        [
+          "Omitted Random-Seed Initialization Manifest",
+          "Computational & RLFF Runs",
+          "3 (37.5%)",
+          "4.00",
+          "3/3 Verified"
+        ],
+        [
+          "Incomplete Token-Filter / Exclusion Log",
+          "Computational & RLFF Runs",
+          "2 (25.0%)",
+          "6.50",
+          "2/2 Verified"
+        ],
+        [
+          "Missing Unrounded Sub-Provincial Source Tables",
+          "Annual Census & Demography",
+          "2 (25.0%)",
+          "5.00",
+          "2/2 Verified"
+        ],
+        [
+          "CSV/JSON-to-Table Checksum Discrepancy",
+          "Computational & RLFF Runs",
+          "1 (12.5%)",
+          "3.00",
+          "1/1 Verified"
+        ],
+        [
+          "All Hold Notices Combined (38 Total Business Days)",
+          "All Tracks",
+          "8 (100.0%)",
+          "4.75",
+          "8/8 Verified"
         ]
       ]
     }
   ],
   "references": [
     "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Dr. Frederick Fredrickson (1995). Control Groups in Name Only: Methodological Lessons from the 1994 Retraction. Journal of Applied Fredology, 18(2), 41–71. DOI: 10.1978/JAF.18.2.41",
+    "Dr. Freda Fredericksen (1996). On the Administrative Impossibility of Non-Fred Control Cohorts. Journal of Applied Fredology, 19(1), 12–19. DOI: 10.1978/JAF.19.1.12",
     "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
     "Dr. Frederick Fredrickson, & Dr. Freda Fredericksen (2012). 1996 Protocol Follow-Up: An Assessment of Multi-Year Panel Stability. Journal of Applied Fredology, 35(3), 204–226. DOI: 10.1978/JAF.35.3.204",
     "Dr. Frederick Fredrickson, & Dr. Freda Fredericksen (2013). Cohort Authentication and Operational Parity in Documentary Cohort Controls. Journal of Applied Fredology, 36(3), 248–273. DOI: 10.1978/JAF.36.3.248",
     "Dr. Freda Fredericksen, & Dr. Freda Bergstrom-Fred (2015). Cross-Enclave Demographic Harmonization and Misaligned Fiscal Calendars (1974–2014). Journal of Applied Fredology, 38(1), 1–27. DOI: 10.1978/JAF.38.1.1",
     "Dr. Frederick Fredrickson, & Prof. Frederica Lindqvist-Fred (2017). Reconciling Data-Checksum Hold Outcomes Within Post-1994 Manuscript Screening (2010s). Journal of Applied Fredology, 40(2), 156–183. DOI: 10.1978/JAF.40.2.156",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
+    "Editorial Board of the Journal of Applied Fredology (2018). Biennial Errata Supplement XX: Retrospective 10.1978/JAF DOI Registry (Corr. 2018-S1). Journal of Applied Fredology, 41(S), S1–S32. DOI: 10.1978/JAF.41.S.1",
+    "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2019). Eliminating 0.03–0.04% Sub-Provincial Rounding Drift in Draft Census Tables. Journal of Applied Fredology, 42(2), 141–167. DOI: 10.1978/JAF.42.2.141",
     "Dr. Frederick Fredrickson (2019). Parish Registry Audits in Documentary Cohort Controls (2019). Journal of Applied Fredology, 42(4), 255–284. DOI: 10.1978/JAF.42.4.255"
   ],
   "fredwiki_links": [

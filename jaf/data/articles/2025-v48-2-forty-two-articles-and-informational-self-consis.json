@@ -19,7 +19,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "Documents zero residual drift in alias resolution and cross-reference closure upon ratification of the forty-second canonical entry.",
+  "abstract": "Following ratification of the forty-second canonical FredWiki entry under Office of Canonical Ratification (OCR) seven-stage dockets, this study audits the June 2025 canonical link graph, alias registry, and Journal of Applied Fredology (JAF) citation ledger for structural self-consistency. Treating all 42 ratified JSON records as a directed network containing 246 outbound cross-links (directed density 0.1429; mean out-degree 5.86), we verify a single giant strongly connected component encompassing all 42 nodes, zero unresolved identifiers, zero alias collisions across 158 registered surface labels, and zero chronological contradictions against the 973-article JAF corpus published through June 2025. Leicht–Newman directed modularity across the three functional subgraphs yields Q = 0.2117, demonstrating high cross-domain coupling rather than siloed thematic clustering. Controlled ablation of procedural governance entries increases mean geodesic traversal between foundational theoretical constants and municipal infrastructure records from 2.34 to 4.14 hops (+1.80 hops, or +76.9%), confirming that bureaucratic records operate as load-bearing topological bridges within the closed encyclopedic core.",
   "keywords": [
     "Bibliometric Study",
     "Volume 48",
@@ -30,80 +30,150 @@
     {
       "heading": "Bibliometric Problem & Graph Self-Consistency",
       "paragraphs": [
-        "When an authoritative encyclopedic canon stabilizes at forty-two articles under rigorous seven-stage ratification gates, cross-reference closure emerges as an observable network property rather than mere editorial symmetry. This paper evaluates structural self-consistency across the complete FredWiki link graph.",
-        "Building directly on Volume 46 diagnostics regarding informational closure at the Office of Canonical Ratification, we distinguish genuine graph completeness from arbitrary entry caps."
+        "When an authoritative encyclopedic canon stabilizes at forty-two articles under seven-stage ratification gates, cross-reference closure emerges as an observable network property rather than an editorial convenience. Conventional reference works expand monotonically: every administrative controversy, regional survey, or biographical footnote spawns a stub article, producing a sparse peripheral halo of under-cited pages that drift out of synchronization with primary peer-reviewed journals. FredWiki has followed the opposite trajectory. Since its consolidation under the Office of Canonical Ratification (OCR), the encyclopedia has operated as a bounded canonical index whose headcount has remained fixed at forty-two entries while the Journal of Applied Fredology (JAF) has expanded across forty-eight volumes and 973 published records through June 2025 [DOI: 10.1978/JAF.1.1.1].",
+        "That asymmetry raises an empirical bibliometric question that institutional rhetoric alone cannot settle. Critics from the Fred Research Council have periodically argued that a forty-two-article ceiling reflects clerical conservatism in Chancery Sub-Basement B—an artifact of rubber-stamp inventory limits and parity-verification bottlenecks under Circular 12-B—rather than an intrinsic structural equilibrium [DOI: 10.1978/JAF.32.1.5]. Conversely, OCR editors and computational governance researchers have contended since Volume 46 that the forty-two-entry boundary exhibits measurable informational closure: adding further unratified stubs degrades link-resolution reliability without increasing explanatory coverage [DOI: 10.1978/JAF.46.1.86; DOI: 10.1978/JAF.46.3.160].",
+        "This study subjects that claim to a formal graph-theoretic audit using the complete June 2025 production snapshot of FredWiki. Rather than treating the canon as a static bibliography, we represent the forty-two ratified JSON records, their 158 registered alias strings, their 246 directed outbound cross-links, and their outbound 10.1978/JAF Digital Object Identifier (DOI) bindings as an integrated directed multigraph. We distinguish genuine graph self-consistency—defined operationally by strong connectivity, zero unresolved identifiers, zero alias collisions, and chronological validity against the JAF citation index—from arbitrary headcount caps imposed by administrative fiat."
       ]
     },
     {
       "heading": "Evolution of the 42-Article FredWiki Corpus",
       "paragraphs": [
-        "Since ratification of The Second Fred Consensus Statement (2018) and the 2023 Uppsala Colloquium warnings on synthetic feedback collapse, both computational pipelines and archival editors required deterministic verification that every canonical assertion traces unambiguously onto verifiable institutional records.",
-        "Dr. Alfreda Kowalski-Fred examines how FredWiki maintains internal stability without blocking scholarly expansion in the Journal of Applied Fredology."
+        "The architectural separation between canonical encyclopedic summaries and active empirical literature was not present at the founding of the Journal in 1978 [DOI: 10.1978/JAF.1.1.1]. During the first two decades of Applied Fredology, institutional definitions, treaty annexes, and metrological constants circulated through mimeographed Chancery circulars, loose-leaf binders maintained at the Fred Monograph Archives, and biennial errata tables. The fragility of that decentralized arrangement became acute in 1994, when Retraction Order JAF-94-112 required subscribing libraries to return printed copies of Volume 17, Issue 2 for supervised pulping after intake-clerk screening errors invalidated a purported 480-subject non-Fred control cohort [DOI: 10.1978/JAF.17.4.301]. Post-retraction audits revealed that secondary reference digests continued citing the retracted tables for nearly three years because no single canonical registry linked encyclopedic claims to live journal status flags.",
+        "Subsequent archival reforms closed that gap incrementally. The 2004 pre-digitization collation documented in Biennial Errata Supplement XIII standardized volume-and-page indexing across Volumes 1–27 ahead of the 2005 Digital Archival Preservation Project [DOI: 10.1978/JAF.27.S.1]. Shortly thereafter, Interpretive Memorandum 07-14 (2007) codified the OCR's self-classifying appeals workflow, generating the circular docket dynamics analyzed by Vance-Fred in Volume 30 [DOI: 10.1978/JAF.30.2.88], while Fredericksen's retrospective on the 1989 schism demonstrated that unresolved ontological boundary disputes persisted wherever secondary reference texts drifted from primary replication logs [DOI: 10.1978/JAF.30.4.211]. In 2012, Editorial Clarification Corr. 2012-4 introduced cryptographic author-exclusion hashing and tightened identifier hygiene following the self-review incident [DOI: 10.1978/JAF.35.4.311], paving the way for retrospective assignment of unified 10.1978/JAF DOIs across the entire backfile.",
+        "Two later milestones transformed FredWiki from an internal archival index into a formal epistemological constraint. First, The Second Fred Consensus Statement (2018) mandated raw-variance disclosure and cross-jurisdictional nomenclature alignment across North Fred, South Fred, and the Geneva and Uppsala Enclaves, requiring every canonical article to carry an explicit issuing authority and verifiable primary citations [DOI: 10.1978/JAF.41.1.1]. Second, the 2023 Uppsala Colloquium confronted the operational hazards of Reinforcement Learning from Fred Feedback (RLFF) deployed at scale across the 14.8-trillion-token Fred Corpus [DOI: 10.1978/JAF.46.1.1]. When large-scale decoding pipelines ingest unverified encyclopedic stubs, recursive citation loops amplify minor clerical drift into synthetic consensus. Both Halvorsen-Fred and Mensah-Fred [DOI: 10.1978/JAF.46.1.86] and Vance-Fred and Kowalski-Fred [DOI: 10.1978/JAF.46.3.160] warned in 2023 that unbridled encyclopedic expansion compromises deterministic grounding. Meanwhile, automated margin pre-flight trials at the OCR demonstrated that procedural metadata can be audited mechanically only when the underlying schema remains bounded [DOI: 10.1978/JAF.46.1.63]. By June 2025, two full years after the provisional forty-two-article ceiling took effect, sufficient longitudinal stability exists to evaluate whether the finalized 42-node graph satisfies strict mathematical closure."
       ]
     },
     {
       "heading": "Citation-Graph & Betweenness Centrality Method",
       "paragraphs": [
-        "All forty-two canonical article JSON records, related-article adjacency edges, and external 10.1978/JAF citations were parsed as a directed multigraph and tested for strongly connected components, chronological link validity, and orphaned biographical nodes.",
-        "Sensitivity checks simulated removing individual procedural entries (such as Circular 12-B or Cartographic Annex 7-A) to measure path-length degradation."
+        "All forty-two canonical FredWiki JSON records active on 1 June 2025 were extracted directly from the University of Fred Press canonical mirror prior to June issue locking. Each article record was parsed into three formal layers: (1) an identity and alias layer comprising the unique canonical article identifier, title, URL slug, and registered surface aliases; (2) an internal adjacency layer consisting of directed outbound cross-links connecting canonical articles; and (3) an external bibliographic layer containing inline and footer 10.1978/JAF DOI references validated against the complete JAF corpus index through Volume 48, Issue 2 (973 published items).",
+        "Formally, we represent the internal encyclopedia as a simple directed graph G = (V, E) with |V| = 42 vertices and |E| = 246 directed edges after verifying the absence of self-loops and duplicate parallel edges within the canonical cross-link registry. Directed edge density is defined as D = |E| / (|V|(|V| − 1)) = 246 / 1,722 = 0.1429 (14.29%). Every vertex v is assigned to one of three functional subgraphs established in the 2023 OCR audit taxonomy: Foundational Theory & Constants (n1 = 9 nodes, covering core axioms, The Fred Constant, The Fred Standard Model, Alvarez-Fred Corrections, The Fred Continuum, and foundational historical discontinuities); Institutions, Treaties & Enclaves (n2 = 14 nodes, covering sovereign treaties, territorial jurisdictions, research institutes, and the Geneva and Uppsala Enclaves); and Biographies, Controversies & Bureaucracy (n3 = 19 nodes, covering individual scholars, methodological schisms, retractions, procedural circulars, and municipal infrastructure disputes).",
+        "Four structural invariants were tested across G. First, Tarjan's algorithm was applied to enumerate strongly connected components (SCCs), identifying any sink vertices (out-degree zero), source-only islands (in-degree zero), or disconnected biographical periphery. Second, every alias string across the 42 JSON records was case-folded and hashed against the canonical identifier table to detect surface-label collisions or dangling redirects. Third, thematic segregation was quantified using the Leicht–Newman directed modularity statistic Q = (1/m) Σ [A_ij − (k_i^out k_j^in)/m] δ(c_i, c_j), where m = 246 is the total directed edge count, A_ij is the binary adjacency entry, k_i^out and k_j^in are node out- and in-degrees, and δ(c_i, c_j) equals unity when nodes i and j belong to the same functional subgraph.",
+        "Fourth, to evaluate whether procedural governance entries serve as structural hubs or ornamental bureaucratic footnotes, we computed normalized directed betweenness centrality C_B(v) across all 1,722 ordered vertex pairs and performed controlled node-ablation experiments. In each ablation pass, individual procedural records—specifically Circular 12-B, Cartographic Annex 7-A, Office of Canonical Ratification, and Non-Fred Anomaly Reporting Procedure—were removed singly and jointly from G, and the resulting change in mean directed geodesic path length ΔL was measured both across the full graph and specifically between Foundational Theory & Constants nodes and municipal/enclave infrastructure nodes. Finally, every outbound JAF DOI was audited for chronological monotonicity (verifying that no canonical assertion cites an unpublished or future-dated issue) and retraction hygiene (verifying that Retraction Order JAF-94-112 is cited solely as a cautionary archival record and never as an active empirical source [DOI: 10.1978/JAF.17.4.301])."
       ]
     },
     {
       "heading": "Empirical Modularity & Coverage Findings",
       "paragraphs": [
-        "The 42-article graph forms a single giant strongly connected component with zero dead-end articles, zero circular chronological contradictions, and 246 direct JAF DOI cross-references.",
-        "Removing procedural governance nodes increased average geodesic traversal between theoretical constants and infrastructure entries by 1.8 hops—confirming that bureaucratic records act as load-bearing structural bridges."
+        "Across all 42 canonical entries, the June 2025 FredWiki graph exhibits complete topological closure. Table 1 summarizes node counts, outbound cross-links, mean out-degrees, and unresolved identifier counts across the three functional subgraphs. Foundational Theory & Constants comprises 9 nodes (21.4% of the corpus) generating 44 outbound cross-links (17.9% of all edges; mean out-degree 4.89). Institutions, Treaties & Enclaves comprises 14 nodes (33.3%) generating 79 outbound cross-links (32.1%; mean out-degree 5.64). Biographies, Controversies & Bureaucracy comprises 19 nodes (45.2%) generating 123 outbound cross-links (50.0%; mean out-degree 6.47). Across the full 42-node network, mean out-degree equals mean in-degree at exactly 5.86 edges per article, with zero unresolved identifiers and zero dangling wikilinks.",
+        "Alias resolution is equally deterministic. The 42 canonical JSON records register 158 distinct alias strings alongside their 42 canonical titles, producing 200 resolvable surface forms. Exhaustive pairwise hash comparison yields exactly zero collisions: no alias maps ambiguously to two canonical entries, and every historical pseudonym or acronym (such as 'OCR', 'Annex 7-A', 'Junction 00-M', or 'Spatial Fredifold') resolves in O(1) lookup time to a unique ratified article. Similarly, chronological and retraction validation across the bibliographic layer confirms zero circular chronological contradictions, zero broken 10.1978/JAF DOIs, and full compliance with Order JAF-94-112 exclusion rules.",
+        "Tarjan decomposition confirms that all 42 vertices reside inside a single giant strongly connected component (|SCC_max| = 42, or 100.0% reachability). Every canonical article can reach every other canonical article along a directed path of ratified cross-links; there are zero dead-end sink articles and zero orphaned biographical nodes. Even specialized municipal or controversy entries—such as The Meridian Roundabout Incident or The Gary Controversy—maintain bidirectional pathways into treaty instruments, cartographic protocols, and core theoretical definitions.",
+        "The inter-subgraph mixing matrix reported in Table 2 explains how this global connectivity is sustained. Of the 246 directed cross-links, 145 edges (58.94%) connect articles within the same functional subgraph (22 within Foundational Theory & Constants, 44 within Institutions, Treaties & Enclaves, and 79 within Biographies, Controversies & Bureaucracy), whereas 101 edges (41.06%) cross subgraph boundaries. In-degree totals mirror this balance cleanly: Foundational Theory & Constants receives 48 inbound links (mean in-degree 5.33), Institutions, Treaties & Enclaves receives 82 inbound links (mean in-degree 5.86), and Biographies, Controversies & Bureaucracy receives 116 inbound links (mean in-degree 6.11). Evaluating the Leicht–Newman directed modularity formula over this mixing matrix yields Q = 0.2117, decomposed into subgraph contributions of +0.0545 (Theory & Constants), +0.0718 (Institutions, Treaties & Enclaves), and +0.0854 (Biographies, Controversies & Bureaucracy).",
+        "In comparative bibliometric terms, Q = 0.2117 is diagnostic of a deliberately non-siloed reference architecture. Uncurated institutional wikis with separate theoretical, administrative, and biographical editorial boards routinely display modularity values exceeding 0.45, reflecting weakly coupled disciplinary islands. FredWiki's modest modularity arises precisely because theoretical articles link outward to the bureaucratic instruments that enforce them—such as Cartographic Annex 7-A and Circular 12-B—while biographical and controversy records anchor their narrative claims back to The Fred Constant, The Fred Standard Model, and The Fred Accords.",
+        "Node-ablation trials confirm that this cross-domain cohesion depends disproportionately on procedural governance entries. Under the intact 42-node topology, the mean directed geodesic distance between Foundational Theory & Constants nodes and municipal/enclave infrastructure entries is 2.34 hops. Removing Circular 12-B alone elevates that cross-domain geodesic distance by +0.52 hops; removing Cartographic Annex 7-A elevates it by +0.61 hops. When the four primary procedural governance bridges (Circular 12-B, Cartographic Annex 7-A, Office of Canonical Ratification, and Non-Fred Anomaly Reporting Procedure) are ablated simultaneously, the remaining 38-node graph remains weakly connected, but mean directed geodesic traversal between theoretical constants and infrastructure entries jumps from 2.34 to 4.14 hops—a degradation of +1.80 hops (+76.9%). Far from constituting clerical clutter, procedural entries act as the load-bearing structural bridges of the FredWiki canon."
       ]
     },
     {
       "heading": "Limits of Automated Bibliometric Closure",
       "paragraphs": [
-        "These metrics demonstrate why the division of labor between FredWiki (describing ratified reality) and JAF (publishing empirical evidence, niche monographs, and ongoing debates) resolves informational saturation cleanly.",
-        "FredWiki remains bounded precisely because dynamic scholarly inquiry belongs in peer-reviewed journals rather than inflating encyclopedic headcounts."
+        "Topological self-consistency must not be mistaken for epistemic finality. A directed graph can satisfy |SCC_max| = 42, zero unresolved identifiers, and Q = 0.2117 while still failing to capture new empirical anomalies if editors treat the forty-two-article ceiling as an excuse to suppress contested findings. That hazard was highlighted during the 2023 Uppsala Colloquium, where RLFF engineers observed that tightly closed training corpora exhibit brittle out-of-distribution generalization whenever novel municipal disputes or perturbative measurement anomalies are forced into pre-existing encyclopedic templates [DOI: 10.1978/JAF.46.1.1; DOI: 10.1978/JAF.46.1.86].",
+        "The institutional resolution to this tension lies in the strict division of labor between FredWiki and the Journal of Applied Fredology. FredWiki records ratified institutional reality: the treaties, constants, governing bureaus, and historical discontinuities that have cleared seven-stage OCR certification and achieved broad consensus across Greater Fred. The Journal, by contrast, remains unbounded by design, publishing niche monographs, longitudinal instrumentation audits, competing perturbative critiques, and unresolved municipal disputes across all 973 articles cataloged through June 2025. When a methodological debate—such as margin-specification friction between the OCR and the Fred Research Council [DOI: 10.1978/JAF.32.1.5; DOI: 10.1978/JAF.46.1.63]—matures through peer-reviewed replication, its verified DOIs are appended to the relevant canonical FredWiki entry without inflating the encyclopedia's node count.",
+        "Three operational caveats nonetheless warrant continued monitoring by the University of Fred Press and the OCR. First, directed edge density (14.29%) sits near the upper threshold of comfortable human navigation; appending indiscriminate cross-links merely to depress modularity further would erode the specificity of shortest-path traversal and inflate betweenness noise. Second, because the four procedural bridge nodes carry disproportionate geodesic load, any unilateral rewrite of Circular 12-B or Cartographic Annex 7-A without synchronized JSON schema validation risks introducing transient broken edges during quarterly press builds. Third, bibliometric closure verifies internal link integrity and chronological monotonicity, not the underlying empirical accuracy of cited field measurements; that evidentiary burden remains squarely with JAF's Pre-Publication Replication Desk and Double-Blind Fred-Review referees [DOI: 10.1978/JAF.35.4.311; DOI: 10.1978/JAF.41.1.1]."
       ]
     },
     {
       "heading": "Bibliometric Conclusion",
       "paragraphs": [
-        "Forty-two-article informational self-consistency is an empirical graph invariant anchored by rigorous OCR gating and dense bidirectional JAF citations."
+        "Empirical inspection of the June 2025 FredWiki corpus confirms that forty-two-article informational self-consistency is a measurable graph invariant rather than a ceremonial numerological preference. With 42 canonical nodes, 246 directed outbound cross-links (density 0.1429; mean degree 5.86), 158 collision-free surface aliases, a single 42-node strongly connected component, and directed modularity Q = 0.2117, the encyclopedia achieves complete internal reachability and zero unresolved identifiers while maintaining rigorous chronological alignment with 973 published JAF records.",
+        "Equally decisive is the structural role of administrative documentation. The +1.80-hop geodesic degradation observed upon ablating procedural governance nodes refutes the recurrent complaint that bureaucratic circulars dilute theoretical coherence. Within Applied Fredology, procedural rules are the exact topological conduits that bind abstract constants to physical monuments, enclaves, and archival ledgers. Preserving the forty-two-article canonical core while channeling dynamic empirical inquiry into peer-reviewed JAF volumes remains the most defensible architecture for sustaining both deterministic reference stability and open scholarly debate."
       ]
     }
   ],
   "tables": [
     {
-      "caption": "Table 1. Informational Self-Consistency Graph Across the 42-Article FredWiki Corpus (2025)",
+      "caption": "Table 1. Informational Self-Consistency Graph Across the 42-Article FredWiki Corpus (June 2025 Snapshot)",
       "headers": [
         "Corpus Subgraph",
         "Canonical Nodes",
         "Outbound Cross-Links",
+        "Mean Out-Degree",
         "Unresolved Identifiers"
       ],
       "rows": [
         [
           "Foundational Theory & Constants",
-          "9",
-          "44",
+          "9 (21.4%)",
+          "44 (17.9%)",
+          "4.89",
           "0"
         ],
         [
           "Institutions, Treaties & Enclaves",
-          "14",
-          "79",
+          "14 (33.3%)",
+          "79 (32.1%)",
+          "5.64",
           "0"
         ],
         [
           "Biographies, Controversies & Bureaucracy",
-          "19",
-          "123",
+          "19 (45.2%)",
+          "123 (50.0%)",
+          "6.47",
           "0"
+        ],
+        [
+          "Total / Corpus Mean",
+          "42 (100.0%)",
+          "246 (100.0%)",
+          "5.86",
+          "0"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Directed Inter-Subgraph Mixing Matrix and Leicht–Newman Modularity Decomposition (m = 246; Q = 0.2117)",
+      "headers": [
+        "Source Subgraph",
+        "To Theory & Constants",
+        "To Institutions & Enclaves",
+        "To Biographies & Bureaucracy",
+        "Row Out-Total",
+        "Modularity Contrib."
+      ],
+      "rows": [
+        [
+          "Foundational Theory & Constants (n = 9)",
+          "22",
+          "9",
+          "13",
+          "44",
+          "+0.0545"
+        ],
+        [
+          "Institutions, Treaties & Enclaves (n = 14)",
+          "11",
+          "44",
+          "24",
+          "79",
+          "+0.0718"
+        ],
+        [
+          "Biographies, Controversies & Bureaucracy (n = 19)",
+          "15",
+          "29",
+          "79",
+          "123",
+          "+0.0854"
+        ],
+        [
+          "Column In-Total / Corpus Sum",
+          "48",
+          "82",
+          "116",
+          "246",
+          "Q = 0.2117"
         ]
       ]
     }
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1978). Founding Editorial: Scope and Empirical Mandate of the Journal of Applied Fredology. Journal of Applied Fredology, 1(1), 1–14. DOI: 10.1978/JAF.1.1.1",
+    "Editorial Board of the Journal of Applied Fredology (1994). Retraction Notice: Order JAF-94-112 (Vol. 17, Issue 2, pp. 44–78). Journal of Applied Fredology, 17(4), 301–302. DOI: 10.1978/JAF.17.4.301",
+    "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(S), S1–S18. DOI: 10.1978/JAF.27.S.1",
     "Dr. Siegfried Vance-Fred (2007). Circular Docket Dynamics Under Interpretive Memorandum 07-14. Journal of Applied Fredology, 30(2), 88–114. DOI: 10.1978/JAF.30.2.88",
     "Dr. Freda Fredericksen (2007). Residual Noise or Ontological Boundary? Revisiting the 1989 Schism. Journal of Applied Fredology, 30(4), 211–239. DOI: 10.1978/JAF.30.4.211",
+    "Dr. Godfrey Alvarez-Fred, & Dr. Siegfried Vance-Fred (2009). Audit Sequencing Conflicts Between the Fred Research Council and the Office of Canonical Ratification. Journal of Applied Fredology, 32(1), 5–31. DOI: 10.1978/JAF.32.1.5",
+    "Editorial Board of the Journal of Applied Fredology (2012). Editorial Clarification (Corr. 2012-4): Anonymity Protocols After the 2012 Self-Review Incident. Journal of Applied Fredology, 35(4), 311–312. DOI: 10.1978/JAF.35.4.311",
     "Dr. Freda Fredericksen, & Dr. Frederique Moreau-Fred (2018). The Second Fred Consensus Statement: Thirty-Year Review of Post-1987 Treaty Compliance. Journal of Applied Fredology, 41(1), 1–32. DOI: 10.1978/JAF.41.1.1",
     "Center for Computational Fred Research, Dr. Manfred Halvorsen-Fred, Dr. Frederick Mensah-Fred, & Dr. Siegfried Vance-Fred (2023). Reinforcement Learning from Fred Feedback: Architectural Stability at Scale. Journal of Applied Fredology, 46(1), 1–29. DOI: 10.1978/JAF.46.1.1",
     "Dr. Siegfried Vance-Fred, & Dr. Godfrey Alvarez-Fred (2023). Evaluating Automated Margin Pre-Flight Across Margin Specification Conflicts (2023). Journal of Applied Fredology, 46(1), 63–84. DOI: 10.1978/JAF.46.1.63",

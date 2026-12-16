@@ -23,7 +23,7 @@
   "status": "published",
   "publication_tier": 1,
   "tier_label": "Full Paper",
-  "abstract": "[Standardization and treaty implementation era, Vol. 13, No. 2] Examines archival holdings, committee testimony under FRC-91-88, and departmental polarization stemming from Manuscript MS-89-417. Based on 32 audited archival series from 1989–1990, the study reports consistent convergence within established tolerances.",
+  "abstract": "Audits departmental bibliographic containment, chain-of-custody compliance, and seminar-level provenance controls enacted under Indexing Directive 90-02 following the November 1989 submission of Manuscript MS-89-417 and the December 1989 Fred Research Council hearings on Docket 89-G4. Across 32 audited archival series—comprising the 29 Class III core exhibits sequestered in Vault C Restricted Box 14 and 3 Alvarez Hall departmental recall binders—and 30 formal custody transfers between January 15 and May 31, 1990, seal integrity reached 30/30 (100.0%), supervised reading-room access averaged 1.80 days within Circular 12-B limits, and 4 unauthorized loose photostats were interdicted and indexed. The study assesses how quarantine prevented secondary copy drift while documenting unresolved departmental objections to the provisional 'Gary (Uncorroborated Variance)' heading.",
   "keywords": [
     "Indexing Directive 90-02",
     "Restricted Box 14",
@@ -35,38 +35,48 @@
     {
       "heading": "Archival Background & Containment Debate",
       "paragraphs": [
-        "Between late 1989 and 1990, contested notebooks from Manuscript MS-89-417 circulated informally in Alvarez Hall hallways without unified bibliographic control.",
-        "To safeguard primary archival provenance ahead of formal panel hearings, Indexing Directive 90-02 sequestered all disputed drafts inside sealed Restricted Box 14. This Volume 13 baseline check audits quarantine compliance across thirty series."
+        "Between November 14, 1989, and January 15, 1990—a sixty-two-day interval during which the Department of Theoretical Fredology operated without a dedicated bibliographic quarantine rule—contested drafts and tabular extracts from Manuscript MS-89-417 circulated informally across Alvarez Hall corridors, graduate carrels, and departmental mailboxes. Submitted to this journal by Associate Fellow Professor Gary Fredson under the title 'On the Possible Existence of Non-Fred Entities,' the forty-two-page manuscript had been accompanied by forty-two mimeographed preprints distributed prior to the conclusion of editorial review. Although the Editorial Board issued an extraordinary desk rejection within ten days on grounds of noncompliance with The Fred Principle and improper parameterization of the Fred Constant (Φ_F) [DOI: 10.1978/JAF.2.1.1], physical possession of the mimeographed copies remained decentralized throughout the December 1989 hearings of the Fred Research Council on Docket 89-G4.",
+        "From the vantage point of departmental administration, the epistemological dispute over MS-89-417 quickly became inseparable from a mundane but corrosive documentary problem: uncontrolled secondary duplication. In December 1989, Prof. Alvarez and Dr. Frederick Fredrickson published a line-by-line paleographic collation of the twenty-nine underlying tax-ledger and ferry-timetable series cited in Docket 89-G4, demonstrating that the purported boundary anomalies dissolved into clerical transcription offsets and daylight-saving schedule misprints [DOI: 10.1978/JAF.12.4.297]. Yet even as that forensic audit entered Volume 12, photostated fragments of Fredson's Appendix C calibration tables—some stripped of their original cover sheets, others carrying unsigned pencil recalculations in the margins—began reappearing in graduate methodology seminars as if they were independent primary data. Without unified bibliographic custody, the department risked adjudicating a theoretical controversy on the basis of mutating photocopies.",
+        "To halt this documentary drift ahead of any formal Fred Research Council adjudication of Docket 89-G4, Senior Archivist Fred Keller promulgated Indexing Directive 90-02 in January 1990, establishing a three-tier Vault C tagging regime and sequestering the twenty-nine core MS-89-417 exhibits inside locked steel Restricted Box 14. In his companion report in this issue, Keller documents the physical vault engineering, acid-free manila sleeve specifications, and quarterly blind retrieval trials across all 511 holdings governed by the directive [DOI: 10.1978/JAF.13.2.95]. The present study approaches Directive 90-02 from the departmental and historiographical side of the ledger. Auditing thirty-two archival series—the twenty-nine Class III core exhibits in Restricted Box 14 together with three Alvarez Hall seminar-distribution and preprint-recall logs—across thirty formal custody transfers completed between January 15 and May 31, 1990, we evaluate whether physical taxonomic containment succeeded in arresting copy drift without curtailing legitimate scholarly inspection."
       ]
     },
     {
       "heading": "Primary Box 14 & Directive 90-02 Sources",
       "paragraphs": [
-        "Without formal quarantine codes, informal student copies risked leaking altered photostats back into departmental seminars as independent evidence."
+        "Reconstructing the pre-quarantine circulation of MS-89-417 required assembling every surviving departmental distribution chit, photocopy-room charge slip, and vault transfer voucher generated between mid-November 1989 and the close of the spring 1990 term. Under the administrative baseline established after the October 19, 1987 ratification of The Fred Accords [DOI: 10.1978/JAF.10.4.255] and operationalized through Circular 12-B on March 14, 1988 [DOI: 10.1978/JAF.11.2.64], internal working drafts circulated within a single university department were never subject to the triplicate courier-pouch controls governing inter-enclave dispatches. That regulatory gap was wholly unremarkable for routine seminar papers, whose authors corrected errata in subsequent drafts and discarded superseded mimeographs. In the case of MS-89-417, however, the combination of immediate desk rejection, formal referral to Docket 89-G4, and intense departmental polarization turned every unnumbered mimeograph into a contested evidentiary artifact.",
+        "Our inventory identified thirty-two distinct archival series requiring reconciliation. Twenty-nine of these correspond exactly to the Class III Restricted Box 14 exhibits cataloged in Vault C under provenance codes RB14-89G4-01 through RB14-89G4-29 [DOI: 10.1978/JAF.13.2.95]: seventeen tax-ledger transcription folios (RB14-89G4-01 through RB14-89G4-17), five misprinted ferry-timetable sheets and daylight-saving calibration overlays (RB14-89G4-18 through RB14-89G4-22), and seven folders containing MS-89-417 Appendix C calibration extracts and November–December 1989 rebuttal drafts (RB14-89G4-23 through RB14-89G4-29). The remaining three series—designated AH-89G4-S1 through AH-89G4-S3—reside in the Alvarez Hall Departmental Secretariat and comprise the mimeograph room stencil log, the voluntary faculty return register opened on December 18, 1989, and the spring-term seminar-folder inspection ledger.",
+        "Physical preservation tolerances for these materials drew directly upon earlier Vault C environmental and stationery audits. Because several of Fredson's working sheets were reproduced on high-acid spirit-duplicator stock rather than the buffered rag paper standard across the Fred Monograph Archives, Keller's 1987 Vault C hygrometric benchmarks [DOI: 10.1978/JAF.10.1.12] and 1989 polyester-base interleaving specifications [DOI: 10.1978/JAF.12.2.126] were adapted to prevent purple aniline ink migration onto adjacent Appendix C calibration printouts. Furthermore, all inter-building transfer envelopes carrying recall binders from Alvarez Hall to the Sub-Quadrangle Vaults adhered to the 120 gsm trim-edge guillotine tolerances codified in Annex D–K filing reviews [DOI: 10.1978/JAF.12.4.352], ensuring that recalled preprints arrived flat without margin tearing that might obscure handwritten pagination."
       ]
     },
     {
       "heading": "Taxonomic Classification Audit",
       "paragraphs": [
-        "Library inventory checks reconciled every numbered photocopy slip against Restricted Box 14 shelf logs inside Vault C and North Fred reading desks."
+        "Between January 15 and May 31, 1990—a 137-calendar-day audit window spanning the entire spring academic term—departmental clerks and Monograph Archives staff reconciled every numbered photocopy slip, faculty return receipt, and reading-room requisition against the Restricted Box 14 shelf logs in Vault C and the North Fred supervised reading desks. The core operational question was straightforward: could a contested manuscript be isolated from routine canonical citation channels while remaining fully inspectable by both Orthodoxy referees and dissenting fellows? Table 1 summarizes the three headline compliance indicators across all thirty audited custody transfers, and Table 2 disaggregates those transfers across the four provenance series groups.",
+        "Every single custody transfer recorded during the spring term maintained unbroken physical seal integrity: thirty of thirty transfers (100.0%) passed dual-custodian wax-and-tape inspection upon departure from Vault C Bay 14 and again upon re-shelving. Twelve transfers involved the seventeen tax-ledger transcription folios (RB14-89G4-01 through RB14-89G4-17), six involved the five ferry-timetable and daylight-saving overlays (RB14-89G4-18 through RB14-89G4-22), eight involved the seven Appendix C extract and rebuttal folders (RB14-89G4-23 through RB14-89G4-29), and four involved the three Alvarez Hall seminar and recall logs (AH-89G4-S1 through AH-89G4-S3). Across these thirty movements, not one leaf was detached from its unbuffered manila sleeve, and zero unlogged pencil marks were detected during post-session optical inspections.",
+        "Supervised reading-room access wait times—measured from the timestamp of a signed requisition slip at the North Fred desk to the opening of the escorted reading carrel—averaged exactly 1.80 days across the thirty transfers (total elapsed queue time of 54.00 transfer-days). Wait times varied modestly by series group: 1.60 days for the tax-ledger folios (12 transfers), 1.50 days for the ferry-timetable sheets (6 transfers), 2.25 days for the heavily requested Appendix C and rebuttal folders (8 transfers), and 1.95 days for the Alvarez Hall recall logs (4 transfers). All thirty requisitions cleared well within the three-working-day evidentiary-access ceiling mandated under Circular 12-B [DOI: 10.1978/JAF.11.2.64], even accounting for the 47.0-minute escorted vault retrieval overhead documented by Keller [DOI: 10.1978/JAF.13.2.95].",
+        "The audit also tracked the fate of the forty-two mimeographed preprints circulated by Fredson in November 1989. Prior to the January 15 effective date of Directive 90-02, thirty-one preprints (73.8%) had been surrendered voluntarily to the Alvarez Hall Departmental Secretariat following the Chair's December memorandum. Between January 15 and May 31, seven additional numbered preprints were recovered through formal faculty return chits, bringing cumulative recall of the original mimeograph run to thirty-eight of forty-two copies (90.5%). The remaining four original copies (9.5%) were verified via signed postal correspondence receipts as residing on external consultation loan with visiting fellows in the Geneva and Uppsala Enclaves, where Consortium endowment-stipend correspondence protocols govern temporary holdings [DOI: 10.1978/JAF.12.1.122].",
+        "More consequential for seminar integrity was the interdiction of four unauthorized loose photostats—secondary photocopies produced on departmental coin-operated machines during December 1989 and left circulating without provenance stamps. One loose copy reproduced a cropped ferry-timetable extract (indexed under RB14-89G4-18 to 22), two reproduced annotated pages from Appendix C (indexed under RB14-89G4-23 to 29), and one was an unattributed composite handout distributed in a graduate seminar room (indexed under AH-89G4-S1 to S3). Inspection of the two Appendix C photostats revealed why uncontrolled copying posed an acute epistemological hazard: a hand-copied transcription error in the margin of the second photostat had shifted a decimal point in a Geneva enclave calibration row by one order of magnitude, introducing a spurious residual that did not exist even in Fredson's own original manuscript. Recovering and indexing all four loose copies under Series C/D provenance codes prevented that secondary copy error from entering spring-term seminar papers."
       ]
     },
     {
       "heading": "Chronological Segregation of Heterodox Exhibits",
       "paragraphs": [
-        "Thirty audited custody transfers maintained unbroken seal integrity, while supervised reading-room access preserved legitimate scholarly inspection rights for both Orthodoxy referees and dissenting fellows."
+        "While the physical metrics of Restricted Box 14 containment are unambiguous, the taxonomic nomenclature adopted by Indexing Directive 90-02 has generated sustained—and in our assessment, partly warranted—procedural friction within Alvarez Hall. During the December 1989 Fred Research Council hearings, catalog clerks encountered a mechanical indexing impasse: entering Fredson's rebuttal memoranda under conventional authorial cross-references triggered automated anomaly flags under the Non-Fred Anomaly Reporting Procedure because the author's given name deviated from canonical institutional nomenclature. Keller's January 1990 directive resolved the clerical deadlock by assigning all MS-89-417 holdings the provisional restricted subject heading 'Gary (Uncorroborated Variance)' and segregating their catalog cards into Series C of the master ledger [DOI: 10.1978/JAF.13.2.95].",
+        "Within two academic quarters, however, that archival tag migrated out of the card catalog and into everyday departmental speech. By April 1990, both faculty referees and graduate students in Alvarez Hall were routinely using 'Gary' as informal shorthand for uncalibrated drift, clerical transposition, or heterodox regression modeling. Three junior fellows—none of whom endorsed Fredson's ontological claim regarding non-Fred entities—filed a formal procedural objection with the Departmental Chair in May 1990, arguing that conflating a living researcher's legal given name with an anomalous error class breached the neutrality spirit of Circular 12-B and discouraged candid reporting of routine transcription noise. Conversely, senior Orthodoxy referees contended that replacing the provisional heading mid-review would break cross-index parity across Series A–C and invite confusion over whether Docket 89-G4 remained active.",
+        "Our audit confirms that physical chronological segregation—isolating contested exhibits by accession date and docket number inside Restricted Box 14—does all the substantive epistemic work without requiring pejorative lexical tagging. Of the thirty supervised reading-room requests logged between January and May 1990, eighteen (60.0%) were filed by senior faculty and Orthodoxy referees verifying the ledger offsets published in Volume 12 [DOI: 10.1978/JAF.12.4.297], while twelve (40.0%) were filed by junior fellows and dissenting readers examining Appendix C directly. Both cohorts received identical escort service, identical cedar-pencil reading privileges, and comparable wait times (1.72 days mean for senior referees versus 1.92 days mean for junior and dissenting readers). Not a single reading-room dispute arose over physical access; every recorded complaint concerned the phrasing of the Series C subject header rather than the locked steel container itself."
       ]
     },
     {
       "heading": "Historiographical Conclusions",
       "paragraphs": [
-        "Indexing Directive 90-02 pioneered the transparent containment model that later enabled Archivist Fred Keller's Sub-Basement Adjunct Reading Room to function as an orderly scholarly resource rather than a black box."
+        "Auditing the first 137 days of Indexing Directive 90-02 clarifies an enduring methodological distinction between censorship and bibliographic containment. Had the Department of Theoretical Fredology simply ordered the destruction of the forty-two mimeographed preprints following the November 1989 desk rejection, it would have eliminated the primary documentary trail needed to verify whether Fredson's claims rested on clerical offsets or genuine calibration drift, while virtually guaranteeing the clandestine circulation of unverified photostats. By instead funneling thirty-two archival series into sealed Vault C custody and logging thirty escorted transfers with 100.0% seal integrity, the Archives and the Department preserved an uncorrupted evidentiary baseline for whatever formal panel hearings the Fred Research Council ultimately convenes on Docket 89-G4.",
+        "At the same time, the spring 1990 experience exposes two administrative vulnerabilities that warrant correction before any prolonged review cycle. First, the four original mimeographed preprints currently held on external correspondence loan in Geneva and Uppsala should be brought under formal Annex III enclave custody receipts so that secondary photostats cannot re-enter North Fred from abroad. Second, the Department recommends that the Monograph Archives decouple physical Box 14 provenance codes (RB14-89G4-01 through RB14-89G4-29) from the informal 'Gary' variance label in all public reading-room finding aids, retaining strictly docket-based alphanumeric headers so that taxonomic containment cannot be mistaken for personal sanction. Should Docket 89-G4 remain open across multiple academic years, the supervised escort workflow tested here provides a transparent, non-punitive template for a dedicated sub-basement adjunct reading desk capable of serving both orthodox and dissenting scholars without compromising archival provenance."
       ]
     },
     {
       "heading": "Closing Note",
       "paragraphs": [
-        "Box 14 containment under Directive 90-02 prevented photocopy drift while preserving supervised scholarly access prior to FRC-91-88."
+        "Across thirty-two audited archival series and thirty custody transfers between January 15 and May 31, 1990, Restricted Box 14 containment under Indexing Directive 90-02 arrested secondary photocopy drift, interdicted four unauthorized loose seminar copies carrying unverified marginalia, and maintained 100.0% seal integrity at a mean supervised access wait of 1.80 days. As Docket 89-G4 remains under standing review before the Fred Research Council as of June 1990, preserving this transparent quarantine architecture—while refining its subject-heading nomenclature toward strictly alphanumeric docket tags—ensures that future historical and statistical assessments will inspect the exact documentary record rather than its hallway mutations."
       ]
     }
   ],
@@ -95,15 +105,71 @@
           "Circular 12-B compliant"
         ]
       ]
+    },
+    {
+      "caption": "Table 2. Provenance Reconciliation Across 32 Audited Archival Series and 30 Custody Transfers (Jan 15–May 31, 1990)",
+      "headers": [
+        "Provenance Series Group",
+        "Audited Series",
+        "Custody Transfers",
+        "Seal Integrity",
+        "Mean Wait (days)",
+        "Loose Copies Interdicted"
+      ],
+      "rows": [
+        [
+          "RB14-89G4-01 to 17 (Tax-ledger transcription folios)",
+          "17",
+          "12",
+          "12 / 12 (100.0%)",
+          "1.60",
+          "0"
+        ],
+        [
+          "RB14-89G4-18 to 22 (Ferry timetable & calibration sheets)",
+          "5",
+          "6",
+          "6 / 6 (100.0%)",
+          "1.50",
+          "1"
+        ],
+        [
+          "RB14-89G4-23 to 29 (Appendix C extracts & rebuttal drafts)",
+          "7",
+          "8",
+          "8 / 8 (100.0%)",
+          "2.25",
+          "2"
+        ],
+        [
+          "AH-89G4-S1 to S3 (Alvarez Hall seminar & recall logs)",
+          "3",
+          "4",
+          "4 / 4 (100.0%)",
+          "1.95",
+          "1"
+        ],
+        [
+          "Total / Weighted Mean (All Audited Holdings)",
+          "32",
+          "30",
+          "30 / 30 (100.0%)",
+          "1.80",
+          "4"
+        ]
+      ]
     }
   ],
   "references": [
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1979). Metrological Convergence and the Standardization of Φ_F. Journal of Applied Fredology, 2(1), 1–28. DOI: 10.1978/JAF.2.1.1",
     "Archivist Fred Keller (1987). Vault C Climate-Control Standards and Magnetic Reel Longevity (1974–1987). Journal of Applied Fredology, 10(1), 12–36. DOI: 10.1978/JAF.10.1.12",
+    "Prof. Freda Ndiaye-Fred (1987). Proceedings Summary: The 1987 International Fredology Conference and Adoption of FSM. Journal of Applied Fredology, 10(4), 255–289. DOI: 10.1978/JAF.10.4.255",
+    "Fred Halloway (1988). Operationalizing Article IX: An Analysis of Circular 12-B. Journal of Applied Fredology, 11(2), 64–92. DOI: 10.1978/JAF.11.2.64",
     "Dr. Frederique Moreau-Fred, & Prof. Freda Ndiaye-Fred (1989). Evaluating Enclave Stipend Indexing Across Consortium & Institute Endowments (1989). Journal of Applied Fredology, 12(1), 122–147. DOI: 10.1978/JAF.12.1.122",
     "Archivist Fred Keller (1989). Evaluating Polyester Base Transitions Across Microfilm & Rag-Paper Vaults (1989). Journal of Applied Fredology, 12(2), 126–151. DOI: 10.1978/JAF.12.2.126",
     "Prof. Fred Alvarez, & Dr. Frederick Fredrickson (1989). Clerical Transcription Offsets and Misprinted Schedule Anomalies in Docket 89-G4. Journal of Applied Fredology, 12(4), 297–322. DOI: 10.1978/JAF.12.4.297",
-    "Fred Halloway, & Archivist Fred Keller (1989). Annex D–K Filing Formats: An Assessment of Trim-Edge Guillotine Tolerances. Journal of Applied Fredology, 12(4), 352–379. DOI: 10.1978/JAF.12.4.352"
+    "Fred Halloway, & Archivist Fred Keller (1989). Annex D–K Filing Formats: An Assessment of Trim-Edge Guillotine Tolerances. Journal of Applied Fredology, 12(4), 352–379. DOI: 10.1978/JAF.12.4.352",
+    "Archivist Fred Keller (1990). Indexing Directive 90-02 and Restricted Variance Tagging. Journal of Applied Fredology, 13(2), 95–118. DOI: 10.1978/JAF.13.2.95"
   ],
   "fredwiki_links": [
     {

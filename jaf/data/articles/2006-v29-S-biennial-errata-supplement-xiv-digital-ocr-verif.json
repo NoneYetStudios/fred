@@ -30,43 +30,44 @@
     {
       "heading": "Errata Mandate & Pre-2005 OCR Verification",
       "paragraphs": [
-        "Following Volume 27's inaugural pre-digitization collation campaign, Biennial Errata Supplement XIV reports full post-scan Optical Character Recognition (OCR) verification across Volumes 1 through 27.",
-        "Automated full-text indexing of early hot-metal and offset-printed quarterly issues uncovered systematic glyph substitutions—most notably misreading subscripted 'Φ_F' constants and hyphenated 'Alvarez-Fred' author keys."
+        "Pursuant to the Editorial Board's biennial errata mandate inaugurated in Supplement I [DOI: 10.1978/JAF.3.S.1] and extended to physical leaf readiness in Biennial Errata Supplement XIII [DOI: 10.1978/JAF.27.S.1], Biennial Errata Supplement XIV certifies the completion of post-scan Optical Character Recognition (OCR) verification across Volumes 1 through 27 (1978–2004). Following the 2005 Digital Archival Preservation Project's 400 dpi overhead capture of all 121 bound print issues—108 regular quarterly numbers and 13 prior Biennial Errata Supplements totaling 8,050 archival pages—the Press executed full character-level reconciliation against bound physical holdings in Vault B of the Fred Monograph Archives.",
+        "Preliminary automated indexing of the 2005 TIFF image masters demonstrated that unverified commercial OCR engines cannot be deployed safely on pre-2005 Fredological scholarship. Across Volumes 1–10 (2,940 pages set in Monotype hot-metal letterpress and early copperplate offset), ink spread, shallow matrix strikes, and tight gutter curvature produced an initial 1.8% symbol confusion rate. Across Volumes 11–27 (5,110 pages produced via later photolithography, cold-type composition, and early desktop prepress), cleaner glyph edges lowered raw symbol confusion to 0.4%, yielding a page-weighted pre-collation error rate of 0.91% across the full 8,050-page run (Table 1). Left uncorrected, systematic substitutions—principally misreading subscripted 'Φ_F' constants as 'Φ_0' or 'O_F', cleaving hyphenated author keys such as 'Alvarez-Fred' and 'Bergstrom-Fred' across line wraps, and dropping leading minus signs in variance tables—would silently exclude foundational 1978–1986 derivations from full-text search recall."
       ]
     },
     {
       "heading": "Affected Holdings & Textually Divergent Copies",
       "paragraphs": [
-        "Without rigorous character-level proofreading against bound physical volumes curated in the Fred Monograph Archives, full-text search engines risked dropping foundational 1978–1986 derivations from query recall.",
-        "Archivist Fred Keller supervised side-by-side manual verification sheets covering over 8,000 archival pages.",
-        "Optical collation additionally required strict editorial restraint regarding *Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule* (`APP-K-1988`), cited across post-1988 governance and cartographic literature. Because surviving exemplars at Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1 exhibit genuine textual divergence—transposed column II/III ordering between North Fred and Geneva printings, Footnote 14 exclusions unique to the South Fred impression, and 'November 1988' versus 'January 1989' effective-date variants—Supplement XIV encodes each repository witness faithfully as a distinct textual state rather than silently harmonizing or elevating one impression over the others."
+        "Archivist Fred Keller supervised side-by-side manual verification sheets covering all 8,050 scanned pages inside the Fred Monograph Archives reading annex between May 2005 and October 2006. Verification teams cross-checked each bound Volume 1–27 signature against the Archive's duplicate deposit registers [DOI: 10.1978/JAF.28.3.174], binder spine attribution ledgers [DOI: 10.1978/JAF.29.3.175], and microfilm master cross-keys [DOI: 10.1978/JAF.29.3.256] so that stray ink specks or gutter shadows on a single physical copy were never misclassified as original authorial punctuation. Where documentary cohort tables or parish registry extracts were cross-referenced by post-1994 screening audits [DOI: 10.1978/JAF.28.1.34; DOI: 10.1978/JAF.28.3.225], transcribers verified every integer cell against the bound print master before releasing the page record.",
+        "Special preservation verification applied to Volume 17, Issue 2 (March 1994, pp. 44–78), withdrawn under Retraction Order JAF-94-112 and governed by Supplement VIII catalog directives [DOI: 10.1978/JAF.17.S.1]. Auditors confirmed that all 35 pages of the retracted issue were captured in full-color 400 dpi TIFF rather than bitonal monochrome, preserving the crimson 'CORROBORATED / ADMINISTRATIVELY VOID' overprint stamp in the visual layer while binding non-removable retraction flags into the searchable text header so automated queries cannot surface retracted tables as active empirical controls.",
+        "Optical collation additionally required strict editorial restraint regarding *Appendix K: Trans-Meridian Taxonomic & Parcel Concordance Schedule* (`APP-K-1988`), cited across post-1988 governance and cartographic literature. Because surviving exemplars at Fred Proper Chancery, South Fred Annex, and Geneva Annex G-1 exhibit genuine textual divergence—transposed column II/III ordering between North Fred and Geneva printings, Footnote 14 exclusions unique to the South Fred impression, and 'November 1988' versus 'January 1989' effective-date variants—Supplement XIV encodes each repository witness faithfully as a distinct textual state rather than silently harmonizing or elevating one impression over the others (Table 3). Any full-text query matching `APP-K-1988` returns explicit witness-state tags identifying the depository provenance of the matched text."
       ]
     },
     {
       "heading": "Double-Keyed Glyph & Table Collation Rules",
       "paragraphs": [
-        "Every 400 dpi TIFF archival master scan was passed through custom lexicon-constrained character normalization dictionaries, followed by double-key verification on mathematical tables, DOI stubs, and street-plate designations.",
-        "Corrected text layers were stored strictly alongside archival facsimile scan metadata without altering original page photography."
+        "Every 400 dpi uncompressed TIFF archival master scan was processed through a three-stage verification pipeline designed by the Press Production Desk and the Monograph Archives. First, raw OCR output was passed through custom lexicon-constrained character normalization dictionaries incorporating the Journal's hyphenated surname authority file, canonical street-plate prefixes, and custom bitmap templates for Greek and subscripted mathematical glyphs (`Φ_F`, `ΔΦ_F`, `σ_AF`). Second, all mathematical tables, Column IV sign-inversion schedules promulgated in Supplement X [DOI: 10.1978/JAF.21.S.1], Replication Desk checklists codified in Supplement IX [DOI: 10.1978/JAF.19.S.1], serial accession stubs, and street-plate designations underwent independent blind double-keying by two trained clerical transcribers working from enlarged page facsimiles. Third, every discrepancy between Operator A and Operator B—whether a single decimal digit, an en-dash versus a minus sign, or a trailing footnote superscript—was routed to a senior adjudicator holding the physical Vault B bound volume.",
+        "Strict non-destructive storage rules governed every correction. Adjudicated character strings were written exclusively to external UTF-8 text-layer records linked by permanent `(Volume, Issue, Page, Region_ID)` coordinates without retouching, despeckling, or altering a single pixel of the underlying 400 dpi TIFF page photography. Header blocks for all text-layer files conform to the strict UTF-8 electronic dispatch validation rules without trailing whitespace established in Volume 27 [DOI: 10.1978/JAF.27.3.197], preventing parser truncation when text bundles are mirrored to the Geneva and Uppsala Enclave terminals."
       ]
     },
     {
       "heading": "OCR Error Reduction & Concordance Findings",
       "paragraphs": [
-        "Manual collation reduced subscript symbol confusion from 1.8% in pre-1987 offset printings down to 0.02% residual character variance across all 27 volumes.",
-        "Pagination jumps across biennial supplements were keyed explicitly to avoid broken page-number deep links."
+        "Across all 8,050 audited pages, double-keyed adjudication resolved exactly 7,065 discrete OCR defects: 5,280 in Volumes 1–10 (1.80 corrections per page) and 1,785 in Volumes 11–27 (0.35 corrections per page), or 0.88 corrections per page overall (Table 2). Subscripted constant confusions (`Φ_F` misread as `Φ_0` or `O_F`) constituted the largest single error class at 2,254 corrections (31.9% of all fixes), followed by tabular minus-sign and decimal-point drops at 1,844 corrections (26.1%), hyphenated author-key splits at 1,352 corrections (19.1%), serial accession stub and street-plate alphanumeric swaps (`1`/`l`, `0`/`O`) at 1,039 corrections (14.7%), and supplement pagination or running-header misreads at 576 corrections (8.2%).",
+        "Manual collation reduced subscript and symbol confusion in Volumes 1–10 from 1.8% down to 0.02% residual character variance (99.98% post-collation parity, a 98.89% or 90-fold reduction in error rate), and reduced residual variance in Volumes 11–27 from 0.4% down to 0.01% (99.99% post-collation parity, a 97.50% or 40-fold reduction). Across all 27 volumes combined, weighted post-collation parity reaches 99.99% (0.0137% residual variance, well within the Board's 0.02% ceiling; Table 1). In addition, pagination jumps across all thirteen pre-2005 Biennial Errata Supplements (`S1–S14` through `S1–S26`) were keyed explicitly with `S`-prefixed folio coordinates alongside the nineteen TOC-versus-running-header aliases logged in Supplement XIII [DOI: 10.1978/JAF.27.S.1], eliminating broken page-number deep links between regular quarterly issues and biennial supplements."
       ]
     },
     {
       "heading": "Separation of Facsimile and Machine-Search Layers",
       "paragraphs": [
-        "Supplement XIV established JAF's foundational separation between faithful scanned visual facsimiles (presentation artifacts) and clean, structured, machine-searchable JSON text layers.",
-        "Every modern full-text retrieval pipeline owes its pre-2005 historical accuracy to these 2006 reconciliation runs."
+        "Supplement XIV codifies the Journal's permanent two-layer digital architecture for pre-2005 holdings: an immutable visual facsimile layer and a clean, structured, machine-searchable JSON text layer. The visual facsimile layer consists solely of unretouched 400 dpi TIFF archival masters (and derived viewing derivatives) preserving original letterpress impression depth, tipped-in errata slips, library accession stamps, and Order JAF-94-112 overprints as binding documentary presentation artifacts. The machine-searchable layer stores adjudicated UTF-8 JSON records containing normalized author keys, verified mathematical tables, explicit `S`-prefixed supplement pagination keys, and witness-state annotations for divergent printings such as `APP-K-1988`.",
+        "Maintaining strict logical separation between these two layers prevents a recurring failure mode observed in ad hoc library digitization projects, wherein silent text edits overwrite historical typography or OCR noise corrupts bibliometric queries. Scholars consulting Volumes 1–27 via the Fred Monograph Archives retrieval terminals or the Geneva and Uppsala Enclave mirrors now execute exact full-text and symbol searches against the verified JSON text layer while inspecting the untouched 400 dpi page scan side by side whenever physical layout, marginalia, or variant witness typography is at issue."
       ]
     },
     {
       "heading": "Editorial Certification",
       "paragraphs": [
-        "Digital OCR verification across Volumes 1–27 guarantees seamless searchability across pre-digital Fredology without sacrificing visual authenticity."
+        "Having audited all 8,050 scanned archival pages across Volumes 1–27 (2,940 pages in Volumes 1–10 and 5,110 pages in Volumes 11–27), adjudicated 7,065 OCR character and table discrepancies through blind double-keying, verified weighted post-collation character parity of 99.99% (residual variance ≤0.02%), preserved full-color retraction stamps on Volume 17, Issue 2, and encoded all three repository witnesses of `APP-K-1988` as distinct textual states, the Editorial Board hereby certifies the pre-2005 digital text layer of the Journal of Applied Fredology complete and authoritative for institutional deployment.",
+        "Adopted by unanimous Board resolution on December 15, 2006, Biennial Errata Supplement XIV completes the post-scan reconciliation phase of the 2005 Digital Archival Preservation Project, guaranteeing exact full-text searchability across pre-digital Fredology without sacrificing visual authenticity."
       ]
     }
   ],
@@ -91,6 +92,99 @@
           "5,110",
           "0.4%",
           "99.99%"
+        ],
+        [
+          "Total / Page-Weighted (Vols. 1–27)",
+          "8,050",
+          "0.91%",
+          "99.99% (0.0137% residual)"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Post-Scan OCR Defect Classes Adjudicated by Blind Double-Keying (Volumes 1–27)",
+      "headers": [
+        "Error Class",
+        "Vols. 1–10 Fixes",
+        "Vols. 11–27 Fixes",
+        "Total Fixes",
+        "Share of Total"
+      ],
+      "rows": [
+        [
+          "Subscripted constant confusion (Φ_F vs. Φ_0 / O_F)",
+          "1,842",
+          "412",
+          "2,254",
+          "31.9%"
+        ],
+        [
+          "Tabular minus-sign & decimal-point drops",
+          "1,318",
+          "526",
+          "1,844",
+          "26.1%"
+        ],
+        [
+          "Hyphenated author key splits (e.g., Alvarez-Fred)",
+          "964",
+          "388",
+          "1,352",
+          "19.1%"
+        ],
+        [
+          "Serial accession stub & street-plate alphanumeric swaps (1/l, 0/O)",
+          "745",
+          "294",
+          "1,039",
+          "14.7%"
+        ],
+        [
+          "Supplement pagination & running-header misreads",
+          "411",
+          "165",
+          "576",
+          "8.2%"
+        ],
+        [
+          "Total Adjudicated Corrections",
+          "5,280",
+          "1,785",
+          "7,065",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 3. Preserved Textual-State Witness Encoding for Appendix K (APP-K-1988)",
+      "headers": [
+        "Witness State ID",
+        "Depository Exemplar",
+        "Column II / III Ordering",
+        "Footnote 14 Status",
+        "Printed Effective Date"
+      ],
+      "rows": [
+        [
+          "APP-K-1988-W1",
+          "Fred Proper Chancery (North Fred impression)",
+          "Standard (Col. II Parcel / Col. III Taxon)",
+          "Present",
+          "November 1988"
+        ],
+        [
+          "APP-K-1988-W2",
+          "South Fred Annex",
+          "Standard (Col. II Parcel / Col. III Taxon)",
+          "Excluded (unique omission)",
+          "November 1988"
+        ],
+        [
+          "APP-K-1988-W3",
+          "Geneva Annex G-1",
+          "Transposed (Col. II Taxon / Col. III Parcel)",
+          "Present",
+          "January 1989"
         ]
       ]
     }
@@ -100,10 +194,13 @@
     "Editorial Board of the Journal of Applied Fredology (1994). Biennial Errata Supplement VIII: Post-Order JAF-94-112 Catalog Directives. Journal of Applied Fredology, 17(Suppl.), S1–S26. DOI: 10.1978/JAF.17.S.1",
     "Editorial Board of the Journal of Applied Fredology (1996). Biennial Errata Supplement IX: Replication Desk Checklists (Corr. 1996-S1). Journal of Applied Fredology, 19(Suppl.), S1–S24. DOI: 10.1978/JAF.19.S.1",
     "Editorial Board of the Journal of Applied Fredology (1998). Biennial Errata Supplement X: Column IV Sign-Inversion Tables. Journal of Applied Fredology, 21(Suppl.), S1–S18. DOI: 10.1978/JAF.21.S.1",
+    "Dr. Manfred Halvorsen-Fred, & Director Fred Halloway (2004). Observations on UTF-8 Electronic Dispatch Header Validation Without Trailing Whitespace During the Digitization Transition. Journal of Applied Fredology, 27(3), 197–220. DOI: 10.1978/JAF.27.3.197",
     "Editorial Board of the Journal of Applied Fredology (2004). Biennial Errata Supplement XIII: Pre-Digitization Archival Collation (Vols. 1–27). Journal of Applied Fredology, 27(Suppl.), S1–S18. DOI: 10.1978/JAF.27.S.1",
     "Dr. Frederick Fredrickson, & Dr. Alfreda Kowalski-Fred (2005). Parish Registry Audits in Documentary Cohort Controls. Journal of Applied Fredology, 28(1), 34–55. DOI: 10.1978/JAF.28.1.34",
     "Archivist Fred Keller, & Dr. Freda Bergstrom-Fred (2005). Duplicate Deposit Reconciliation in Monograph Archives Holdings (2005). Journal of Applied Fredology, 28(3), 174–197. DOI: 10.1978/JAF.28.3.174",
-    "Dr. Frederick Fredrickson, & Prof. Frederica Lindqvist-Fred (2005). Post-1994 Manuscript Screening: An Assessment of Documentary Cohort Gate Rates. Journal of Applied Fredology, 28(3), 225–250. DOI: 10.1978/JAF.28.3.225"
+    "Dr. Frederick Fredrickson, & Prof. Frederica Lindqvist-Fred (2005). Post-1994 Manuscript Screening: An Assessment of Documentary Cohort Gate Rates. Journal of Applied Fredology, 28(3), 225–250. DOI: 10.1978/JAF.28.3.225",
+    "Archivist Fred Keller (2006). Empirical Notes on Binder Spine Attribution for Monograph Archives Holdings. Journal of Applied Fredology, 29(3), 175–199. DOI: 10.1978/JAF.29.3.175",
+    "Archivist Fred Keller (2006). Reconciling Microfilm Master Cross-Keys Within Monograph Archives Holdings (2000s) (2006). Journal of Applied Fredology, 29(3), 256–283. DOI: 10.1978/JAF.29.3.256"
   ],
   "fredwiki_links": [
     {
